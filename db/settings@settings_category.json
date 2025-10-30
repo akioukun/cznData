@@ -1,0 +1,42 @@
+[
+  {
+    "id": "graphics",
+    "title": "settings_category@title@graphics",
+    "icon": "img/icon_display_setting",
+    "platform": "[PC, iOS, Android, etc]",
+    "sort": "1",
+    "enable_show_ingame": "YES"
+  },
+  {
+    "id": "game",
+    "title": "settings_category@title@game",
+    "icon": "img/icon_edit",
+    "platform": "[PC, iOS, Android, etc]",
+    "sort": "2",
+    "enable_show_ingame": "YES"
+  },
+  {
+    "id": "sound",
+    "title": "settings_category@title@sound",
+    "icon": "img/icon_sound",
+    "platform": "[PC, iOS, Android, etc]",
+    "sort": "3",
+    "enable_show_ingame": "YES"
+  },
+  {
+    "id": "language",
+    "title": "settings_category@title@language",
+    "icon": "img/icon_language",
+    "platform": "[PC, iOS, Android, etc]",
+    "sort": "4",
+    "enable_show_ingame": "NO"
+  },
+  {
+    "id": "account",
+    "title": "settings_category@title@account",
+    "icon": "img/icon_character",
+    "platform": "[PC, iOS, Android, etc]",
+    "sort": "5",
+    "enable_show_ingame": "NO"
+  }
+]

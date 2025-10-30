@@ -1,0 +1,1152 @@
+[
+  {
+    "id": "tsp_cmp_0_00001",
+    "group": "dim",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00000",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00002",
+    "group": "focus_hand",
+    "component_style": "TARGET_ONLY",
+    "component_multiple_link": "tsp_tar_battle_00012",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[105,-205,-83,-82]"
+  },
+  {
+    "id": "tsp_cmp_0_00003",
+    "group": "focus_hand",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00036",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00004",
+    "group": "focus_hand",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00038",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00005",
+    "group": "focus_hand",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00040",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00006",
+    "group": "focus_hand",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00042",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00007",
+    "group": "focus_hand",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00044",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00008",
+    "group": "popup_card_info",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_009",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00009",
+    "group": "guide_card_use_001",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00042",
+    "ui_guide": "card_parabola_guide_line",
+    "ui_guide_offset": "[0,80]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00010",
+    "group": "guide_card_use_001",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00085",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[100,110,90,90]"
+  },
+  {
+    "id": "tsp_cmp_0_00011",
+    "group": "focus_mon_damaged",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00086",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[-25,-35,-45,-5]"
+  },
+  {
+    "id": "tsp_cmp_0_00012",
+    "group": "focus_mon_act_mark",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00086",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "YES",
+    "margin": "[-45,25,15,-145]"
+  },
+  {
+    "id": "tsp_cmp_0_00013",
+    "group": "popup_action_mark",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_021",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00014",
+    "group": "focus_player_hp",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00013",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[-10,-30,-20,20]"
+  },
+  {
+    "id": "tsp_cmp_0_00015",
+    "group": "guide_card_use_002",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00042",
+    "ui_guide": "card_guide_line",
+    "ui_guide_offset": "[0,50]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00016",
+    "group": "focus_player_shield",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00014",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[-25,-25,-24,-60]"
+  },
+  {
+    "id": "tsp_cmp_0_00017",
+    "group": "guide_card_use_003",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00040",
+    "ui_guide": "card_parabola_guide_line",
+    "ui_guide_offset": "[0,80]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00018",
+    "group": "guide_card_use_003",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00085",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[100,110,90,90]"
+  },
+  {
+    "id": "tsp_cmp_0_00019",
+    "group": "focus_player_ap",
+    "component_style": "TARGET_ONLY",
+    "component_multiple_link": "tsp_tar_battle_00012",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[-25,-25,-35,-35]"
+  },
+  {
+    "id": "tsp_cmp_0_00020",
+    "group": "focus_player_ap",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00012",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[-25,-25,-35,-35]"
+  },
+  {
+    "id": "tsp_cmp_0_00021",
+    "group": "focus_card_cost_1_2",
+    "component_style": "TARGET_ONLY",
+    "component_multiple_link": "tsp_tar_battle_00012",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[105,-205,-115,-50]"
+  },
+  {
+    "id": "tsp_cmp_0_00022",
+    "group": "focus_card_cost_1_2",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00074",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00023",
+    "group": "guide_turn_end",
+    "component_style": "TARGET_ONLY",
+    "component_multiple_link": "tsp_tar_battle_00012",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[40,-140,-115,-50]"
+  },
+  {
+    "id": "tsp_cmp_0_00024",
+    "group": "guide_turn_end",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00016",
+    "ui_guide": "turn_over_slide_guide_line",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00025",
+    "group": "popup_shuffle",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_010",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00026",
+    "group": "guide_equipment_equip",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00009",
+    "ui_guide": "touch_action",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00027",
+    "group": "focus_card_cost_hand5",
+    "component_style": "TARGET_ONLY",
+    "component_multiple_link": "tsp_tar_battle_00012",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[78,-178,-309,152]"
+  },
+  {
+    "id": "tsp_cmp_0_00028",
+    "group": "focus_card_cost_hand5",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00045",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[10,10,10,10]"
+  },
+  {
+    "id": "tsp_cmp_0_00029",
+    "group": "focus_hirameki_char_slot0",
+    "component_style": "TARGET_ONLY",
+    "component_multiple_link": "tsp_tar_battle_00003",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[40,-40,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00030",
+    "group": "focus_hirameki_char_slot0",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00174",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00031",
+    "group": "focus_hirameki_char_slot0",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00201",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00032",
+    "group": "focus_hirameki_char_slot0",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00179",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00033",
+    "group": "popup_hirameki",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_012",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00034",
+    "group": "guide_card_use_004",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00201",
+    "ui_guide": "card_parabola_guide_line_2",
+    "ui_guide_offset": "[0,50]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00035",
+    "group": "guide_card_use_004",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00085",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[100,110,90,90]"
+  },
+  {
+    "id": "tsp_cmp_0_00036",
+    "group": "guide_card_use_004",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00179",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00037",
+    "group": "guide_card_use_004",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00174",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00038",
+    "group": "guide_card_use_005",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00044",
+    "ui_guide": "card_guide_line",
+    "ui_guide_offset": "[0,50]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00040",
+    "group": "focus_ego_field",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00084",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[-50,-10,-45,-25]"
+  },
+  {
+    "id": "tsp_cmp_0_00041",
+    "group": "popup_ego_field",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_019",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00042",
+    "group": "popup_ego_break",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_020",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00043",
+    "group": "guide_rest_spot_exit",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00157",
+    "ui_guide": "touch_action",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00044",
+    "group": "focus_card_char_1039_start_4",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00177",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00045",
+    "group": "focus_card_char_1039_start_4",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00057",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00046",
+    "group": "popup_card_expand",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_013",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00047",
+    "group": "guide_expand_select_destiny_01",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00182",
+    "ui_guide": "touch_action",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00048",
+    "group": "popup_encounter",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_028",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00049",
+    "group": "focus_encounter_opt_all",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00026",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[-25,-25,340,10]"
+  },
+  {
+    "id": "tsp_cmp_0_00050",
+    "group": "touch_encounter_opt_2",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00026",
+    "ui_guide": "touch_action",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00050_1",
+    "group": "touch_encounter_opt_2",
+    "component_style": "IGNORE",
+    "component_multiple_link": "tsp_tar_battle_00028",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00051",
+    "group": "focus_encounter_opt_2_ok",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00027",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00052",
+    "group": "guide_encounter_attack",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00019",
+    "ui_guide": "touch_action",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00053",
+    "group": "wait_encounter_attack_attack",
+    "component_style": "TARGET_ONLY",
+    "component_multiple_link": "tsp_tar_battle_00017",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00054",
+    "group": "focus_encounter_attack_cancel",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00018",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00055",
+    "group": "focus_card_synergy",
+    "component_style": "TARGET_ONLY",
+    "component_multiple_link": "tsp_tar_battle_00012",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[90,-190,-83,-82]"
+  },
+  {
+    "id": "tsp_cmp_0_00056",
+    "group": "focus_card_synergy",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00049",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00057",
+    "group": "focus_card_synergy",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00050",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00058",
+    "group": "focus_card_synergy",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00051",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00059",
+    "group": "popup_char_ego_skill",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_025",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00060",
+    "group": "story_main_part1_ch0103_02",
+    "component_style": "STORY",
+    "component_multiple_link": "main_part1_ch0103_02",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00061",
+    "group": "guide_safety_rest",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00153",
+    "ui_guide": "touch_action",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[15,-65,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00062",
+    "group": "guide_safety_rest_condirm",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00154",
+    "ui_guide": "touch_action",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[-10,-10,-10,-10]"
+  },
+  {
+    "id": "tsp_cmp_0_00064",
+    "group": "guide_card_use_rai_video",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00069",
+    "ui_guide": "card_guide_line",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00065",
+    "group": "popup_supporter_tp",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_024",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00066",
+    "group": "focus_partner_skill",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00185",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00067",
+    "group": "popup_partner_ego_skill",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_026",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00068",
+    "group": "popup_collapse_link_crush",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_018",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00069",
+    "group": "popup_account_skill",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_027",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00070",
+    "group": "touch_encounter_opt_2_detail",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00028",
+    "ui_guide": "touch_action",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00070_1",
+    "group": "touch_encounter_opt_2_detail",
+    "component_style": "IGNORE",
+    "component_multiple_link": "tsp_tar_battle_00026",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00071",
+    "group": "focus_hand_1_2_3",
+    "component_style": "TARGET_ONLY",
+    "component_multiple_link": "tsp_tar_battle_00012",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[105,-205,67,-232]"
+  },
+  {
+    "id": "tsp_cmp_0_00072",
+    "group": "focus_hand_1_2_3",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00036",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00073",
+    "group": "focus_hand_1_2_3",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00038",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00074",
+    "group": "focus_hand_1_2_3",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00040",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00075",
+    "group": "guide_card_use_mika_start_4",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00193",
+    "ui_guide": "card_guide_line",
+    "ui_guide_offset": "[0,50]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00076",
+    "group": "guide_card_use_trissa_start_4",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00195",
+    "ui_guide": "card_guide_line",
+    "ui_guide_offset": "[0,50]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00077",
+    "group": "guide_card_use_trissa_unique_2",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00196",
+    "ui_guide": "card_guide_line",
+    "ui_guide_offset": "[0,50]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00078",
+    "group": "guide_card_use_trissa_unique_3",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00197",
+    "ui_guide": "card_guide_line",
+    "ui_guide_offset": "[0,50]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00079",
+    "group": "help_spot_type",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_002",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00080",
+    "group": "help_spot_type_elite",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_003",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00081",
+    "group": "focus_ego_field",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00200",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00082",
+    "group": "story_main_part1_ch0102_1",
+    "component_style": "STORY",
+    "component_multiple_link": "main_part1_ch0102_1",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00083",
+    "group": "guide_encounter_attack_attack",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00017",
+    "ui_guide": "touch_action",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00084",
+    "group": "help_elite_reward",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_023",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00085",
+    "group": "help_transfer_spot",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_006",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00086",
+    "group": "help_safety_spot",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_004",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00087",
+    "group": "guide_spot_0",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00112",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00088",
+    "group": "focus_battle_reward_equipment",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00202",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00089",
+    "group": "guide_battle_reward_equipment",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00203",
+    "ui_guide": "touch_action",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00090",
+    "group": "focus_hand_5",
+    "component_style": "TARGET_ONLY",
+    "component_multiple_link": "tsp_tar_battle_00012",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[65,-165,-353,188]"
+  },
+  {
+    "id": "tsp_cmp_0_00091",
+    "group": "focus_hand_5",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00044",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00092",
+    "group": "touch_encounter_opt_2_detail_info",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00030",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[-180,-20,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00093",
+    "group": "help_collapse",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_016",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00094",
+    "group": "help_collapse_card",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_017",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00095",
+    "group": "touch_encounter_opt_2_select",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00027",
+    "ui_guide": "touch_action",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,-150,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00096",
+    "group": "help_equip",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_030",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00097",
+    "group": "help_encounter_attack",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_029",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00098",
+    "group": "help_spot_select",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_001",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00099",
+    "group": "focus_ex_skill_1039",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00188",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00100",
+    "group": "focus_ex_skill_tuto",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00187",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00101",
+    "group": "focus_ex_skill_tuto",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00188",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00102",
+    "group": "focus_ex_skill_tuto",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00189",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00103",
+    "group": "guide_spot_0_1",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00112",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00104",
+    "group": "guide_spot_0_1",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00115",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[30,-30,-10,10]"
+  },
+  {
+    "id": "tsp_cmp_0_00105",
+    "group": "guide_spot_all",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00112",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00106",
+    "group": "guide_spot_all",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00115",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[30,-30,-10,10]"
+  },
+  {
+    "id": "tsp_cmp_0_00107",
+    "group": "guide_spot_all",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00118",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[30,-30,-10,10]"
+  },
+  {
+    "id": "tsp_cmp_0_00108",
+    "group": "help_ego_skill",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_025",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00109",
+    "group": "help_break_in",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_040",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00110",
+    "group": "help_spark_r_god",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_045",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00111",
+    "group": "help_monster_keyword",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_007",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00113",
+    "group": "help_ego_card_select",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_014",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00114",
+    "group": "help_first_skill",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_027",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00115",
+    "group": "help_encounter_rare",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_041",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "tsp_cmp_0_00116",
+    "group": "help_enter_pre_start",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_048",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  }
+]

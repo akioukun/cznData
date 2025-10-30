@@ -1,0 +1,44 @@
+[
+  {
+    "id": "speech_1071_01",
+    "link_char_base_id": "20024",
+    "type": "ENTER",
+    "text_1": "disaster_shop@text_1@speech_1071_01",
+    "face_1": "normal",
+    "sound_effect_1": "none",
+    "text_2": "disaster_shop@text_2@speech_1071_01",
+    "face_2": "normal",
+    "sound_effect_2": "none",
+    "text_3": "disaster_shop@text_3@speech_1071_01",
+    "face_3": "normal",
+    "sound_effect_3": "none"
+  },
+  {
+    "id": "speech_1071_02",
+    "link_char_base_id": "20024",
+    "type": "BUY",
+    "text_1": "disaster_shop@text_1@speech_1071_02",
+    "face_1": "normal",
+    "sound_effect_1": "none",
+    "text_2": "disaster_shop@text_2@speech_1071_02",
+    "face_2": "angry",
+    "sound_effect_2": "none",
+    "text_3": "disaster_shop@text_3@speech_1071_02",
+    "face_3": "normal",
+    "sound_effect_3": "none"
+  },
+  {
+    "id": "speech_1071_03",
+    "link_char_base_id": "20024",
+    "type": "WAIT",
+    "text_1": "disaster_shop@text_1@speech_1071_03",
+    "face_1": "special",
+    "sound_effect_1": "none",
+    "text_2": "disaster_shop@text_2@speech_1071_03",
+    "face_2": "panic",
+    "sound_effect_2": "none",
+    "text_3": "disaster_shop@text_3@speech_1071_03",
+    "face_3": "special",
+    "sound_effect_3": "none"
+  }
+]

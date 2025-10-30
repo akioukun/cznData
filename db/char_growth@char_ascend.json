@@ -1,0 +1,44 @@
+[
+  {
+    "id": "0",
+    "ascend": "0",
+    "max_level": "10",
+    "require_link_world_level_id": "1",
+    "link_unlock_condition_state_id": "[account_level_1]"
+  },
+  {
+    "id": "1",
+    "ascend": "1",
+    "max_level": "20",
+    "require_link_world_level_id": "1",
+    "link_unlock_condition_state_id": "[account_title_01]"
+  },
+  {
+    "id": "2",
+    "ascend": "2",
+    "max_level": "30",
+    "require_link_world_level_id": "2",
+    "link_unlock_condition_state_id": "[account_title_02]"
+  },
+  {
+    "id": "3",
+    "ascend": "3",
+    "max_level": "40",
+    "require_link_world_level_id": "3",
+    "link_unlock_condition_state_id": "[account_title_03]"
+  },
+  {
+    "id": "4",
+    "ascend": "4",
+    "max_level": "50",
+    "require_link_world_level_id": "4",
+    "link_unlock_condition_state_id": "[account_title_04]"
+  },
+  {
+    "id": "5",
+    "ascend": "5",
+    "max_level": "60",
+    "require_link_world_level_id": "5",
+    "link_unlock_condition_state_id": "[account_title_05]"
+  }
+]

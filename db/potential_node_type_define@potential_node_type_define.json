@@ -1,0 +1,130 @@
+[
+  {
+    "id": "N_UNIQUE",
+    "define_node_type": "NODE_STAT_ADD",
+    "link_stat_list_id": "S_ADDI_ATK_DMG_RATE",
+    "main_title": "potential_node_type_define@main_title@ref@unique",
+    "sub_title": "potential_node_type_define@sub_title@ref@unique",
+    "icon": "icon_potential_rare"
+  },
+  {
+    "id": "N_ADD_S_ATK_INC_RATE_OUT",
+    "define_node_type": "NODE_STAT_ADD",
+    "link_stat_list_id": "S_ATK_INC_RATE_OUT",
+    "main_title": "potential_node_type_define@main_title@ref@stat",
+    "sub_title": "potential_node_type_define@sub_title@ref@atk_inc_rate",
+    "icon": "icon_comm/icon_comm_attack"
+  },
+  {
+    "id": "N_ADD_S_DEF_INC_RATE_OUT",
+    "define_node_type": "NODE_STAT_ADD",
+    "link_stat_list_id": "S_DEF_INC_RATE_OUT",
+    "main_title": "potential_node_type_define@main_title@ref@stat",
+    "sub_title": "potential_node_type_define@sub_title@ref@def_inc_rate",
+    "icon": "icon_comm/icon_comm_defense"
+  },
+  {
+    "id": "N_ADD_S_HP_INC_RATE_OUT",
+    "define_node_type": "NODE_STAT_ADD",
+    "link_stat_list_id": "S_HP_INC_RATE_OUT",
+    "main_title": "potential_node_type_define@main_title@ref@stat",
+    "sub_title": "potential_node_type_define@sub_title@ref@hp_inc_rate",
+    "icon": "icon_comm/icon_comm_con"
+  },
+  {
+    "id": "N_ADD_S_CRI_INC_ADD",
+    "define_node_type": "NODE_STAT_ADD",
+    "link_stat_list_id": "S_CRI_INC_ADD",
+    "main_title": "potential_node_type_define@main_title@ref@stat",
+    "sub_title": "potential_node_type_define@sub_title@ref@cri_inc_rate",
+    "icon": "icon_comm/icon_comm_critical"
+  },
+  {
+    "id": "N_ADD_S_CRI_DMG_RATE_INC_ADD",
+    "define_node_type": "NODE_STAT_ADD",
+    "link_stat_list_id": "S_CRI_DMG_RATE_INC_ADD",
+    "main_title": "potential_node_type_define@main_title@ref@stat",
+    "sub_title": "potential_node_type_define@sub_title@ref@cri_dmg_inc_rate",
+    "icon": "icon_comm/icon_comm_critical_dmg_rate"
+  },
+  {
+    "id": "N_STRESS_GET_DEC_PCT_NONE",
+    "define_node_type": "NODE_STRESS_GET_DECREASE_PCT",
+    "link_stat_list_id": "NONE",
+    "main_title": "potential_node_type_define@main_title@ref@stress",
+    "sub_title": "potential_node_type_define@sub_title@ref@stress_decrease",
+    "icon": "icon_comm/icon_comm_stress_down"
+  },
+  {
+    "id": "N_R_SP_PCT_ADD_NONE",
+    "define_node_type": "NODE_R_SPARK_PCT_ADD",
+    "link_stat_list_id": "NONE",
+    "main_title": "potential_node_type_define@main_title@ref@fate",
+    "sub_title": "potential_node_type_define@sub_title@ref@fate_pct_add",
+    "icon": "icon_comm/icon_comm_int"
+  },
+  {
+    "id": "N_CARD_R_SP_UNLOCK_NONE",
+    "define_node_type": "NODE_CARD_R_SPARK_UNLOCK",
+    "link_stat_list_id": "NONE",
+    "main_title": "potential_node_type_define@main_title@ref@fate",
+    "sub_title": "potential_node_type_define@sub_title@ref@god_fate_unlock",
+    "icon": "icon_comm/icon_comm_card_spark"
+  },
+  {
+    "id": "N_SD_DISAPPEAR_VALUE_DEC_NONE",
+    "define_node_type": "NODE_SAVEDATA_DISAPPEAR_VALUE_DECREASE",
+    "link_stat_list_id": "NONE",
+    "main_title": "potential_node_type_define@main_title@ref@savedata",
+    "sub_title": "potential_node_type_define@sub_title@ref@savedata_disappear_decrease",
+    "icon": "icon_comm/icon_comm_savedata_disappear_decrease"
+  },
+  {
+    "id": "N_FIRST_SP_SELECT_UNLOCK_NONE",
+    "define_node_type": "NODE_FIRST_SPARK_CARD_SELECT_UNLOCK",
+    "link_stat_list_id": "NONE",
+    "main_title": "potential_node_type_define@main_title@ref@spark",
+    "sub_title": "potential_node_type_define@sub_title@ref@first_spark_select",
+    "icon": "icon_comm/icon_comm_card_unique"
+  },
+  {
+    "id": "N_CARD_R_SP_NONE",
+    "define_node_type": "NODE_CARD_R_SPARK",
+    "link_stat_list_id": "NONE",
+    "main_title": "potential_node_type_define@main_title@ref@start_card",
+    "sub_title": "potential_node_type_define@sub_title@ref@start_card_fate",
+    "icon": "icon_comm/icon_comm_card_reinforce"
+  },
+  {
+    "id": "N_CARD_BASIC",
+    "define_node_type": "NODE_REINFORCE_CARD_START",
+    "link_stat_list_id": "NONE",
+    "main_title": "potential_node_type_define@main_title@ref@card",
+    "sub_title": "potential_node_type_define@sub_title@ref@basic_card",
+    "icon": "icon_comm/icon_comm_card_reinforce"
+  },
+  {
+    "id": "N_CARD_NEUTRAL",
+    "define_node_type": "NODE_REINFORCE_CARD_NEUTRAL",
+    "link_stat_list_id": "NONE",
+    "main_title": "potential_node_type_define@main_title@ref@card",
+    "sub_title": "potential_node_type_define@sub_title@ref@neutral_card",
+    "icon": "icon_comm/icon_comm_card_reinforce"
+  },
+  {
+    "id": "N_CARD_UNIQUE",
+    "define_node_type": "NODE_REINFORCE_CARD_UNIQUE",
+    "link_stat_list_id": "NONE",
+    "main_title": "potential_node_type_define@main_title@ref@card",
+    "sub_title": "potential_node_type_define@sub_title@ref@unique_card",
+    "icon": "icon_comm/icon_comm_card_reinforce"
+  },
+  {
+    "id": "N_FIRST_SP_CDGET_UNLOCK_NONE",
+    "define_node_type": "NODE_FIRST_SPARK_R_CARD_GET_UNLOCK",
+    "link_stat_list_id": "NONE",
+    "main_title": "potential_node_type_define@main_title@ref@spark",
+    "sub_title": "potential_node_type_define@sub_title@ref@first_spark_select",
+    "icon": "icon_comm/icon_comm_card_unique"
+  }
+]

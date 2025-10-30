@@ -1,0 +1,19 @@
+[
+  {
+    "id": "disaster_s01",
+    "link_card_id": "[card_mon_00026,card_mon_00027,card_ds01_00008,card_ds01_00007,card_ds01_00006,card_ds01_00005,card_ds01_00004,card_ds01_00003,card_ds01_00002,card_ds01_00001]",
+    "link_fate_id": "[f_ds01_005,f_ds01_004,f_ds01_003,f_ds01_002,f_ds01_001]",
+    "link_relic_id": "[eq_ds01_006,eq_ds01_010,eq_ds01_009,eq_ds01_008,eq_ds01_007,eq_ds01_005,eq_ds01_004,eq_ds01_003,eq_ds01_002,eq_ds01_001]",
+    "link_disaster_season_id": "disaster_s01",
+    "display_1_link_item_id": "2000004",
+    "display_2_link_item_id": "3000003",
+    "display_3_link_item_id": "3210002",
+    "display_4_link_item_id": "2000023",
+    "display_5_link_item_id": "3300003",
+    "display_6_link_item_id": "3300004",
+    "display_7_link_item_id": "3300005",
+    "display_8_link_item_id": "3210001",
+    "display_9_link_item_id": "3200002",
+    "display_10_link_item_id": "3200001"
+  }
+]

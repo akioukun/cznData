@@ -1,0 +1,114 @@
+[
+  {
+    "id": "NONE",
+    "cs_0_link_cs_id": "none",
+    "cs_1_link_cs_id": "none",
+    "ego_info": "none",
+    "ego_stress_info": "none",
+    "link_r_spark_god_type_define_id": ""
+  },
+  {
+    "id": "EGO_LOVE",
+    "cs_0_link_cs_id": "none",
+    "cs_1_link_cs_id": "none",
+    "ego_info": "ego_type@info@EGO_LOVE",
+    "ego_stress_info": "ego_type@stress_info@EGO_LOVE",
+    "link_r_spark_god_type_define_id": "VITOR"
+  },
+  {
+    "id": "EGO_NORMS",
+    "cs_0_link_cs_id": "none",
+    "cs_1_link_cs_id": "none",
+    "ego_info": "ego_type@info@EGO_NORMS",
+    "ego_stress_info": "ego_type@stress_info@EGO_NORMS",
+    "link_r_spark_god_type_define_id": "SECRED"
+  },
+  {
+    "id": "EGO_NARCISSISM",
+    "cs_0_link_cs_id": "none",
+    "cs_1_link_cs_id": "none",
+    "ego_info": "none",
+    "ego_stress_info": "none",
+    "link_r_spark_god_type_define_id": "DIALLOS"
+  },
+  {
+    "id": "EGO_INSTINCT",
+    "cs_0_link_cs_id": "none",
+    "cs_1_link_cs_id": "none",
+    "ego_info": "ego_type@info@EGO_INSTINCT",
+    "ego_stress_info": "ego_type@stress_info@EGO_INSTINCT",
+    "link_r_spark_god_type_define_id": "CIRCEN"
+  },
+  {
+    "id": "EGO_CREED",
+    "cs_0_link_cs_id": "none",
+    "cs_1_link_cs_id": "none",
+    "ego_info": "ego_type@info@EGO_CREED",
+    "ego_stress_info": "ego_type@stress_info@EGO_CREED",
+    "link_r_spark_god_type_define_id": "NIHILUM"
+  },
+  {
+    "id": "RED",
+    "cs_0_link_cs_id": "none",
+    "cs_1_link_cs_id": "none",
+    "ego_info": "ego_type@info@EGO_LOVE",
+    "ego_stress_info": "ego_type@stress_info@EGO_LOVE",
+    "link_r_spark_god_type_define_id": "VITOR"
+  },
+  {
+    "id": "GREEN",
+    "cs_0_link_cs_id": "none",
+    "cs_1_link_cs_id": "none",
+    "ego_info": "ego_type@info@EGO_NORMS",
+    "ego_stress_info": "ego_type@stress_info@EGO_NORMS",
+    "link_r_spark_god_type_define_id": "SECRED"
+  },
+  {
+    "id": "BLUE",
+    "cs_0_link_cs_id": "none",
+    "cs_1_link_cs_id": "none",
+    "ego_info": "none",
+    "ego_stress_info": "none",
+    "link_r_spark_god_type_define_id": "DIALLOS"
+  },
+  {
+    "id": "ORANGE",
+    "cs_0_link_cs_id": "none",
+    "cs_1_link_cs_id": "none",
+    "ego_info": "ego_type@info@EGO_INSTINCT",
+    "ego_stress_info": "ego_type@stress_info@EGO_INSTINCT",
+    "link_r_spark_god_type_define_id": "CIRCEN"
+  },
+  {
+    "id": "PURPLE",
+    "cs_0_link_cs_id": "none",
+    "cs_1_link_cs_id": "none",
+    "ego_info": "ego_type@info@EGO_CREED",
+    "ego_stress_info": "ego_type@stress_info@EGO_CREED",
+    "link_r_spark_god_type_define_id": "NIHILUM"
+  },
+  {
+    "id": "BASIC",
+    "cs_0_link_cs_id": "none",
+    "cs_1_link_cs_id": "none",
+    "ego_info": "ego_type@info@EGO_BASIC",
+    "ego_stress_info": "ego_type@stress_info@EGO_BASIC",
+    "link_r_spark_god_type_define_id": ""
+  },
+  {
+    "id": "ALL",
+    "cs_0_link_cs_id": "none",
+    "cs_1_link_cs_id": "none",
+    "ego_info": "ego_type@info@EGO_ALL",
+    "ego_stress_info": "ego_type@stress_info@EGO_ALL",
+    "link_r_spark_god_type_define_id": ""
+  },
+  {
+    "id": "OWNER",
+    "cs_0_link_cs_id": "none",
+    "cs_1_link_cs_id": "none",
+    "ego_info": "ego_type@info@EGO_OWNER",
+    "ego_stress_info": "ego_type@stress_info@EGO_OWNER",
+    "link_r_spark_god_type_define_id": ""
+  }
+]

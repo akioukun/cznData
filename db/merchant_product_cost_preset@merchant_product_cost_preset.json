@@ -1,0 +1,41 @@
+[
+  {
+    "id": "mpcp_equ",
+    "common_link_currency_define_id": "ingame_currency",
+    "common_cost": "65",
+    "uncommon_link_currency_define_id": "ingame_currency",
+    "uncommon_cost": "100",
+    "rare_link_currency_define_id": "ingame_currency",
+    "rare_cost": "120",
+    "legend_link_currency_define_id": "ingame_currency",
+    "legend_cost": "250",
+    "unique_link_currency_define_id": "ingame_currency",
+    "unique_cost": "300"
+  },
+  {
+    "id": "mpcp_equ_upgrade",
+    "common_link_currency_define_id": "ingame_currency",
+    "common_cost": "40",
+    "uncommon_link_currency_define_id": "ingame_currency",
+    "uncommon_cost": "50",
+    "rare_link_currency_define_id": "ingame_currency",
+    "rare_cost": "70",
+    "legend_link_currency_define_id": "ingame_currency",
+    "legend_cost": "100",
+    "unique_link_currency_define_id": "ingame_currency",
+    "unique_cost": "150"
+  },
+  {
+    "id": "mpcp_card",
+    "common_link_currency_define_id": "ingame_currency",
+    "common_cost": "35",
+    "uncommon_link_currency_define_id": "ingame_currency",
+    "uncommon_cost": "60",
+    "rare_link_currency_define_id": "ingame_currency",
+    "rare_cost": "60",
+    "legend_link_currency_define_id": "ingame_currency",
+    "legend_cost": "105",
+    "unique_link_currency_define_id": "ingame_currency",
+    "unique_cost": "150"
+  }
+]

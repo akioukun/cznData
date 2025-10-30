@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "1003_face_1",
+    "group": "1003_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1003_face_2",
+    "group": "1003_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1003_face_3",
+    "group": "1003_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1003_face_4",
+    "group": "1003_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1003_face_5",
+    "group": "1003_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1003_face_6",
+    "group": "1003_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1004_face_1",
+    "group": "1004_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1004_face_2",
+    "group": "1004_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1004_face_3",
+    "group": "1004_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1004_face_4",
+    "group": "1004_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1004_face_5",
+    "group": "1004_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1004_face_6",
+    "group": "1004_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1005_face_1",
+    "group": "1005_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1005_face_2",
+    "group": "1005_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1005_face_3",
+    "group": "1005_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1005_face_4",
+    "group": "1005_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1005_face_5",
+    "group": "1005_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1005_face_6",
+    "group": "1005_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1007_face_1",
+    "group": "1007_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1007_face_2",
+    "group": "1007_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1007_face_3",
+    "group": "1007_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1007_face_4",
+    "group": "1007_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1007_face_5",
+    "group": "1007_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1007_face_6",
+    "group": "1007_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1008_face_1",
+    "group": "1008_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1008_face_2",
+    "group": "1008_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1008_face_3",
+    "group": "1008_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1008_face_4",
+    "group": "1008_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1008_face_5",
+    "group": "1008_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1008_face_6",
+    "group": "1008_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1009_face_1",
+    "group": "1009_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1009_face_2",
+    "group": "1009_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1009_face_3",
+    "group": "1009_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1009_face_4",
+    "group": "1009_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1009_face_5",
+    "group": "1009_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1009_face_6",
+    "group": "1009_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1010_face_1",
+    "group": "1010_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1010_face_2",
+    "group": "1010_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1010_face_3",
+    "group": "1010_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1010_face_4",
+    "group": "1010_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1010_face_5",
+    "group": "1010_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1010_face_6",
+    "group": "1010_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1012_face_1",
+    "group": "1012_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1012_face_2",
+    "group": "1012_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1012_face_3",
+    "group": "1012_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1012_face_4",
+    "group": "1012_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1012_face_5",
+    "group": "1012_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1012_face_6",
+    "group": "1012_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1015_face_1",
+    "group": "1015_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1015_face_2",
+    "group": "1015_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1015_face_3",
+    "group": "1015_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1015_face_4",
+    "group": "1015_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1015_face_5",
+    "group": "1015_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1015_face_6",
+    "group": "1015_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1017_face_1",
+    "group": "1017_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1017_face_2",
+    "group": "1017_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1017_face_3",
+    "group": "1017_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1017_face_4",
+    "group": "1017_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1017_face_5",
+    "group": "1017_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1017_face_6",
+    "group": "1017_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1018_face_1",
+    "group": "1018_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1018_face_2",
+    "group": "1018_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1018_face_3",
+    "group": "1018_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1018_face_4",
+    "group": "1018_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1018_face_5",
+    "group": "1018_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1018_face_6",
+    "group": "1018_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1019_face_1",
+    "group": "1019_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1019_face_2",
+    "group": "1019_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1019_face_3",
+    "group": "1019_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1019_face_4",
+    "group": "1019_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1019_face_5",
+    "group": "1019_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1019_face_6",
+    "group": "1019_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1020_face_1",
+    "group": "1020_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1020_face_2",
+    "group": "1020_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1020_face_3",
+    "group": "1020_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1020_face_4",
+    "group": "1020_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1020_face_5",
+    "group": "1020_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1020_face_6",
+    "group": "1020_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1021_face_1",
+    "group": "1021_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1021_face_2",
+    "group": "1021_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1021_face_3",
+    "group": "1021_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1021_face_4",
+    "group": "1021_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1021_face_5",
+    "group": "1021_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1021_face_6",
+    "group": "1021_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1024_face_1",
+    "group": "1024_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1024_face_2",
+    "group": "1024_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1024_face_3",
+    "group": "1024_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1024_face_4",
+    "group": "1024_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1024_face_5",
+    "group": "1024_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1024_face_6",
+    "group": "1024_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1027_face_1",
+    "group": "1027_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1027_face_2",
+    "group": "1027_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1027_face_3",
+    "group": "1027_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1027_face_4",
+    "group": "1027_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1027_face_5",
+    "group": "1027_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1027_face_6",
+    "group": "1027_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1028_face_1",
+    "group": "1028_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1028_face_2",
+    "group": "1028_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1028_face_3",
+    "group": "1028_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1028_face_4",
+    "group": "1028_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1028_face_5",
+    "group": "1028_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1028_face_6",
+    "group": "1028_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1030_face_1",
+    "group": "1030_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1030_face_2",
+    "group": "1030_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1030_face_3",
+    "group": "1030_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1030_face_4",
+    "group": "1030_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1030_face_5",
+    "group": "1030_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1030_face_6",
+    "group": "1030_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1033_face_1",
+    "group": "1033_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1033_face_2",
+    "group": "1033_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1033_face_3",
+    "group": "1033_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1033_face_4",
+    "group": "1033_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1033_face_5",
+    "group": "1033_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1033_face_6",
+    "group": "1033_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1039_face_1",
+    "group": "1039_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1039_face_2",
+    "group": "1039_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1039_face_3",
+    "group": "1039_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1039_face_4",
+    "group": "1039_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1039_face_5",
+    "group": "1039_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1039_face_6",
+    "group": "1039_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1040_face_1",
+    "group": "1040_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1040_face_2",
+    "group": "1040_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1040_face_3",
+    "group": "1040_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1040_face_4",
+    "group": "1040_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1040_face_5",
+    "group": "1040_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1040_face_6",
+    "group": "1040_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1041_face_1",
+    "group": "1041_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1041_face_2",
+    "group": "1041_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1041_face_3",
+    "group": "1041_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1041_face_4",
+    "group": "1041_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1041_face_5",
+    "group": "1041_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1041_face_6",
+    "group": "1041_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1043_face_1",
+    "group": "1043_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1043_face_2",
+    "group": "1043_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1043_face_3",
+    "group": "1043_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1043_face_4",
+    "group": "1043_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1043_face_5",
+    "group": "1043_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1043_face_6",
+    "group": "1043_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1049_face_1",
+    "group": "1049_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1049_face_2",
+    "group": "1049_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1049_face_3",
+    "group": "1049_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1049_face_4",
+    "group": "1049_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1049_face_5",
+    "group": "1049_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1049_face_6",
+    "group": "1049_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1050_face_1",
+    "group": "1050_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1050_face_2",
+    "group": "1050_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1050_face_3",
+    "group": "1050_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1050_face_4",
+    "group": "1050_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1050_face_5",
+    "group": "1050_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1050_face_6",
+    "group": "1050_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1052_face_1",
+    "group": "1052_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1052_face_2",
+    "group": "1052_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1052_face_3",
+    "group": "1052_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1052_face_4",
+    "group": "1052_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1052_face_5",
+    "group": "1052_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1052_face_6",
+    "group": "1052_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1053_face_1",
+    "group": "1053_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1053_face_2",
+    "group": "1053_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1053_face_3",
+    "group": "1053_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1053_face_4",
+    "group": "1053_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1053_face_5",
+    "group": "1053_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1053_face_6",
+    "group": "1053_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1054_face_1",
+    "group": "1054_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1054_face_2",
+    "group": "1054_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1054_face_3",
+    "group": "1054_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1054_face_4",
+    "group": "1054_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1054_face_5",
+    "group": "1054_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1054_face_6",
+    "group": "1054_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1055_face_1",
+    "group": "1055_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1055_face_2",
+    "group": "1055_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1055_face_3",
+    "group": "1055_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1055_face_4",
+    "group": "1055_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1055_face_5",
+    "group": "1055_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1055_face_6",
+    "group": "1055_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1056_face_1",
+    "group": "1056_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1056_face_2",
+    "group": "1056_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1056_face_3",
+    "group": "1056_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1056_face_4",
+    "group": "1056_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1056_face_5",
+    "group": "1056_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1056_face_6",
+    "group": "1056_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1057_face_1",
+    "group": "1057_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1057_face_2",
+    "group": "1057_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1057_face_3",
+    "group": "1057_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1057_face_4",
+    "group": "1057_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1057_face_5",
+    "group": "1057_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1057_face_6",
+    "group": "1057_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1059_face_1",
+    "group": "1059_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1059_face_2",
+    "group": "1059_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1059_face_3",
+    "group": "1059_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1059_face_4",
+    "group": "1059_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1059_face_5",
+    "group": "1059_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1059_face_6",
+    "group": "1059_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1060_face_1",
+    "group": "1060_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1060_face_2",
+    "group": "1060_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1060_face_3",
+    "group": "1060_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1060_face_4",
+    "group": "1060_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1060_face_5",
+    "group": "1060_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1060_face_6",
+    "group": "1060_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1061_face_1",
+    "group": "1061_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1061_face_2",
+    "group": "1061_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1061_face_3",
+    "group": "1061_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1061_face_4",
+    "group": "1061_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1061_face_5",
+    "group": "1061_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1061_face_6",
+    "group": "1061_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1062_face_1",
+    "group": "1062_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1062_face_2",
+    "group": "1062_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1062_face_3",
+    "group": "1062_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1062_face_4",
+    "group": "1062_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1062_face_5",
+    "group": "1062_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1062_face_6",
+    "group": "1062_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1063_face_1",
+    "group": "1063_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1063_face_2",
+    "group": "1063_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1063_face_3",
+    "group": "1063_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1063_face_4",
+    "group": "1063_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1063_face_5",
+    "group": "1063_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1063_face_6",
+    "group": "1063_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1064_face_1",
+    "group": "1064_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1064_face_2",
+    "group": "1064_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1064_face_3",
+    "group": "1064_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1064_face_4",
+    "group": "1064_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1064_face_5",
+    "group": "1064_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1064_face_6",
+    "group": "1064_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1065_face_1",
+    "group": "1065_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1065_face_2",
+    "group": "1065_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1065_face_3",
+    "group": "1065_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1065_face_4",
+    "group": "1065_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1065_face_5",
+    "group": "1065_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1065_face_6",
+    "group": "1065_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1066_face_1",
+    "group": "1066_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1066_face_2",
+    "group": "1066_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1066_face_3",
+    "group": "1066_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1066_face_4",
+    "group": "1066_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1066_face_5",
+    "group": "1066_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1066_face_6",
+    "group": "1066_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1067_face_1",
+    "group": "1067_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1067_face_2",
+    "group": "1067_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1067_face_3",
+    "group": "1067_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1067_face_4",
+    "group": "1067_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1067_face_5",
+    "group": "1067_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1067_face_6",
+    "group": "1067_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1068_face_1",
+    "group": "1068_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1068_face_2",
+    "group": "1068_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1068_face_3",
+    "group": "1068_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1068_face_4",
+    "group": "1068_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1068_face_5",
+    "group": "1068_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1068_face_6",
+    "group": "1068_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1069_face_1",
+    "group": "1069_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1069_face_2",
+    "group": "1069_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1069_face_3",
+    "group": "1069_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1069_face_4",
+    "group": "1069_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1069_face_5",
+    "group": "1069_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1069_face_6",
+    "group": "1069_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1070_face_1",
+    "group": "1070_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1070_face_2",
+    "group": "1070_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1070_face_3",
+    "group": "1070_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1070_face_4",
+    "group": "1070_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1070_face_5",
+    "group": "1070_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1070_face_6",
+    "group": "1070_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "1071_face_1",
+    "group": "1071_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "1071_face_2",
+    "group": "1071_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "1071_face_3",
+    "group": "1071_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "1071_face_4",
+    "group": "1071_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "1071_face_5",
+    "group": "1071_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "1071_face_6",
+    "group": "1071_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  },
+  {
+    "id": "9999_face_1",
+    "group": "9999_face",
+    "name": "char_info_face_type_1",
+    "face_type": "normal"
+  },
+  {
+    "id": "9999_face_2",
+    "group": "9999_face",
+    "name": "char_info_face_type_2",
+    "face_type": "sad"
+  },
+  {
+    "id": "9999_face_3",
+    "group": "9999_face",
+    "name": "char_info_face_type_3",
+    "face_type": "angry"
+  },
+  {
+    "id": "9999_face_4",
+    "group": "9999_face",
+    "name": "char_info_face_type_4",
+    "face_type": "panic"
+  },
+  {
+    "id": "9999_face_5",
+    "group": "9999_face",
+    "name": "char_info_face_type_5",
+    "face_type": "smile"
+  },
+  {
+    "id": "9999_face_6",
+    "group": "9999_face",
+    "name": "char_info_face_type_6",
+    "face_type": "special"
+  }
+]

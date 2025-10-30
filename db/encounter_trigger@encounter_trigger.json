@@ -1,0 +1,1040 @@
+[
+  {
+    "id": "cn_have_credit_ge20",
+    "link_nb_condition_id": "[cn_have_credit_ge20]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_have_credit_ge30",
+    "link_nb_condition_id": "[cn_have_credit_ge30]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_have_credit_ge40",
+    "link_nb_condition_id": "[cn_have_credit_ge40]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_node_check_1",
+    "link_nb_condition_id": "[cn_node_check_1]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_node_check_2",
+    "link_nb_condition_id": "[cn_node_check_2]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_node_check_3",
+    "link_nb_condition_id": "[cn_node_check_3]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_dice_technique_trickery",
+    "link_nb_condition_id": "[cn_dice_technique_trickery]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_dice_technique_analysis",
+    "link_nb_condition_id": "[cn_dice_technique_analysis]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_card_have_curse_card",
+    "link_nb_condition_id": "[cn_card_have_curse_card]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_team_have_start_job_card_c",
+    "link_nb_condition_id": "[cn_team_have_start_job_card_c]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_have_credit_ge_60",
+    "link_nb_condition_id": "[cn_have_credit_ge_60]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_die_pastor",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_pass_09_set_s3",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_pass_09_set_s2",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_pass_09_set_s1",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_904_s01_08e-1_s2_o_chk",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_mothus_die",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_dice_technique_foresight",
+    "link_nb_condition_id": "[cn_dice_technique_foresight]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_904_s01_05a_s2_o_chk",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_pass_uk_904_s01_01a",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_know_shepherd",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_have_equ_nih_01",
+    "link_nb_condition_id": "[cn_have_equ_nih_01]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_have_equ_nih_02",
+    "link_nb_condition_id": "[cn_have_equ_nih_02]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_pid_nih_food_dummy_eq2",
+    "link_nb_condition_id": "[cn_pid_nih_food_dummy_eq2]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_pid_nih_scrounger_food_eq1",
+    "link_nb_condition_id": "[cn_pid_nih_scrounger_food_eq1]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_pid_nih_scrounger_food_eq2",
+    "link_nb_condition_id": "[cn_pid_nih_scrounger_food_eq2]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_have_equ_nih_04",
+    "link_nb_condition_id": "[cn_have_equ_nih_04]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_pid_nih_void_search_eq1",
+    "link_nb_condition_id": "[cn_pid_nih_void_search_eq1]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_pid_nih_void_search_eq2",
+    "link_nb_condition_id": "[cn_pid_nih_void_search_eq2]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_pid_nih_void_search_eq3",
+    "link_nb_condition_id": "[cn_pid_nih_void_search_eq3]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_have_equ_nih_06",
+    "link_nb_condition_id": "[cn_have_equ_nih_06]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_pass_uk_904_s01_04a_s2_x",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_13a-1_s123_select",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_04b_dice_fail",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_node_check_4",
+    "link_nb_condition_id": "[cn_node_check_4]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_read_09_s123",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_pid_msn07_fail_inv_ast_eq0",
+    "link_nb_condition_id": "[cn_pid_msn07_fail_inv_ast_eq0]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_msn07_fail_inv_ast_eq1",
+    "link_nb_condition_id": "[cn_pid_msn07_fail_inv_ast_eq1]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_msn07_fail_inv_ast_eq2",
+    "link_nb_condition_id": "[cn_pid_msn07_fail_inv_ast_eq2]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_attack_select",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@uk_302_s02_01c_sa_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_uk_904_s01_14a-1_sa_kill",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_uk_904_s01_01a_s2_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_pid_sec_tow_eq0",
+    "link_nb_condition_id": "[cn_pid_sec_tow_eq0]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_sec_tow_eq1",
+    "link_nb_condition_id": "[cn_pid_sec_tow_eq1]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_sec_tow_eq2",
+    "link_nb_condition_id": "[cn_pid_sec_tow_eq2]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_sec_tow_eq3",
+    "link_nb_condition_id": "[cn_pid_sec_tow_eq3]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_trc_haru_read_02_s1",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "trauma_code_story_in_process",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_trc_haru_read_02_s3",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "trauma_code_story_in_process",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_trc_haru_read_04_s1",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "trauma_code_story_in_process",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_trc_haru_read_04_s3",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "trauma_code_story_in_process",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_intr_luscus_dead_3",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_lepidola_battle",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_honey_feed",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_spreader_survive",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_corpse_research",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_brainsect_mining",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_acrus_expulsion",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_05a_mon_survive",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@i_uk_trc_s01_s1_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@i_uk_trc_s01_s3_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@i_uk_trc_s01_s2_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_pid_dia_sword_eq0",
+    "link_nb_condition_id": "[cn_pid_dia_sword_eq0]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_dia_sword_eq1",
+    "link_nb_condition_id": "[cn_pid_dia_sword_eq1]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_dia_sword_eq2",
+    "link_nb_condition_id": "[cn_pid_dia_sword_eq2]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_dia_ob_eq0",
+    "link_nb_condition_id": "[cn_pid_dia_ob_eq0]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_dia_ob_eq1",
+    "link_nb_condition_id": "[cn_pid_dia_ob_eq1]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_dia_ob_eq2",
+    "link_nb_condition_id": "[cn_pid_dia_ob_eq2]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_dia_ob_eq3",
+    "link_nb_condition_id": "[cn_pid_dia_ob_eq3]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_dia_ob_le_2",
+    "link_nb_condition_id": "[cn_pid_dia_ob_le_2]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_dia_test_level_eq0",
+    "link_nb_condition_id": "[cn_pid_dia_test_level_eq0]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_dia_test_level_eq1",
+    "link_nb_condition_id": "[cn_pid_dia_test_level_eq1]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_dia_test_level_eq2",
+    "link_nb_condition_id": "[cn_pid_dia_test_level_eq2]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_angel_rebuttal",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_seraphion_death",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_pass_supply_spot",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_secred_poacher_seizure",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_poacher_base_deal",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_secred_knot_research",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_darkstar_survive",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_have_credit_ge_80",
+    "link_nb_condition_id": "[cn_have_credit_ge_80]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "link@uk_300_s02_04a-2_s1_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@uk_300_s02_05a_s1_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@uk_300_s02_13a_s1_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@uk_300_s02_13a_s2_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_gremlin_survive",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_pid_sec_fire_burn_eq0",
+    "link_nb_condition_id": "[cn_pid_sec_fire_burn_eq0]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_sec_fire_burn_eq1",
+    "link_nb_condition_id": "[cn_pid_sec_fire_burn_eq1]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_sec_fire_burn_eq2",
+    "link_nb_condition_id": "[cn_pid_sec_fire_burn_eq2]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_sec_fire_burn_eq3",
+    "link_nb_condition_id": "[cn_pid_sec_fire_burn_eq3]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_secred_darkstar_survive",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_secred_darkstar_survive_2",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_uk_807_s01_02a",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_diallos_APO_dead",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_uk_904_s01_06b_sa_all_kill",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_uk_904_s01_13set_sa_kill",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_lava_death",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_invader_death",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_spreder_die",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_p_purple_bead",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_chr_5b_sa_save",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@uk_803_s01_01b_s1_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@uk_803_s01_01b_s2_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@uk_803_s01_01b_s3_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_nb_eff_fate_basic_025",
+    "link_nb_condition_id": "[cn_nb_eff_fate_basic_025]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_nb_zero_skill_030801",
+    "link_nb_condition_id": "[cn_nb_zero_skill_030801]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_nih_focus_le2",
+    "link_nb_condition_id": "[cn_pid_nih_focus_le2]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_nih_focus_eq3",
+    "link_nb_condition_id": "[cn_pid_nih_focus_eq3]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_nih_void_stack_eq0",
+    "link_nb_condition_id": "[cn_pid_nih_void_stack_eq0]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_nih_void_stack_eq1",
+    "link_nb_condition_id": "[cn_pid_nih_void_stack_eq1]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_nih_void_stack_eq2",
+    "link_nb_condition_id": "[cn_pid_nih_void_stack_eq2]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_nih_16a_dice_fail_1",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_nih_16a_dice_fail_2",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_open_box1",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_open_box2",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_open_box3",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_pid_chr_exp_eq2",
+    "link_nb_condition_id": "[cn_pid_chr_exp_eq2]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_chr_have_red_potion",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_chr_save_prisoner",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@i_uk_300_s02_s12_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@uk_300_s02_15b_s1_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@uk_300_s02_15b_s2_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@uk_300_s02_15b_s3_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_show_05b_s01",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_show_05b_s02",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_pid_sec_life_ene_eq0",
+    "link_nb_condition_id": "[cn_pid_sec_life_ene_eq0]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_sec_life_ene_eq1",
+    "link_nb_condition_id": "[cn_pid_sec_life_ene_eq1]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_sec_life_ene_eq2",
+    "link_nb_condition_id": "[cn_pid_sec_life_ene_eq2]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_sel_12cd_s1",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_sel_12cd_s2",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_pid_inv_right_ans_eq2",
+    "link_nb_condition_id": "[cn_pid_inv_right_ans_eq2]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_pid_inv_right_ans_eq3",
+    "link_nb_condition_id": "[cn_pid_inv_right_ans_eq3]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "link@uk_000_s01_01_s3_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@uk_000_s01_02_s1_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@uk_000_s01_02_s2_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@uk_000_s01_02_s3_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@uk_000_s01_02_s4_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_sel_07a_s2",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_sel_07a_s4",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_sel_07a_s5",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_hp_pct_ge20",
+    "link_nb_condition_id": "[cn_hp_pct_ge20]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_sel_i_801_s01_02",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_orleah",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_orleah_2",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_read_trc_s03_12a_s1_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "trauma_code_story_in_process",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_read_trc_s03_12a_s3_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "trauma_code_story_in_process",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_read_trc_s03_17a_s1_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "trauma_code_story_in_process",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_read_trc_s03_17a_s3_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "trauma_code_story_in_process",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_read_trc_s03_36a_s1_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "trauma_code_story_in_process",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_read_trc_s03_36a_s3_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "trauma_code_story_in_process",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_show_11_set_s1",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_show_11_set_s2",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "trg_show_11_set_s3",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "link@i_uk_trc_s03_s1_o",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_hv_eq_g01_001_ge1",
+    "link_nb_condition_id": "[cn_hv_eq_g01_001_ge1]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_e01_enter",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  },
+  {
+    "id": "cn_stagecs_00051_ge1",
+    "link_nb_condition_id": "[cn_stagecs_00051_ge1]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_stagecs_00051_ge2",
+    "link_nb_condition_id": "[cn_stagecs_00051_ge2]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_stagecs_00051_ge3",
+    "link_nb_condition_id": "[cn_stagecs_00051_ge3]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_stagecs_00051_ge4",
+    "link_nb_condition_id": "[cn_stagecs_00051_ge4]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_stagecs_00051_ge5",
+    "link_nb_condition_id": "[cn_stagecs_00051_ge5]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "cn_dis_hidden_boss_eq_1",
+    "link_nb_condition_id": "[cn_dis_hidden_boss_eq_1]",
+    "encounter_option_tooltip": "none",
+    "expiration": "SPOT"
+  },
+  {
+    "id": "trg_trc_haru_e1_comp",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_trc_haru_e2_comp",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_trc_haru_e3_comp",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_trc_luke_e1_comp",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_trc_luke_e2_comp",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_trc_luke_e3_comp",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_trc_renoa_e1_comp",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_trc_renoa_e2_comp",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_trc_renoa_e3_comp",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_trc_renoa_e4_comp",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "ACCOUNT"
+  },
+  {
+    "id": "trg_99_s1_show",
+    "link_nb_condition_id": "[]",
+    "encounter_option_tooltip": "none",
+    "expiration": "STAGE"
+  }
+]

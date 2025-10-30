@@ -1,0 +1,24 @@
+[
+  {
+    "id": "3000189_99",
+    "name": "세크레드",
+    "grade": "GRADE_BOSS",
+    "default_powerstep": "30",
+    "rank": "RANK_S",
+    "stat_atk_pct": "100",
+    "stat_def_pct": "100",
+    "stat_max_hp_pct_min": "10",
+    "stat_max_hp_pct_max": "10",
+    "faction_ego": "none",
+    "ego_field_value": "0",
+    "link_skill_eff_id": "[]",
+    "link_monster_pattern_set_key": "none",
+    "link_model_define_id": "3000189",
+    "reward_link_card_id": "none",
+    "link_monster_gimmick_id": "none",
+    "ban_link_keyword_list_id": "[]",
+    "special_link_keyword_list_id": "none",
+    "death_effect_type": "COMMON",
+    "reward_link_monster_reward_deck_id": "none"
+  }
+]

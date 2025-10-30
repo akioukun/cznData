@@ -1,0 +1,167 @@
+[
+  {
+    "id": "tt_outgame_001",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[]"
+  },
+  {
+    "id": "tt_outgame_002",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_004,tt_outgame_pg_005]"
+  },
+  {
+    "id": "tt_outgame_003",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_006]"
+  },
+  {
+    "id": "tt_outgame_004",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_010]"
+  },
+  {
+    "id": "tt_outgame_005",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_019,tt_outgame_pg_020,tt_outgame_pg_021]"
+  },
+  {
+    "id": "tt_outgame_006",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[]"
+  },
+  {
+    "id": "tt_outgame_007",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_001]"
+  },
+  {
+    "id": "tt_outgame_008",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_012]"
+  },
+  {
+    "id": "tt_outgame_010",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_052,tt_outgame_pg_051]"
+  },
+  {
+    "id": "tt_outgame_011",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_029]"
+  },
+  {
+    "id": "tt_outgame_012",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_030]"
+  },
+  {
+    "id": "tt_outgame_013",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_036]"
+  },
+  {
+    "id": "tt_outgame_014",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_040,tt_outgame_pg_041]"
+  },
+  {
+    "id": "tt_outgame_015",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_042,tt_outgame_pg_043]"
+  },
+  {
+    "id": "tt_outgame_016",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[]"
+  },
+  {
+    "id": "tt_outgame_017",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[]"
+  },
+  {
+    "id": "tt_outgame_018",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_044,tt_outgame_pg_045,tt_outgame_pg_046]"
+  },
+  {
+    "id": "tt_outgame_020",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_023,tt_outgame_pg_024,tt_outgame_pg_025]"
+  },
+  {
+    "id": "tt_outgame_021",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_007,tt_outgame_pg_008,tt_outgame_pg_009]"
+  },
+  {
+    "id": "tt_outgame_022",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_008]"
+  },
+  {
+    "id": "tt_outgame_023",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_026]"
+  },
+  {
+    "id": "tt_outgame_024",
+    "order": "",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_037]"
+  },
+  {
+    "id": "tt_outgame_025",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[]"
+  },
+  {
+    "id": "tt_outgame_026",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_024]"
+  },
+  {
+    "id": "tt_outgame_027",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_050]"
+  },
+  {
+    "id": "tt_outgame_028",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_037,tt_outgame_pg_038,tt_outgame_pg_039]"
+  },
+  {
+    "id": "tt_outgame_029",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[]"
+  },
+  {
+    "id": "tt_outgame_030",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_016,tt_outgame_pg_017]"
+  },
+  {
+    "id": "tt_outgame_031",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_012,tt_outgame_pg_013]"
+  },
+  {
+    "id": "tt_outgame_032",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_015]"
+  },
+  {
+    "id": "tt_outgame_033",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_035]"
+  },
+  {
+    "id": "tt_outgame_034",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_027,tt_outgame_pg_028]"
+  },
+  {
+    "id": "tt_outgame_035",
+    "order": "1",
+    "link_tutorial_popup_page_id": "[tt_outgame_pg_014]"
+  }
+]

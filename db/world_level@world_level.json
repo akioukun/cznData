@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "difficulty_level": "DIFFICULTY_LEVEL_1",
+    "link_tier_monster_stat_id": "10",
+    "account_level_exp": "20"
+  },
+  {
+    "id": "2",
+    "difficulty_level": "DIFFICULTY_LEVEL_2",
+    "link_tier_monster_stat_id": "20",
+    "account_level_exp": "20"
+  },
+  {
+    "id": "3",
+    "difficulty_level": "DIFFICULTY_LEVEL_3",
+    "link_tier_monster_stat_id": "30",
+    "account_level_exp": "20"
+  },
+  {
+    "id": "4",
+    "difficulty_level": "DIFFICULTY_LEVEL_4",
+    "link_tier_monster_stat_id": "40",
+    "account_level_exp": "20"
+  },
+  {
+    "id": "5",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "link_tier_monster_stat_id": "50",
+    "account_level_exp": "20"
+  }
+]

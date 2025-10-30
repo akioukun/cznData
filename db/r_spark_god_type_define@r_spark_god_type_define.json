@@ -1,0 +1,57 @@
+[
+  {
+    "id": "NIHILUM",
+    "prefix": "none",
+    "name": "fate_god_type_define@name@NIHILUM",
+    "ratio": "0",
+    "interrupt_title_0": "fate_god_type_define@interrupt_title_0@NIHILUM",
+    "interrupt_title_1": "fate_god_type_define@interrupt_title_1@NIHILUM",
+    "interrupt_title_2": "fate_god_type_define@interrupt_title_2@NIHILUM",
+    "interrupt_title_3": "fate_god_type_define@interrupt_title_3@NIHILUM",
+    "interrupt_title_4": "fate_god_type_define@interrupt_title_4@NIHILUM"
+  },
+  {
+    "id": "DIALLOS",
+    "prefix": "none",
+    "name": "fate_god_type_define@name@DIALLOS",
+    "ratio": "0",
+    "interrupt_title_0": "fate_god_type_define@interrupt_title_0@DIALLOS",
+    "interrupt_title_1": "fate_god_type_define@interrupt_title_1@DIALLOS",
+    "interrupt_title_2": "fate_god_type_define@interrupt_title_2@DIALLOS",
+    "interrupt_title_3": "fate_god_type_define@interrupt_title_3@DIALLOS",
+    "interrupt_title_4": "fate_god_type_define@interrupt_title_4@DIALLOS"
+  },
+  {
+    "id": "SECRED",
+    "prefix": "none",
+    "name": "fate_god_type_define@name@SECRED",
+    "ratio": "0",
+    "interrupt_title_0": "fate_god_type_define@interrupt_title_0@SECRED",
+    "interrupt_title_1": "fate_god_type_define@interrupt_title_1@SECRED",
+    "interrupt_title_2": "fate_god_type_define@interrupt_title_2@SECRED",
+    "interrupt_title_3": "fate_god_type_define@interrupt_title_3@SECRED",
+    "interrupt_title_4": "fate_god_type_define@interrupt_title_4@SECRED"
+  },
+  {
+    "id": "CIRCEN",
+    "prefix": "none",
+    "name": "fate_god_type_define@name@CIRCEN",
+    "ratio": "0",
+    "interrupt_title_0": "fate_god_type_define@interrupt_title_0@CIRCEN",
+    "interrupt_title_1": "fate_god_type_define@interrupt_title_1@CIRCEN",
+    "interrupt_title_2": "fate_god_type_define@interrupt_title_2@CIRCEN",
+    "interrupt_title_3": "fate_god_type_define@interrupt_title_3@CIRCEN",
+    "interrupt_title_4": "fate_god_type_define@interrupt_title_4@CIRCEN"
+  },
+  {
+    "id": "VITOR",
+    "prefix": "none",
+    "name": "fate_god_type_define@name@VITOR",
+    "ratio": "0",
+    "interrupt_title_0": "fate_god_type_define@interrupt_title_0@VITOR",
+    "interrupt_title_1": "none",
+    "interrupt_title_2": "none",
+    "interrupt_title_3": "none",
+    "interrupt_title_4": "none"
+  }
+]

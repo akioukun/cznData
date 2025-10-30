@@ -1,0 +1,12 @@
+[
+  {
+    "id": "evn_trc_1062_1",
+    "link_trauma_code_schedule_id": "schedule_trc_1062",
+    "link_trauma_code_id": "trc_1062",
+    "link_story_map_chapter_id": "trc_1062_evn",
+    "link_trauma_code_achievement_key": "trauma_code_01",
+    "show_link_item_id": "[3900013,9300090,2000004,3100003,3100023,3120052,2000001]",
+    "style_link_item_id": "9300090",
+    "story_map_bg": "trauma_code_story_map_bg_1062"
+  }
+]

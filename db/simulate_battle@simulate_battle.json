@@ -1,0 +1,101 @@
+[
+  {
+    "id": "smb_story_00005",
+    "link_battle_id": "story_00005",
+    "link_card_deck_id": "none",
+    "link_card_deck_group": "deck_story_battle_006",
+    "link_cs_id": "[cs80_0034,cs80_0035]",
+    "link_story_edit_id": "none",
+    "link_simulate_battle_custom_id": "[turn_stress_none,mon_stress_none,awaken_celebrate_none]"
+  },
+  {
+    "id": "smb_story_00010",
+    "link_battle_id": "story_00010",
+    "link_card_deck_id": "none",
+    "link_card_deck_group": "deck_story_battle_008",
+    "link_cs_id": "[]",
+    "link_story_edit_id": "none",
+    "link_simulate_battle_custom_id": "[turn_stress_none,mon_stress_none,awaken_celebrate_none]"
+  },
+  {
+    "id": "smb_story_00044",
+    "link_battle_id": "story_00044",
+    "link_card_deck_id": "none",
+    "link_card_deck_group": "chaos_tutorial_deck_1009",
+    "link_cs_id": "[cs80_0073,cs80_0074,cs80_0082,cs80_0088]",
+    "link_story_edit_id": "none",
+    "link_simulate_battle_custom_id": "[turn_stress_none,mon_stress_none,awaken_celebrate_none,stress_limit_1050_35,stress_limit_1039_30,stress_limit_1009_25]"
+  },
+  {
+    "id": "smb_story_00043",
+    "link_battle_id": "story_00043",
+    "link_card_deck_id": "none",
+    "link_card_deck_group": "chaos_tutorial_deck_1",
+    "link_cs_id": "[cs80_0076,cs80_0079,cs80_0080,cs80_0083,cs80_0084,cs80_0093,cs80_0094]",
+    "link_story_edit_id": "none",
+    "link_simulate_battle_custom_id": "[turn_stress_none,stress_limit_1050_35,stress_limit_1039_30,awaken_celebrate_none,battle_custom_003,battle_custom_004,stress_limit_1009_25]"
+  },
+  {
+    "id": "smb_story_00042",
+    "link_battle_id": "story_00042",
+    "link_card_deck_id": "none",
+    "link_card_deck_group": "chaos_tutorial_deck_2",
+    "link_cs_id": "[cs80_0077,cs80_0078,cs80_0081,cs80_0093,cs80_0094]",
+    "link_story_edit_id": "none",
+    "link_simulate_battle_custom_id": "[turn_stress_none,stress_limit_1050_35,stress_limit_1039_30,awaken_celebrate_none,battle_custom_005,stress_limit_1009_25]"
+  },
+  {
+    "id": "smb_story_00045",
+    "link_battle_id": "story_00045",
+    "link_card_deck_id": "none",
+    "link_card_deck_group": "chaos_tutorial_deck_3",
+    "link_cs_id": "[cs80_0089,cs80_0091,cs80_0093,cs80_0094]",
+    "link_story_edit_id": "none",
+    "link_simulate_battle_custom_id": "[turn_stress_none,stress_limit_1050_35,stress_limit_1039_30,awaken_celebrate_none,stress_limit_1009_25]"
+  },
+  {
+    "id": "smb_story_00046",
+    "link_battle_id": "story_00000",
+    "link_card_deck_id": "none",
+    "link_card_deck_group": "tutorial_deck_001",
+    "link_cs_id": "[cs80_0001,cs80_0017]",
+    "link_story_edit_id": "none",
+    "link_simulate_battle_custom_id": "[turn_stress_none,mon_stress_none,awaken_celebrate_none]"
+  },
+  {
+    "id": "smb_story_00047",
+    "link_battle_id": "story_00001",
+    "link_card_deck_id": "none",
+    "link_card_deck_group": "tutorial_deck_002",
+    "link_cs_id": "[cs80_0012,cs80_0021,cs80_0017]",
+    "link_story_edit_id": "none",
+    "link_simulate_battle_custom_id": "[turn_stress_none,mon_stress_none,awaken_celebrate_none,battle_custom_001]"
+  },
+  {
+    "id": "smb_story_00048",
+    "link_battle_id": "story_00002",
+    "link_card_deck_id": "none",
+    "link_card_deck_group": "deck_story_battle_003",
+    "link_cs_id": "[cs80_0030]",
+    "link_story_edit_id": "none",
+    "link_simulate_battle_custom_id": "[turn_stress_none,mon_stress_none,awaken_celebrate_none]"
+  },
+  {
+    "id": "smb_story_00049",
+    "link_battle_id": "story_00003",
+    "link_card_deck_id": "none",
+    "link_card_deck_group": "deck_story_battle_004",
+    "link_cs_id": "[cs80_0031,cs80_0033]",
+    "link_story_edit_id": "none",
+    "link_simulate_battle_custom_id": "[turn_stress_none,mon_stress_none,awaken_celebrate_none]"
+  },
+  {
+    "id": "smb_story_00050",
+    "link_battle_id": "story_00007",
+    "link_card_deck_id": "none",
+    "link_card_deck_group": "none",
+    "link_cs_id": "[cs80_0041,cs80_0042]",
+    "link_story_edit_id": "none",
+    "link_simulate_battle_custom_id": "[turn_stress_none,mon_stress_none,awaken_celebrate_none]"
+  }
+]

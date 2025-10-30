@@ -1,0 +1,65 @@
+[
+  {
+    "id": "battle_event_100_001_1",
+    "option_flavor_text": "battle_event_option@flavor_text@battle_event_100_001_1",
+    "success_link_skill_eff_id": "[battle_event_100_001_1_01]",
+    "after_narration_text": "battle_event_option@narration_text@battle_event_100_001_1",
+    "select_link_nb_condition_id": "[]"
+  },
+  {
+    "id": "battle_event_100_001_2",
+    "option_flavor_text": "battle_event_option@flavor_text@battle_event_100_001_2",
+    "success_link_skill_eff_id": "[battle_event_100_001_2_01]",
+    "after_narration_text": "battle_event_option@narration_text@battle_event_100_001_2",
+    "select_link_nb_condition_id": "[]"
+  },
+  {
+    "id": "battle_event_100_002_1",
+    "option_flavor_text": "battle_event_option@flavor_text@battle_event_100_002_1",
+    "success_link_skill_eff_id": "[]",
+    "after_narration_text": "battle_event_option@narration_text@battle_event_100_002_1",
+    "select_link_nb_condition_id": "[]"
+  },
+  {
+    "id": "battle_event_100_002_2",
+    "option_flavor_text": "battle_event_option@flavor_text@battle_event_100_002_2",
+    "success_link_skill_eff_id": "[]",
+    "after_narration_text": "",
+    "select_link_nb_condition_id": "[]"
+  },
+  {
+    "id": "battle_event_100_002_3",
+    "option_flavor_text": "battle_event_option@flavor_text@battle_event_100_002_3",
+    "success_link_skill_eff_id": "[]",
+    "after_narration_text": "",
+    "select_link_nb_condition_id": "[]"
+  },
+  {
+    "id": "battle_event_100_003_1",
+    "option_flavor_text": "battle_event_option@flavor_text@battle_event_100_003_1",
+    "success_link_skill_eff_id": "[battle_event_100_003_1_01]",
+    "after_narration_text": "battle_event_option@narration_text@battle_event_100_003_1",
+    "select_link_nb_condition_id": "[]"
+  },
+  {
+    "id": "battle_event_100_003_2",
+    "option_flavor_text": "battle_event_option@flavor_text@battle_event_100_003_2",
+    "success_link_skill_eff_id": "[battle_event_100_003_2_01]",
+    "after_narration_text": "battle_event_option@narration_text@battle_event_100_003_2",
+    "select_link_nb_condition_id": "[]"
+  },
+  {
+    "id": "battle_event_302_003_1",
+    "option_flavor_text": "battle_event_option@flavor_text@battle_event_302_003_1",
+    "success_link_skill_eff_id": "[battle_event_302_003_1_01]",
+    "after_narration_text": "",
+    "select_link_nb_condition_id": "[]"
+  },
+  {
+    "id": "battle_event_302_003_2",
+    "option_flavor_text": "battle_event_option@flavor_text@battle_event_302_003_2",
+    "success_link_skill_eff_id": "[battle_event_302_003_2_01]",
+    "after_narration_text": "battle_event_option@narration_text@battle_event_302_003_2",
+    "select_link_nb_condition_id": "[]"
+  }
+]

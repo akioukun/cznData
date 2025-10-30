@@ -1,0 +1,54 @@
+[
+  {
+    "id": "socre_reward_1",
+    "total_reward": "10000",
+    "title": "disaster_rank@title@socre_reward_1",
+    "reward_1_link_item_id": "2000004",
+    "item_1_count": "200",
+    "reward_2_link_item_id": "3210001",
+    "item_2_count": "200",
+    "reward_3_link_item_id": "3200001",
+    "item_3_count": "100",
+    "reward_4_link_item_id": "2000001",
+    "item_4_count": "300000"
+  },
+  {
+    "id": "socre_reward_2",
+    "total_reward": "200000",
+    "title": "disaster_rank@title@socre_reward_2",
+    "reward_1_link_item_id": "2000004",
+    "item_1_count": "200",
+    "reward_2_link_item_id": "3210001",
+    "item_2_count": "200",
+    "reward_3_link_item_id": "3200001",
+    "item_3_count": "100",
+    "reward_4_link_item_id": "2000001",
+    "item_4_count": "300000"
+  },
+  {
+    "id": "socre_reward_3",
+    "total_reward": "500000",
+    "title": "disaster_rank@title@socre_reward_3",
+    "reward_1_link_item_id": "2000004",
+    "item_1_count": "200",
+    "reward_2_link_item_id": "3210001",
+    "item_2_count": "200",
+    "reward_3_link_item_id": "3200002",
+    "item_3_count": "10",
+    "reward_4_link_item_id": "2000001",
+    "item_4_count": "300000"
+  },
+  {
+    "id": "socre_reward_4",
+    "total_reward": "1000000",
+    "title": "disaster_rank@title@socre_reward_4",
+    "reward_1_link_item_id": "2000004",
+    "item_1_count": "200",
+    "reward_2_link_item_id": "3210001",
+    "item_2_count": "200",
+    "reward_3_link_item_id": "3200002",
+    "item_3_count": "10",
+    "reward_4_link_item_id": "2000001",
+    "item_4_count": "300000"
+  }
+]

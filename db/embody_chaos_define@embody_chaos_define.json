@@ -1,0 +1,72 @@
+[
+  {
+    "id": "embody_chaos_01",
+    "title": "embody_chaos@title@embody_chaos_01",
+    "sort": "1",
+    "chaos_resource_effect": "chaos_exploration_core_01_f",
+    "chaos_resource_image": "chaos_exploration_core_01",
+    "chaos_resource_bg": "banner_chaos_001",
+    "link_chaos_id": "chaos_01",
+    "embody_chaos_key": "embody_chaos_01",
+    "link_unlock_condition_state_id": "[story_chaos_mission_0,unlock_story_node_01_01_5]",
+    "chaos_size": "CHAOS_S",
+    "link_zero_orb_codex_bonus_id": "[zero_orb_chaos_01_bonus_01]",
+    "link_zero_orb_codex_penalty_id": "[zero_orb_chaos_01_penalty_01,zero_orb_chaos_01_penalty_02]"
+  },
+  {
+    "id": "embody_chaos_02",
+    "title": "embody_chaos@title@embody_chaos_02",
+    "sort": "2",
+    "chaos_resource_effect": "chaos_exploration_core_02_f",
+    "chaos_resource_image": "chaos_exploration_core_02",
+    "chaos_resource_bg": "banner_chaos_002",
+    "link_chaos_id": "chaos_02",
+    "embody_chaos_key": "embody_chaos_02",
+    "link_unlock_condition_state_id": "[story_chaos_mission_2]",
+    "chaos_size": "CHAOS_M",
+    "link_zero_orb_codex_bonus_id": "[zero_orb_chaos_02_bonus_01]",
+    "link_zero_orb_codex_penalty_id": "[zero_orb_chaos_02_penalty_01,zero_orb_chaos_02_penalty_02]"
+  },
+  {
+    "id": "embody_chaos_03",
+    "title": "embody_chaos@title@embody_chaos_03",
+    "sort": "3",
+    "chaos_resource_effect": "chaos_exploration_core_07_f",
+    "chaos_resource_image": "chaos_exploration_core_07",
+    "chaos_resource_bg": "banner_chaos_007",
+    "link_chaos_id": "chaos_03",
+    "embody_chaos_key": "embody_chaos_03",
+    "link_unlock_condition_state_id": "[story_chaos_mission_3]",
+    "chaos_size": "CHAOS_M",
+    "link_zero_orb_codex_bonus_id": "[zero_orb_chaos_03_bonus_01]",
+    "link_zero_orb_codex_penalty_id": "[zero_orb_chaos_03_penalty_01,zero_orb_chaos_03_penalty_02]"
+  },
+  {
+    "id": "embody_chaos_04",
+    "title": "embody_chaos@title@embody_chaos_04",
+    "sort": "4",
+    "chaos_resource_effect": "chaos_exploration_core_05_f",
+    "chaos_resource_image": "chaos_exploration_core_05",
+    "chaos_resource_bg": "banner_chaos_005",
+    "link_chaos_id": "chaos_04",
+    "embody_chaos_key": "embody_chaos_04",
+    "link_unlock_condition_state_id": "[story_chaos_mission_4]",
+    "chaos_size": "CHAOS_XL",
+    "link_zero_orb_codex_bonus_id": "[zero_orb_chaos_04_bonus_01]",
+    "link_zero_orb_codex_penalty_id": "[zero_orb_chaos_04_penalty_01,zero_orb_chaos_04_penalty_02]"
+  },
+  {
+    "id": "embody_chaos_05",
+    "title": "embody_chaos@title@embody_chaos_05",
+    "sort": "5",
+    "chaos_resource_effect": "chaos_exploration_core_06_f",
+    "chaos_resource_image": "chaos_exploration_core_06",
+    "chaos_resource_bg": "banner_chaos_006",
+    "link_chaos_id": "chaos_05",
+    "embody_chaos_key": "embody_chaos_05",
+    "link_unlock_condition_state_id": "[story_chaos_mission_5]",
+    "chaos_size": "CHAOS_XL",
+    "link_zero_orb_codex_bonus_id": "[zero_orb_chaos_05_bonus_01]",
+    "link_zero_orb_codex_penalty_id": "[zero_orb_chaos_05_penalty_01,zero_orb_chaos_05_penalty_02]"
+  }
+]

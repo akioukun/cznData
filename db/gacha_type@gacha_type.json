@@ -1,0 +1,65 @@
+[
+  {
+    "id": "gacha_type_general_combatant",
+    "uid": "1",
+    "gacha_event_type": "GENERAL_COMBATANT",
+    "name": "gacha_type@name@gacha_type_general_combatant",
+    "system_name": "gacha_type@system_name@gacha_character",
+    "gacha_cost_link_item_id": "2000016",
+    "link_top_menu_id": "none"
+  },
+  {
+    "id": "gacha_type_general_supporter",
+    "uid": "2",
+    "gacha_event_type": "GENERAL_SUPPORTER",
+    "name": "gacha_type@name@gacha_type_general_supporter",
+    "system_name": "gacha_type@system_name@gacha_character",
+    "gacha_cost_link_item_id": "2000016",
+    "link_top_menu_id": "p_gacha_general"
+  },
+  {
+    "id": "gacha_type_pickup_combatant",
+    "uid": "3",
+    "gacha_event_type": "PICKUP_COMBATANT",
+    "name": "gacha_type@name@gacha_type_pickup_combatant",
+    "system_name": "gacha_type@system_name@gacha_character",
+    "gacha_cost_link_item_id": "2000010",
+    "link_top_menu_id": "p_gacha_pickup_combatant"
+  },
+  {
+    "id": "gacha_type_pickup_supporter",
+    "uid": "4",
+    "gacha_event_type": "PICKUP_SUPPORTER",
+    "name": "gacha_type@name@gacha_type_pickup_supporter",
+    "system_name": "gacha_type@system_name@gacha_character",
+    "gacha_cost_link_item_id": "2000010",
+    "link_top_menu_id": "p_gacha_pickup_supporter"
+  },
+  {
+    "id": "gacha_type_general",
+    "uid": "5",
+    "gacha_event_type": "GENERAL",
+    "name": "gacha_type@name@gacha_type_general",
+    "system_name": "gacha_type@system_name@gacha_character",
+    "gacha_cost_link_item_id": "2000016",
+    "link_top_menu_id": "p_gacha_general"
+  },
+  {
+    "id": "gacha_type_card_factor",
+    "uid": "6",
+    "gacha_event_type": "GENERAL_CARD_FACTOR",
+    "name": "gacha_type@name@gacha_type_general_card_factor",
+    "system_name": "gacha_type@system_name@gacha_card_factor",
+    "gacha_cost_link_item_id": "2000023",
+    "link_top_menu_id": "p_gacha_card_factor"
+  },
+  {
+    "id": "general_flag_first_pity_1",
+    "uid": "7",
+    "gacha_event_type": "GENERAL_FLAG_FIRST_PITY",
+    "name": "gacha_type@name@general_flag_first_ssr_1",
+    "system_name": "gacha_type@system_name@general_flag_first_ssr_1",
+    "gacha_cost_link_item_id": "2000016",
+    "link_top_menu_id": "p_gacha_general"
+  }
+]

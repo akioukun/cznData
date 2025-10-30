@@ -1,0 +1,32 @@
+[
+  {
+    "id": "trc_1062",
+    "link_char_base_id": "1062",
+    "sort": "3",
+    "name": "trauma_code_event_title_1062",
+    "event_banner_default": "trauma_code/trauma_code_event_banner_1062_default",
+    "event_banner_clear": "trauma_code/trauma_code_event_banner_1062_clear",
+    "prior_story_link_story_map_node_id": "story_node_01_05_5",
+    "link_story_map_chapter_id": "trc_1062_chp",
+    "synchro_link_item_id": "2000010",
+    "item_count": "2",
+    "link_event_trauma_code_id": "evn_trc_1062_1",
+    "story_map_bg": "trauma_code/trauma_code_bg_story_trauma_code_fear",
+    "unlock_test": "NO"
+  },
+  {
+    "id": "trc_1041",
+    "link_char_base_id": "1041",
+    "sort": "1",
+    "name": "trauma_code_event_title_1041",
+    "event_banner_default": "trauma_code/trauma_code_event_banner_1041_default",
+    "event_banner_clear": "trauma_code/trauma_code_event_banner_1041_clear",
+    "prior_story_link_story_map_node_id": "none",
+    "link_story_map_chapter_id": "trc_1041_chp",
+    "synchro_link_item_id": "2000010",
+    "item_count": "2",
+    "link_event_trauma_code_id": "none",
+    "story_map_bg": "trauma_code/trauma_code_bg_story_trauma_code_fear",
+    "unlock_test": "NO"
+  }
+]

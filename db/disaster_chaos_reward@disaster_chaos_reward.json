@@ -1,0 +1,62 @@
+[
+  {
+    "id": "disaster_s01_01",
+    "reward_1_link_item_id": "3900013",
+    "item_1_count": "400",
+    "reward_2_link_item_id": "2000004",
+    "item_2_count": "80",
+    "reward_3_link_item_id": "3920001",
+    "item_3_count": "3000",
+    "reward_4_link_item_id": "3100003",
+    "item_4_count": "12",
+    "reward_5_link_item_id": "3100023",
+    "item_5_count": "6",
+    "reward_6_link_item_id": "2000001",
+    "item_6_count": "120000"
+  },
+  {
+    "id": "disaster_s01_02",
+    "reward_1_link_item_id": "3900013",
+    "item_1_count": "400",
+    "reward_2_link_item_id": "2000004",
+    "item_2_count": "80",
+    "reward_3_link_item_id": "3920001",
+    "item_3_count": "3000",
+    "reward_4_link_item_id": "3100003",
+    "item_4_count": "12",
+    "reward_5_link_item_id": "3100023",
+    "item_5_count": "6",
+    "reward_6_link_item_id": "2000001",
+    "item_6_count": "120000"
+  },
+  {
+    "id": "disaster_s01_03",
+    "reward_1_link_item_id": "3900013",
+    "item_1_count": "400",
+    "reward_2_link_item_id": "2000004",
+    "item_2_count": "80",
+    "reward_3_link_item_id": "3920001",
+    "item_3_count": "3000",
+    "reward_4_link_item_id": "3100003",
+    "item_4_count": "12",
+    "reward_5_link_item_id": "3100023",
+    "item_5_count": "6",
+    "reward_6_link_item_id": "2000001",
+    "item_6_count": "120000"
+  },
+  {
+    "id": "disaster_s01_04",
+    "reward_1_link_item_id": "3900013",
+    "item_1_count": "400",
+    "reward_2_link_item_id": "2000004",
+    "item_2_count": "80",
+    "reward_3_link_item_id": "3920001",
+    "item_3_count": "3000",
+    "reward_4_link_item_id": "3100003",
+    "item_4_count": "12",
+    "reward_5_link_item_id": "3100023",
+    "item_5_count": "6",
+    "reward_6_link_item_id": "2000001",
+    "item_6_count": "120000"
+  }
+]

@@ -1,0 +1,858 @@
+[
+  {
+    "id": "cine_trc_1062_1",
+    "char_face_portrait": "face_character_1062",
+    "text": "tutorial_script@cine_trc_1062_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_trc_1062_2",
+    "char_face_portrait": "face_character_1039_angry",
+    "text": "tutorial_script@cine_trc_1062_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_2_5_01_1",
+    "char_face_portrait": "face_character_1040_panic",
+    "text": "tutorial_script@cine_ms_1_2_5_01_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_2_5_01_2",
+    "char_face_portrait": "face_character_1041_01_angry",
+    "text": "tutorial_script@cine_ms_1_2_5_01_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_2_5_01_3",
+    "char_face_portrait": "face_character_1040_angry",
+    "text": "tutorial_script@cine_ms_1_2_5_01_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_2_5_02_1",
+    "char_face_portrait": "face_character_1040_angry",
+    "text": "tutorial_script@cine_ms_1_2_5_02_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_2_6_02_1",
+    "char_face_portrait": "face_character_1039_sad",
+    "text": "tutorial_script@cine_ms_1_2_6_02_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_2_6_02_2",
+    "char_face_portrait": "face_character_1041_01_special",
+    "text": "tutorial_script@cine_ms_1_2_6_02_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_2_6_02_3",
+    "char_face_portrait": "face_character_1041_01_special",
+    "text": "tutorial_script@cine_ms_1_2_6_02_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_2_6_02_4",
+    "char_face_portrait": "face_character_1040_sad",
+    "text": "tutorial_script@cine_ms_1_2_6_02_4",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_2_6_02_5",
+    "char_face_portrait": "face_character_1040_sad",
+    "text": "tutorial_script@cine_ms_1_2_6_02_5",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_1_01_1",
+    "char_face_portrait": "face_character_1039_angry",
+    "text": "tutorial_script@cine_ms_1_1_1_01_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_1_02_1",
+    "char_face_portrait": "face_character_1056_panic",
+    "text": "tutorial_script@cine_ms_1_1_1_02_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_1_03_1",
+    "char_face_portrait": "face_character_1050_sad",
+    "text": "tutorial_script@cine_ms_1_1_1_03_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_1_03_2",
+    "char_face_portrait": "face_character_1041_01_sad",
+    "text": "tutorial_script@cine_ms_1_1_1_03_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_1_04_1",
+    "char_face_portrait": "face_character_1050_sad",
+    "text": "tutorial_script@cine_ms_1_1_1_04_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_1_04_2",
+    "char_face_portrait": "face_character_1041_01",
+    "text": "tutorial_script@cine_ms_1_1_1_04_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_3_01_1",
+    "char_face_portrait": "face_character_1039_panic",
+    "text": "tutorial_script@cine_ms_1_1_3_01_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_3_01_2",
+    "char_face_portrait": "face_character_1009_special",
+    "text": "tutorial_script@cine_ms_1_1_3_01_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_3_02_1",
+    "char_face_portrait": "face_character_1039_panic",
+    "text": "tutorial_script@cine_ms_1_1_3_02_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_3_03_1",
+    "char_face_portrait": "face_character_1009_panic",
+    "text": "tutorial_script@cine_ms_1_1_3_03_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_3_03_2",
+    "char_face_portrait": "face_character_1039_panic",
+    "text": "tutorial_script@cine_ms_1_1_3_03_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_3_03_3",
+    "char_face_portrait": "face_character_1039_panic",
+    "text": "tutorial_script@cine_ms_1_1_3_03_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_3_04_1",
+    "char_face_portrait": "face_character_1039_panic",
+    "text": "tutorial_script@cine_ms_1_1_3_04_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_3_05_1",
+    "char_face_portrait": "face_character_1039_panic",
+    "text": "tutorial_script@cine_ms_1_1_3_05_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_3_06_1",
+    "char_face_portrait": "face_character_1039_panic",
+    "text": "tutorial_script@cine_ms_1_1_3_06_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_2_01_1",
+    "char_face_portrait": "face_character_1039_sad",
+    "text": "tutorial_script@cine_ms_1_1_2_01_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_2_02_1",
+    "char_face_portrait": "face_character_1056_sad",
+    "text": "tutorial_script@cine_ms_1_1_2_02_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_2_02_2",
+    "char_face_portrait": "face_character_1050_sad",
+    "text": "tutorial_script@cine_ms_1_1_2_02_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_2_02_3",
+    "char_face_portrait": "face_character_1050_sad",
+    "text": "tutorial_script@cine_ms_1_1_2_02_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_2_02_4",
+    "char_face_portrait": "face_character_1039_sad",
+    "text": "tutorial_script@cine_ms_1_1_2_02_4",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_2_03_1",
+    "char_face_portrait": "face_character_1041_01",
+    "text": "tutorial_script@cine_ms_1_1_2_03_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_2_04_1",
+    "char_face_portrait": "face_character_1041_01",
+    "text": "tutorial_script@cine_ms_1_1_2_04_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_2_05_1",
+    "char_face_portrait": "face_character_1050_panic",
+    "text": "tutorial_script@cine_ms_1_1_2_05_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_2_05_2",
+    "char_face_portrait": "face_character_1041_01_angry",
+    "text": "tutorial_script@cine_ms_1_1_2_05_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_2_06_1",
+    "char_face_portrait": "face_character_1041_01_angry",
+    "text": "tutorial_script@cine_ms_1_1_2_06_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_2_06_2",
+    "char_face_portrait": "face_character_1056_angry",
+    "text": "tutorial_script@cine_ms_1_1_2_06_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_1_1_2_06_3",
+    "char_face_portrait": "face_character_1056_angry",
+    "text": "tutorial_script@cine_ms_1_1_2_06_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ch_ex_01_1",
+    "char_face_portrait": "face_character_1039_panic",
+    "text": "tutorial_script@cine_ch_ex_01_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ch_ex_01_2",
+    "char_face_portrait": "face_character_1009_sad",
+    "text": "tutorial_script@cine_ch_ex_01_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ch_ex_02_1",
+    "char_face_portrait": "face_character_1050_angry",
+    "text": "tutorial_script@cine_ch_ex_02_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ch_ex_03_1",
+    "char_face_portrait": "face_character_1050_angry",
+    "text": "tutorial_script@cine_ch_ex_03_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ch_ex_04_1",
+    "char_face_portrait": "face_character_1039_sad",
+    "text": "tutorial_script@cine_ch_ex_04_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap02_00_1",
+    "char_face_portrait": "face_character_1040_angry",
+    "text": "tutorial_script@cine_ms_chap02_00_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap02_01_1",
+    "char_face_portrait": "face_character_1040_panic",
+    "text": "tutorial_script@cine_ms_chap02_01_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap02_02_1",
+    "char_face_portrait": "face_character_1040_panic",
+    "text": "tutorial_script@cine_ms_chap02_02_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap02_03_1",
+    "char_face_portrait": "face_character_1040_panic",
+    "text": "tutorial_script@cine_ms_chap02_03_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap02_04_1",
+    "char_face_portrait": "face_character_1040_panic",
+    "text": "tutorial_script@cine_ms_chap02_04_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_01_1",
+    "char_face_portrait": "face_character_30036",
+    "text": "tutorial_script@cine_ms_chap03_01_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_02_1",
+    "char_face_portrait": "face_character_30036_angry",
+    "text": "tutorial_script@cine_ms_chap03_02_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_02_2",
+    "char_face_portrait": "face_character_1039_panic",
+    "text": "tutorial_script@cine_ms_chap03_02_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_02_3",
+    "char_face_portrait": "face_character_30036",
+    "text": "tutorial_script@cine_ms_chap03_02_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_02_4",
+    "char_face_portrait": "face_character_30036_angry",
+    "text": "tutorial_script@cine_ms_chap03_02_4",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_03_1",
+    "char_face_portrait": "face_character_1009_panic",
+    "text": "tutorial_script@cine_ms_chap03_03_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_03_2",
+    "char_face_portrait": "face_character_30036_angry",
+    "text": "tutorial_script@cine_ms_chap03_03_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_03_3",
+    "char_face_portrait": "face_character_1041_01_angry",
+    "text": "tutorial_script@cine_ms_chap03_03_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_03_4",
+    "char_face_portrait": "face_character_1039_angry",
+    "text": "tutorial_script@cine_ms_chap03_03_4",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_04_1",
+    "char_face_portrait": "face_character_30036",
+    "text": "tutorial_script@cine_ms_chap03_04_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_04_2",
+    "char_face_portrait": "face_character_1041_01",
+    "text": "tutorial_script@cine_ms_chap03_04_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_04_3",
+    "char_face_portrait": "face_character_1009",
+    "text": "tutorial_script@cine_ms_chap03_04_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_05_1",
+    "char_face_portrait": "face_character_1041_01_panic",
+    "text": "tutorial_script@cine_ms_chap03_05_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_05_2",
+    "char_face_portrait": "face_character_30036_sad",
+    "text": "tutorial_script@cine_ms_chap03_05_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_05_3",
+    "char_face_portrait": "face_character_1009_panic",
+    "text": "tutorial_script@cine_ms_chap03_05_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_07_1",
+    "char_face_portrait": "face_character_30036_angry",
+    "text": "tutorial_script@cine_ms_chap03_07_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_08_1",
+    "char_face_portrait": "face_character_1009_sad",
+    "text": "tutorial_script@cine_ms_chap03_08_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_08_2",
+    "char_face_portrait": "face_character_1041_01",
+    "text": "tutorial_script@cine_ms_chap03_08_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_08_3",
+    "char_face_portrait": "face_character_1009_smile",
+    "text": "tutorial_script@cine_ms_chap03_08_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap03_09_1",
+    "char_face_portrait": "face_character_1041_01_angry",
+    "text": "tutorial_script@cine_ms_chap03_09_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_00_1",
+    "char_face_portrait": "face_character_1024_eyeclose",
+    "text": "tutorial_script@cine_ms_chap04_00_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_00_2",
+    "char_face_portrait": "face_character_1024",
+    "text": "tutorial_script@cine_ms_chap04_00_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_01_1",
+    "char_face_portrait": "face_character_1050_panic",
+    "text": "tutorial_script@cine_ms_chap04_01_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_01_2",
+    "char_face_portrait": "face_character_1041_01_panic",
+    "text": "tutorial_script@cine_ms_chap04_01_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_01_3",
+    "char_face_portrait": "face_character_1056_angry",
+    "text": "tutorial_script@cine_ms_chap04_01_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_02_1",
+    "char_face_portrait": "face_character_1050_panic",
+    "text": "tutorial_script@cine_ms_chap04_02_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_02_2",
+    "char_face_portrait": "face_character_1050_sad",
+    "text": "tutorial_script@cine_ms_chap04_02_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_02_3",
+    "char_face_portrait": "face_character_1041_01_panic",
+    "text": "tutorial_script@cine_ms_chap04_02_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_04_1",
+    "char_face_portrait": "face_character_1024_eyeclose",
+    "text": "tutorial_script@cine_ms_chap04_04_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_04_2",
+    "char_face_portrait": "face_character_1024",
+    "text": "tutorial_script@cine_ms_chap04_04_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_06_1",
+    "char_face_portrait": "face_character_1041_01_angry",
+    "text": "tutorial_script@cine_ms_chap04_06_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_07_1",
+    "char_face_portrait": "face_character_1041_01_panic",
+    "text": "tutorial_script@cine_ms_chap04_07_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_07_2",
+    "char_face_portrait": "face_character_1050_panic",
+    "text": "tutorial_script@cine_ms_chap04_07_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_07_3",
+    "char_face_portrait": "face_character_1056_panic",
+    "text": "tutorial_script@cine_ms_chap04_07_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_07_4",
+    "char_face_portrait": "face_character_1024_panic",
+    "text": "tutorial_script@cine_ms_chap04_07_4",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_08_1",
+    "char_face_portrait": "face_character_1056_panic",
+    "text": "tutorial_script@cine_ms_chap04_08_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_08_2",
+    "char_face_portrait": "face_character_1024_panic",
+    "text": "tutorial_script@cine_ms_chap04_08_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_08_3",
+    "char_face_portrait": "face_character_1024_eyeclose",
+    "text": "tutorial_script@cine_ms_chap04_08_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_08_4",
+    "char_face_portrait": "face_character_1056_panic",
+    "text": "tutorial_script@cine_ms_chap04_08_4",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_08_5",
+    "char_face_portrait": "face_character_1024",
+    "text": "tutorial_script@cine_ms_chap04_08_5",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_09_1",
+    "char_face_portrait": "face_character_1056_panic",
+    "text": "tutorial_script@cine_ms_chap04_09_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_09_2",
+    "char_face_portrait": "face_character_1024",
+    "text": "tutorial_script@cine_ms_chap04_09_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_09_3",
+    "char_face_portrait": "face_character_1024",
+    "text": "tutorial_script@cine_ms_chap04_09_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_09_4",
+    "char_face_portrait": "face_character_1056_sad",
+    "text": "tutorial_script@cine_ms_chap04_09_4",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_09_5",
+    "char_face_portrait": "face_character_1041_01_sad",
+    "text": "tutorial_script@cine_ms_chap04_09_5",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap04_10_1",
+    "char_face_portrait": "face_character_1024",
+    "text": "tutorial_script@cine_ms_chap04_10_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap05_00_1",
+    "char_face_portrait": "face_character_1041_01",
+    "text": "tutorial_script@cine_ms_chap05_00_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap05_00_2",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@cine_ms_chap05_00_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap05_00_3",
+    "char_face_portrait": "face_character_30036_sad",
+    "text": "tutorial_script@cine_ms_chap05_00_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap05_00_4",
+    "char_face_portrait": "face_character_1041_01",
+    "text": "tutorial_script@cine_ms_chap05_00_4",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap05_01_1",
+    "char_face_portrait": "face_character_30036",
+    "text": "tutorial_script@cine_ms_chap05_01_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap05_01_2",
+    "char_face_portrait": "face_character_1041_01_special2",
+    "text": "tutorial_script@cine_ms_chap05_01_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap05_01_3",
+    "char_face_portrait": "face_character_1041_01_special2",
+    "text": "tutorial_script@cine_ms_chap05_01_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap05_02_1",
+    "char_face_portrait": "face_character_1041_01_panic",
+    "text": "tutorial_script@cine_ms_chap05_02_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap05_02_2",
+    "char_face_portrait": "face_character_1041_01",
+    "text": "tutorial_script@cine_ms_chap05_02_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap05_03_1",
+    "char_face_portrait": "face_character_1041_01_panic",
+    "text": "tutorial_script@cine_ms_chap05_03_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": ""
+  },
+  {
+    "id": "cine_ms_chap05_03_2",
+    "char_face_portrait": "face_character_1041_01",
+    "text": "tutorial_script@cine_ms_chap05_03_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_chap05_04_1",
+    "char_face_portrait": "face_character_1056_panic",
+    "text": "tutorial_script@cine_ms_chap05_04_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "cine_ms_chap05_04_2",
+    "char_face_portrait": "face_character_1041_01_panic",
+    "text": "tutorial_script@cine_ms_chap05_04_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  }
+]

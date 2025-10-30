@@ -1,0 +1,22 @@
+[
+  {
+    "id": "disaster_s01_rank_01",
+    "open_sort": "1",
+    "stage_type": "STAGE_TYPE_BOSS",
+    "stage_multiple_link": "5000001",
+    "link_disaster_boss_rank_list_key": "disaster_s01_rank_01",
+    "link_rank_buff_eff_id": "disaster_s01_rank_01",
+    "link_disaster_rank_key": "disaster_rank",
+    "link_unlock_condition_state_id": "[account_level_30]"
+  },
+  {
+    "id": "disaster_s01_rank_02",
+    "open_sort": "2",
+    "stage_type": "STAGE_TYPE_BOSS",
+    "stage_multiple_link": "5000002",
+    "link_disaster_boss_rank_list_key": "disaster_s01_rank_02",
+    "link_rank_buff_eff_id": "disaster_s01_rank_02",
+    "link_disaster_rank_key": "disaster_rank",
+    "link_unlock_condition_state_id": "[account_level_30]"
+  }
+]

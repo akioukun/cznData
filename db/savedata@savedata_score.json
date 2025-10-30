@@ -1,0 +1,22 @@
+[
+  {
+    "id": "equip",
+    "grade": "[1300,1300,1950,2600,3250]",
+    "equip_star_grade": "[1000,1500,2000,2500,3000]",
+    "equip_amount": "[]",
+    "character_card_grade": "[]",
+    "r_spark": "[]",
+    "delete": "[]",
+    "penalty": "[]"
+  },
+  {
+    "id": "card",
+    "grade": "[1500,2000,2500,3000]",
+    "equip_star_grade": "[]",
+    "equip_amount": "[]",
+    "character_card_grade": "[1800,2400,3000,3600]",
+    "r_spark": "[1.2,1.5,1.7,2]",
+    "delete": "[2000,3000,5000]",
+    "penalty": "[0]"
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "recharge_1",
+    "need_link_item_id": "2000014",
+    "recharge_link_item_id": "2000002",
+    "recharge_count": "60",
+    "limit_type": "NONE",
+    "limit_count": "-1",
+    "max_recharge_count": "-1",
+    "need_1_count": "1",
+    "need_2_count": "-1",
+    "need_3_count": "-1",
+    "need_4_count": "-1",
+    "need_5_count": "-1",
+    "need_6_count": "-1",
+    "need_7_count": "-1",
+    "need_8_count": "-1"
+  },
+  {
+    "id": "recharge_2",
+    "need_link_item_id": "2000004",
+    "recharge_link_item_id": "2000002",
+    "recharge_count": "60",
+    "limit_type": "LIMIT_DAY",
+    "limit_count": "8",
+    "max_recharge_count": "8",
+    "need_1_count": "50",
+    "need_2_count": "50",
+    "need_3_count": "70",
+    "need_4_count": "70",
+    "need_5_count": "100",
+    "need_6_count": "100",
+    "need_7_count": "150",
+    "need_8_count": "150"
+  },
+  {
+    "id": "recharge_3",
+    "need_link_item_id": "2000028",
+    "recharge_link_item_id": "2000002",
+    "recharge_count": "60",
+    "limit_type": "NONE",
+    "limit_count": "-1",
+    "max_recharge_count": "-1",
+    "need_1_count": "1",
+    "need_2_count": "-1",
+    "need_3_count": "-1",
+    "need_4_count": "-1",
+    "need_5_count": "-1",
+    "need_6_count": "-1",
+    "need_7_count": "-1",
+    "need_8_count": "-1"
+  }
+]

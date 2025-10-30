@@ -1,0 +1,354 @@
+[
+  {
+    "id": "ct_player_seq_start_eq_3",
+    "condition_timing": "TIMING_PLAYER_SEQUENCE_START",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "3",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_player_turn_ge_1",
+    "condition_timing": "TIMING_PLAYER_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_GE",
+    "condition_timing_value": "1",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_player_seq_start_ge_3",
+    "condition_timing": "TIMING_PLAYER_SEQUENCE_START",
+    "condition_timing_value_ineq": "INEQUALITY_GE",
+    "condition_timing_value": "3",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_player_seq_start_eq_2",
+    "condition_timing": "TIMING_PLAYER_SEQUENCE_START",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "2",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_player_seq_start_ge_2",
+    "condition_timing": "TIMING_PLAYER_SEQUENCE_START",
+    "condition_timing_value_ineq": "INEQUALITY_GE",
+    "condition_timing_value": "2",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_player_seq_start_le_3",
+    "condition_timing": "TIMING_PLAYER_SEQUENCE_START",
+    "condition_timing_value_ineq": "INEQUALITY_LE",
+    "condition_timing_value": "3",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_player_seq_start_eq_4",
+    "condition_timing": "TIMING_PLAYER_SEQUENCE_START",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "4",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_player_seq_start_eq_5",
+    "condition_timing": "TIMING_PLAYER_SEQUENCE_START",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "5",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_player_turn_lt_2",
+    "condition_timing": "TIMING_PLAYER_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_LT",
+    "condition_timing_value": "2",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_player_seq_start_eq_1",
+    "condition_timing": "TIMING_PLAYER_SEQUENCE_START",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "1",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_player_seq_start_le_2",
+    "condition_timing": "TIMING_PLAYER_SEQUENCE_START",
+    "condition_timing_value_ineq": "INEQUALITY_LE",
+    "condition_timing_value": "1",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_draw_before_ge_1",
+    "condition_timing": "TIMING_USE_CARD_BEFORE",
+    "condition_timing_value_ineq": "INEQUALITY_GE",
+    "condition_timing_value": "1",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_ab_turn_ge_2",
+    "condition_timing": "TIMING_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_GE",
+    "condition_timing_value": "2",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_ab_turn_eq_1",
+    "condition_timing": "TIMING_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "1",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_ab_turn_eq_2",
+    "condition_timing": "TIMING_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "2",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_ab_turn_eq_3",
+    "condition_timing": "TIMING_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "3",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_turn_start_ge_1",
+    "condition_timing": "TIMING_PLAYER_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_GE",
+    "condition_timing_value": "1",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_turn_start_eq_1",
+    "condition_timing": "TIMING_PLAYER_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "1",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_turn_start_eq_1_4stack",
+    "condition_timing": "TIMING_PLAYER_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "1",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "4"
+  },
+  {
+    "id": "ct_turn_start_eq_1_3stack",
+    "condition_timing": "TIMING_PLAYER_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "1",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "3"
+  },
+  {
+    "id": "ct_turn_start_eq_1_2stack",
+    "condition_timing": "TIMING_PLAYER_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "1",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "2"
+  },
+  {
+    "id": "ct_player_seq_start_lt_3",
+    "condition_timing": "TIMING_PLAYER_SEQUENCE_START",
+    "condition_timing_value_ineq": "INEQUALITY_LT",
+    "condition_timing_value": "3",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_ab_turn_eq_4",
+    "condition_timing": "TIMING_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "4",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_ab_turn_eq_5",
+    "condition_timing": "TIMING_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "5",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_ab_turn_ge_3",
+    "condition_timing": "TIMING_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_GE",
+    "condition_timing_value": "3",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_every_turn_start",
+    "condition_timing": "TIMING_PLAYER_SEQUENCE_START",
+    "condition_timing_value_ineq": "INEQUALITY_GE",
+    "condition_timing_value": "1",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_mon_seq_start_ge_2",
+    "condition_timing": "TIMING_MON_TURN_BEGIN",
+    "condition_timing_value_ineq": "INEQUALITY_GE",
+    "condition_timing_value": "2",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_player_seq_start_le_02",
+    "condition_timing": "TIMING_PLAYER_SEQUENCE_START",
+    "condition_timing_value_ineq": "INEQUALITY_LE",
+    "condition_timing_value": "2",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_player_seq_start_le_4",
+    "condition_timing": "TIMING_PLAYER_SEQUENCE_START",
+    "condition_timing_value_ineq": "INEQUALITY_LE",
+    "condition_timing_value": "4",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_ab_turn_eq_6",
+    "condition_timing": "TIMING_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "6",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_ab_turn_ge_4",
+    "condition_timing": "TIMING_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_GE",
+    "condition_timing_value": "4",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_ab_turn_ge_5",
+    "condition_timing": "TIMING_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_GE",
+    "condition_timing_value": "5",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_player_seq_start_lt_5",
+    "condition_timing": "TIMING_PLAYER_SEQUENCE_START",
+    "condition_timing_value_ineq": "INEQUALITY_LT",
+    "condition_timing_value": "5",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_player_seq_start_lt_6",
+    "condition_timing": "TIMING_PLAYER_SEQUENCE_START",
+    "condition_timing_value_ineq": "INEQUALITY_LT",
+    "condition_timing_value": "6",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_odd_turn",
+    "condition_timing": "TIMING_TURN_ODD",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "1",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_even_turn",
+    "condition_timing": "TIMING_TURN_EVEN",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "1",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_draw_after_ge_1",
+    "condition_timing": "TIMING_DRAW_AFTER",
+    "condition_timing_value_ineq": "INEQUALITY_GE",
+    "condition_timing_value": "1",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_ab_turn_ge_8",
+    "condition_timing": "TIMING_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_GE",
+    "condition_timing_value": "8",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_ab_turn_ge_6",
+    "condition_timing": "TIMING_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_GE",
+    "condition_timing_value": "6",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_player_seq_start_le_03",
+    "condition_timing": "TIMING_PLAYER_SEQUENCE_START",
+    "condition_timing_value_ineq": "INEQUALITY_LE",
+    "condition_timing_value": "3",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_wave_reset_ab_turn_eq_1",
+    "condition_timing": "TIMING_TURN_WAVE_RESET",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "1",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_ab_turn_eq_7",
+    "condition_timing": "TIMING_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "7",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_ab_turn_eq_8",
+    "condition_timing": "TIMING_TURN",
+    "condition_timing_value_ineq": "INEQUALITY_EQ",
+    "condition_timing_value": "8",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  },
+  {
+    "id": "ct_ab_turn_begin_ge_2",
+    "condition_timing": "TIMING_TURN_BEGIN",
+    "condition_timing_value_ineq": "INEQUALITY_GE",
+    "condition_timing_value": "2",
+    "condition_timing_count": "1",
+    "condition_timing_stack_input": "1"
+  }
+]

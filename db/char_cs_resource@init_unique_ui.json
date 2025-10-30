@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1062_limit",
+    "init_type": "LIMIT",
+    "opt_1": "[1]",
+    "opt_1_multiple_link": "[]",
+    "opt_2": "[]",
+    "opt_2_multiple_link": "[]",
+    "opt_3": "[]",
+    "opt_3_multiple_link": "[]"
+  },
+  {
+    "id": "1040_limit",
+    "init_type": "LIMIT",
+    "opt_1": "[6]",
+    "opt_1_multiple_link": "[]",
+    "opt_2": "[]",
+    "opt_2_multiple_link": "[]",
+    "opt_3": "[]",
+    "opt_3_multiple_link": "[]"
+  }
+]

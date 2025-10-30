@@ -1,0 +1,226 @@
+[
+  {
+    "id": "daily_check_1_1",
+    "day": "1",
+    "reward_link_item_id": "2000016",
+    "reward_item_count": "2",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_1_2",
+    "day": "2",
+    "reward_link_item_id": "2000016",
+    "reward_item_count": "2",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_1_3",
+    "day": "3",
+    "reward_link_item_id": "2000016",
+    "reward_item_count": "3",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_1_4",
+    "day": "4",
+    "reward_link_item_id": "2000016",
+    "reward_item_count": "3",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_1_5",
+    "day": "5",
+    "reward_link_item_id": "2000010",
+    "reward_item_count": "2",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_1_6",
+    "day": "6",
+    "reward_link_item_id": "2000016",
+    "reward_item_count": "5",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_1_7",
+    "day": "7",
+    "reward_link_item_id": "2000010",
+    "reward_item_count": "3",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "disaster_s01_01",
+    "day": "1",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "50",
+    "new_img": "disaster/preview/img_new_s01",
+    "news_text": "event_disaster_preview@news_text@disaster_s01_01"
+  },
+  {
+    "id": "disaster_s01_02",
+    "day": "2",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "50",
+    "new_img": "disaster/preview/img_new_s02",
+    "news_text": "event_disaster_preview@news_text@disaster_s01_02"
+  },
+  {
+    "id": "disaster_s01_03",
+    "day": "3",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "50",
+    "new_img": "disaster/preview/img_new_s03",
+    "news_text": "event_disaster_preview@news_text@disaster_s01_03"
+  },
+  {
+    "id": "disaster_s01_04",
+    "day": "4",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "50",
+    "new_img": "disaster/preview/img_new_s04",
+    "news_text": "event_disaster_preview@news_text@disaster_s01_04"
+  },
+  {
+    "id": "disaster_s01_05",
+    "day": "5",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "50",
+    "new_img": "disaster/preview/img_new_s05",
+    "news_text": "event_disaster_preview@news_text@disaster_s01_05"
+  },
+  {
+    "id": "disaster_s01_06",
+    "day": "6",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "50",
+    "new_img": "disaster/preview/img_new_s06",
+    "news_text": "event_disaster_preview@news_text@disaster_s01_06"
+  },
+  {
+    "id": "disaster_s01_07",
+    "day": "7",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "50",
+    "new_img": "disaster/preview/img_new_s07",
+    "news_text": "event_disaster_preview@news_text@disaster_s01_07"
+  },
+  {
+    "id": "daily_check_2_1",
+    "day": "1",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_2_2",
+    "day": "2",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_2_3",
+    "day": "3",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "2",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_2_4",
+    "day": "4",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_2_5",
+    "day": "5",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_2_6",
+    "day": "6",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_2_7",
+    "day": "7",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "3",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_3_1",
+    "day": "1",
+    "reward_link_item_id": "2000016",
+    "reward_item_count": "1",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_3_2",
+    "day": "2",
+    "reward_link_item_id": "2000016",
+    "reward_item_count": "1",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_3_3",
+    "day": "3",
+    "reward_link_item_id": "2000016",
+    "reward_item_count": "2",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_3_4",
+    "day": "4",
+    "reward_link_item_id": "2000016",
+    "reward_item_count": "1",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_3_5",
+    "day": "5",
+    "reward_link_item_id": "2000016",
+    "reward_item_count": "1",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_3_6",
+    "day": "6",
+    "reward_link_item_id": "2000016",
+    "reward_item_count": "1",
+    "new_img": "none",
+    "news_text": "none"
+  },
+  {
+    "id": "daily_check_3_7",
+    "day": "7",
+    "reward_link_item_id": "2000016",
+    "reward_item_count": "3",
+    "new_img": "none",
+    "news_text": "none"
+  }
+]

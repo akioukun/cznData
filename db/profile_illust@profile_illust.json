@@ -1,0 +1,9 @@
+[
+  {
+    "id": "profile_001",
+    "sort": "3000",
+    "resource": "style/bg/style_bg_p_1001",
+    "resource_thumbnail": "style/bg/style_bg_pt_1001",
+    "link_unlock_condition_state_id": "[]"
+  }
+]

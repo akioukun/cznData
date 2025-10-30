@@ -1,0 +1,344 @@
+[
+  {
+    "id": "custom_cmbt_test_0",
+    "combatant_link_char_base_id": "1005",
+    "combatant_link_combatant_preset_id": "none",
+    "supporter_link_char_base_id": "20025",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "spark_all"
+  },
+  {
+    "id": "custom_cmbt_test_1",
+    "combatant_link_char_base_id": "1040",
+    "combatant_link_combatant_preset_id": "50_5_0_006_007_12_default",
+    "supporter_link_char_base_id": "20025",
+    "supporter_link_supporter_preset_id": "50_0",
+    "link_card_deck_group": "deck_wolf",
+    "link_card_deck_preset_id": "spark_all"
+  },
+  {
+    "id": "custom_cmbt_test_2",
+    "combatant_link_char_base_id": "1027",
+    "combatant_link_combatant_preset_id": "50_5_0_006_007_12_default",
+    "supporter_link_char_base_id": "20025",
+    "supporter_link_supporter_preset_id": "50_0",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "spark_all"
+  },
+  {
+    "id": "custom_cmbt_test_3",
+    "combatant_link_char_base_id": "1050",
+    "combatant_link_combatant_preset_id": "50_5_0_006_007_12_default",
+    "supporter_link_char_base_id": "20025",
+    "supporter_link_supporter_preset_id": "50_0",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "spark_all"
+  },
+  {
+    "id": "custom_cmbt_test_4",
+    "combatant_link_char_base_id": "1003",
+    "combatant_link_combatant_preset_id": "50_5_0_006_007_12_default",
+    "supporter_link_char_base_id": "20025",
+    "supporter_link_supporter_preset_id": "50_0",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "spark_all"
+  },
+  {
+    "id": "trc_1062_1",
+    "combatant_link_char_base_id": "1062",
+    "combatant_link_combatant_preset_id": "none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "spark_all"
+  },
+  {
+    "id": "trc_1062_2",
+    "combatant_link_char_base_id": "1062",
+    "combatant_link_combatant_preset_id": "none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "spark_all"
+  },
+  {
+    "id": "trc_1062_3",
+    "combatant_link_char_base_id": "1062",
+    "combatant_link_combatant_preset_id": "none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "spark_all"
+  },
+  {
+    "id": "trc_1062_4",
+    "combatant_link_char_base_id": "1062",
+    "combatant_link_combatant_preset_id": "none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "spark_all"
+  },
+  {
+    "id": "trc_1062_5",
+    "combatant_link_char_base_id": "1062",
+    "combatant_link_combatant_preset_id": "none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "spark_all"
+  },
+  {
+    "id": "trc_1062_6",
+    "combatant_link_char_base_id": "1062",
+    "combatant_link_combatant_preset_id": "30_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "card_deck_preset_1111_1100"
+  },
+  {
+    "id": "trc_1056_1",
+    "combatant_link_char_base_id": "1056",
+    "combatant_link_combatant_preset_id": "30_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "card_deck_preset_1111_0100"
+  },
+  {
+    "id": "trc_1039_1",
+    "combatant_link_char_base_id": "1039",
+    "combatant_link_combatant_preset_id": "30_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "card_deck_preset_1111_0100"
+  },
+  {
+    "id": "story_node_01_00_01_1050",
+    "combatant_link_char_base_id": "1050",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "start_only"
+  },
+  {
+    "id": "story_node_01_00_01_1056",
+    "combatant_link_char_base_id": "1056",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "start_only"
+  },
+  {
+    "id": "story_node_01_00_01_1039",
+    "combatant_link_char_base_id": "1039",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "start_only"
+  },
+  {
+    "id": "story_node_01_00_02_1017",
+    "combatant_link_char_base_id": "1017",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "start_only"
+  },
+  {
+    "id": "story_node_01_00_02_1041",
+    "combatant_link_char_base_id": "1041",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "start_only"
+  },
+  {
+    "id": "story_node_01_00_02_1009",
+    "combatant_link_char_base_id": "1009",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "start_only"
+  },
+  {
+    "id": "story_node_01_01_02_1028",
+    "combatant_link_char_base_id": "1028",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "start_only"
+  },
+  {
+    "id": "story_node_01_01_02_1040",
+    "combatant_link_char_base_id": "1040",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "start_only"
+  },
+  {
+    "id": "story_node_01_01_02_1021",
+    "combatant_link_char_base_id": "1021",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "start_only"
+  },
+  {
+    "id": "story_node_01_02_01_6_1021",
+    "combatant_link_char_base_id": "1021",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "card_deck_preset_1111_1101"
+  },
+  {
+    "id": "story_node_01_02_01_6_1004",
+    "combatant_link_char_base_id": "1004",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "card_deck_preset_1111_1011"
+  },
+  {
+    "id": "story_node_01_02_01_6_1040",
+    "combatant_link_char_base_id": "1040",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "card_deck_preset_1111_1100"
+  },
+  {
+    "id": "story_node_01_02_01_6_1041",
+    "combatant_link_char_base_id": "1041",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "card_deck_preset_1111_1111"
+  },
+  {
+    "id": "story_node_01_02_01_7_1056",
+    "combatant_link_char_base_id": "1056",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "card_deck_preset_1111_1100"
+  },
+  {
+    "id": "story_node_01_02_01_7_1041",
+    "combatant_link_char_base_id": "1041",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "card_deck_preset_1111_1111"
+  },
+  {
+    "id": "story_node_01_02_01_7_1040",
+    "combatant_link_char_base_id": "1040",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "card_deck_preset_1111_1100"
+  },
+  {
+    "id": "story_node_01_02_01_7_1039",
+    "combatant_link_char_base_id": "1039",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "card_deck_preset_1111_1100"
+  },
+  {
+    "id": "story_node_01_01_02_1050",
+    "combatant_link_char_base_id": "1050",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "card_deck_preset_1111_1101"
+  },
+  {
+    "id": "story_node_01_01_02_1009",
+    "combatant_link_char_base_id": "1009",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "card_deck_preset_1111_1011"
+  },
+  {
+    "id": "story_node_01_01_02_1039",
+    "combatant_link_char_base_id": "1039",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "card_deck_preset_1111_1100"
+  },
+  {
+    "id": "tutorial_1041_0",
+    "combatant_link_char_base_id": "1041",
+    "combatant_link_combatant_preset_id": "1_0_0_none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "none"
+  },
+  {
+    "id": "main_1012_ux",
+    "combatant_link_char_base_id": "1012",
+    "combatant_link_combatant_preset_id": "none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "spark_all"
+  },
+  {
+    "id": "story_vanilla_1056",
+    "combatant_link_char_base_id": "1056",
+    "combatant_link_combatant_preset_id": "none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "none"
+  },
+  {
+    "id": "story_vanilla_1050",
+    "combatant_link_char_base_id": "1050",
+    "combatant_link_combatant_preset_id": "none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "none"
+  },
+  {
+    "id": "story_vanilla_1041",
+    "combatant_link_char_base_id": "1041",
+    "combatant_link_combatant_preset_id": "none",
+    "supporter_link_char_base_id": "-1",
+    "supporter_link_supporter_preset_id": "none",
+    "link_card_deck_group": "none",
+    "link_card_deck_preset_id": "none"
+  }
+]

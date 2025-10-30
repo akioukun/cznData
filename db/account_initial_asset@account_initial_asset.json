@@ -1,0 +1,112 @@
+[
+  {
+    "id": "2503060001",
+    "asset_type": "REWARD_CHAR",
+    "link_char_base_id": "1056",
+    "pair_link_char_base_id": "-1",
+    "char_amount": "1",
+    "link_item_id": "-1",
+    "tier": "-1",
+    "count": "-1"
+  },
+  {
+    "id": "2503060002",
+    "asset_type": "REWARD_CHAR",
+    "link_char_base_id": "1039",
+    "pair_link_char_base_id": "-1",
+    "char_amount": "1",
+    "link_item_id": "-1",
+    "tier": "-1",
+    "count": "-1"
+  },
+  {
+    "id": "2503060003",
+    "asset_type": "REWARD_CHAR",
+    "link_char_base_id": "1050",
+    "pair_link_char_base_id": "-1",
+    "char_amount": "1",
+    "link_item_id": "-1",
+    "tier": "-1",
+    "count": "-1"
+  },
+  {
+    "id": "2503060004",
+    "asset_type": "REWARD_CHAR",
+    "link_char_base_id": "1009",
+    "pair_link_char_base_id": "-1",
+    "char_amount": "1",
+    "link_item_id": "-1",
+    "tier": "-1",
+    "count": "-1"
+  },
+  {
+    "id": "2503060005",
+    "asset_type": "REWARD_CHAR",
+    "link_char_base_id": "20012",
+    "pair_link_char_base_id": "-1",
+    "char_amount": "1",
+    "link_item_id": "-1",
+    "tier": "-1",
+    "count": "-1"
+  },
+  {
+    "id": "2503060006",
+    "asset_type": "REWARD_CHAR",
+    "link_char_base_id": "20026",
+    "pair_link_char_base_id": "-1",
+    "char_amount": "1",
+    "link_item_id": "-1",
+    "tier": "-1",
+    "count": "-1"
+  },
+  {
+    "id": "2503060007",
+    "asset_type": "REWARD_CHAR",
+    "link_char_base_id": "20015",
+    "pair_link_char_base_id": "-1",
+    "char_amount": "1",
+    "link_item_id": "-1",
+    "tier": "-1",
+    "count": "-1"
+  },
+  {
+    "id": "2503061001",
+    "asset_type": "REWARD_ITEM",
+    "link_char_base_id": "-1",
+    "pair_link_char_base_id": "-1",
+    "char_amount": "-1",
+    "link_item_id": "2000007",
+    "tier": "-1",
+    "count": "15"
+  },
+  {
+    "id": "2503061002",
+    "asset_type": "REWARD_ITEM",
+    "link_char_base_id": "-1",
+    "pair_link_char_base_id": "-1",
+    "char_amount": "-1",
+    "link_item_id": "2000006",
+    "tier": "-1",
+    "count": "3"
+  },
+  {
+    "id": "2504140001",
+    "asset_type": "REWARD_ITEM",
+    "link_char_base_id": "-1",
+    "pair_link_char_base_id": "-1",
+    "char_amount": "-1",
+    "link_item_id": "2000027",
+    "tier": "-1",
+    "count": "4"
+  },
+  {
+    "id": "2507100001",
+    "asset_type": "REWARD_ITEM",
+    "link_char_base_id": "-1",
+    "pair_link_char_base_id": "-1",
+    "char_amount": "-1",
+    "link_item_id": "2000001",
+    "tier": "-1",
+    "count": "100000"
+  }
+]

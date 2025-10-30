@@ -1,0 +1,1594 @@
+[
+  {
+    "id": "story_simulation_01",
+    "client_icon": "",
+    "client_name": "유나키",
+    "link_tier_monster_stat_id": "1",
+    "stage_type": "STAGE_TYPE_BOSS",
+    "stage_1_multiple_link": "10001"
+  },
+  {
+    "id": "story_simulation_02",
+    "client_icon": "",
+    "client_name": "유나키",
+    "link_tier_monster_stat_id": "2",
+    "stage_type": "STAGE_TYPE_BOSS",
+    "stage_1_multiple_link": "10001"
+  },
+  {
+    "id": "story_simulation_03",
+    "client_icon": "",
+    "client_name": "유나키",
+    "link_tier_monster_stat_id": "3",
+    "stage_type": "STAGE_TYPE_BOSS",
+    "stage_1_multiple_link": "10001"
+  },
+  {
+    "id": "story_simulation_04",
+    "client_icon": "",
+    "client_name": "유나키",
+    "link_tier_monster_stat_id": "4",
+    "stage_type": "STAGE_TYPE_BOSS",
+    "stage_1_multiple_link": "10001"
+  },
+  {
+    "id": "story_simulation_05",
+    "client_icon": "",
+    "client_name": "유나키",
+    "link_tier_monster_stat_id": "5",
+    "stage_type": "STAGE_TYPE_BOSS",
+    "stage_1_multiple_link": "10001"
+  },
+  {
+    "id": "story_simulation_06",
+    "client_icon": "",
+    "client_name": "유나키",
+    "link_tier_monster_stat_id": "6",
+    "stage_type": "STAGE_TYPE_BOSS",
+    "stage_1_multiple_link": "10001"
+  },
+  {
+    "id": "story_simulation_07",
+    "client_icon": "",
+    "client_name": "유나키",
+    "link_tier_monster_stat_id": "7",
+    "stage_type": "STAGE_TYPE_BOSS",
+    "stage_1_multiple_link": "10001"
+  },
+  {
+    "id": "story_simulation_08",
+    "client_icon": "",
+    "client_name": "유나키",
+    "link_tier_monster_stat_id": "8",
+    "stage_type": "STAGE_TYPE_BOSS",
+    "stage_1_multiple_link": "10001"
+  },
+  {
+    "id": "story_simulation_09",
+    "client_icon": "",
+    "client_name": "유나키",
+    "link_tier_monster_stat_id": "9",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "10000"
+  },
+  {
+    "id": "story_simulation_10",
+    "client_icon": "",
+    "client_name": "유나키",
+    "link_tier_monster_stat_id": "10",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "10000"
+  },
+  {
+    "id": "story_simulation_11",
+    "client_icon": "",
+    "client_name": "유나키",
+    "link_tier_monster_stat_id": "11",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "10000"
+  },
+  {
+    "id": "story_simulation_12",
+    "client_icon": "",
+    "client_name": "유나키",
+    "link_tier_monster_stat_id": "12",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "10000"
+  },
+  {
+    "id": "story_simulation_13",
+    "client_icon": "",
+    "client_name": "유나키",
+    "link_tier_monster_stat_id": "13",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "10000"
+  },
+  {
+    "id": "story_simulation_14",
+    "client_icon": "",
+    "client_name": "유나키",
+    "link_tier_monster_stat_id": "14",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "10000"
+  },
+  {
+    "id": "story_simulation_15",
+    "client_icon": "",
+    "client_name": "유나키",
+    "link_tier_monster_stat_id": "15",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "10000"
+  },
+  {
+    "id": "story_simulation_16",
+    "client_icon": "",
+    "client_name": "유나키",
+    "link_tier_monster_stat_id": "16",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "10000"
+  },
+  {
+    "id": "story_simulation_17",
+    "client_icon": "",
+    "client_name": "유나키",
+    "link_tier_monster_stat_id": "17",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "10000"
+  },
+  {
+    "id": "story_simulation_18",
+    "client_icon": "",
+    "client_name": "유나키",
+    "link_tier_monster_stat_id": "18",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "10000"
+  },
+  {
+    "id": "trc_1062_evn_b_01",
+    "client_icon": "30009",
+    "client_name": "story_map_simulation@client_name@trc_1062_evn_b_01",
+    "link_tier_monster_stat_id": "60",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "3000001"
+  },
+  {
+    "id": "trc_1062_evn_b_02",
+    "client_icon": "30009",
+    "client_name": "story_map_simulation@client_name@trc_1062_evn_b_02",
+    "link_tier_monster_stat_id": "60",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "3000002"
+  },
+  {
+    "id": "trc_1062_evn_b_03",
+    "client_icon": "30009",
+    "client_name": "story_map_simulation@client_name@trc_1062_evn_b_03",
+    "link_tier_monster_stat_id": "60",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "3000003"
+  },
+  {
+    "id": "trc_1062_evn_b_04",
+    "client_icon": "30009",
+    "client_name": "story_map_simulation@client_name@trc_1062_evn_b_04",
+    "link_tier_monster_stat_id": "60",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "3000004"
+  },
+  {
+    "id": "trc_1062_evn_b_05",
+    "client_icon": "30009",
+    "client_name": "story_map_simulation@client_name@trc_1062_evn_b_05",
+    "link_tier_monster_stat_id": "60",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "3000005"
+  },
+  {
+    "id": "trc_1062_sty_b_01",
+    "client_icon": "1039",
+    "client_name": "story_map_simulation@client_name@trc_1062_sty_b_01",
+    "link_tier_monster_stat_id": "20",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "3000006"
+  },
+  {
+    "id": "trc_1062_sty_b_02",
+    "client_icon": "1039",
+    "client_name": "story_map_simulation@client_name@trc_1062_sty_b_02",
+    "link_tier_monster_stat_id": "20",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "3000007"
+  },
+  {
+    "id": "trc_1062_sty_b_03",
+    "client_icon": "1039",
+    "client_name": "story_map_simulation@client_name@trc_1062_sty_b_03",
+    "link_tier_monster_stat_id": "25",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "3000008"
+  },
+  {
+    "id": "trc_1062_sty_b_04",
+    "client_icon": "1039",
+    "client_name": "story_map_simulation@client_name@trc_1062_sty_b_04",
+    "link_tier_monster_stat_id": "25",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "3000009"
+  },
+  {
+    "id": "trc_1062_sty_b_05",
+    "client_icon": "1062",
+    "client_name": "story_map_simulation@client_name@trc_1062_sty_b_05",
+    "link_tier_monster_stat_id": "25",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "3000010"
+  },
+  {
+    "id": "trc_1041_sty_b_01",
+    "client_icon": "1041",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_159",
+    "link_tier_monster_stat_id": "150207",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "3000021"
+  },
+  {
+    "id": "trc_1041_sty_b_02",
+    "client_icon": "20030",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_160",
+    "link_tier_monster_stat_id": "150208",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "3000022"
+  },
+  {
+    "id": "trc_1041_sty_b_03",
+    "client_icon": "1040",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_156",
+    "link_tier_monster_stat_id": "150209",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "3000023"
+  },
+  {
+    "id": "trc_1041_sty_b_04",
+    "client_icon": "1041",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_159",
+    "link_tier_monster_stat_id": "150210",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "3000024"
+  },
+  {
+    "id": "disater_simulation_01",
+    "client_icon": "1017",
+    "client_name": "story_map_simulation@client_name@disater_simulation_01",
+    "link_tier_monster_stat_id": "21",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000006"
+  },
+  {
+    "id": "disater_simulation_02",
+    "client_icon": "1057",
+    "client_name": "story_map_simulation@client_name@disater_simulation_02",
+    "link_tier_monster_stat_id": "22",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000007"
+  },
+  {
+    "id": "disater_simulation_03",
+    "client_icon": "20024",
+    "client_name": "story_map_simulation@client_name@disater_simulation_03",
+    "link_tier_monster_stat_id": "23",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000040"
+  },
+  {
+    "id": "disater_simulation_04",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@disater_simulation_04",
+    "link_tier_monster_stat_id": "25",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000010"
+  },
+  {
+    "id": "disater_simulation_05",
+    "client_icon": "1049",
+    "client_name": "story_map_simulation@client_name@disater_simulation_05",
+    "link_tier_monster_stat_id": "31",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000014"
+  },
+  {
+    "id": "disater_simulation_06",
+    "client_icon": "1049",
+    "client_name": "story_map_simulation@client_name@disater_simulation_06",
+    "link_tier_monster_stat_id": "32",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000041"
+  },
+  {
+    "id": "disater_simulation_07",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@disater_simulation_07",
+    "link_tier_monster_stat_id": "33",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000139"
+  },
+  {
+    "id": "disater_simulation_08",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@disater_simulation_08",
+    "link_tier_monster_stat_id": "35",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000011"
+  },
+  {
+    "id": "disater_simulation_09",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@disater_simulation_09",
+    "link_tier_monster_stat_id": "41",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000048"
+  },
+  {
+    "id": "disater_simulation_10",
+    "client_icon": "20023",
+    "client_name": "story_map_simulation@client_name@disater_simulation_10",
+    "link_tier_monster_stat_id": "42",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000017"
+  },
+  {
+    "id": "disater_simulation_11",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@disater_simulation_11",
+    "link_tier_monster_stat_id": "43",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000046"
+  },
+  {
+    "id": "disater_simulation_12",
+    "client_icon": "1057",
+    "client_name": "story_map_simulation@client_name@disater_simulation_12",
+    "link_tier_monster_stat_id": "45",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000018"
+  },
+  {
+    "id": "story_simulation_chaos_01",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_01",
+    "link_tier_monster_stat_id": "1",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000002"
+  },
+  {
+    "id": "story_simulation_chaos_02",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_02",
+    "link_tier_monster_stat_id": "1",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000003"
+  },
+  {
+    "id": "story_simulation_chaos_03",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_03",
+    "link_tier_monster_stat_id": "2",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000034"
+  },
+  {
+    "id": "story_simulation_chaos_04",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_04",
+    "link_tier_monster_stat_id": "3",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000001"
+  },
+  {
+    "id": "story_simulation_chaos_05",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_05",
+    "link_tier_monster_stat_id": "5",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000123"
+  },
+  {
+    "id": "story_simulation_chaos_06",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_06",
+    "link_tier_monster_stat_id": "7",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000124"
+  },
+  {
+    "id": "story_simulation_chaos_07",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_07",
+    "link_tier_monster_stat_id": "5",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000125"
+  },
+  {
+    "id": "story_simulation_chaos_08",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_08",
+    "link_tier_monster_stat_id": "6",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000126"
+  },
+  {
+    "id": "story_simulation_chaos_09",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_09",
+    "link_tier_monster_stat_id": "7",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000127"
+  },
+  {
+    "id": "story_simulation_chaos_10",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_10",
+    "link_tier_monster_stat_id": "8",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000128"
+  },
+  {
+    "id": "story_simulation_chaos_11",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_11",
+    "link_tier_monster_stat_id": "7",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000035"
+  },
+  {
+    "id": "story_simulation_chaos_12",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_12",
+    "link_tier_monster_stat_id": "8",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000106"
+  },
+  {
+    "id": "story_simulation_chaos_13",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_13",
+    "link_tier_monster_stat_id": "9",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000129"
+  },
+  {
+    "id": "story_simulation_chaos_14",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_14",
+    "link_tier_monster_stat_id": "9",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000107"
+  },
+  {
+    "id": "story_simulation_chaos_15",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_15",
+    "link_tier_monster_stat_id": "10",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000130"
+  },
+  {
+    "id": "story_simulation_chaos_16",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_16",
+    "link_tier_monster_stat_id": "10",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000056"
+  },
+  {
+    "id": "story_simulation_chaos_17",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_17",
+    "link_tier_monster_stat_id": "11",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000026"
+  },
+  {
+    "id": "story_simulation_chaos_18",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_18",
+    "link_tier_monster_stat_id": "12",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000033"
+  },
+  {
+    "id": "story_simulation_chaos_19",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_19",
+    "link_tier_monster_stat_id": "13",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000027"
+  },
+  {
+    "id": "story_simulation_chaos_20",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_20",
+    "link_tier_monster_stat_id": "15",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000031"
+  },
+  {
+    "id": "story_simulation_chaos_21",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_21",
+    "link_tier_monster_stat_id": "16",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000032"
+  },
+  {
+    "id": "story_simulation_chaos_22",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_22",
+    "link_tier_monster_stat_id": "17",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000004"
+  },
+  {
+    "id": "story_simulation_chaos_23",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_23",
+    "link_tier_monster_stat_id": "15",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000030"
+  },
+  {
+    "id": "story_simulation_chaos_24",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_24",
+    "link_tier_monster_stat_id": "16",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000131"
+  },
+  {
+    "id": "story_simulation_chaos_25",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_25",
+    "link_tier_monster_stat_id": "17",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000005"
+  },
+  {
+    "id": "story_simulation_chaos_26",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_26",
+    "link_tier_monster_stat_id": "18",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000108"
+  },
+  {
+    "id": "story_simulation_chaos_27",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_27",
+    "link_tier_monster_stat_id": "17",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000028"
+  },
+  {
+    "id": "story_simulation_chaos_28",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_28",
+    "link_tier_monster_stat_id": "18",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000029"
+  },
+  {
+    "id": "story_simulation_chaos_29",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_29",
+    "link_tier_monster_stat_id": "19",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000109"
+  },
+  {
+    "id": "story_simulation_chaos_30",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_30",
+    "link_tier_monster_stat_id": "19",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000132"
+  },
+  {
+    "id": "story_simulation_chaos_31",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_31",
+    "link_tier_monster_stat_id": "20",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000110"
+  },
+  {
+    "id": "story_simulation_chaos_32",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_32",
+    "link_tier_monster_stat_id": "20",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000057"
+  },
+  {
+    "id": "story_simulation_chaos_33",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_33",
+    "link_tier_monster_stat_id": "21",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000006"
+  },
+  {
+    "id": "story_simulation_chaos_34",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_34",
+    "link_tier_monster_stat_id": "22",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000007"
+  },
+  {
+    "id": "story_simulation_chaos_35",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_35",
+    "link_tier_monster_stat_id": "23",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000040"
+  },
+  {
+    "id": "story_simulation_chaos_36",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_36",
+    "link_tier_monster_stat_id": "25",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000010"
+  },
+  {
+    "id": "story_simulation_chaos_37",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_37",
+    "link_tier_monster_stat_id": "26",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000039"
+  },
+  {
+    "id": "story_simulation_chaos_38",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_38",
+    "link_tier_monster_stat_id": "27",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000008"
+  },
+  {
+    "id": "story_simulation_chaos_39",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_39",
+    "link_tier_monster_stat_id": "25",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000036"
+  },
+  {
+    "id": "story_simulation_chaos_40",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_40",
+    "link_tier_monster_stat_id": "26",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000037"
+  },
+  {
+    "id": "story_simulation_chaos_41",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_41",
+    "link_tier_monster_stat_id": "26",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000111"
+  },
+  {
+    "id": "story_simulation_chaos_42",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_42",
+    "link_tier_monster_stat_id": "27",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000133"
+  },
+  {
+    "id": "story_simulation_chaos_43",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_43",
+    "link_tier_monster_stat_id": "28",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000009"
+  },
+  {
+    "id": "story_simulation_chaos_44",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_44",
+    "link_tier_monster_stat_id": "28",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000113"
+  },
+  {
+    "id": "story_simulation_chaos_45",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_45",
+    "link_tier_monster_stat_id": "29",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000134"
+  },
+  {
+    "id": "story_simulation_chaos_46",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_46",
+    "link_tier_monster_stat_id": "29",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000112"
+  },
+  {
+    "id": "story_simulation_chaos_47",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_47",
+    "link_tier_monster_stat_id": "30",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000038"
+  },
+  {
+    "id": "story_simulation_chaos_48",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_48",
+    "link_tier_monster_stat_id": "30",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000058"
+  },
+  {
+    "id": "story_simulation_chaos_49",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_49",
+    "link_tier_monster_stat_id": "31",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000014"
+  },
+  {
+    "id": "story_simulation_chaos_50",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_50",
+    "link_tier_monster_stat_id": "32",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000041"
+  },
+  {
+    "id": "story_simulation_chaos_51",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_51",
+    "link_tier_monster_stat_id": "33",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000139"
+  },
+  {
+    "id": "story_simulation_chaos_52",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_52",
+    "link_tier_monster_stat_id": "35",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000011"
+  },
+  {
+    "id": "story_simulation_chaos_53",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_53",
+    "link_tier_monster_stat_id": "36",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000135"
+  },
+  {
+    "id": "story_simulation_chaos_54",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_54",
+    "link_tier_monster_stat_id": "37",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000043"
+  },
+  {
+    "id": "story_simulation_chaos_55",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_55",
+    "link_tier_monster_stat_id": "35",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000012"
+  },
+  {
+    "id": "story_simulation_chaos_56",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_56",
+    "link_tier_monster_stat_id": "36",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000045"
+  },
+  {
+    "id": "story_simulation_chaos_57",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_57",
+    "link_tier_monster_stat_id": "37",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000138"
+  },
+  {
+    "id": "story_simulation_chaos_58",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_58",
+    "link_tier_monster_stat_id": "38",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000015"
+  },
+  {
+    "id": "story_simulation_chaos_59",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_59",
+    "link_tier_monster_stat_id": "37",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000044"
+  },
+  {
+    "id": "story_simulation_chaos_60",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_60",
+    "link_tier_monster_stat_id": "38",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000042"
+  },
+  {
+    "id": "story_simulation_chaos_61",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_61",
+    "link_tier_monster_stat_id": "38",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000013"
+  },
+  {
+    "id": "story_simulation_chaos_62",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_62",
+    "link_tier_monster_stat_id": "39",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000136"
+  },
+  {
+    "id": "story_simulation_chaos_63",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_63",
+    "link_tier_monster_stat_id": "40",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000137"
+  },
+  {
+    "id": "story_simulation_chaos_64",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_64",
+    "link_tier_monster_stat_id": "40",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000059"
+  },
+  {
+    "id": "story_simulation_chaos_65",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_65",
+    "link_tier_monster_stat_id": "41",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000048"
+  },
+  {
+    "id": "story_simulation_chaos_66",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_66",
+    "link_tier_monster_stat_id": "42",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000017"
+  },
+  {
+    "id": "story_simulation_chaos_67",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_67",
+    "link_tier_monster_stat_id": "43",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000046"
+  },
+  {
+    "id": "story_simulation_chaos_68",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_68",
+    "link_tier_monster_stat_id": "45",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000018"
+  },
+  {
+    "id": "story_simulation_chaos_69",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_69",
+    "link_tier_monster_stat_id": "46",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000019"
+  },
+  {
+    "id": "story_simulation_chaos_70",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_70",
+    "link_tier_monster_stat_id": "47",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000016"
+  },
+  {
+    "id": "story_simulation_chaos_71",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_71",
+    "link_tier_monster_stat_id": "45",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000047"
+  },
+  {
+    "id": "story_simulation_chaos_72",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_72",
+    "link_tier_monster_stat_id": "46",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000140"
+  },
+  {
+    "id": "story_simulation_chaos_73",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_73",
+    "link_tier_monster_stat_id": "47",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000050"
+  },
+  {
+    "id": "story_simulation_chaos_74",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_74",
+    "link_tier_monster_stat_id": "48",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000141"
+  },
+  {
+    "id": "story_simulation_chaos_75",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_75",
+    "link_tier_monster_stat_id": "47",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000142"
+  },
+  {
+    "id": "story_simulation_chaos_76",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_76",
+    "link_tier_monster_stat_id": "48",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000020"
+  },
+  {
+    "id": "story_simulation_chaos_77",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_77",
+    "link_tier_monster_stat_id": "49",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000143"
+  },
+  {
+    "id": "story_simulation_chaos_78",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_78",
+    "link_tier_monster_stat_id": "49",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000049"
+  },
+  {
+    "id": "story_simulation_chaos_79",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_79",
+    "link_tier_monster_stat_id": "50",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000144"
+  },
+  {
+    "id": "story_simulation_chaos_80",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_80",
+    "link_tier_monster_stat_id": "50",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000060"
+  },
+  {
+    "id": "story_simulation_chaos_81",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_81",
+    "link_tier_monster_stat_id": "21",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000062"
+  },
+  {
+    "id": "story_simulation_chaos_82",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_82",
+    "link_tier_monster_stat_id": "22",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000063"
+  },
+  {
+    "id": "story_simulation_chaos_83",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_83",
+    "link_tier_monster_stat_id": "23",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000064"
+  },
+  {
+    "id": "story_simulation_chaos_84",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_84",
+    "link_tier_monster_stat_id": "24",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000061"
+  },
+  {
+    "id": "story_simulation_chaos_85",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_85",
+    "link_tier_monster_stat_id": "25",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000114"
+  },
+  {
+    "id": "story_simulation_chaos_86",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_86",
+    "link_tier_monster_stat_id": "26",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000115"
+  },
+  {
+    "id": "story_simulation_chaos_87",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_87",
+    "link_tier_monster_stat_id": "22",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000147"
+  },
+  {
+    "id": "story_simulation_chaos_88",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_88",
+    "link_tier_monster_stat_id": "23",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000149"
+  },
+  {
+    "id": "story_simulation_chaos_89",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_89",
+    "link_tier_monster_stat_id": "24",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000148"
+  },
+  {
+    "id": "story_simulation_chaos_90",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_90",
+    "link_tier_monster_stat_id": "25",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000150"
+  },
+  {
+    "id": "story_simulation_chaos_91",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_91",
+    "link_tier_monster_stat_id": "23",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000065"
+  },
+  {
+    "id": "story_simulation_chaos_92",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_92",
+    "link_tier_monster_stat_id": "24",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000146"
+  },
+  {
+    "id": "story_simulation_chaos_93",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_93",
+    "link_tier_monster_stat_id": "25",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000151"
+  },
+  {
+    "id": "story_simulation_chaos_94",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_94",
+    "link_tier_monster_stat_id": "24",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000145"
+  },
+  {
+    "id": "story_simulation_chaos_95",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_95",
+    "link_tier_monster_stat_id": "25",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000152"
+  },
+  {
+    "id": "story_simulation_chaos_96",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_96",
+    "link_tier_monster_stat_id": "24",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000068"
+  },
+  {
+    "id": "story_simulation_chaos_97",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_97",
+    "link_tier_monster_stat_id": "25",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000070"
+  },
+  {
+    "id": "story_simulation_chaos_98",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_98",
+    "link_tier_monster_stat_id": "26",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000071"
+  },
+  {
+    "id": "story_simulation_chaos_99",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_99",
+    "link_tier_monster_stat_id": "27",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000067"
+  },
+  {
+    "id": "story_simulation_chaos_100",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_100",
+    "link_tier_monster_stat_id": "28",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000069"
+  },
+  {
+    "id": "story_simulation_chaos_101",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_101",
+    "link_tier_monster_stat_id": "29",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000116"
+  },
+  {
+    "id": "story_simulation_chaos_102",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_102",
+    "link_tier_monster_stat_id": "24",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000074"
+  },
+  {
+    "id": "story_simulation_chaos_103",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_103",
+    "link_tier_monster_stat_id": "25",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000075"
+  },
+  {
+    "id": "story_simulation_chaos_104",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_104",
+    "link_tier_monster_stat_id": "26",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000117"
+  },
+  {
+    "id": "story_simulation_chaos_105",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_105",
+    "link_tier_monster_stat_id": "27",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000153"
+  },
+  {
+    "id": "story_simulation_chaos_106",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_106",
+    "link_tier_monster_stat_id": "25",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000119"
+  },
+  {
+    "id": "story_simulation_chaos_107",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_107",
+    "link_tier_monster_stat_id": "26",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000072"
+  },
+  {
+    "id": "story_simulation_chaos_108",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_108",
+    "link_tier_monster_stat_id": "27",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000073"
+  },
+  {
+    "id": "story_simulation_chaos_109",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_109",
+    "link_tier_monster_stat_id": "28",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000118"
+  },
+  {
+    "id": "story_simulation_chaos_110",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_110",
+    "link_tier_monster_stat_id": "29",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000154"
+  },
+  {
+    "id": "story_simulation_chaos_111",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_111",
+    "link_tier_monster_stat_id": "31",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000076"
+  },
+  {
+    "id": "story_simulation_chaos_112",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_112",
+    "link_tier_monster_stat_id": "32",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000084"
+  },
+  {
+    "id": "story_simulation_chaos_113",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_113",
+    "link_tier_monster_stat_id": "33",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000080"
+  },
+  {
+    "id": "story_simulation_chaos_114",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_114",
+    "link_tier_monster_stat_id": "35",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000078"
+  },
+  {
+    "id": "story_simulation_chaos_115",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_115",
+    "link_tier_monster_stat_id": "36",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000079"
+  },
+  {
+    "id": "story_simulation_chaos_116",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_116",
+    "link_tier_monster_stat_id": "37",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000081"
+  },
+  {
+    "id": "story_simulation_chaos_117",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_117",
+    "link_tier_monster_stat_id": "35",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000085"
+  },
+  {
+    "id": "story_simulation_chaos_118",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_118",
+    "link_tier_monster_stat_id": "36",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000077"
+  },
+  {
+    "id": "story_simulation_chaos_119",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_119",
+    "link_tier_monster_stat_id": "37",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000120"
+  },
+  {
+    "id": "story_simulation_chaos_120",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_120",
+    "link_tier_monster_stat_id": "38",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000155"
+  },
+  {
+    "id": "story_simulation_chaos_121",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_121",
+    "link_tier_monster_stat_id": "39",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000083"
+  },
+  {
+    "id": "story_simulation_chaos_122",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_122",
+    "link_tier_monster_stat_id": "38",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000082"
+  },
+  {
+    "id": "story_simulation_chaos_123",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_123",
+    "link_tier_monster_stat_id": "39",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000122"
+  },
+  {
+    "id": "story_simulation_chaos_124",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_124",
+    "link_tier_monster_stat_id": "39",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000121"
+  },
+  {
+    "id": "story_simulation_chaos_125",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_125",
+    "link_tier_monster_stat_id": "40",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000156"
+  },
+  {
+    "id": "story_simulation_chaos_126",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_126",
+    "link_tier_monster_stat_id": "41",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000087"
+  },
+  {
+    "id": "story_simulation_chaos_127",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_127",
+    "link_tier_monster_stat_id": "42",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000088"
+  },
+  {
+    "id": "story_simulation_chaos_128",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_128",
+    "link_tier_monster_stat_id": "43",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000089"
+  },
+  {
+    "id": "story_simulation_chaos_129",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_129",
+    "link_tier_monster_stat_id": "45",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000086"
+  },
+  {
+    "id": "story_simulation_chaos_130",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_130",
+    "link_tier_monster_stat_id": "46",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000090"
+  },
+  {
+    "id": "story_simulation_chaos_131",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_131",
+    "link_tier_monster_stat_id": "47",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000091"
+  },
+  {
+    "id": "story_simulation_chaos_132",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_132",
+    "link_tier_monster_stat_id": "45",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000093"
+  },
+  {
+    "id": "story_simulation_chaos_133",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_133",
+    "link_tier_monster_stat_id": "46",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000094"
+  },
+  {
+    "id": "story_simulation_chaos_134",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_134",
+    "link_tier_monster_stat_id": "47",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000157"
+  },
+  {
+    "id": "story_simulation_chaos_135",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_135",
+    "link_tier_monster_stat_id": "48",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000158"
+  },
+  {
+    "id": "story_simulation_chaos_136",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_136",
+    "link_tier_monster_stat_id": "47",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000092"
+  },
+  {
+    "id": "story_simulation_chaos_137",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_137",
+    "link_tier_monster_stat_id": "48",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000159"
+  },
+  {
+    "id": "story_simulation_chaos_138",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_138",
+    "link_tier_monster_stat_id": "49",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000095"
+  },
+  {
+    "id": "story_simulation_chaos_139",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_139",
+    "link_tier_monster_stat_id": "49",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000160"
+  },
+  {
+    "id": "story_simulation_chaos_140",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_140",
+    "link_tier_monster_stat_id": "50",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000161"
+  },
+  {
+    "id": "story_simulation_chaos_141",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_141",
+    "link_tier_monster_stat_id": "51",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000098"
+  },
+  {
+    "id": "story_simulation_chaos_142",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_142",
+    "link_tier_monster_stat_id": "52",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000100"
+  },
+  {
+    "id": "story_simulation_chaos_143",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_143",
+    "link_tier_monster_stat_id": "53",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000101"
+  },
+  {
+    "id": "story_simulation_chaos_144",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_144",
+    "link_tier_monster_stat_id": "55",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000096"
+  },
+  {
+    "id": "story_simulation_chaos_145",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_145",
+    "link_tier_monster_stat_id": "56",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000097"
+  },
+  {
+    "id": "story_simulation_chaos_146",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_146",
+    "link_tier_monster_stat_id": "57",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000099"
+  },
+  {
+    "id": "story_simulation_chaos_147",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_147",
+    "link_tier_monster_stat_id": "55",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000162"
+  },
+  {
+    "id": "story_simulation_chaos_148",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_148",
+    "link_tier_monster_stat_id": "56",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000102"
+  },
+  {
+    "id": "story_simulation_chaos_149",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_149",
+    "link_tier_monster_stat_id": "57",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000163"
+  },
+  {
+    "id": "story_simulation_chaos_150",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_150",
+    "link_tier_monster_stat_id": "58",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000105"
+  },
+  {
+    "id": "story_simulation_chaos_151",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_151",
+    "link_tier_monster_stat_id": "57",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000103"
+  },
+  {
+    "id": "story_simulation_chaos_152",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_152",
+    "link_tier_monster_stat_id": "58",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000104"
+  },
+  {
+    "id": "story_simulation_chaos_153",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_153",
+    "link_tier_monster_stat_id": "59",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000164"
+  },
+  {
+    "id": "story_simulation_chaos_154",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_154",
+    "link_tier_monster_stat_id": "59",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000165"
+  },
+  {
+    "id": "story_simulation_chaos_155",
+    "client_icon": "30001",
+    "client_name": "story_map_simulation@client_name@story_simulation_chaos_155",
+    "link_tier_monster_stat_id": "60",
+    "stage_type": "STAGE_TYPE_WAVE",
+    "stage_1_multiple_link": "9000166"
+  }
+]

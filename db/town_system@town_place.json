@@ -1,0 +1,162 @@
+[
+  {
+    "id": "place_admin_1",
+    "name": "town_place@name@place_admin_1",
+    "desc": "town_place@desc@place_admin_1",
+    "link_town_char_id": "[char_admin_1_3,char_admin_1_4]",
+    "link_town_research_id": "-1",
+    "offset_x": "-1",
+    "offset_y": "-1",
+    "unlock_desc": "town_need_research_title"
+  },
+  {
+    "id": "place_admin_2",
+    "name": "town_place@name@place_admin_2",
+    "desc": "town_place@desc@place_admin_2",
+    "link_town_char_id": "[char_admin_2_3,char_admin_2_4]",
+    "link_town_research_id": "117",
+    "offset_x": "0",
+    "offset_y": "0",
+    "unlock_desc": "town_need_research_title"
+  },
+  {
+    "id": "place_admin_3",
+    "name": "town_place@name@place_admin_3",
+    "desc": "town_place@desc@place_admin_3",
+    "link_town_char_id": "[char_admin_3_2,char_admin_3_4]",
+    "link_town_research_id": "123",
+    "offset_x": "0",
+    "offset_y": "0",
+    "unlock_desc": "town_need_research_title"
+  },
+  {
+    "id": "place_admin_4",
+    "name": "town_place@name@place_admin_4",
+    "desc": "town_place@desc@place_admin_4",
+    "link_town_char_id": "[char_admin_4_1,char_admin_4_4]",
+    "link_town_research_id": "129",
+    "offset_x": "0",
+    "offset_y": "0",
+    "unlock_desc": "town_need_research_title"
+  },
+  {
+    "id": "place_commercial_1",
+    "name": "town_place@name@place_commercial_1",
+    "desc": "town_place@desc@place_commercial_1",
+    "link_town_char_id": "[char_commercial_1_1,char_commercial_1_2]",
+    "link_town_research_id": "-1",
+    "offset_x": "-1",
+    "offset_y": "-1",
+    "unlock_desc": "town_need_research_title"
+  },
+  {
+    "id": "place_commercial_2",
+    "name": "town_place@name@place_commercial_2",
+    "desc": "town_place@desc@place_commercial_2",
+    "link_town_char_id": "[char_commercial_2_2,char_commercial_2_3]",
+    "link_town_research_id": "118",
+    "offset_x": "0",
+    "offset_y": "0",
+    "unlock_desc": "town_need_research_title"
+  },
+  {
+    "id": "place_commercial_3",
+    "name": "town_place@name@place_commercial_3",
+    "desc": "town_place@desc@place_commercial_3",
+    "link_town_char_id": "[char_commercial_3_3,char_commercial_3_4]",
+    "link_town_research_id": "124",
+    "offset_x": "0",
+    "offset_y": "0",
+    "unlock_desc": "town_need_research_title"
+  },
+  {
+    "id": "place_commercial_4",
+    "name": "town_place@name@place_commercial_4",
+    "desc": "town_place@desc@place_commercial_4",
+    "link_town_char_id": "[char_commercial_4_2,char_commercial_4_4]",
+    "link_town_research_id": "130",
+    "offset_x": "0",
+    "offset_y": "0",
+    "unlock_desc": "town_need_research_title"
+  },
+  {
+    "id": "place_academy_1",
+    "name": "town_place@name@place_academy_1",
+    "desc": "town_place@desc@place_academy_1",
+    "link_town_char_id": "[char_academy_1_1,char_academy_1_2]",
+    "link_town_research_id": "-1",
+    "offset_x": "-1",
+    "offset_y": "-1",
+    "unlock_desc": "town_need_research_title"
+  },
+  {
+    "id": "place_academy_2",
+    "name": "town_place@name@place_academy_2",
+    "desc": "town_place@desc@place_academy_2",
+    "link_town_char_id": "[char_academy_2_3,char_academy_2_4]",
+    "link_town_research_id": "119",
+    "offset_x": "0",
+    "offset_y": "0",
+    "unlock_desc": "town_need_research_title"
+  },
+  {
+    "id": "place_academy_3",
+    "name": "town_place@name@place_academy_3",
+    "desc": "town_place@desc@place_academy_3",
+    "link_town_char_id": "[char_academy_3_1,char_academy_3_3]",
+    "link_town_research_id": "125",
+    "offset_x": "0",
+    "offset_y": "0",
+    "unlock_desc": "town_need_research_title"
+  },
+  {
+    "id": "place_academy_4",
+    "name": "town_place@name@place_academy_4",
+    "desc": "town_place@desc@place_academy_4",
+    "link_town_char_id": "[char_academy_4_1,char_academy_4_2]",
+    "link_town_research_id": "131",
+    "offset_x": "0",
+    "offset_y": "0",
+    "unlock_desc": "town_need_research_title"
+  },
+  {
+    "id": "place_resort_1",
+    "name": "town_place@name@place_resort_1",
+    "desc": "town_place@desc@place_resort_1",
+    "link_town_char_id": "[char_resort_1_1,char_resort_1_4]",
+    "link_town_research_id": "-1",
+    "offset_x": "-1",
+    "offset_y": "-1",
+    "unlock_desc": "town_need_research_title"
+  },
+  {
+    "id": "place_resort_2",
+    "name": "town_place@name@place_resort_2",
+    "desc": "town_place@desc@place_resort_2",
+    "link_town_char_id": "[char_resort_2_2,char_resort_2_4]",
+    "link_town_research_id": "116",
+    "offset_x": "0",
+    "offset_y": "0",
+    "unlock_desc": "town_need_research_title"
+  },
+  {
+    "id": "place_resort_3",
+    "name": "town_place@name@place_resort_3",
+    "desc": "town_place@desc@place_resort_3",
+    "link_town_char_id": "[char_resort_3_2,char_resort_3_3]",
+    "link_town_research_id": "122",
+    "offset_x": "0",
+    "offset_y": "0",
+    "unlock_desc": "town_need_research_title"
+  },
+  {
+    "id": "place_resort_4",
+    "name": "town_place@name@place_resort_4",
+    "desc": "town_place@desc@place_resort_4",
+    "link_town_char_id": "[char_resort_4_1,char_resort_4_3]",
+    "link_town_research_id": "128",
+    "offset_x": "0",
+    "offset_y": "0",
+    "unlock_desc": "town_need_research_title"
+  }
+]

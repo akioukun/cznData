@@ -1,0 +1,23 @@
+[
+  {
+    "id": "mf_group_btl_t_1",
+    "link_battle_id": "base_00003",
+    "group": "mf_group_btl_t",
+    "revision_ratio": "70",
+    "duplicate_limit": "99"
+  },
+  {
+    "id": "mf_group_btl_t_2",
+    "link_battle_id": "base_00004",
+    "group": "mf_group_btl_t",
+    "revision_ratio": "15",
+    "duplicate_limit": "1"
+  },
+  {
+    "id": "mf_group_btl_t_3",
+    "link_battle_id": "base_00005",
+    "group": "mf_group_btl_t",
+    "revision_ratio": "15",
+    "duplicate_limit": "1"
+  }
+]

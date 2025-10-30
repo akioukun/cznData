@@ -1,0 +1,962 @@
+[
+  {
+    "id": "zero_orb_001",
+    "no_use": "NO",
+    "reward_level": "1",
+    "require_item_count": "15",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "80000"
+  },
+  {
+    "id": "zero_orb_002",
+    "no_use": "NO",
+    "reward_level": "2",
+    "require_item_count": "30",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_003",
+    "no_use": "NO",
+    "reward_level": "3",
+    "require_item_count": "45",
+    "reward_link_item_id": "3100003",
+    "reward_item_count": "8"
+  },
+  {
+    "id": "zero_orb_004",
+    "no_use": "NO",
+    "reward_level": "4",
+    "require_item_count": "60",
+    "reward_link_item_id": "3100023",
+    "reward_item_count": "6"
+  },
+  {
+    "id": "zero_orb_005",
+    "no_use": "NO",
+    "reward_level": "5",
+    "require_item_count": "75",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_006",
+    "no_use": "NO",
+    "reward_level": "6",
+    "require_item_count": "90",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "80000"
+  },
+  {
+    "id": "zero_orb_007",
+    "no_use": "NO",
+    "reward_level": "7",
+    "require_item_count": "105",
+    "reward_link_item_id": "3100003",
+    "reward_item_count": "8"
+  },
+  {
+    "id": "zero_orb_008",
+    "no_use": "NO",
+    "reward_level": "8",
+    "require_item_count": "120",
+    "reward_link_item_id": "3100023",
+    "reward_item_count": "6"
+  },
+  {
+    "id": "zero_orb_009",
+    "no_use": "NO",
+    "reward_level": "9",
+    "require_item_count": "135",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_010",
+    "no_use": "NO",
+    "reward_level": "10",
+    "require_item_count": "150",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "80"
+  },
+  {
+    "id": "zero_orb_011",
+    "no_use": "NO",
+    "reward_level": "11",
+    "require_item_count": "170",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "80000"
+  },
+  {
+    "id": "zero_orb_012",
+    "no_use": "NO",
+    "reward_level": "12",
+    "require_item_count": "190",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_013",
+    "no_use": "NO",
+    "reward_level": "13",
+    "require_item_count": "210",
+    "reward_link_item_id": "3100003",
+    "reward_item_count": "8"
+  },
+  {
+    "id": "zero_orb_014",
+    "no_use": "NO",
+    "reward_level": "14",
+    "require_item_count": "230",
+    "reward_link_item_id": "3100023",
+    "reward_item_count": "6"
+  },
+  {
+    "id": "zero_orb_015",
+    "no_use": "NO",
+    "reward_level": "15",
+    "require_item_count": "250",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_016",
+    "no_use": "NO",
+    "reward_level": "16",
+    "require_item_count": "270",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "80000"
+  },
+  {
+    "id": "zero_orb_017",
+    "no_use": "NO",
+    "reward_level": "17",
+    "require_item_count": "290",
+    "reward_link_item_id": "3100003",
+    "reward_item_count": "8"
+  },
+  {
+    "id": "zero_orb_018",
+    "no_use": "NO",
+    "reward_level": "18",
+    "require_item_count": "310",
+    "reward_link_item_id": "3100023",
+    "reward_item_count": "6"
+  },
+  {
+    "id": "zero_orb_019",
+    "no_use": "NO",
+    "reward_level": "19",
+    "require_item_count": "330",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_020",
+    "no_use": "NO",
+    "reward_level": "20",
+    "require_item_count": "350",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "80"
+  },
+  {
+    "id": "zero_orb_021",
+    "no_use": "NO",
+    "reward_level": "21",
+    "require_item_count": "375",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "80000"
+  },
+  {
+    "id": "zero_orb_022",
+    "no_use": "NO",
+    "reward_level": "22",
+    "require_item_count": "400",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_023",
+    "no_use": "NO",
+    "reward_level": "23",
+    "require_item_count": "425",
+    "reward_link_item_id": "3100003",
+    "reward_item_count": "8"
+  },
+  {
+    "id": "zero_orb_024",
+    "no_use": "NO",
+    "reward_level": "24",
+    "require_item_count": "450",
+    "reward_link_item_id": "3100023",
+    "reward_item_count": "6"
+  },
+  {
+    "id": "zero_orb_025",
+    "no_use": "NO",
+    "reward_level": "25",
+    "require_item_count": "475",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_026",
+    "no_use": "NO",
+    "reward_level": "26",
+    "require_item_count": "500",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "80000"
+  },
+  {
+    "id": "zero_orb_027",
+    "no_use": "NO",
+    "reward_level": "27",
+    "require_item_count": "525",
+    "reward_link_item_id": "3100003",
+    "reward_item_count": "8"
+  },
+  {
+    "id": "zero_orb_028",
+    "no_use": "NO",
+    "reward_level": "28",
+    "require_item_count": "550",
+    "reward_link_item_id": "3100023",
+    "reward_item_count": "6"
+  },
+  {
+    "id": "zero_orb_029",
+    "no_use": "NO",
+    "reward_level": "29",
+    "require_item_count": "575",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_030",
+    "no_use": "NO",
+    "reward_level": "30",
+    "require_item_count": "600",
+    "reward_link_item_id": "3000003",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_031",
+    "no_use": "NO",
+    "reward_level": "31",
+    "require_item_count": "630",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "80000"
+  },
+  {
+    "id": "zero_orb_032",
+    "no_use": "NO",
+    "reward_level": "32",
+    "require_item_count": "660",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_033",
+    "no_use": "NO",
+    "reward_level": "33",
+    "require_item_count": "690",
+    "reward_link_item_id": "3100003",
+    "reward_item_count": "8"
+  },
+  {
+    "id": "zero_orb_034",
+    "no_use": "NO",
+    "reward_level": "34",
+    "require_item_count": "720",
+    "reward_link_item_id": "3100023",
+    "reward_item_count": "6"
+  },
+  {
+    "id": "zero_orb_035",
+    "no_use": "NO",
+    "reward_level": "35",
+    "require_item_count": "750",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_036",
+    "no_use": "NO",
+    "reward_level": "36",
+    "require_item_count": "780",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "80000"
+  },
+  {
+    "id": "zero_orb_037",
+    "no_use": "NO",
+    "reward_level": "37",
+    "require_item_count": "810",
+    "reward_link_item_id": "3100003",
+    "reward_item_count": "8"
+  },
+  {
+    "id": "zero_orb_038",
+    "no_use": "NO",
+    "reward_level": "38",
+    "require_item_count": "840",
+    "reward_link_item_id": "3100023",
+    "reward_item_count": "6"
+  },
+  {
+    "id": "zero_orb_039",
+    "no_use": "NO",
+    "reward_level": "39",
+    "require_item_count": "870",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_040",
+    "no_use": "NO",
+    "reward_level": "40",
+    "require_item_count": "900",
+    "reward_link_item_id": "3210002",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_041",
+    "no_use": "NO",
+    "reward_level": "41",
+    "require_item_count": "935",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "80000"
+  },
+  {
+    "id": "zero_orb_042",
+    "no_use": "NO",
+    "reward_level": "42",
+    "require_item_count": "970",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_043",
+    "no_use": "NO",
+    "reward_level": "43",
+    "require_item_count": "1005",
+    "reward_link_item_id": "3100003",
+    "reward_item_count": "8"
+  },
+  {
+    "id": "zero_orb_044",
+    "no_use": "NO",
+    "reward_level": "44",
+    "require_item_count": "1040",
+    "reward_link_item_id": "3100023",
+    "reward_item_count": "6"
+  },
+  {
+    "id": "zero_orb_045",
+    "no_use": "NO",
+    "reward_level": "45",
+    "require_item_count": "1075",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_046",
+    "no_use": "NO",
+    "reward_level": "46",
+    "require_item_count": "1110",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "80000"
+  },
+  {
+    "id": "zero_orb_047",
+    "no_use": "NO",
+    "reward_level": "47",
+    "require_item_count": "1145",
+    "reward_link_item_id": "3100003",
+    "reward_item_count": "8"
+  },
+  {
+    "id": "zero_orb_048",
+    "no_use": "NO",
+    "reward_level": "48",
+    "require_item_count": "1180",
+    "reward_link_item_id": "3100023",
+    "reward_item_count": "6"
+  },
+  {
+    "id": "zero_orb_049",
+    "no_use": "NO",
+    "reward_level": "49",
+    "require_item_count": "1215",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_050",
+    "no_use": "NO",
+    "reward_level": "50",
+    "require_item_count": "1250",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "80"
+  },
+  {
+    "id": "zero_orb_051",
+    "no_use": "NO",
+    "reward_level": "51",
+    "require_item_count": "1290",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "80000"
+  },
+  {
+    "id": "zero_orb_052",
+    "no_use": "NO",
+    "reward_level": "52",
+    "require_item_count": "1330",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_053",
+    "no_use": "NO",
+    "reward_level": "53",
+    "require_item_count": "1370",
+    "reward_link_item_id": "3100003",
+    "reward_item_count": "8"
+  },
+  {
+    "id": "zero_orb_054",
+    "no_use": "NO",
+    "reward_level": "54",
+    "require_item_count": "1410",
+    "reward_link_item_id": "3100023",
+    "reward_item_count": "6"
+  },
+  {
+    "id": "zero_orb_055",
+    "no_use": "NO",
+    "reward_level": "55",
+    "require_item_count": "1450",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_056",
+    "no_use": "NO",
+    "reward_level": "56",
+    "require_item_count": "1490",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "80000"
+  },
+  {
+    "id": "zero_orb_057",
+    "no_use": "NO",
+    "reward_level": "57",
+    "require_item_count": "1530",
+    "reward_link_item_id": "3100003",
+    "reward_item_count": "8"
+  },
+  {
+    "id": "zero_orb_058",
+    "no_use": "NO",
+    "reward_level": "58",
+    "require_item_count": "1570",
+    "reward_link_item_id": "3100023",
+    "reward_item_count": "6"
+  },
+  {
+    "id": "zero_orb_059",
+    "no_use": "NO",
+    "reward_level": "59",
+    "require_item_count": "1610",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb_060",
+    "no_use": "NO",
+    "reward_level": "60",
+    "require_item_count": "1650",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "80"
+  },
+  {
+    "id": "zero_orb2_001",
+    "no_use": "NO",
+    "reward_level": "1",
+    "require_item_count": "25",
+    "reward_link_item_id": "3100002",
+    "reward_item_count": "5"
+  },
+  {
+    "id": "zero_orb2_002",
+    "no_use": "NO",
+    "reward_level": "2",
+    "require_item_count": "50",
+    "reward_link_item_id": "3100022",
+    "reward_item_count": "3"
+  },
+  {
+    "id": "zero_orb2_003",
+    "no_use": "NO",
+    "reward_level": "3",
+    "require_item_count": "75",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "100000"
+  },
+  {
+    "id": "zero_orb2_004",
+    "no_use": "NO",
+    "reward_level": "4",
+    "require_item_count": "100",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "4"
+  },
+  {
+    "id": "zero_orb2_005",
+    "no_use": "NO",
+    "reward_level": "5",
+    "require_item_count": "125",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "80"
+  },
+  {
+    "id": "zero_orb2_006",
+    "no_use": "NO",
+    "reward_level": "6",
+    "require_item_count": "150",
+    "reward_link_item_id": "3100002",
+    "reward_item_count": "5"
+  },
+  {
+    "id": "zero_orb2_007",
+    "no_use": "NO",
+    "reward_level": "7",
+    "require_item_count": "175",
+    "reward_link_item_id": "3100022",
+    "reward_item_count": "3"
+  },
+  {
+    "id": "zero_orb2_008",
+    "no_use": "NO",
+    "reward_level": "8",
+    "require_item_count": "200",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "100000"
+  },
+  {
+    "id": "zero_orb2_009",
+    "no_use": "NO",
+    "reward_level": "9",
+    "require_item_count": "225",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "4"
+  },
+  {
+    "id": "zero_orb2_010",
+    "no_use": "NO",
+    "reward_level": "10",
+    "require_item_count": "250",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "80"
+  },
+  {
+    "id": "zero_orb2_011",
+    "no_use": "NO",
+    "reward_level": "11",
+    "require_item_count": "275",
+    "reward_link_item_id": "3100002",
+    "reward_item_count": "5"
+  },
+  {
+    "id": "zero_orb2_012",
+    "no_use": "NO",
+    "reward_level": "12",
+    "require_item_count": "300",
+    "reward_link_item_id": "3100022",
+    "reward_item_count": "3"
+  },
+  {
+    "id": "zero_orb2_013",
+    "no_use": "NO",
+    "reward_level": "13",
+    "require_item_count": "325",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "100000"
+  },
+  {
+    "id": "zero_orb2_014",
+    "no_use": "NO",
+    "reward_level": "14",
+    "require_item_count": "350",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "4"
+  },
+  {
+    "id": "zero_orb2_015",
+    "no_use": "NO",
+    "reward_level": "15",
+    "require_item_count": "375",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "80"
+  },
+  {
+    "id": "zero_orb2_016",
+    "no_use": "NO",
+    "reward_level": "16",
+    "require_item_count": "400",
+    "reward_link_item_id": "3100002",
+    "reward_item_count": "5"
+  },
+  {
+    "id": "zero_orb2_017",
+    "no_use": "NO",
+    "reward_level": "17",
+    "require_item_count": "425",
+    "reward_link_item_id": "3100022",
+    "reward_item_count": "3"
+  },
+  {
+    "id": "zero_orb2_018",
+    "no_use": "NO",
+    "reward_level": "18",
+    "require_item_count": "450",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "100000"
+  },
+  {
+    "id": "zero_orb2_019",
+    "no_use": "NO",
+    "reward_level": "19",
+    "require_item_count": "475",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "4"
+  },
+  {
+    "id": "zero_orb2_020",
+    "no_use": "NO",
+    "reward_level": "20",
+    "require_item_count": "500",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "80"
+  },
+  {
+    "id": "zero_orb2_021",
+    "no_use": "NO",
+    "reward_level": "21",
+    "require_item_count": "525",
+    "reward_link_item_id": "3100002",
+    "reward_item_count": "5"
+  },
+  {
+    "id": "zero_orb2_022",
+    "no_use": "NO",
+    "reward_level": "22",
+    "require_item_count": "550",
+    "reward_link_item_id": "3100022",
+    "reward_item_count": "3"
+  },
+  {
+    "id": "zero_orb2_023",
+    "no_use": "NO",
+    "reward_level": "23",
+    "require_item_count": "575",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "100000"
+  },
+  {
+    "id": "zero_orb2_024",
+    "no_use": "NO",
+    "reward_level": "24",
+    "require_item_count": "600",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "4"
+  },
+  {
+    "id": "zero_orb2_025",
+    "no_use": "NO",
+    "reward_level": "25",
+    "require_item_count": "625",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "80"
+  },
+  {
+    "id": "zero_orb2_026",
+    "no_use": "NO",
+    "reward_level": "26",
+    "require_item_count": "650",
+    "reward_link_item_id": "3100002",
+    "reward_item_count": "5"
+  },
+  {
+    "id": "zero_orb2_027",
+    "no_use": "NO",
+    "reward_level": "27",
+    "require_item_count": "675",
+    "reward_link_item_id": "3100022",
+    "reward_item_count": "3"
+  },
+  {
+    "id": "zero_orb2_028",
+    "no_use": "NO",
+    "reward_level": "28",
+    "require_item_count": "700",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "100000"
+  },
+  {
+    "id": "zero_orb2_029",
+    "no_use": "NO",
+    "reward_level": "29",
+    "require_item_count": "725",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "4"
+  },
+  {
+    "id": "zero_orb2_030",
+    "no_use": "NO",
+    "reward_level": "30",
+    "require_item_count": "750",
+    "reward_link_item_id": "3000003",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb2_031",
+    "no_use": "NO",
+    "reward_level": "31",
+    "require_item_count": "775",
+    "reward_link_item_id": "3100002",
+    "reward_item_count": "5"
+  },
+  {
+    "id": "zero_orb2_032",
+    "no_use": "NO",
+    "reward_level": "32",
+    "require_item_count": "800",
+    "reward_link_item_id": "3100022",
+    "reward_item_count": "3"
+  },
+  {
+    "id": "zero_orb2_033",
+    "no_use": "NO",
+    "reward_level": "33",
+    "require_item_count": "825",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "100000"
+  },
+  {
+    "id": "zero_orb2_034",
+    "no_use": "NO",
+    "reward_level": "34",
+    "require_item_count": "850",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "4"
+  },
+  {
+    "id": "zero_orb2_035",
+    "no_use": "NO",
+    "reward_level": "35",
+    "require_item_count": "875",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "80"
+  },
+  {
+    "id": "zero_orb2_036",
+    "no_use": "NO",
+    "reward_level": "36",
+    "require_item_count": "900",
+    "reward_link_item_id": "3100002",
+    "reward_item_count": "5"
+  },
+  {
+    "id": "zero_orb2_037",
+    "no_use": "NO",
+    "reward_level": "37",
+    "require_item_count": "925",
+    "reward_link_item_id": "3100022",
+    "reward_item_count": "3"
+  },
+  {
+    "id": "zero_orb2_038",
+    "no_use": "NO",
+    "reward_level": "38",
+    "require_item_count": "950",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "100000"
+  },
+  {
+    "id": "zero_orb2_039",
+    "no_use": "NO",
+    "reward_level": "39",
+    "require_item_count": "975",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "4"
+  },
+  {
+    "id": "zero_orb2_040",
+    "no_use": "NO",
+    "reward_level": "40",
+    "require_item_count": "1000",
+    "reward_link_item_id": "3210002",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "zero_orb2_041",
+    "no_use": "NO",
+    "reward_level": "41",
+    "require_item_count": "1025",
+    "reward_link_item_id": "3100001",
+    "reward_item_count": "10"
+  },
+  {
+    "id": "zero_orb2_042",
+    "no_use": "NO",
+    "reward_level": "42",
+    "require_item_count": "1050",
+    "reward_link_item_id": "3100021",
+    "reward_item_count": "6"
+  },
+  {
+    "id": "zero_orb2_043",
+    "no_use": "NO",
+    "reward_level": "43",
+    "require_item_count": "1075",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "40000"
+  },
+  {
+    "id": "zero_orb2_044",
+    "no_use": "NO",
+    "reward_level": "44",
+    "require_item_count": "1100",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "40000"
+  },
+  {
+    "id": "zero_orb2_045",
+    "no_use": "NO",
+    "reward_level": "45",
+    "require_item_count": "1125",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "40000"
+  },
+  {
+    "id": "zero_orb2_046",
+    "no_use": "NO",
+    "reward_level": "46",
+    "require_item_count": "1150",
+    "reward_link_item_id": "3100001",
+    "reward_item_count": "10"
+  },
+  {
+    "id": "zero_orb2_047",
+    "no_use": "NO",
+    "reward_level": "47",
+    "require_item_count": "1175",
+    "reward_link_item_id": "3100021",
+    "reward_item_count": "6"
+  },
+  {
+    "id": "zero_orb2_048",
+    "no_use": "NO",
+    "reward_level": "48",
+    "require_item_count": "1200",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "40000"
+  },
+  {
+    "id": "zero_orb2_049",
+    "no_use": "NO",
+    "reward_level": "49",
+    "require_item_count": "1225",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "40000"
+  },
+  {
+    "id": "zero_orb2_050",
+    "no_use": "NO",
+    "reward_level": "50",
+    "require_item_count": "1250",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "40000"
+  },
+  {
+    "id": "zero_orb2_051",
+    "no_use": "NO",
+    "reward_level": "51",
+    "require_item_count": "1275",
+    "reward_link_item_id": "3100001",
+    "reward_item_count": "10"
+  },
+  {
+    "id": "zero_orb2_052",
+    "no_use": "NO",
+    "reward_level": "52",
+    "require_item_count": "1300",
+    "reward_link_item_id": "3100021",
+    "reward_item_count": "6"
+  },
+  {
+    "id": "zero_orb2_053",
+    "no_use": "NO",
+    "reward_level": "53",
+    "require_item_count": "1325",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "40000"
+  },
+  {
+    "id": "zero_orb2_054",
+    "no_use": "NO",
+    "reward_level": "54",
+    "require_item_count": "1350",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "40000"
+  },
+  {
+    "id": "zero_orb2_055",
+    "no_use": "NO",
+    "reward_level": "55",
+    "require_item_count": "1375",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "40000"
+  },
+  {
+    "id": "zero_orb2_056",
+    "no_use": "NO",
+    "reward_level": "56",
+    "require_item_count": "1400",
+    "reward_link_item_id": "3100001",
+    "reward_item_count": "10"
+  },
+  {
+    "id": "zero_orb2_057",
+    "no_use": "NO",
+    "reward_level": "57",
+    "require_item_count": "1425",
+    "reward_link_item_id": "3100021",
+    "reward_item_count": "6"
+  },
+  {
+    "id": "zero_orb2_058",
+    "no_use": "NO",
+    "reward_level": "58",
+    "require_item_count": "1450",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "40000"
+  },
+  {
+    "id": "zero_orb2_059",
+    "no_use": "NO",
+    "reward_level": "59",
+    "require_item_count": "1475",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "40000"
+  },
+  {
+    "id": "zero_orb2_060",
+    "no_use": "NO",
+    "reward_level": "60",
+    "require_item_count": "1500",
+    "reward_link_item_id": "2000001",
+    "reward_item_count": "40000"
+  }
+]

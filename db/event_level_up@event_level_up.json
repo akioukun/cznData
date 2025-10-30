@@ -1,0 +1,42 @@
+[
+  {
+    "id": "level_up_1_1",
+    "account_level": "10",
+    "reward_1_link_item_id": "2000016",
+    "item_1_count": "10",
+    "reward_2_link_item_id": "-1",
+    "item_2_count": "-1"
+  },
+  {
+    "id": "level_up_1_2",
+    "account_level": "20",
+    "reward_1_link_item_id": "2000010",
+    "item_1_count": "5",
+    "reward_2_link_item_id": "2000016",
+    "item_2_count": "10"
+  },
+  {
+    "id": "level_up_1_3",
+    "account_level": "30",
+    "reward_1_link_item_id": "2000010",
+    "item_1_count": "5",
+    "reward_2_link_item_id": "2000016",
+    "item_2_count": "15"
+  },
+  {
+    "id": "level_up_1_4",
+    "account_level": "40",
+    "reward_1_link_item_id": "2000010",
+    "item_1_count": "10",
+    "reward_2_link_item_id": "2000016",
+    "item_2_count": "20"
+  },
+  {
+    "id": "level_up_1_5",
+    "account_level": "50",
+    "reward_1_link_item_id": "2000010",
+    "item_1_count": "10",
+    "reward_2_link_item_id": "2000016",
+    "item_2_count": "20"
+  }
+]

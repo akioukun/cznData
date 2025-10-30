@@ -1,0 +1,322 @@
+[
+  {
+    "id": "char_admin_1_1",
+    "offset_x": "-245",
+    "offset_y": "-548"
+  },
+  {
+    "id": "char_admin_1_2",
+    "offset_x": "0",
+    "offset_y": "-6"
+  },
+  {
+    "id": "char_admin_1_3",
+    "offset_x": "78",
+    "offset_y": "2"
+  },
+  {
+    "id": "char_admin_1_4",
+    "offset_x": "334",
+    "offset_y": "160"
+  },
+  {
+    "id": "char_admin_2_1",
+    "offset_x": "-40",
+    "offset_y": "-70"
+  },
+  {
+    "id": "char_admin_2_2",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_admin_2_3",
+    "offset_x": "0",
+    "offset_y": "108"
+  },
+  {
+    "id": "char_admin_2_4",
+    "offset_x": "-8",
+    "offset_y": "106"
+  },
+  {
+    "id": "char_admin_3_1",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_admin_3_2",
+    "offset_x": "6",
+    "offset_y": "-50"
+  },
+  {
+    "id": "char_admin_3_3",
+    "offset_x": "86",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_admin_3_4",
+    "offset_x": "58",
+    "offset_y": "8"
+  },
+  {
+    "id": "char_admin_4_1",
+    "offset_x": "-250",
+    "offset_y": "-296"
+  },
+  {
+    "id": "char_admin_4_2",
+    "offset_x": "20",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_admin_4_3",
+    "offset_x": "-88",
+    "offset_y": "78"
+  },
+  {
+    "id": "char_admin_4_4",
+    "offset_x": "-216",
+    "offset_y": "18"
+  },
+  {
+    "id": "char_commercial_1_1",
+    "offset_x": "66",
+    "offset_y": "-82"
+  },
+  {
+    "id": "char_commercial_1_2",
+    "offset_x": "314",
+    "offset_y": "-204"
+  },
+  {
+    "id": "char_commercial_1_3",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_commercial_1_4",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_commercial_2_1",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_commercial_2_2",
+    "offset_x": "-96",
+    "offset_y": "12"
+  },
+  {
+    "id": "char_commercial_2_3",
+    "offset_x": "122",
+    "offset_y": "-130"
+  },
+  {
+    "id": "char_commercial_2_4",
+    "offset_x": "-20",
+    "offset_y": "-528"
+  },
+  {
+    "id": "char_commercial_3_1",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_commercial_3_2",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_commercial_3_3",
+    "offset_x": "-4",
+    "offset_y": "12"
+  },
+  {
+    "id": "char_commercial_3_4",
+    "offset_x": "222",
+    "offset_y": "-156"
+  },
+  {
+    "id": "char_commercial_4_1",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_commercial_4_2",
+    "offset_x": "88",
+    "offset_y": "54"
+  },
+  {
+    "id": "char_commercial_4_3",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_commercial_4_4",
+    "offset_x": "-64",
+    "offset_y": "-132"
+  },
+  {
+    "id": "char_academy_1_1",
+    "offset_x": "58",
+    "offset_y": "-128"
+  },
+  {
+    "id": "char_academy_1_2",
+    "offset_x": "124",
+    "offset_y": "-582"
+  },
+  {
+    "id": "char_academy_1_3",
+    "offset_x": "332",
+    "offset_y": "-768"
+  },
+  {
+    "id": "char_academy_1_4",
+    "offset_x": "0",
+    "offset_y": "-52"
+  },
+  {
+    "id": "char_academy_2_1",
+    "offset_x": "78",
+    "offset_y": "-300"
+  },
+  {
+    "id": "char_academy_2_2",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_academy_2_3",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_academy_2_4",
+    "offset_x": "-114",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_academy_3_1",
+    "offset_x": "-110",
+    "offset_y": "60"
+  },
+  {
+    "id": "char_academy_3_2",
+    "offset_x": "60",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_academy_3_3",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_academy_3_4",
+    "offset_x": "-60",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_academy_4_1",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_academy_4_2",
+    "offset_x": "60",
+    "offset_y": "-120"
+  },
+  {
+    "id": "char_academy_4_3",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_academy_4_4",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_resort_1_1",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_resort_1_2",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_resort_1_3",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_resort_1_4",
+    "offset_x": "-58",
+    "offset_y": "-112"
+  },
+  {
+    "id": "char_resort_2_1",
+    "offset_x": "32",
+    "offset_y": "-168"
+  },
+  {
+    "id": "char_resort_2_2",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_resort_2_3",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_resort_2_4",
+    "offset_x": "42",
+    "offset_y": "-88"
+  },
+  {
+    "id": "char_resort_3_1",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_resort_3_2",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_resort_3_3",
+    "offset_x": "0",
+    "offset_y": "-8"
+  },
+  {
+    "id": "char_resort_3_4",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_resort_4_1",
+    "offset_x": "-6",
+    "offset_y": "-64"
+  },
+  {
+    "id": "char_resort_4_2",
+    "offset_x": "0",
+    "offset_y": "0"
+  },
+  {
+    "id": "char_resort_4_3",
+    "offset_x": "-4",
+    "offset_y": "-116"
+  },
+  {
+    "id": "char_resort_4_4",
+    "offset_x": "140",
+    "offset_y": "-36"
+  }
+]

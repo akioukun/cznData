@@ -1,0 +1,68 @@
+[
+  {
+    "id": "zero_orb_synthesis_01",
+    "no_use": "NO",
+    "synthesis_chaos_level": "CHAOS_5",
+    "codex_level_range": "[40,50]",
+    "material_1_link_item_id": "3000005",
+    "material_1_count": "75",
+    "material_2_link_item_id": "2000001",
+    "material_2_count": "45000",
+    "link_unlock_condition_state_id": "none"
+  },
+  {
+    "id": "zero_orb_synthesis_02",
+    "no_use": "NO",
+    "synthesis_chaos_level": "CHAOS_4",
+    "codex_level_range": "[51,60]",
+    "material_1_link_item_id": "3000005",
+    "material_1_count": "90",
+    "material_2_link_item_id": "2000001",
+    "material_2_count": "54000",
+    "link_unlock_condition_state_id": "zero_orb_chaos_level_05"
+  },
+  {
+    "id": "zero_orb_synthesis_03",
+    "no_use": "NO",
+    "synthesis_chaos_level": "CHAOS_3",
+    "codex_level_range": "[61,65]",
+    "material_1_link_item_id": "3000005",
+    "material_1_count": "105",
+    "material_2_link_item_id": "2000001",
+    "material_2_count": "63000",
+    "link_unlock_condition_state_id": "zero_orb_chaos_level_04"
+  },
+  {
+    "id": "zero_orb_synthesis_04",
+    "no_use": "NO",
+    "synthesis_chaos_level": "CHAOS_2",
+    "codex_level_range": "[66,70]",
+    "material_1_link_item_id": "3000005",
+    "material_1_count": "120",
+    "material_2_link_item_id": "2000001",
+    "material_2_count": "72000",
+    "link_unlock_condition_state_id": "zero_orb_chaos_level_03"
+  },
+  {
+    "id": "zero_orb_synthesis_05",
+    "no_use": "NO",
+    "synthesis_chaos_level": "CHAOS_1",
+    "codex_level_range": "[71,75]",
+    "material_1_link_item_id": "3000005",
+    "material_1_count": "135",
+    "material_2_link_item_id": "2000001",
+    "material_2_count": "81000",
+    "link_unlock_condition_state_id": "zero_orb_chaos_level_02"
+  },
+  {
+    "id": "zero_orb_synthesis_06",
+    "no_use": "NO",
+    "synthesis_chaos_level": "CHAOS_0",
+    "codex_level_range": "[76,80]",
+    "material_1_link_item_id": "3000005",
+    "material_1_count": "150",
+    "material_2_link_item_id": "2000001",
+    "material_2_count": "90000",
+    "link_unlock_condition_state_id": "zero_orb_chaos_level_01"
+  }
+]

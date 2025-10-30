@@ -1,0 +1,14 @@
+[
+  {
+    "id": "guide_01",
+    "category": "GUIDE_DAILY"
+  },
+  {
+    "id": "guide_02",
+    "category": "GUIDE_CHAPTER"
+  },
+  {
+    "id": "guide_03",
+    "category": "GUIDE_LEVEL"
+  }
+]

@@ -1,0 +1,1829 @@
+[
+  {
+    "id": "dml_encounter_1",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_COPY_HAVE_ID",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_2",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_COPY_HAVE_ID",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_3",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_COPY_HAVE_ID",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_4",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_COPY_HAVE_ID",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_5",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_COPY_HAVE_RANDOM",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_6",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_COPY_HAVE_RANDOM",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_7",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_COPY_HAVE_RANDOM",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_8",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_COPY_HAVE_RANDOM",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_9",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_COPY_HAVE_RANDOM_PRE",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_10",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_COPY_HAVE_RANDOM_PRE",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_11",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_COPY_HAVE_RANDOM_PRE",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_12",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_COPY_HAVE_RANDOM_PRE",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_13",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_COPY_HAVE_SELECT",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_14",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_COPY_HAVE_SELECT",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_15",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_COPY_HAVE_SELECT",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_16",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_COPY_HAVE_SELECT",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_33",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_ID",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_34",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_ID",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_35",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_ID",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_36",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_ID",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_37",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_ID_CURSE",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_38",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_ID_CURSE",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_39",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_ID_CURSE",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_40",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_ID_CURSE",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_41",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_ID_NO_SKIP",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_42",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_ID_NO_SKIP",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_43",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_ID_NO_SKIP",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_44",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_ID_NO_SKIP",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_45",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_PRE_RANDOM",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_46",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_PRE_RANDOM",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_47",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_PRE_RANDOM",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_48",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_PRE_RANDOM",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_49",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_RANDOM",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_50",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_RANDOM",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_51",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_RANDOM",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_52",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_RANDOM",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_53",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_REMOVE_HAVE_ID",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_54",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_REMOVE_HAVE_ID",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_55",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_REMOVE_HAVE_ID",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_56",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_REMOVE_HAVE_ID",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_57",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_REMOVE_HAVE_PRE_RANDOM",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_58",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_REMOVE_HAVE_PRE_RANDOM",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_59",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_REMOVE_HAVE_PRE_RANDOM",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_60",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_REMOVE_HAVE_PRE_RANDOM",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_61",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_REMOVE_HAVE_RANDOM",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_62",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_REMOVE_HAVE_RANDOM",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_63",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_REMOVE_HAVE_RANDOM",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_64",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_REMOVE_HAVE_RANDOM",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_65",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_REMOVE_HAVE_SELECT",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_66",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_REMOVE_HAVE_SELECT",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_67",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_REMOVE_HAVE_SELECT",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_68",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_REMOVE_HAVE_SELECT",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_69",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_ID",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_70",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_ID",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_71",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_ID",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_72",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_ID",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_73",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_PRE_RANDOM",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_74",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_PRE_RANDOM",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "card_transform",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_75",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_PRE_RANDOM",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_76",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_PRE_RANDOM",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_77",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_RANDOM",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_78",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_RANDOM",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "card_transform",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_79",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_RANDOM",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_80",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_RANDOM",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_81",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_SELECT",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_82",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_SELECT",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "card_transform",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_83",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_SELECT",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_84",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_SELECT",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_85",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CREDIT_VALUE",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_86",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CREDIT_VALUE",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_87",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CREDIT_VALUE",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_88",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CREDIT_VALUE",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_89",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_ID",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_90",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_ID",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_91",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_ID",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_92",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_ID",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_93",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_PRE_RANDOM",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "relic_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_94",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_PRE_RANDOM",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_95",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_PRE_RANDOM",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_96",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_PRE_RANDOM",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_97",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_RANDOM",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "relic_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_98",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_RANDOM",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_99",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_RANDOM",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_100",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_RANDOM",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_105",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "HP_PCT",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_106",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "HP_PCT",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_107",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "HP_PCT",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_108",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "HP_PCT",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_109",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "MAX_HP_PCT",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_110",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "MAX_HP_PCT",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_111",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "MAX_HP_PCT",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_112",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "MAX_HP_PCT",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_113",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "NB_EFF",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "nb_eff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_114",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "NB_EFF",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_115",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "NB_EFF",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_116",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "NB_EFF",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_117",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "STAGE_PARAMETER_ADD",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "stage_parameter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_118",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "STAGE_PARAMETER_ADD",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_119",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "STAGE_PARAMETER_ADD",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_120",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "STAGE_PARAMETER_ADD",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_121",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "STAGE_PARAMETER_RESET",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "stage_parameter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_122",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "STAGE_PARAMETER_RESET",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_123",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "STAGE_PARAMETER_RESET",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_124",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "STAGE_PARAMETER_RESET",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_125",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "STAGE_PARAMETER_SET",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "stage_parameter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_126",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "STAGE_PARAMETER_SET",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_127",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "STAGE_PARAMETER_SET",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_128",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "STAGE_PARAMETER_SET",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_129",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "ENCOUNTER_CONTENTS_ADD",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "encounter_contents",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_130",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "ENCOUNTER_CONTENTS_ADD",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_131",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "ENCOUNTER_CONTENTS_ADD",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_132",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "ENCOUNTER_CONTENTS_ADD",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_133",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "ENCOUNTER_CONTENTS_SET",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "encounter_contents",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_134",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "ENCOUNTER_CONTENTS_SET",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_135",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "ENCOUNTER_CONTENTS_SET",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_136",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "ENCOUNTER_CONTENTS_SET",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_137",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "ENCOUNTER_CONTENTS_RESET",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "encounter_contents",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_138",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "ENCOUNTER_CONTENTS_RESET",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_139",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "ENCOUNTER_CONTENTS_RESET",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_140",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "ENCOUNTER_CONTENTS_RESET",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_141",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "STRESS_VALUE",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_142",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "STRESS_VALUE",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_143",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "STRESS_VALUE",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_144",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "STRESS_VALUE",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_145",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_REMOVE_HAVE_ID",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_146",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_REMOVE_HAVE_ID",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_147",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_REMOVE_HAVE_ID",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_148",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_REMOVE_HAVE_ID",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_149",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_TRANSFORM_HAVE_ID",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_150",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_TRANSFORM_HAVE_ID",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_151",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_TRANSFORM_HAVE_ID",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_152",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_TRANSFORM_HAVE_ID",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_153",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_TRANSFORM_EVOLVE",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_154",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_TRANSFORM_EVOLVE",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_155",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_TRANSFORM_EVOLVE",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_156",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_TRANSFORM_EVOLVE",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_157",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_TRANSFORM_REGRESS",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_158",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_TRANSFORM_REGRESS",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_159",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_TRANSFORM_REGRESS",
+    "multiple_column": "opt3_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_160",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_TRANSFORM_REGRESS",
+    "multiple_column": "opt4_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_182",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_TRANSFORM_HAVE_PRE_RANDOM",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "relic_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_183",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EQUIPMENT_TRANSFORM_HAVE_PRE_RANDOM",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "relic_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_184",
+    "scheme": "encounter_option_eff",
+    "enum_column": "reward0_type",
+    "enum": "NONE",
+    "multiple_column": "reward0_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_185",
+    "scheme": "encounter_option_eff",
+    "enum_column": "reward1_type",
+    "enum": "NONE",
+    "multiple_column": "reward1_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_186",
+    "scheme": "encounter_option_eff",
+    "enum_column": "reward2_type",
+    "enum": "NONE",
+    "multiple_column": "reward2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_187",
+    "scheme": "encounter_option_eff",
+    "enum_column": "reward3_type",
+    "enum": "NONE",
+    "multiple_column": "reward3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_188",
+    "scheme": "encounter_option_eff",
+    "enum_column": "reward4_type",
+    "enum": "NONE",
+    "multiple_column": "reward4_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_189",
+    "scheme": "encounter_option_eff",
+    "enum_column": "reward0_type",
+    "enum": "REWARD_ID",
+    "multiple_column": "reward0_multiple_link",
+    "multiple_target_scheme": "encounter_reward",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_190",
+    "scheme": "encounter_option_eff",
+    "enum_column": "reward1_type",
+    "enum": "REWARD_ID",
+    "multiple_column": "reward1_multiple_link",
+    "multiple_target_scheme": "encounter_reward",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_191",
+    "scheme": "encounter_option_eff",
+    "enum_column": "reward2_type",
+    "enum": "REWARD_ID",
+    "multiple_column": "reward2_multiple_link",
+    "multiple_target_scheme": "encounter_reward",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_192",
+    "scheme": "encounter_option_eff",
+    "enum_column": "reward3_type",
+    "enum": "REWARD_ID",
+    "multiple_column": "reward3_multiple_link",
+    "multiple_target_scheme": "encounter_reward",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_193",
+    "scheme": "encounter_option_eff",
+    "enum_column": "reward4_type",
+    "enum": "REWARD_ID",
+    "multiple_column": "reward4_multiple_link",
+    "multiple_target_scheme": "encounter_reward",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_211",
+    "scheme": "encounter_contents",
+    "enum_column": "source0_type",
+    "enum": "EQUIP_GET",
+    "multiple_column": "source0_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_212",
+    "scheme": "encounter_contents",
+    "enum_column": "source0_type",
+    "enum": "EQUIP_STACK_DOWN",
+    "multiple_column": "source0_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_213",
+    "scheme": "encounter_contents",
+    "enum_column": "source0_type",
+    "enum": "STAGE_MONSTER_HP",
+    "multiple_column": "source0_multiple_link",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_214",
+    "scheme": "encounter_contents",
+    "enum_column": "source0_type",
+    "enum": "KILL_FACTION",
+    "multiple_column": "source0_multiple_link",
+    "multiple_target_scheme": "faction",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_215",
+    "scheme": "encounter_contents",
+    "enum_column": "source0_type",
+    "enum": "VALUE",
+    "multiple_column": "source0_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_216",
+    "scheme": "encounter_contents",
+    "enum_column": "source1_type",
+    "enum": "EQUIP_GET",
+    "multiple_column": "source1_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_217",
+    "scheme": "encounter_contents",
+    "enum_column": "source1_type",
+    "enum": "EQUIP_STACK_DOWN",
+    "multiple_column": "source1_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_218",
+    "scheme": "encounter_contents",
+    "enum_column": "source1_type",
+    "enum": "STAGE_MONSTER_HP",
+    "multiple_column": "source1_multiple_link",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_219",
+    "scheme": "encounter_contents",
+    "enum_column": "source1_type",
+    "enum": "KILL_FACTION",
+    "multiple_column": "source1_multiple_link",
+    "multiple_target_scheme": "faction",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_220",
+    "scheme": "encounter_contents",
+    "enum_column": "source1_type",
+    "enum": "VALUE",
+    "multiple_column": "source1_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_221",
+    "scheme": "encounter_contents",
+    "enum_column": "source2_type",
+    "enum": "EQUIP_GET",
+    "multiple_column": "source2_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_222",
+    "scheme": "encounter_contents",
+    "enum_column": "source2_type",
+    "enum": "EQUIP_STACK_DOWN",
+    "multiple_column": "source2_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_223",
+    "scheme": "encounter_contents",
+    "enum_column": "source2_type",
+    "enum": "STAGE_MONSTER_HP",
+    "multiple_column": "source2_multiple_link",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_224",
+    "scheme": "encounter_contents",
+    "enum_column": "source2_type",
+    "enum": "KILL_FACTION",
+    "multiple_column": "source2_multiple_link",
+    "multiple_target_scheme": "faction",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_225",
+    "scheme": "encounter_contents",
+    "enum_column": "source2_type",
+    "enum": "VALUE",
+    "multiple_column": "source2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_226",
+    "scheme": "encounter_contents",
+    "enum_column": "work0_type",
+    "enum": "ADD_STAGE_CS",
+    "multiple_column": "work0_multiple_link",
+    "multiple_target_scheme": "cs",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_227",
+    "scheme": "encounter_contents",
+    "enum_column": "work1_type",
+    "enum": "ADD_STAGE_CS",
+    "multiple_column": "work1_multiple_link",
+    "multiple_target_scheme": "cs",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_228",
+    "scheme": "encounter_contents",
+    "enum_column": "work0_type",
+    "enum": "REWARD",
+    "multiple_column": "work0_multiple_link",
+    "multiple_target_scheme": "encounter_reward",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_230",
+    "scheme": "encounter_contents",
+    "enum_column": "work1_type",
+    "enum": "REWARD",
+    "multiple_column": "work1_multiple_link",
+    "multiple_target_scheme": "encounter_reward",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_232",
+    "scheme": "encounter_contents",
+    "enum_column": "source3_type",
+    "enum": "EQUIP_GET",
+    "multiple_column": "source3_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_233",
+    "scheme": "encounter_contents",
+    "enum_column": "source3_type",
+    "enum": "EQUIP_STACK_DOWN",
+    "multiple_column": "source3_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_234",
+    "scheme": "encounter_contents",
+    "enum_column": "source3_type",
+    "enum": "STAGE_MONSTER_HP",
+    "multiple_column": "source3_multiple_link",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_235",
+    "scheme": "encounter_contents",
+    "enum_column": "source3_type",
+    "enum": "KILL_FACTION",
+    "multiple_column": "source3_multiple_link",
+    "multiple_target_scheme": "faction",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_236",
+    "scheme": "encounter_contents",
+    "enum_column": "source3_type",
+    "enum": "VALUE",
+    "multiple_column": "source3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_encounter_237",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "INGAME_CURRENCY_UNKNOWN_GET",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "currency_define",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_238",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "INGAME_CURRENCY_UNKNOWN_REMOVE",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "currency_define",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_239",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "R_SPARK_RANDOM",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_240",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "R_SPARK_SELECT",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_241",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "R_SPARK_ID",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_242",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "R_SPARK_GOD_RANDOM",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_243",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "R_SPARK_GOD_SELECT",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_244",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "R_SPARK_GOD_ID",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_245",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "R_SPARK_ALL_GOD_RANDOM",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_246",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "R_SPARK_ALL_GOD_SELECT",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_247",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "R_SPARK_ALL_GOD_ID",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_248",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "R_SPARK_GOD_RANDOM",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "r_spark",
+    "multiple_target_column": "god_type"
+  },
+  {
+    "id": "dml_encounter_249",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "R_SPARK_GOD_SELECT",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "r_spark",
+    "multiple_target_column": "god_type"
+  },
+  {
+    "id": "dml_encounter_250",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "R_SPARK_GOD_ID",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "r_spark",
+    "multiple_target_column": "god_type"
+  },
+  {
+    "id": "dml_encounter_251",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_COPY_SELECT_3_1",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_252",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_SELECT_1_3",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_253",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_SELECT_1_N",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_254",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_SELECT_ID",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_255",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_SELECT_ID",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_256",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_PRE_SELECT",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_257",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "CARD_TRANSFORM_HAVE_PRE_SELECT",
+    "multiple_column": "opt2_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_258",
+    "scheme": "encounter_toast",
+    "enum_column": "opt_type",
+    "enum": "STAGE_PARAMETER",
+    "multiple_column": "type_multiple_link",
+    "multiple_target_scheme": "stage_parameter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_259",
+    "scheme": "encounter_toast",
+    "enum_column": "opt_type",
+    "enum": "CONTENTS",
+    "multiple_column": "type_multiple_link",
+    "multiple_target_scheme": "encounter_contents",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_260",
+    "scheme": "encounter_toast",
+    "enum_column": "opt_type",
+    "enum": "TRIGGER",
+    "multiple_column": "type_multiple_link",
+    "multiple_target_scheme": "encounter_trigger",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_261",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EXTRA_AREA_ENTER",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "extra_area",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_262",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "EXTRA_AREA_EXIT",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "extra_area",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_encounter_263",
+    "scheme": "encounter_reward",
+    "enum_column": "reward_type",
+    "enum": "STAGE_CS",
+    "multiple_column": "reward_multiple_link",
+    "multiple_target_scheme": "stagecs",
+    "multiple_target_column": "id"
+  }
+]

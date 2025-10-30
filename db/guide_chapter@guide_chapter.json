@@ -1,0 +1,102 @@
+[
+  {
+    "id": "chapter_01",
+    "title": "guide_chapter@title@chapter_01",
+    "reward_1_link_item_id": "2000004",
+    "item_1_count": "300",
+    "reward_2_link_item_id": "2000016",
+    "item_2_count": "5",
+    "reward_3_link_item_id": "2000014",
+    "item_3_count": "2"
+  },
+  {
+    "id": "chapter_02",
+    "title": "guide_chapter@title@chapter_02",
+    "reward_1_link_item_id": "2000004",
+    "item_1_count": "300",
+    "reward_2_link_item_id": "2000016",
+    "item_2_count": "6",
+    "reward_3_link_item_id": "2000014",
+    "item_3_count": "2"
+  },
+  {
+    "id": "chapter_03",
+    "title": "guide_chapter@title@chapter_03",
+    "reward_1_link_item_id": "2000004",
+    "item_1_count": "300",
+    "reward_2_link_item_id": "2000010",
+    "item_2_count": "2",
+    "reward_3_link_item_id": "2000016",
+    "item_3_count": "5"
+  },
+  {
+    "id": "chapter_04",
+    "title": "guide_chapter@title@chapter_04",
+    "reward_1_link_item_id": "2000004",
+    "item_1_count": "300",
+    "reward_2_link_item_id": "2000016",
+    "item_2_count": "6",
+    "reward_3_link_item_id": "2000014",
+    "item_3_count": "3"
+  },
+  {
+    "id": "chapter_05",
+    "title": "guide_chapter@title@chapter_05",
+    "reward_1_link_item_id": "2000004",
+    "item_1_count": "300",
+    "reward_2_link_item_id": "2000010",
+    "item_2_count": "2",
+    "reward_3_link_item_id": "2000016",
+    "item_3_count": "5"
+  },
+  {
+    "id": "chapter_06",
+    "title": "guide_chapter@title@chapter_06",
+    "reward_1_link_item_id": "2000004",
+    "item_1_count": "300",
+    "reward_2_link_item_id": "2000016",
+    "item_2_count": "6",
+    "reward_3_link_item_id": "2000014",
+    "item_3_count": "4"
+  },
+  {
+    "id": "chapter_07",
+    "title": "guide_chapter@title@chapter_07",
+    "reward_1_link_item_id": "2000004",
+    "item_1_count": "300",
+    "reward_2_link_item_id": "2000010",
+    "item_2_count": "2",
+    "reward_3_link_item_id": "2000016",
+    "item_3_count": "5"
+  },
+  {
+    "id": "chapter_08",
+    "title": "guide_chapter@title@chapter_08",
+    "reward_1_link_item_id": "2000004",
+    "item_1_count": "300",
+    "reward_2_link_item_id": "2000016",
+    "item_2_count": "6",
+    "reward_3_link_item_id": "2000014",
+    "item_3_count": "4"
+  },
+  {
+    "id": "chapter_09",
+    "title": "guide_chapter@title@chapter_09",
+    "reward_1_link_item_id": "2000004",
+    "item_1_count": "300",
+    "reward_2_link_item_id": "2000010",
+    "item_2_count": "2",
+    "reward_3_link_item_id": "2000016",
+    "item_3_count": "5"
+  },
+  {
+    "id": "chapter_10",
+    "title": "guide_chapter@title@chapter_10",
+    "reward_1_link_item_id": "2000004",
+    "item_1_count": "300",
+    "reward_2_link_item_id": "2000010",
+    "item_2_count": "5",
+    "reward_3_link_item_id": "2000016",
+    "item_3_count": "5"
+  }
+]

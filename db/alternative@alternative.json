@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ascend_combatant",
+    "link_item_id": "2100001",
+    "item_type": "ITEM_ASCEND_COMBATANT_MATERIAL",
+    "rate_alternative_to_common": "1",
+    "rate_alternative_to_uncommon": "1",
+    "rate_alternative_to_rare": "3",
+    "rate_alternative_to_legend": "9",
+    "rate_alternative_to_unique": "27"
+  },
+  {
+    "id": "ascend_supporter",
+    "link_item_id": "2100002",
+    "item_type": "ITEM_ASCEND_SUPPORTER_MATERIAL",
+    "rate_alternative_to_common": "1",
+    "rate_alternative_to_uncommon": "1",
+    "rate_alternative_to_rare": "3",
+    "rate_alternative_to_legend": "9",
+    "rate_alternative_to_unique": "27"
+  },
+  {
+    "id": "potential_node",
+    "link_item_id": "2100003",
+    "item_type": "ITEM_POTENTIAL_NODE_MATERIAL",
+    "rate_alternative_to_common": "1",
+    "rate_alternative_to_uncommon": "1",
+    "rate_alternative_to_rare": "3",
+    "rate_alternative_to_legend": "9",
+    "rate_alternative_to_unique": "27"
+  }
+]

@@ -1,0 +1,123 @@
+[
+  {
+    "id": "filter_equip_public",
+    "tag": "[fgt]",
+    "sort": "[]",
+    "card_category": "[]",
+    "talent": "[]",
+    "cost": "[]",
+    "rarity": "[]",
+    "relic_category": "EQUIPMENT",
+    "relic_type": "NONE"
+  },
+  {
+    "id": "filter_equip_diallos",
+    "tag": "[fgt,diallos]",
+    "sort": "[]",
+    "card_category": "[]",
+    "talent": "[]",
+    "cost": "[]",
+    "rarity": "[]",
+    "relic_category": "EQUIPMENT",
+    "relic_type": "NONE"
+  },
+  {
+    "id": "filter_equip_nihilum",
+    "tag": "[fgt,nihilum]",
+    "sort": "[]",
+    "card_category": "[]",
+    "talent": "[]",
+    "cost": "[]",
+    "rarity": "[]",
+    "relic_category": "EQUIPMENT",
+    "relic_type": "NONE"
+  },
+  {
+    "id": "filter_equip_variant",
+    "tag": "[fgt,variant]",
+    "sort": "[]",
+    "card_category": "[]",
+    "talent": "[]",
+    "cost": "[]",
+    "rarity": "[]",
+    "relic_category": "EQUIPMENT",
+    "relic_type": "NONE"
+  },
+  {
+    "id": "filter_equip_secred",
+    "tag": "[fgt,secred]",
+    "sort": "[]",
+    "card_category": "[]",
+    "talent": "[]",
+    "cost": "[]",
+    "rarity": "[]",
+    "relic_category": "EQUIPMENT",
+    "relic_type": "NONE"
+  },
+  {
+    "id": "filter_equip_invader",
+    "tag": "[fgt,invader]",
+    "sort": "[]",
+    "card_category": "[]",
+    "talent": "[]",
+    "cost": "[]",
+    "rarity": "[]",
+    "relic_category": "EQUIPMENT",
+    "relic_type": "NONE"
+  },
+  {
+    "id": "filter_equip_ui_test_0220_1",
+    "tag": "[ui_test_1]",
+    "sort": "[]",
+    "card_category": "[]",
+    "talent": "[]",
+    "cost": "[]",
+    "rarity": "[]",
+    "relic_category": "EQUIPMENT",
+    "relic_type": "NONE"
+  },
+  {
+    "id": "filter_equip_ui_test_0220_2",
+    "tag": "[ui_test_2]",
+    "sort": "[]",
+    "card_category": "[]",
+    "talent": "[]",
+    "cost": "[]",
+    "rarity": "[]",
+    "relic_category": "EQUIPMENT",
+    "relic_type": "NONE"
+  },
+  {
+    "id": "filter_ch_tut_elite",
+    "tag": "[eq_tut_006]",
+    "sort": "[]",
+    "card_category": "[]",
+    "talent": "[]",
+    "cost": "[]",
+    "rarity": "[]",
+    "relic_category": "EQUIPMENT",
+    "relic_type": "NONE"
+  },
+  {
+    "id": "filter_equip_chaos_cult",
+    "tag": "[fgt,chr]",
+    "sort": "[]",
+    "card_category": "[]",
+    "talent": "[]",
+    "cost": "[]",
+    "rarity": "[]",
+    "relic_category": "EQUIPMENT",
+    "relic_type": "NONE"
+  },
+  {
+    "id": "filter_equip_akcalion",
+    "tag": "[akcalion]",
+    "sort": "[]",
+    "card_category": "[]",
+    "talent": "[]",
+    "cost": "[]",
+    "rarity": "[]",
+    "relic_category": "EQUIPMENT",
+    "relic_type": "NONE"
+  }
+]

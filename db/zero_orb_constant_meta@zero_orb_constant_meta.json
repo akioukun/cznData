@@ -1,0 +1,70 @@
+[
+  {
+    "id": "level_min_max",
+    "value": "[40,130]"
+  },
+  {
+    "id": "difficulty_level_min",
+    "value": "DIFFICULTY_LEVEL_5"
+  },
+  {
+    "id": "difficulty_level_max",
+    "value": "DIFFICULTY_LEVEL_10"
+  },
+  {
+    "id": "new_level_range",
+    "value": "[2,4]"
+  },
+  {
+    "id": "penalty_common",
+    "value": "0"
+  },
+  {
+    "id": "penalty_uncommon",
+    "value": "1"
+  },
+  {
+    "id": "penalty_rare",
+    "value": "2"
+  },
+  {
+    "id": "penalty_legend",
+    "value": "3"
+  },
+  {
+    "id": "penalty_unique",
+    "value": "4"
+  },
+  {
+    "id": "init_skill_bundle",
+    "value": "[zero_orb_bundle_1]"
+  },
+  {
+    "id": "init_codex",
+    "value": "zero_orb_codex_002"
+  },
+  {
+    "id": "init_difficulty_level",
+    "value": "zero_orb_codex_level_40"
+  },
+  {
+    "id": "init_coordinate",
+    "value": "zero_orb_coord_001"
+  },
+  {
+    "id": "init_codex_bonus",
+    "value": "[zero_orb_bonus_001]"
+  },
+  {
+    "id": "init_codex_penalty",
+    "value": "[zero_orb_penalty_001]"
+  },
+  {
+    "id": "skill_reset_item_count",
+    "value": "10"
+  },
+  {
+    "id": "reward_required_item",
+    "value": "3000005"
+  }
+]

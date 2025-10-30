@@ -1,0 +1,18 @@
+[
+  {
+    "id": "hyperspace_01",
+    "sort": "1",
+    "title": "hyperspace_content_define@title@hyperspace_01",
+    "link_unlock_id": "unlock_hyperspace_content_1",
+    "link_content_category_define_id": "content_hyperspace",
+    "link_ingame_content_config_id": "content_hyperspace"
+  },
+  {
+    "id": "hyperspace_02",
+    "sort": "2",
+    "title": "hyperspace_content_define@title@hyperspace_02",
+    "link_unlock_id": "unlock_hyperspace_content_2",
+    "link_content_category_define_id": "content_hyperspace",
+    "link_ingame_content_config_id": "content_hyperspace"
+  }
+]

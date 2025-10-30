@@ -1,0 +1,563 @@
+[
+  {
+    "id": "package_cash_0001"
+  },
+  {
+    "id": "package_cash_0002"
+  },
+  {
+    "id": "package_cash_0003"
+  },
+  {
+    "id": "package_cash_0004"
+  },
+  {
+    "id": "package_cash_0005"
+  },
+  {
+    "id": "package_cash_0006"
+  },
+  {
+    "id": "package_cash_0007"
+  },
+  {
+    "id": "package_crystal_0001"
+  },
+  {
+    "id": "package_crystal_0002"
+  },
+  {
+    "id": "package_crystal_0003"
+  },
+  {
+    "id": "package_crystal_0004"
+  },
+  {
+    "id": "package_crystal_0005"
+  },
+  {
+    "id": "gacha_ticket_1"
+  },
+  {
+    "id": "gacha_ticket_2"
+  },
+  {
+    "id": "gacha_duplicate_unique_1"
+  },
+  {
+    "id": "gacha_duplicate_unique_2"
+  },
+  {
+    "id": "gacha_duplicate_unique_3"
+  },
+  {
+    "id": "gacha_duplicate_unique_4"
+  },
+  {
+    "id": "gacha_duplicate_unique_5"
+  },
+  {
+    "id": "gacha_duplicate_unique_6"
+  },
+  {
+    "id": "gacha_duplicate_unique_7"
+  },
+  {
+    "id": "gacha_duplicate_unique_8"
+  },
+  {
+    "id": "gacha_duplicate_unique_9"
+  },
+  {
+    "id": "gacha_duplicate_unique_10"
+  },
+  {
+    "id": "gacha_duplicate_unique_11"
+  },
+  {
+    "id": "gacha_duplicate_unique_12"
+  },
+  {
+    "id": "gacha_duplicate_unique_13"
+  },
+  {
+    "id": "gacha_duplicate_unique_101"
+  },
+  {
+    "id": "gacha_duplicate_unique_102"
+  },
+  {
+    "id": "gacha_duplicate_unique_103"
+  },
+  {
+    "id": "gacha_duplicate_unique_104"
+  },
+  {
+    "id": "gacha_duplicate_unique_105"
+  },
+  {
+    "id": "gacha_duplicate_unique_106"
+  },
+  {
+    "id": "gacha_duplicate_unique_107"
+  },
+  {
+    "id": "gacha_duplicate_unique_108"
+  },
+  {
+    "id": "gacha_duplicate_unique_109"
+  },
+  {
+    "id": "gacha_duplicate_unique_110"
+  },
+  {
+    "id": "gacha_duplicate_unique_111"
+  },
+  {
+    "id": "gacha_duplicate_legend_1"
+  },
+  {
+    "id": "gacha_duplicate_legend_2"
+  },
+  {
+    "id": "gacha_duplicate_legend_3"
+  },
+  {
+    "id": "gacha_duplicate_legend_4"
+  },
+  {
+    "id": "gacha_duplicate_legend_5"
+  },
+  {
+    "id": "gacha_duplicate_legend_6"
+  },
+  {
+    "id": "gacha_duplicate_legend_7"
+  },
+  {
+    "id": "gacha_duplicate_legend_8"
+  },
+  {
+    "id": "gacha_duplicate_legend_9"
+  },
+  {
+    "id": "gacha_duplicate_legend_10"
+  },
+  {
+    "id": "gacha_duplicate_legend_11"
+  },
+  {
+    "id": "gacha_duplicate_legend_12"
+  },
+  {
+    "id": "hyperspace_1"
+  },
+  {
+    "id": "hyperspace_2"
+  },
+  {
+    "id": "hyperspace_3"
+  },
+  {
+    "id": "hyperspace_4"
+  },
+  {
+    "id": "hyperspace_5"
+  },
+  {
+    "id": "hyperspace_6"
+  },
+  {
+    "id": "hyperspace_7"
+  },
+  {
+    "id": "hyperspace_8"
+  },
+  {
+    "id": "hyperspace_9"
+  },
+  {
+    "id": "hyperspace_10"
+  },
+  {
+    "id": "hyperspace_11"
+  },
+  {
+    "id": "hyperspace_12"
+  },
+  {
+    "id": "card_factor_1"
+  },
+  {
+    "id": "card_factor_2"
+  },
+  {
+    "id": "card_factor_3"
+  },
+  {
+    "id": "card_factor_4"
+  },
+  {
+    "id": "crystal_1"
+  },
+  {
+    "id": "crystal_2"
+  },
+  {
+    "id": "crystal_3"
+  },
+  {
+    "id": "crystal_4"
+  },
+  {
+    "id": "crystal_5"
+  },
+  {
+    "id": "crystal_6"
+  },
+  {
+    "id": "ch_package_cash_0001"
+  },
+  {
+    "id": "ch_package_cash_0002"
+  },
+  {
+    "id": "ch_package_cash_0003"
+  },
+  {
+    "id": "ch_package_cash_0004"
+  },
+  {
+    "id": "ch_package_cash_0005"
+  },
+  {
+    "id": "ch_package_cash_0006"
+  },
+  {
+    "id": "ch_package_cash_0007"
+  },
+  {
+    "id": "ch_package_crystal_0001"
+  },
+  {
+    "id": "ch_package_crystal_0002"
+  },
+  {
+    "id": "ch_package_crystal_0003"
+  },
+  {
+    "id": "ch_package_crystal_0004"
+  },
+  {
+    "id": "ch_package_crystal_0005"
+  },
+  {
+    "id": "ch_gacha_ticket_1"
+  },
+  {
+    "id": "ch_gacha_ticket_2"
+  },
+  {
+    "id": "ch_gacha_duplicate_unique_1"
+  },
+  {
+    "id": "ch_gacha_duplicate_unique_2"
+  },
+  {
+    "id": "ch_gacha_duplicate_unique_4"
+  },
+  {
+    "id": "ch_gacha_duplicate_unique_101"
+  },
+  {
+    "id": "ch_gacha_duplicate_unique_102"
+  },
+  {
+    "id": "ch_gacha_duplicate_unique_103"
+  },
+  {
+    "id": "ch_gacha_duplicate_unique_104"
+  },
+  {
+    "id": "ch_gacha_duplicate_unique_105"
+  },
+  {
+    "id": "ch_gacha_duplicate_unique_106"
+  },
+  {
+    "id": "ch_gacha_duplicate_unique_107"
+  },
+  {
+    "id": "ch_gacha_duplicate_unique_108"
+  },
+  {
+    "id": "ch_gacha_duplicate_unique_109"
+  },
+  {
+    "id": "ch_gacha_duplicate_unique_110"
+  },
+  {
+    "id": "ch_gacha_duplicate_legend_1"
+  },
+  {
+    "id": "ch_gacha_duplicate_legend_2"
+  },
+  {
+    "id": "ch_gacha_duplicate_legend_3"
+  },
+  {
+    "id": "ch_gacha_duplicate_legend_4"
+  },
+  {
+    "id": "ch_gacha_duplicate_legend_5"
+  },
+  {
+    "id": "ch_gacha_duplicate_legend_6"
+  },
+  {
+    "id": "ch_gacha_duplicate_legend_7"
+  },
+  {
+    "id": "ch_gacha_duplicate_legend_8"
+  },
+  {
+    "id": "ch_gacha_duplicate_legend_9"
+  },
+  {
+    "id": "ch_gacha_duplicate_legend_10"
+  },
+  {
+    "id": "ch_gacha_duplicate_legend_11"
+  },
+  {
+    "id": "ch_gacha_duplicate_legend_12"
+  },
+  {
+    "id": "ch_hyperspace_1"
+  },
+  {
+    "id": "ch_hyperspace_2"
+  },
+  {
+    "id": "ch_hyperspace_3"
+  },
+  {
+    "id": "ch_hyperspace_4"
+  },
+  {
+    "id": "ch_hyperspace_5"
+  },
+  {
+    "id": "ch_hyperspace_6"
+  },
+  {
+    "id": "ch_hyperspace_7"
+  },
+  {
+    "id": "ch_hyperspace_8"
+  },
+  {
+    "id": "ch_hyperspace_9"
+  },
+  {
+    "id": "ch_hyperspace_10"
+  },
+  {
+    "id": "ch_hyperspace_11"
+  },
+  {
+    "id": "ch_hyperspace_12"
+  },
+  {
+    "id": "ch_card_factor_1"
+  },
+  {
+    "id": "ch_card_factor_2"
+  },
+  {
+    "id": "ch_card_factor_3"
+  },
+  {
+    "id": "ch_card_factor_4"
+  },
+  {
+    "id": "ch_crystal_1"
+  },
+  {
+    "id": "ch_crystal_2"
+  },
+  {
+    "id": "ch_crystal_3"
+  },
+  {
+    "id": "ch_crystal_4"
+  },
+  {
+    "id": "ch_crystal_5"
+  },
+  {
+    "id": "ch_crystal_6"
+  },
+  {
+    "id": "tw_web_crystal_1"
+  },
+  {
+    "id": "tw_web_crystal_2"
+  },
+  {
+    "id": "tw_web_crystal_3"
+  },
+  {
+    "id": "tw_web_crystal_4"
+  },
+  {
+    "id": "tw_web_crystal_5"
+  },
+  {
+    "id": "tw_web_crystal_6"
+  },
+  {
+    "id": "chl_gacha_ticket_1"
+  },
+  {
+    "id": "chl_gacha_ticket_2"
+  },
+  {
+    "id": "chl_gacha_duplicate_unique_1"
+  },
+  {
+    "id": "chl_gacha_duplicate_unique_2"
+  },
+  {
+    "id": "chl_gacha_duplicate_unique_3"
+  },
+  {
+    "id": "chl_gacha_duplicate_unique_4"
+  },
+  {
+    "id": "chl_gacha_duplicate_unique_5"
+  },
+  {
+    "id": "chl_gacha_duplicate_unique_6"
+  },
+  {
+    "id": "chl_gacha_duplicate_unique_7"
+  },
+  {
+    "id": "chl_gacha_duplicate_unique_8"
+  },
+  {
+    "id": "chl_gacha_duplicate_unique_9"
+  },
+  {
+    "id": "chl_gacha_duplicate_unique_10"
+  },
+  {
+    "id": "chl_gacha_duplicate_unique_11"
+  },
+  {
+    "id": "chl_gacha_duplicate_unique_12"
+  },
+  {
+    "id": "chl_gacha_duplicate_unique_13"
+  },
+  {
+    "id": "chl_gacha_duplicate_unique_14"
+  },
+  {
+    "id": "chl_gacha_duplicate_unique_15"
+  },
+  {
+    "id": "chl_gacha_duplicate_unique_16"
+  },
+  {
+    "id": "chl_gacha_duplicate_legend_1"
+  },
+  {
+    "id": "chl_gacha_duplicate_legend_2"
+  },
+  {
+    "id": "chl_gacha_duplicate_legend_3"
+  },
+  {
+    "id": "chl_gacha_duplicate_legend_4"
+  },
+  {
+    "id": "chl_gacha_duplicate_legend_5"
+  },
+  {
+    "id": "chl_gacha_duplicate_legend_6"
+  },
+  {
+    "id": "chl_gacha_duplicate_legend_7"
+  },
+  {
+    "id": "chl_gacha_duplicate_legend_8"
+  },
+  {
+    "id": "chl_gacha_duplicate_legend_9"
+  },
+  {
+    "id": "chl_gacha_duplicate_legend_10"
+  },
+  {
+    "id": "chl_gacha_duplicate_legend_11"
+  },
+  {
+    "id": "chl_hyperspace_1"
+  },
+  {
+    "id": "chl_hyperspace_2"
+  },
+  {
+    "id": "chl_hyperspace_3"
+  },
+  {
+    "id": "chl_hyperspace_4"
+  },
+  {
+    "id": "chl_hyperspace_5"
+  },
+  {
+    "id": "chl_hyperspace_6"
+  },
+  {
+    "id": "chl_hyperspace_7"
+  },
+  {
+    "id": "chl_hyperspace_8"
+  },
+  {
+    "id": "chl_hyperspace_9"
+  },
+  {
+    "id": "chl_hyperspace_10"
+  },
+  {
+    "id": "chl_hyperspace_11"
+  },
+  {
+    "id": "chl_hyperspace_12"
+  },
+  {
+    "id": "subscription_1"
+  },
+  {
+    "id": "season_pass_0001"
+  },
+  {
+    "id": "season_pass_0002"
+  },
+  {
+    "id": "premium_season_pass_0001"
+  },
+  {
+    "id": "premium_season_pass_0002"
+  },
+  {
+    "id": "up_premium_season_pass_0001"
+  },
+  {
+    "id": "up_premium_season_pass_0002"
+  }
+]

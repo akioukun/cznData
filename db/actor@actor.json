@@ -1,0 +1,4755 @@
+[
+  {
+    "id": "남주인공",
+    "name": "actor@name@남주인공",
+    "spine": "30014",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "여주인공",
+    "name": "actor@name@여주인공",
+    "spine": "30024",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "니아",
+    "name": "actor@name@니아",
+    "spine": "1003",
+    "portrait_mini": "face_character_1003",
+    "fmod_character_key": "1003"
+  },
+  {
+    "id": "니아 정면",
+    "name": "actor@name@니아 정면",
+    "spine": "1003_front",
+    "portrait_mini": "face_character_1003",
+    "fmod_character_key": "1003"
+  },
+  {
+    "id": "루크",
+    "name": "actor@name@루크",
+    "spine": "1004",
+    "portrait_mini": "face_character_1004",
+    "fmod_character_key": "1004"
+  },
+  {
+    "id": "루크 정면",
+    "name": "actor@name@루크 정면",
+    "spine": "1004_front",
+    "portrait_mini": "face_character_1004",
+    "fmod_character_key": "1004"
+  },
+  {
+    "id": "셀레나",
+    "name": "actor@name@셀레나",
+    "spine": "1005",
+    "portrait_mini": "face_character_1005",
+    "fmod_character_key": "1005"
+  },
+  {
+    "id": "셀레나 정면",
+    "name": "actor@name@셀레나 정면",
+    "spine": "1005_front",
+    "portrait_mini": "face_character_1005",
+    "fmod_character_key": "1005"
+  },
+  {
+    "id": "클레어",
+    "name": "actor@name@클레어",
+    "spine": "1006",
+    "portrait_mini": "face_character_1006",
+    "fmod_character_key": "1006"
+  },
+  {
+    "id": "밀리아",
+    "name": "actor@name@밀리아",
+    "spine": "1007",
+    "portrait_mini": "face_character_1007",
+    "fmod_character_key": "1007"
+  },
+  {
+    "id": "칼리페",
+    "name": "actor@name@칼리페",
+    "spine": "1008",
+    "portrait_mini": "face_character_1008",
+    "fmod_character_key": "1008"
+  },
+  {
+    "id": "칼리페 정면",
+    "name": "actor@name@칼리페 정면",
+    "spine": "1008_front",
+    "portrait_mini": "face_character_1008",
+    "fmod_character_key": "1008"
+  },
+  {
+    "id": "트리사",
+    "name": "actor@name@트리사",
+    "spine": "1009",
+    "portrait_mini": "face_character_1009",
+    "fmod_character_key": "1009"
+  },
+  {
+    "id": "트리사 정면",
+    "name": "actor@name@트리사 정면",
+    "spine": "1009_front",
+    "portrait_mini": "face_character_1009",
+    "fmod_character_key": "1009"
+  },
+  {
+    "id": "마그나",
+    "name": "actor@name@마그나",
+    "spine": "1010",
+    "portrait_mini": "face_character_1010",
+    "fmod_character_key": "1010"
+  },
+  {
+    "id": "마그나 정면",
+    "name": "actor@name@마그나 정면",
+    "spine": "1010_front",
+    "portrait_mini": "face_character_1010",
+    "fmod_character_key": "1010"
+  },
+  {
+    "id": "아니카",
+    "name": "actor@name@아니카",
+    "spine": "1012",
+    "portrait_mini": "face_character_1012",
+    "fmod_character_key": "1012"
+  },
+  {
+    "id": "일리나",
+    "name": "actor@name@일리나",
+    "spine": "1013",
+    "portrait_mini": "face_character_1013",
+    "fmod_character_key": "1013"
+  },
+  {
+    "id": "레일린",
+    "name": "actor@name@레일린",
+    "spine": "1014",
+    "portrait_mini": "face_character_1014",
+    "fmod_character_key": "1014"
+  },
+  {
+    "id": "카를",
+    "name": "actor@name@카를",
+    "spine": "1015",
+    "portrait_mini": "face_character_1015",
+    "fmod_character_key": "1015"
+  },
+  {
+    "id": "헬라",
+    "name": "actor@name@헬라",
+    "spine": "1016",
+    "portrait_mini": "face_character_1016",
+    "fmod_character_key": "1016"
+  },
+  {
+    "id": "아미르",
+    "name": "actor@name@아미르",
+    "spine": "1017",
+    "portrait_mini": "face_character_1017",
+    "fmod_character_key": "1017"
+  },
+  {
+    "id": "아미르 정면",
+    "name": "actor@name@아미르 정면",
+    "spine": "1017_front",
+    "portrait_mini": "face_character_1017",
+    "fmod_character_key": "1017"
+  },
+  {
+    "id": "린",
+    "name": "actor@name@린",
+    "spine": "1018",
+    "portrait_mini": "face_character_1018",
+    "fmod_character_key": "1018"
+  },
+  {
+    "id": "린 정면",
+    "name": "actor@name@린 정면",
+    "spine": "1018_front",
+    "portrait_mini": "face_character_1018",
+    "fmod_character_key": "1018"
+  },
+  {
+    "id": "아이리스",
+    "name": "actor@name@아이리스",
+    "spine": "1019",
+    "portrait_mini": "face_character_1019",
+    "fmod_character_key": "1019"
+  },
+  {
+    "id": "사라",
+    "name": "actor@name@사라",
+    "spine": "1020_01",
+    "portrait_mini": "face_character_1020",
+    "fmod_character_key": "1020"
+  },
+  {
+    "id": "루카스",
+    "name": "actor@name@루카스",
+    "spine": "1021",
+    "portrait_mini": "face_character_1021",
+    "fmod_character_key": "1021"
+  },
+  {
+    "id": "루카스 정면",
+    "name": "actor@name@루카스 정면",
+    "spine": "1021_front",
+    "portrait_mini": "face_character_1021",
+    "fmod_character_key": "1021"
+  },
+  {
+    "id": "오를레아",
+    "name": "actor@name@오를레아",
+    "spine": "1024",
+    "portrait_mini": "face_character_1024",
+    "fmod_character_key": "1024"
+  },
+  {
+    "id": "오를레아 정면",
+    "name": "actor@name@오를레아 정면",
+    "spine": "1024_front",
+    "portrait_mini": "face_character_1024",
+    "fmod_character_key": "1024"
+  },
+  {
+    "id": "아이텔리아",
+    "name": "actor@name@아이텔리아",
+    "spine": "1025",
+    "portrait_mini": "face_character_1025",
+    "fmod_character_key": "1025"
+  },
+  {
+    "id": "메이린",
+    "name": "actor@name@메이린",
+    "spine": "1027",
+    "portrait_mini": "face_character_1027",
+    "fmod_character_key": "1027"
+  },
+  {
+    "id": "메이린 정면",
+    "name": "actor@name@메이린 정면",
+    "spine": "1027_front",
+    "portrait_mini": "face_character_1027",
+    "fmod_character_key": "1027"
+  },
+  {
+    "id": "마리벨",
+    "name": "actor@name@마리벨",
+    "spine": "1028",
+    "portrait_mini": "face_character_1028",
+    "fmod_character_key": "1028"
+  },
+  {
+    "id": "마리벨 정면",
+    "name": "actor@name@마리벨 정면",
+    "spine": "1028_front",
+    "portrait_mini": "face_character_1028",
+    "fmod_character_key": "1028"
+  },
+  {
+    "id": "T350-RS",
+    "name": "actor@name@T350-RS",
+    "spine": "1029",
+    "portrait_mini": "face_character_1029",
+    "fmod_character_key": "1029"
+  },
+  {
+    "id": "로지",
+    "name": "actor@name@로지",
+    "spine": "1030",
+    "portrait_mini": "face_character_1030",
+    "fmod_character_key": "1030"
+  },
+  {
+    "id": "베로니카",
+    "name": "actor@name@베로니카",
+    "spine": "1033",
+    "portrait_mini": "face_character_1033",
+    "fmod_character_key": "1033"
+  },
+  {
+    "id": "베로니카 정면",
+    "name": "actor@name@베로니카 정면",
+    "spine": "1033_front",
+    "portrait_mini": "face_character_1033",
+    "fmod_character_key": "1033"
+  },
+  {
+    "id": "카밀라",
+    "name": "actor@name@카밀라",
+    "spine": "1034",
+    "portrait_mini": "face_character_1034",
+    "fmod_character_key": "1034"
+  },
+  {
+    "id": "플로렌스",
+    "name": "actor@name@플로렌스",
+    "spine": "1035",
+    "portrait_mini": "face_character_1035",
+    "fmod_character_key": "1035"
+  },
+  {
+    "id": "예카테리나",
+    "name": "actor@name@예카테리나",
+    "spine": "1038",
+    "portrait_mini": "face_character_1038",
+    "fmod_character_key": "1038"
+  },
+  {
+    "id": "미카",
+    "name": "actor@name@미카",
+    "spine": "1039",
+    "portrait_mini": "face_character_1039",
+    "fmod_character_key": "1039"
+  },
+  {
+    "id": "미카 정면",
+    "name": "actor@name@미카 정면",
+    "spine": "1039_front",
+    "portrait_mini": "face_character_1039",
+    "fmod_character_key": "1039"
+  },
+  {
+    "id": "베릴",
+    "name": "actor@name@베릴",
+    "spine": "1040",
+    "portrait_mini": "face_character_1040",
+    "fmod_character_key": "1040"
+  },
+  {
+    "id": "베릴 정면",
+    "name": "actor@name@베릴 정면",
+    "spine": "1040_front",
+    "portrait_mini": "face_character_1040",
+    "fmod_character_key": "1040"
+  },
+  {
+    "id": "레노아",
+    "name": "actor@name@레노아",
+    "spine": "1041_01",
+    "portrait_mini": "face_character_1041_01",
+    "fmod_character_key": "1041"
+  },
+  {
+    "id": "레노아2",
+    "name": "actor@name@레노아2",
+    "spine": "1041",
+    "portrait_mini": "face_character_1041",
+    "fmod_character_key": "1041"
+  },
+  {
+    "id": "레노아 정면",
+    "name": "actor@name@레노아 정면",
+    "spine": "1041_front",
+    "portrait_mini": "face_character_1041_01",
+    "fmod_character_key": "1041"
+  },
+  {
+    "id": "휴고",
+    "name": "actor@name@휴고",
+    "spine": "1043",
+    "portrait_mini": "face_character_1043",
+    "fmod_character_key": "1043"
+  },
+  {
+    "id": "휴고 정면",
+    "name": "actor@name@휴고 정면",
+    "spine": "1043_front",
+    "portrait_mini": "face_character_1043",
+    "fmod_character_key": "1043"
+  },
+  {
+    "id": "카시우스",
+    "name": "actor@name@카시우스",
+    "spine": "1049_01",
+    "portrait_mini": "face_character_1049",
+    "fmod_character_key": "1049"
+  },
+  {
+    "id": "카시우스 정면",
+    "name": "actor@name@카시우스 정면",
+    "spine": "1049_front",
+    "portrait_mini": "face_character_1049",
+    "fmod_character_key": "1049"
+  },
+  {
+    "id": "오웬",
+    "name": "actor@name@오웬",
+    "spine": "1050",
+    "portrait_mini": "face_character_1050",
+    "fmod_character_key": "1050"
+  },
+  {
+    "id": "오웬 정면",
+    "name": "actor@name@오웬 정면",
+    "spine": "1050_front",
+    "portrait_mini": "face_character_1050",
+    "fmod_character_key": "1050"
+  },
+  {
+    "id": "나르쟈",
+    "name": "actor@name@나르쟈",
+    "spine": "1052",
+    "portrait_mini": "face_character_1052",
+    "fmod_character_key": "1052"
+  },
+  {
+    "id": "유피나",
+    "name": "actor@name@유피나",
+    "spine": "1054_01",
+    "portrait_mini": "face_character_1054",
+    "fmod_character_key": "1054"
+  },
+  {
+    "id": "아델하이트",
+    "name": "actor@name@아델하이트",
+    "spine": "1055",
+    "portrait_mini": "face_character_1055",
+    "fmod_character_key": "1055"
+  },
+  {
+    "id": "아델하이트 정면",
+    "name": "actor@name@아델하이트 정면",
+    "spine": "1055_front",
+    "portrait_mini": "face_character_1055",
+    "fmod_character_key": "1055"
+  },
+  {
+    "id": "레이",
+    "name": "actor@name@레이",
+    "spine": "1056",
+    "portrait_mini": "face_character_1056",
+    "fmod_character_key": "1056"
+  },
+  {
+    "id": "레이 정면",
+    "name": "actor@name@레이 정면",
+    "spine": "1056_front",
+    "portrait_mini": "face_character_1056",
+    "fmod_character_key": ""
+  },
+  {
+    "id": "유키",
+    "name": "actor@name@유키",
+    "spine": "1057",
+    "portrait_mini": "face_character_1057",
+    "fmod_character_key": "1057"
+  },
+  {
+    "id": "유키 정면",
+    "name": "actor@name@유키 정면",
+    "spine": "1057_front",
+    "portrait_mini": "face_character_1057",
+    "fmod_character_key": "1057"
+  },
+  {
+    "id": "솔리아",
+    "name": "actor@name@솔리아",
+    "spine": "1058",
+    "portrait_mini": "face_character_1058",
+    "fmod_character_key": "1058"
+  },
+  {
+    "id": "노바",
+    "name": "actor@name@노바",
+    "spine": "1059",
+    "portrait_mini": "face_character_1059",
+    "fmod_character_key": "1059"
+  },
+  {
+    "id": "치즈루",
+    "name": "actor@name@치즈루",
+    "spine": "1060",
+    "portrait_mini": "face_character_1060",
+    "fmod_character_key": "1060"
+  },
+  {
+    "id": "치즈루2",
+    "name": "actor@name@치즈루2",
+    "spine": "1060_01",
+    "portrait_mini": "face_character_1060_01",
+    "fmod_character_key": "1060"
+  },
+  {
+    "id": "치즈루 정면",
+    "name": "actor@name@치즈루 정면",
+    "spine": "1060_front",
+    "portrait_mini": "face_character_1060",
+    "fmod_character_key": "1060"
+  },
+  {
+    "id": "디아나",
+    "name": "actor@name@디아나",
+    "spine": "1061",
+    "portrait_mini": "face_character_1061",
+    "fmod_character_key": "1061"
+  },
+  {
+    "id": "하루",
+    "name": "actor@name@하루",
+    "spine": "1062",
+    "portrait_mini": "face_character_1062",
+    "fmod_character_key": "1062"
+  },
+  {
+    "id": "하루 정면",
+    "name": "actor@name@하루 정면",
+    "spine": "1062_front",
+    "portrait_mini": "face_character_1062",
+    "fmod_character_key": "1062"
+  },
+  {
+    "id": "아이벨",
+    "name": "actor@name@아이벨",
+    "spine": "1066",
+    "portrait_mini": "face_character_1066",
+    "fmod_character_key": "1066"
+  },
+  {
+    "id": "아리아",
+    "name": "actor@name@아리아",
+    "spine": "1070",
+    "portrait_mini": "face_character_1070",
+    "fmod_character_key": "1070"
+  },
+  {
+    "id": "노노",
+    "name": "actor@name@노노",
+    "spine": "1071",
+    "portrait_mini": "face_character_1071",
+    "fmod_character_key": "1071"
+  },
+  {
+    "id": "아르웬",
+    "name": "actor@name@아르웬",
+    "spine": "20001",
+    "portrait_mini": "face_character_20001",
+    "fmod_character_key": "20001"
+  },
+  {
+    "id": "가야",
+    "name": "actor@name@가야",
+    "spine": "20002",
+    "portrait_mini": "face_character_20002",
+    "fmod_character_key": "20002"
+  },
+  {
+    "id": "알리사",
+    "name": "actor@name@알리사",
+    "spine": "20003",
+    "portrait_mini": "face_character_20003",
+    "fmod_character_key": "20003"
+  },
+  {
+    "id": "자넷",
+    "name": "actor@name@자넷",
+    "spine": "20004",
+    "portrait_mini": "face_character_20004",
+    "fmod_character_key": "20004"
+  },
+  {
+    "id": "아이슐렌",
+    "name": "actor@name@아이슐렌",
+    "spine": "20005",
+    "portrait_mini": "face_character_20005",
+    "fmod_character_key": "20005"
+  },
+  {
+    "id": "닉스",
+    "name": "actor@name@닉스",
+    "spine": "20006",
+    "portrait_mini": "face_character_20006",
+    "fmod_character_key": "20006"
+  },
+  {
+    "id": "아카드",
+    "name": "actor@name@아카드",
+    "spine": "20007",
+    "portrait_mini": "face_character_20007",
+    "fmod_character_key": "20007"
+  },
+  {
+    "id": "안테이아",
+    "name": "actor@name@안테이아",
+    "spine": "20008",
+    "portrait_mini": "face_character_20008",
+    "fmod_character_key": "20008"
+  },
+  {
+    "id": "제타",
+    "name": "actor@name@제타",
+    "spine": "20009",
+    "portrait_mini": "face_character_20009",
+    "fmod_character_key": "20009"
+  },
+  {
+    "id": "나키아",
+    "name": "actor@name@나키아",
+    "spine": "20010",
+    "portrait_mini": "face_character_20010",
+    "fmod_character_key": "20010"
+  },
+  {
+    "id": "데이지",
+    "name": "actor@name@데이지",
+    "spine": "20011",
+    "portrait_mini": "face_character_20011",
+    "fmod_character_key": "20011"
+  },
+  {
+    "id": "사테라",
+    "name": "actor@name@사테라",
+    "spine": "20012",
+    "portrait_mini": "face_character_20012",
+    "fmod_character_key": "20012"
+  },
+  {
+    "id": "라이델",
+    "name": "actor@name@라이델",
+    "spine": "20013",
+    "portrait_mini": "face_character_20013",
+    "fmod_character_key": "20013"
+  },
+  {
+    "id": "세리테아",
+    "name": "actor@name@세리테아",
+    "spine": "20014",
+    "portrait_mini": "face_character_20014",
+    "fmod_character_key": "20014"
+  },
+  {
+    "id": "더글라스",
+    "name": "actor@name@더글라스",
+    "spine": "20015",
+    "portrait_mini": "face_character_20015",
+    "fmod_character_key": "20015"
+  },
+  {
+    "id": "유리",
+    "name": "actor@name@유리",
+    "spine": "20016",
+    "portrait_mini": "face_character_20016",
+    "fmod_character_key": "20016"
+  },
+  {
+    "id": "에트나",
+    "name": "actor@name@에트나",
+    "spine": "20017",
+    "portrait_mini": "face_character_20017",
+    "fmod_character_key": "20017"
+  },
+  {
+    "id": "프리실라",
+    "name": "actor@name@프리실라",
+    "spine": "20019",
+    "portrait_mini": "face_character_20019",
+    "fmod_character_key": "20019"
+  },
+  {
+    "id": "벨리타",
+    "name": "actor@name@벨리타",
+    "spine": "20020",
+    "portrait_mini": "face_character_20020",
+    "fmod_character_key": "20020"
+  },
+  {
+    "id": "사샤",
+    "name": "actor@name@사샤",
+    "spine": "20022",
+    "portrait_mini": "face_character_20022",
+    "fmod_character_key": "20022"
+  },
+  {
+    "id": "블랑쉬",
+    "name": "actor@name@블랑쉬",
+    "spine": "20023",
+    "portrait_mini": "face_character_20023",
+    "fmod_character_key": "20023"
+  },
+  {
+    "id": "빌헬미나",
+    "name": "actor@name@빌헬미나",
+    "spine": "20024",
+    "portrait_mini": "face_character_20024",
+    "fmod_character_key": "20024"
+  },
+  {
+    "id": "로자리아",
+    "name": "actor@name@로자리아",
+    "spine": "20025",
+    "portrait_mini": "face_character_20025",
+    "fmod_character_key": "20025"
+  },
+  {
+    "id": "이본느",
+    "name": "actor@name@이본느",
+    "spine": "20026",
+    "portrait_mini": "face_character_20026",
+    "fmod_character_key": "20026"
+  },
+  {
+    "id": "리토치카",
+    "name": "actor@name@리토치카",
+    "spine": "20035",
+    "portrait_mini": "face_character_20035",
+    "fmod_character_key": "20035"
+  },
+  {
+    "id": "인베이더1",
+    "name": "actor@name@인베이더1",
+    "spine": "1001009",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "인베이더2",
+    "name": "actor@name@인베이더2",
+    "spine": "1001010",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "인베이더3",
+    "name": "actor@name@인베이더3",
+    "spine": "1001004",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "인베이더4",
+    "name": "actor@name@인베이더4",
+    "spine": "1001009",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이언레인1",
+    "name": "actor@name@아이언레인1",
+    "spine": "30001",
+    "portrait_mini": "face_character_30001",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이언레인2",
+    "name": "actor@name@아이언레인2",
+    "spine": "30002",
+    "portrait_mini": "face_character_30002",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이언레인3",
+    "name": "actor@name@아이언레인3",
+    "spine": "30001",
+    "portrait_mini": "face_character_30001",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이언레인4",
+    "name": "actor@name@아이언레인4",
+    "spine": "30001",
+    "portrait_mini": "face_character_30001",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "펠티온1",
+    "name": "actor@name@펠티온1",
+    "spine": "30003",
+    "portrait_mini": "face_character_30003",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "펠티온2",
+    "name": "actor@name@펠티온2",
+    "spine": "30004",
+    "portrait_mini": "face_character_30004",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "펠티온3",
+    "name": "actor@name@펠티온3",
+    "spine": "30005",
+    "portrait_mini": "face_character_30005",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "펠티온4",
+    "name": "actor@name@펠티온4",
+    "spine": "30006",
+    "portrait_mini": "face_character_30006",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "펠티온5",
+    "name": "actor@name@펠티온5",
+    "spine": "30003",
+    "portrait_mini": "face_character_30003",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "펠티온6",
+    "name": "actor@name@펠티온6",
+    "spine": "30003",
+    "portrait_mini": "face_character_30003",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "스텔라파밀리아1",
+    "name": "actor@name@스텔라파밀리아1",
+    "spine": "30007",
+    "portrait_mini": "face_character_30007",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "스텔라파밀리아2",
+    "name": "actor@name@스텔라파밀리아2",
+    "spine": "30008",
+    "portrait_mini": "face_character_30008",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "스텔라파밀리아3",
+    "name": "actor@name@스텔라파밀리아3",
+    "spine": "30007",
+    "portrait_mini": "face_character_30007",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "스텔라파밀리아4",
+    "name": "actor@name@스텔라파밀리아4",
+    "spine": "30007",
+    "portrait_mini": "face_character_30007",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "스텔라파밀리아5",
+    "name": "actor@name@스텔라파밀리아5",
+    "spine": "30007",
+    "portrait_mini": "face_character_30007",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "오퍼레이터",
+    "name": "actor@name@오퍼레이터",
+    "spine": "30009",
+    "portrait_mini": "face_character_30009",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "츄루밍",
+    "name": "actor@name@츄루밍",
+    "spine": "30010",
+    "portrait_mini": "face_character_30010",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "세컨드",
+    "name": "actor@name@세컨드",
+    "spine": "30017",
+    "portrait_mini": "face_character_30017",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "쭈",
+    "name": "actor@name@쭈",
+    "spine": "30018",
+    "portrait_mini": "face_character_30018",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "테라시온1",
+    "name": "actor@name@테라시온1",
+    "spine": "30019",
+    "portrait_mini": "face_character_30019",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "테라시온2",
+    "name": "actor@name@테라시온2",
+    "spine": "30020",
+    "portrait_mini": "face_character_30020",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "테라시온3",
+    "name": "actor@name@테라시온3",
+    "spine": "30021",
+    "portrait_mini": "face_character_30021",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "테라시온4",
+    "name": "actor@name@테라시온4",
+    "spine": "30022",
+    "portrait_mini": "face_character_30022",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "테라시온5",
+    "name": "actor@name@테라시온5",
+    "spine": "30019",
+    "portrait_mini": "face_character_30019",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "케이",
+    "name": "actor@name@케이",
+    "spine": "30023",
+    "portrait_mini": "face_character_30023",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "인베이더",
+    "name": "actor@name@인베이더",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "인베이더 무리",
+    "name": "actor@name@인베이더 무리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "대형 인베이더",
+    "name": "actor@name@대형 인베이더",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "거대 인베이더",
+    "name": "actor@name@거대 인베이더",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아담1",
+    "name": "actor@name@아담1",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아담2",
+    "name": "actor@name@아담2",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아담3",
+    "name": "actor@name@아담3",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아담4",
+    "name": "actor@name@아담4",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아담5",
+    "name": "actor@name@아담5",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "정체불명의 여성",
+    "name": "actor@name@정체불명의 여성",
+    "spine": "1012",
+    "portrait_mini": "face_character_1012",
+    "fmod_character_key": "1012"
+  },
+  {
+    "id": "정체불명의 남성",
+    "name": "actor@name@정체불명의 남성",
+    "spine": "1021",
+    "portrait_mini": "face_character_1021",
+    "fmod_character_key": "1021"
+  },
+  {
+    "id": "추락한 여인",
+    "name": "actor@name@추락한 여인",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "혁명가",
+    "name": "actor@name@혁명가",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "펠티온 사업가",
+    "name": "actor@name@펠티온 사업가",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "펠티온 비서",
+    "name": "actor@name@펠티온 비서",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "임원 A",
+    "name": "actor@name@임원 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "임원 B",
+    "name": "actor@name@임원 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "임원 C",
+    "name": "actor@name@임원 C",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "감청",
+    "name": "actor@name@감청",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "민간인 선원",
+    "name": "actor@name@민간인 선원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "민간인 선장",
+    "name": "actor@name@민간인 선장",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "해적 부대장",
+    "name": "actor@name@해적 부대장",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "해적 대장",
+    "name": "actor@name@해적 대장",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "해적 포수",
+    "name": "actor@name@해적 포수",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "해적들",
+    "name": "actor@name@해적들",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "사라, 해적 부대장",
+    "name": "actor@name@사라, 해적 부대장",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "카를, 셀레나",
+    "name": "actor@name@카를, 셀레나",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "함내 방송",
+    "name": "actor@name@함내 방송",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "라카사미아_방송",
+    "name": "actor@name@라카사미아_방송",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "소매치기",
+    "name": "actor@name@소매치기",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "마스터",
+    "name": "actor@name@마스터",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "쥐새끼들",
+    "name": "actor@name@쥐새끼들",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "중후한 신사",
+    "name": "actor@name@중후한 신사",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "판테가네 간부",
+    "name": "actor@name@판테가네 간부",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "기가아츠 사원",
+    "name": "actor@name@기가아츠 사원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "기가아츠 이사",
+    "name": "actor@name@기가아츠 이사",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "빈민 A",
+    "name": "actor@name@빈민 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "빈민 B",
+    "name": "actor@name@빈민 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "빈민 C",
+    "name": "actor@name@빈민 C",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "빈민들",
+    "name": "actor@name@빈민들",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "시민 A",
+    "name": "actor@name@시민 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "시민 B",
+    "name": "actor@name@시민 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "시민 C",
+    "name": "actor@name@시민 C",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "시민 D",
+    "name": "actor@name@시민 D",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "시민 E",
+    "name": "actor@name@시민 E",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "시민들",
+    "name": "actor@name@시민들",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "여인",
+    "name": "actor@name@여인",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "시민",
+    "name": "actor@name@시민",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "수수께끼의 생물",
+    "name": "actor@name@수수께끼의 생물",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "돌 소대원",
+    "name": "actor@name@돌 소대원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "돌 소대장",
+    "name": "actor@name@돌 소대장",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "루크 시체",
+    "name": "actor@name@루크 시체",
+    "spine": "1004_secred",
+    "portrait_mini": "face_character_1004",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "마리벨 시체",
+    "name": "actor@name@마리벨 시체",
+    "spine": "1028_secred",
+    "portrait_mini": "face_character_1028",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "베릴 시체",
+    "name": "actor@name@베릴 시체",
+    "spine": "1040_secred",
+    "portrait_mini": "face_character_1040",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "루크?, 마리벨?",
+    "name": "actor@name@루크?, 마리벨?",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아우성",
+    "name": "actor@name@아우성",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "델랑",
+    "name": "actor@name@델랑",
+    "spine": "30000",
+    "portrait_mini": "face_character_30000",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "헌병 A",
+    "name": "actor@name@헌병 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "헌병 B",
+    "name": "actor@name@헌병 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "헌병들",
+    "name": "actor@name@헌병들",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "간수",
+    "name": "actor@name@간수",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "니아, 오웬",
+    "name": "actor@name@니아, 오웬",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "오웬, 니아",
+    "name": "actor@name@오웬, 니아",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "오웬, 레노아",
+    "name": "actor@name@오웬, 레노아",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "레노아, 오웬",
+    "name": "actor@name@레노아, 오웬",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "니아, 베로니카",
+    "name": "actor@name@니아, 베로니카",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "방송",
+    "name": "actor@name@방송",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "하르모니아",
+    "name": "actor@name@하르모니아",
+    "spine": "30025",
+    "portrait_mini": "face_character_30025",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "헌병",
+    "name": "actor@name@헌병",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "외계인 A",
+    "name": "actor@name@외계인 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "외계인 B",
+    "name": "actor@name@외계인 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이 A",
+    "name": "actor@name@아이 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이 B",
+    "name": "actor@name@아이 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이 C",
+    "name": "actor@name@아이 C",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이들",
+    "name": "actor@name@아이들",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "코왈스키 경",
+    "name": "actor@name@코왈스키 경",
+    "spine": "30027",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "블랙 스완",
+    "name": "actor@name@블랙 스완",
+    "spine": "30026",
+    "portrait_mini": "face_character_30026",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "???",
+    "name": "actor@name@???",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아버지",
+    "name": "actor@name@아버지",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "두 사람",
+    "name": "actor@name@두 사람",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "요원들",
+    "name": "actor@name@요원들",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "닥터모수스",
+    "name": "actor@name@닥터모수스",
+    "spine": "2302101",
+    "portrait_mini": "face_character_2302101",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "펠티온 연구소장",
+    "name": "actor@name@펠티온 연구소장",
+    "spine": "30005",
+    "portrait_mini": "face_character_30005",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "펠티온 연구원",
+    "name": "actor@name@펠티온 연구원",
+    "spine": "30004",
+    "portrait_mini": "face_character_30004",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "펠티온 군대",
+    "name": "actor@name@펠티온 군대",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "실험체 A",
+    "name": "actor@name@실험체 A",
+    "spine": "1052_01",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "1052"
+  },
+  {
+    "id": "실험체 B",
+    "name": "actor@name@실험체 B",
+    "spine": "1052_01",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "1052"
+  },
+  {
+    "id": "레다",
+    "name": "actor@name@레다",
+    "spine": "30011",
+    "portrait_mini": "face_character_30011",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "안내 시스템",
+    "name": "actor@name@안내 시스템",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "안내 멘트",
+    "name": "actor@name@안내 멘트",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "빙룡 아가르타",
+    "name": "actor@name@빙룡 아가르타",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "펠티온 시스템",
+    "name": "actor@name@펠티온 시스템",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "야크라",
+    "name": "actor@name@야크라",
+    "spine": "30015",
+    "portrait_mini": "face_character_30015",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "작은 괴물",
+    "name": "actor@name@작은 괴물",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "로웨나",
+    "name": "actor@name@로웨나",
+    "spine": "1053",
+    "portrait_mini": "face_character_1053",
+    "fmod_character_key": "1053"
+  },
+  {
+    "id": "넬린",
+    "name": "actor@name@넬린",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "후드 쓴 남성",
+    "name": "actor@name@후드 쓴 남성",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "에린",
+    "name": "actor@name@에린",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "호를리",
+    "name": "actor@name@호를리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "헤매이는 백",
+    "name": "actor@name@헤매이는 백",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "동료 A",
+    "name": "actor@name@동료 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "동료 B",
+    "name": "actor@name@동료 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "동료 C",
+    "name": "actor@name@동료 C",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "해적",
+    "name": "actor@name@해적",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "테드",
+    "name": "actor@name@테드",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "바텐더",
+    "name": "actor@name@바텐더",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "마음 속 휴고",
+    "name": "actor@name@마음 속 휴고",
+    "spine": "1043",
+    "portrait_mini": "face_character_1043",
+    "fmod_character_key": "1043"
+  },
+  {
+    "id": "라나",
+    "name": "actor@name@라나",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "이스켄더 비서",
+    "name": "actor@name@이스켄더 비서",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "달리파",
+    "name": "actor@name@달리파",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "후드를 쓴 신도",
+    "name": "actor@name@후드를 쓴 신도",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "후드를 쓴 신도 A",
+    "name": "actor@name@후드를 쓴 신도 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "후드를 쓴 신도 B",
+    "name": "actor@name@후드를 쓴 신도 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "벨렌",
+    "name": "actor@name@벨렌",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "전투 노예 A",
+    "name": "actor@name@전투 노예 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "전투 노예 B",
+    "name": "actor@name@전투 노예 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "여행객 A",
+    "name": "actor@name@여행객 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "여행객 B",
+    "name": "actor@name@여행객 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "수집품 상인",
+    "name": "actor@name@수집품 상인",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "클라인 제로팀",
+    "name": "actor@name@클라인 제로팀",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "클라인 알파팀",
+    "name": "actor@name@클라인 알파팀",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "납치된 사람들 A",
+    "name": "actor@name@납치된 사람들 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "납치된 사람들 B",
+    "name": "actor@name@납치된 사람들 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "납치된 사람들 C",
+    "name": "actor@name@납치된 사람들 C",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "클라인 본부",
+    "name": "actor@name@클라인 본부",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "클라인 바이오 비서",
+    "name": "actor@name@클라인 바이오 비서",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "클라인 바이오 대표",
+    "name": "actor@name@클라인 바이오 대표",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "클라인 조사팀의 녹음",
+    "name": "actor@name@클라인 조사팀의 녹음",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "외주 암살 팀원",
+    "name": "actor@name@외주 암살 팀원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "클라인 협상가",
+    "name": "actor@name@클라인 협상가",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "갇힌 사람 A",
+    "name": "actor@name@갇힌 사람 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "갇힌 사람 B",
+    "name": "actor@name@갇힌 사람 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "도망치던 소녀",
+    "name": "actor@name@도망치던 소녀",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "생체 전투 노예",
+    "name": "actor@name@생체 전투 노예",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "D16",
+    "name": "actor@name@D16",
+    "spine": "1054",
+    "portrait_mini": "face_character_1054",
+    "fmod_character_key": "1054"
+  },
+  {
+    "id": "연구팀장",
+    "name": "actor@name@연구팀장",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "요원 A",
+    "name": "actor@name@요원 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "요원 B",
+    "name": "actor@name@요원 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "흐린 기억",
+    "name": "actor@name@흐린 기억",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "디아이",
+    "name": "actor@name@디아이",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "벤데타",
+    "name": "actor@name@벤데타",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "연구원 A",
+    "name": "actor@name@연구원 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "연구원 B",
+    "name": "actor@name@연구원 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "레너드",
+    "name": "actor@name@레너드",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "미아",
+    "name": "actor@name@미아",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "사업팀 팀장",
+    "name": "actor@name@사업팀 팀장",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아나운서",
+    "name": "actor@name@아나운서",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "회사원 A",
+    "name": "actor@name@회사원 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "수리점원",
+    "name": "actor@name@수리점원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "이리나",
+    "name": "actor@name@이리나",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이슐렌의 어머니",
+    "name": "actor@name@아이슐렌의 어머니",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이슐렌의 아버지",
+    "name": "actor@name@아이슐렌의 아버지",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "가주",
+    "name": "actor@name@가주",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "이노스 A",
+    "name": "actor@name@이노스 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "이노스 B",
+    "name": "actor@name@이노스 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "학생 A",
+    "name": "actor@name@학생 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "학생 B",
+    "name": "actor@name@학생 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "행인 A",
+    "name": "actor@name@행인 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "행인 B",
+    "name": "actor@name@행인 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "괴한",
+    "name": "actor@name@괴한",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "선생님",
+    "name": "actor@name@선생님",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "의사",
+    "name": "actor@name@의사",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "케이의 엄마",
+    "name": "actor@name@케이의 엄마",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "어린 레일린",
+    "name": "actor@name@어린 레일린",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "엄마 인형",
+    "name": "actor@name@엄마 인형",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아빠 인형",
+    "name": "actor@name@아빠 인형",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이",
+    "name": "actor@name@아이",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "레일린의 엄마",
+    "name": "actor@name@레일린의 엄마",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "레일린의 아빠",
+    "name": "actor@name@레일린의 아빠",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "변종 혈우충",
+    "name": "actor@name@변종 혈우충",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "통신병 A",
+    "name": "actor@name@통신병 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "통신병 B",
+    "name": "actor@name@통신병 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "퐁포코",
+    "name": "actor@name@퐁포코",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "여행객",
+    "name": "actor@name@여행객",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "불량배",
+    "name": "actor@name@불량배",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "마을사람 A",
+    "name": "actor@name@마을사람 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "마을사람 B",
+    "name": "actor@name@마을사람 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "루아나",
+    "name": "actor@name@루아나",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "가게 주인",
+    "name": "actor@name@가게 주인",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "뱀파이어 손님 A",
+    "name": "actor@name@뱀파이어 손님 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "뱀파이어 손님 B",
+    "name": "actor@name@뱀파이어 손님 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "바토리 교도 A",
+    "name": "actor@name@바토리 교도 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "바토리 교도 B",
+    "name": "actor@name@바토리 교도 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "바토리 교도 C",
+    "name": "actor@name@바토리 교도 C",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "교주",
+    "name": "actor@name@교주",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "의사 A",
+    "name": "actor@name@의사 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "간호사 A",
+    "name": "actor@name@간호사 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "제인",
+    "name": "actor@name@제인",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "광고",
+    "name": "actor@name@광고",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "론",
+    "name": "actor@name@론",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "펠티온 뉴스",
+    "name": "actor@name@펠티온 뉴스",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "비서",
+    "name": "actor@name@비서",
+    "spine": "30004",
+    "portrait_mini": "face_character_30004",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "카시우스 A",
+    "name": "actor@name@카시우스 A",
+    "spine": "1049",
+    "portrait_mini": "face_character_1049",
+    "fmod_character_key": "1049"
+  },
+  {
+    "id": "카시우스 B",
+    "name": "actor@name@카시우스 B",
+    "spine": "1049",
+    "portrait_mini": "face_character_1049",
+    "fmod_character_key": "1049"
+  },
+  {
+    "id": "의료진 A",
+    "name": "actor@name@의료진 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "의료진 B",
+    "name": "actor@name@의료진 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "항행 관측자",
+    "name": "actor@name@항행 관측자",
+    "spine": "30006",
+    "portrait_mini": "face_character_30006",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "해적단 경비 A",
+    "name": "actor@name@해적단 경비 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "해적단 경비 B",
+    "name": "actor@name@해적단 경비 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "해적단 통신원 A",
+    "name": "actor@name@해적단 통신원 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "해적단 통신원 B",
+    "name": "actor@name@해적단 통신원 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "해적단 선장",
+    "name": "actor@name@해적단 선장",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "묶인 사람들",
+    "name": "actor@name@묶인 사람들",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "에이든",
+    "name": "actor@name@에이든",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "다 부서진 기계",
+    "name": "actor@name@다 부서진 기계",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "수리된 기계",
+    "name": "actor@name@수리된 기계",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "킴",
+    "name": "actor@name@킴",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "몬스터 A",
+    "name": "actor@name@몬스터 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "카오스 교단원 A",
+    "name": "actor@name@카오스 교단원 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "카오스 교단원 B",
+    "name": "actor@name@카오스 교단원 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "테라시온 경비요원 A",
+    "name": "actor@name@테라시온 경비요원 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "테라시온 경비요원 B",
+    "name": "actor@name@테라시온 경비요원 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "테라시온 시스템",
+    "name": "actor@name@테라시온 시스템",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "빛나는 사슴",
+    "name": "actor@name@빛나는 사슴",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "침략자 A",
+    "name": "actor@name@침략자 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "해적 두목",
+    "name": "actor@name@해적 두목",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "유스티티아 요원",
+    "name": "actor@name@유스티티아 요원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "꼬마 아이",
+    "name": "actor@name@꼬마 아이",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이의 엄마",
+    "name": "actor@name@아이의 엄마",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "다친 남성",
+    "name": "actor@name@다친 남성",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "니나",
+    "name": "actor@name@니나",
+    "spine": "30016",
+    "portrait_mini": "face_character_30016",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "마을 주민 A",
+    "name": "actor@name@마을 주민 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "마을 리더",
+    "name": "actor@name@마을 리더",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "약탈자 두목",
+    "name": "actor@name@약탈자 두목",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "약탈자 졸개",
+    "name": "actor@name@약탈자 졸개",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "조사원",
+    "name": "actor@name@조사원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "블랙독",
+    "name": "actor@name@블랙독",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "우주 해적 A",
+    "name": "actor@name@우주 해적 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "우주 해적 B",
+    "name": "actor@name@우주 해적 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "가게 사장 A",
+    "name": "actor@name@가게 사장 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "조니",
+    "name": "actor@name@조니",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "다크 스타 오퍼레이터",
+    "name": "actor@name@다크 스타 오퍼레이터",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이언 레인 장교",
+    "name": "actor@name@아이언 레인 장교",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이언 레인 병사 A",
+    "name": "actor@name@아이언 레인 병사 A",
+    "spine": "30001",
+    "portrait_mini": "face_character_30001",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이언 레인 병사 B",
+    "name": "actor@name@아이언 레인 병사 B",
+    "spine": "30001",
+    "portrait_mini": "face_character_30001",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이언 레인 병사 C",
+    "name": "actor@name@아이언 레인 병사 C",
+    "spine": "30001",
+    "portrait_mini": "face_character_30001",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아니카의 소대장",
+    "name": "actor@name@아니카의 소대장",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "첫 번째 쪽지",
+    "name": "actor@name@첫 번째 쪽지",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "유령?",
+    "name": "actor@name@유령?",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "두 번째 쪽지",
+    "name": "actor@name@두 번째 쪽지",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "세 번째 쪽지",
+    "name": "actor@name@세 번째 쪽지",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "정체불명의 소녀",
+    "name": "actor@name@정체불명의 소녀",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "GA01",
+    "name": "actor@name@GA01",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "NA02",
+    "name": "actor@name@NA02",
+    "spine": "1052_01",
+    "portrait_mini": "face_character_1052_01",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "딜리파",
+    "name": "actor@name@딜리파",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "휴고_후드",
+    "name": "actor@name@휴고_후드",
+    "spine": "1043",
+    "portrait_mini": "face_character_1043",
+    "fmod_character_key": "1043"
+  },
+  {
+    "id": "실험체A의 지룡",
+    "name": "actor@name@실험체A의 지룡",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "경비원",
+    "name": "actor@name@경비원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "퀸토",
+    "name": "actor@name@퀸토",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "테라시온 의사",
+    "name": "actor@name@테라시온 의사",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "호기심 많은 손님",
+    "name": "actor@name@호기심 많은 손님",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "메이드 카페 교육관",
+    "name": "actor@name@메이드 카페 교육관",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "뉴스 앵커",
+    "name": "actor@name@뉴스 앵커",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "경품 안내원",
+    "name": "actor@name@경품 안내원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "어린 오를레아",
+    "name": "actor@name@어린 오를레아",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "엄마",
+    "name": "actor@name@엄마",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "마을 사람 A",
+    "name": "actor@name@마을 사람 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "마을 사람 B",
+    "name": "actor@name@마을 사람 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "마을 사람 C",
+    "name": "actor@name@마을 사람 C",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "도미니코",
+    "name": "actor@name@도미니코",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "기사단 리더",
+    "name": "actor@name@기사단 리더",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "기사단 A",
+    "name": "actor@name@기사단 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "기사단 B",
+    "name": "actor@name@기사단 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "기사단 B?",
+    "name": "actor@name@기사단 B?",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "생존자",
+    "name": "actor@name@생존자",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "묶인 남성",
+    "name": "actor@name@묶인 남성",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "십자경",
+    "name": "actor@name@십자경",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "생체 병기",
+    "name": "actor@name@생체 병기",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "코스몹티콘 전투원",
+    "name": "actor@name@코스몹티콘 전투원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "코스몹티콘 전투원 A",
+    "name": "actor@name@코스몹티콘 전투원 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "코스몹티콘 전투원 B",
+    "name": "actor@name@코스몹티콘 전투원 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "코스몹티콘 사무원",
+    "name": "actor@name@코스몹티콘 사무원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "유피나의 일기",
+    "name": "actor@name@유피나의 일기",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "코스몹티콘 간부",
+    "name": "actor@name@코스몹티콘 간부",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "거대한 괴물",
+    "name": "actor@name@거대한 괴물",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "무전기",
+    "name": "actor@name@무전기",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "건축 기계",
+    "name": "actor@name@건축 기계",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "제프",
+    "name": "actor@name@제프",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "헬하운드 경비원",
+    "name": "actor@name@헬하운드 경비원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "헬하운드 보스",
+    "name": "actor@name@헬하운드 보스",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "헬하운드 비서",
+    "name": "actor@name@헬하운드 비서",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "헬하운드 요원",
+    "name": "actor@name@헬하운드 요원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "용병단원 A",
+    "name": "actor@name@용병단원 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "용병단원 B",
+    "name": "actor@name@용병단원 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "탐지 기계",
+    "name": "actor@name@탐지 기계",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "정체불명의 용병단 A",
+    "name": "actor@name@정체불명의 용병단 A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "정체불명의 용병단 B",
+    "name": "actor@name@정체불명의 용병단 B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "도서관 사서",
+    "name": "actor@name@도서관 사서",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "짜증난 점원",
+    "name": "actor@name@짜증난 점원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "친절한 서버",
+    "name": "actor@name@친절한 서버",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "미카의 편지",
+    "name": "actor@name@미카의 편지",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "산책하던 신도 A",
+    "name": "actor@name@산책하던 신도 A",
+    "spine": "30021",
+    "portrait_mini": "face_character_30021",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "산책하던 신도 B",
+    "name": "actor@name@산책하던 신도 B",
+    "spine": "30022",
+    "portrait_mini": "face_character_30022",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "엘로이즈",
+    "name": "actor@name@엘로이즈",
+    "spine": "20027",
+    "portrait_mini": "face_character_20027",
+    "fmod_character_key": "20027"
+  },
+  {
+    "id": "캐로티",
+    "name": "actor@name@캐로티",
+    "spine": "20036",
+    "portrait_mini": "face_character_20036",
+    "fmod_character_key": "20036"
+  },
+  {
+    "id": "티나",
+    "name": "actor@name@티나",
+    "spine": "20038",
+    "portrait_mini": "face_character_20038",
+    "fmod_character_key": "20038"
+  },
+  {
+    "id": "소녀의 목소리",
+    "name": "actor@name@소녀의 목소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "누군가의 목소리",
+    "name": "actor@name@누군가의 목소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "테네브리아",
+    "name": "actor@name@테네브리아",
+    "spine": "1069",
+    "portrait_mini": "face_character_1069",
+    "fmod_character_key": "1069"
+  },
+  {
+    "id": "소속사 사장",
+    "name": "actor@name@소속사 사장",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "M",
+    "name": "actor@name@M",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "눈치 빠른 여자",
+    "name": "actor@name@눈치 빠른 여자",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "눈치 빠른 남자",
+    "name": "actor@name@눈치 빠른 남자",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "차분한 목소리",
+    "name": "actor@name@차분한 목소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "팬들의 환호",
+    "name": "actor@name@팬들의 환호",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "평론가의 목소리",
+    "name": "actor@name@평론가의 목소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "안드로이드 바텐더",
+    "name": "actor@name@안드로이드 바텐더",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "테네브리아의 매니저",
+    "name": "actor@name@테네브리아의 매니저",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "몰려든 시민들",
+    "name": "actor@name@몰려든 시민들",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "환호하는 관객들",
+    "name": "actor@name@환호하는 관객들",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "영상 속 니아",
+    "name": "actor@name@영상 속 니아",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "영상 댓글",
+    "name": "actor@name@영상 댓글",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "테네브리아 영상",
+    "name": "actor@name@홍보 영상 속 테네브리아",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "현장 스태프",
+    "name": "actor@name@현장 스태프",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "실시간 영상 댓글",
+    "name": "actor@name@실시간 영상 댓글",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "영상 속 아리아",
+    "name": "actor@name@영상 속 아리아",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "영상 자막",
+    "name": "actor@name@영상 자막",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "자전거 수리공",
+    "name": "actor@name@자전거 수리공",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "카일론",
+    "name": "actor@name@카일론",
+    "spine": "1064",
+    "portrait_mini": "face_character_1064",
+    "fmod_character_key": "1064"
+  },
+  {
+    "id": "카일론 정면",
+    "name": "actor@name@카일론 정면",
+    "spine": "1064_front",
+    "portrait_mini": "face_character_1064",
+    "fmod_character_key": "1064"
+  },
+  {
+    "id": "아서",
+    "name": "actor@name@아서",
+    "spine": "1063",
+    "portrait_mini": "face_character_1063",
+    "fmod_character_key": "1063"
+  },
+  {
+    "id": "과거의 치즈루",
+    "name": "actor@name@과거의 치즈루",
+    "spine": "1060",
+    "portrait_mini": "face_character_1060",
+    "fmod_character_key": "1060"
+  },
+  {
+    "id": "가게 점원",
+    "name": "actor@name@가게 점원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "의상 대여점 사장",
+    "name": "actor@name@의상 대여점 사장",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "카를의 목소리",
+    "name": "actor@name@카를의 목소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "점원",
+    "name": "actor@name@점원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "인베이더 보스",
+    "name": "actor@name@인베이더 보스",
+    "spine": "1001009",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "통행 관리 요원",
+    "name": "actor@name@통행 관리 요원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "문밖 목소리",
+    "name": "actor@name@문밖에서 들리는 목소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "니아의 목소리",
+    "name": "actor@name@니아의 목소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "고양이",
+    "name": "actor@name@고양이",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "변조된 목소리",
+    "name": "actor@name@변조된 목소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "시스템 음성",
+    "name": "actor@name@시스템 음성",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "앤야",
+    "name": "actor@name@앤야",
+    "spine": "30017_01",
+    "portrait_mini": "face_character_30017_01",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "앤야2",
+    "name": "actor@name@앤야2",
+    "spine": "30017",
+    "portrait_mini": "face_character_30017",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "시스템 메시지",
+    "name": "actor@name@시스템 메시지",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "쓰러지는 몬스터",
+    "name": "actor@name@쓰러지는 몬스터",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "폭주하는 몬스터",
+    "name": "actor@name@폭주하는 몬스터",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "멀리서 들리는 소리",
+    "name": "actor@name@멀리서 들리는 소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "소대원의 목소리",
+    "name": "actor@name@소대원의 목소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "실레이마의 노래",
+    "name": "actor@name@실레이마의 노래",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "에베르",
+    "name": "actor@name@에베르",
+    "spine": "",
+    "portrait_mini": "",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "마리아",
+    "name": "actor@name@마리아",
+    "spine": "30037",
+    "portrait_mini": "face_character_30037",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "모수스",
+    "name": "actor@name@모수스",
+    "spine": "2302101",
+    "portrait_mini": "face_character_2302101",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "라셀리스",
+    "name": "actor@name@라셀리스",
+    "spine": "",
+    "portrait_mini": "",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "릴리안",
+    "name": "actor@name@릴리안",
+    "spine": "20033",
+    "portrait_mini": "face_character_20033",
+    "fmod_character_key": "20033"
+  },
+  {
+    "id": "사탕점 종이",
+    "name": "actor@name@사탕점 종이",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "뉴스 기사",
+    "name": "actor@name@뉴스 기사",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "울프 소대원",
+    "name": "actor@name@울프 소대원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "바위 소대장",
+    "name": "actor@name@바위 소대장",
+    "spine": "30002",
+    "portrait_mini": "face_character_30002",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "비웃는 소대원",
+    "name": "actor@name@비웃는 소대원",
+    "spine": "3002",
+    "portrait_mini": "face_character_30002",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "모욕하는 소대원",
+    "name": "actor@name@모욕하는 소대원",
+    "spine": "30001",
+    "portrait_mini": "face_character_30001",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이언 레인 연구원",
+    "name": "actor@name@아이언 레인 연구원",
+    "spine": "30002",
+    "portrait_mini": "face_character_30002",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "로저 스카",
+    "name": "actor@name@로저 스카",
+    "spine": "",
+    "portrait_mini": "",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "충실한 부하",
+    "name": "actor@name@충실한 부하",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "겁먹은 부하",
+    "name": "actor@name@겁먹은 부하",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "소리치는 부하",
+    "name": "actor@name@소리치는 부하",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "카프리",
+    "name": "actor@name@카프리",
+    "spine": "20028",
+    "portrait_mini": "face_character_20028",
+    "fmod_character_key": "20028"
+  },
+  {
+    "id": "스칼렛",
+    "name": "actor@name@스칼렛",
+    "spine": "20034",
+    "portrait_mini": "face_character_20034",
+    "fmod_character_key": "20034"
+  },
+  {
+    "id": "간호사 목소리",
+    "name": "actor@name@간호사 목소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "의사 목소리",
+    "name": "actor@name@의사 목소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "일레인",
+    "name": "actor@name@일레인",
+    "spine": "30038",
+    "portrait_mini": "face_character_30038",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "일레인2",
+    "name": "actor@name@일레인2",
+    "spine": "30038_01",
+    "portrait_mini": "face_character_30038",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "오웬의 엄마",
+    "name": "actor@name@오웬의 엄마",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "어린 오웬",
+    "name": "actor@name@어린 오웬",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "루이스",
+    "name": "actor@name@루이스",
+    "spine": "30039",
+    "portrait_mini": "face_character_30039",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "브리아",
+    "name": "actor@name@브리아",
+    "spine": "20021",
+    "portrait_mini": "face_character_20021",
+    "fmod_character_key": "20021"
+  },
+  {
+    "id": "루스쿠스",
+    "name": "actor@name@루스쿠스",
+    "spine": "",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "데포르사",
+    "name": "actor@name@데포르사",
+    "spine": "",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "정체불명의 괴수",
+    "name": "actor@name@정체불명의 괴수",
+    "spine": "",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "수수께끼의 남자",
+    "name": "actor@name@수수께끼의 남자",
+    "spine": "1064",
+    "portrait_mini": "face_character_1064",
+    "fmod_character_key": "1064"
+  },
+  {
+    "id": "수수께끼의 여자",
+    "name": "actor@name@수수께끼의 여자",
+    "spine": "20021",
+    "portrait_mini": "face_character_20021",
+    "fmod_character_key": "20021"
+  },
+  {
+    "id": "2번 의원",
+    "name": "actor@name@2번 의원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "3번 의원",
+    "name": "actor@name@3번 의원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "4번 의원",
+    "name": "actor@name@4번 의원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "7번 의원",
+    "name": "actor@name@7번 의원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "8번 의원",
+    "name": "actor@name@8번 의원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "황제",
+    "name": "actor@name@황제",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "6번 의원",
+    "name": "actor@name@6번 의원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "엘릭",
+    "name": "actor@name@엘릭",
+    "spine": "30041",
+    "portrait_mini": "face_character_30041",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "전송실 관리원",
+    "name": "actor@name@전송실 관리원",
+    "spine": "",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아스나",
+    "name": "actor@name@아스나",
+    "spine": "30056",
+    "portrait_mini": "face_character_30056",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "임무 보고",
+    "name": "actor@name@임무 보고",
+    "spine": "",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "울프 소대",
+    "name": "actor@name@울프 소대",
+    "spine": "",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "엘베라 안내원",
+    "name": "actor@name@엘베라 안내원",
+    "spine": "",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "종업원",
+    "name": "actor@name@종업원",
+    "spine": "",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "의문의 거인",
+    "name": "actor@name@의문의 거인",
+    "spine": "",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "코주부 할아버지",
+    "name": "actor@name@코주부 할아버지",
+    "spine": "30043",
+    "portrait_mini": "face_character_30043",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "올리브",
+    "name": "actor@name@올리브",
+    "spine": "30043",
+    "portrait_mini": "face_character_30043",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "쥬다스",
+    "name": "actor@name@쥬다스",
+    "spine": "30035",
+    "portrait_mini": "face_character_30035",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "남성 목소리",
+    "name": "actor@name@남성 목소리",
+    "spine": "",
+    "portrait_mini": "",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "지나가던 순례자",
+    "name": "actor@name@지나가던 순례자",
+    "spine": "",
+    "portrait_mini": "",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "출입국 직원",
+    "name": "actor@name@출입국 직원",
+    "spine": "",
+    "portrait_mini": "",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "기사 단장",
+    "name": "actor@name@기사 단장",
+    "spine": "",
+    "portrait_mini": "face_character_30036",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "루셰",
+    "name": "actor@name@루셰",
+    "spine": "30036",
+    "portrait_mini": "face_character_30036",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아젤란테",
+    "name": "actor@name@아젤란테",
+    "spine": "30042",
+    "portrait_mini": "face_character_30042",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "로엔",
+    "name": "actor@name@로엔",
+    "spine": "",
+    "portrait_mini": "",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "제 8 사도",
+    "name": "actor@name@제 8 사도",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "제 2 사도",
+    "name": "actor@name@제 2 사도",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "제 10 사도",
+    "name": "actor@name@제 10 사도",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "제 4 사도",
+    "name": "actor@name@제 4 사도",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "제 6 사도",
+    "name": "actor@name@제 6 사도",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "9번 의원",
+    "name": "actor@name@9번 의원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "5번 의원",
+    "name": "actor@name@5번 의원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "셀레나의 메세지",
+    "name": "actor@name@셀레나의 메세지",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "탄식하는 집정관",
+    "name": "actor@name@탄식하는 집정관",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "호들갑스러운 집정관",
+    "name": "actor@name@호들갑스러운 집정관",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "의심하는 집정관",
+    "name": "actor@name@의심하는 집정관",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "정중한 집정관",
+    "name": "actor@name@정중한 집정관",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "제 1 사도",
+    "name": "actor@name@제 1 사도",
+    "spine": "",
+    "portrait_mini": "",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "망토 루셰",
+    "name": "actor@name@망토 루셰",
+    "spine": "30036_01",
+    "portrait_mini": "face_character_30036",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "처음 만나는 소녀",
+    "name": "actor@name@처음 만나는 소녀",
+    "spine": "30017_01",
+    "portrait_mini": "face_character_30017_01",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "간호사",
+    "name": "actor@name@간호사",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "위엄 있는 남자",
+    "name": "actor@name@위엄 있는 남자",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "차분한 여자",
+    "name": "actor@name@차분한 여자",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "루크2",
+    "name": "actor@name@루크2",
+    "spine": "1004",
+    "portrait_mini": "face_character_1004",
+    "fmod_character_key": "1004"
+  },
+  {
+    "id": "루카스2",
+    "name": "actor@name@루카스2",
+    "spine": "1021",
+    "portrait_mini": "face_character_1021",
+    "fmod_character_key": "1021"
+  },
+  {
+    "id": "사라2",
+    "name": "actor@name@사라2",
+    "spine": "1020",
+    "portrait_mini": "face_character_1020",
+    "fmod_character_key": "1020"
+  },
+  {
+    "id": "카시우스2",
+    "name": "actor@name@카시우스2",
+    "spine": "1049",
+    "portrait_mini": "face_character_1049",
+    "fmod_character_key": "1049"
+  },
+  {
+    "id": "안드로이드 BSPD-84039",
+    "name": "actor@name@안드로이드 BSPD-84039",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "웨스트매컷",
+    "name": "actor@name@웨스트매컷",
+    "spine": "30044",
+    "portrait_mini": "face_character_30044",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아스테리아",
+    "name": "actor@name@아스테리아",
+    "spine": "30045",
+    "portrait_mini": "face_character_30045",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "유피나2",
+    "name": "actor@name@유피나2",
+    "spine": "1054",
+    "portrait_mini": "face_character_1054",
+    "fmod_character_key": "1054"
+  },
+  {
+    "id": "다크 스타 선원",
+    "name": "actor@name@다크 스타 선원",
+    "spine": "30057",
+    "portrait_mini": "face_character_30057",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "신도들의 목소리",
+    "name": "actor@name@신도들의 목소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "관을 진 신관",
+    "name": "actor@name@관을 진 신관",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "기도하는 신도",
+    "name": "actor@name@기도하는 신도",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "송곳을 든 신도",
+    "name": "actor@name@송곳을 든 신도",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "경전을 먹는 신도",
+    "name": "actor@name@경전을 먹는 신도",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "제물",
+    "name": "actor@name@제물",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아스나?",
+    "name": "actor@name@아스나?",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "피에 젖은 여인",
+    "name": "actor@name@피에 젖은 여인",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "짓뭉개진 살덩이",
+    "name": "actor@name@짓뭉개진 살덩이",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "니노",
+    "name": "actor@name@니노",
+    "spine": "30062",
+    "portrait_mini": "face_character_30062",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "엔지니어 민간",
+    "name": "actor@name@엔지니어로 보이는 민간인",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "민간인 아이",
+    "name": "actor@name@민간인 아이",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "I.C.O",
+    "name": "actor@name@I.C.O",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "피에 젖은 남자",
+    "name": "actor@name@피에 젖은 남자",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "의문의 소녀",
+    "name": "actor@name@의문의 소녀",
+    "spine": "30017_01",
+    "portrait_mini": "face_character_30017_01",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "테라시온 수송대",
+    "name": "actor@name@테라시온 수송대",
+    "spine": "30019",
+    "portrait_mini": "face_character_30019",
+    "fmod_character_key": ""
+  },
+  {
+    "id": "아이의 부모",
+    "name": "actor@name@아이의 부모",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "어린 하루",
+    "name": "actor@name@어린 하루",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아카데미 교사",
+    "name": "actor@name@아카데미 교사",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "테라시온 구조원 1",
+    "name": "actor@name@테라시온 구조원 1",
+    "spine": "30021",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "테라시온 구조원 2",
+    "name": "actor@name@테라시온 구조원 2",
+    "spine": "30019",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "하루의 엄마",
+    "name": "actor@name@하루의 엄마",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "하루의 동생",
+    "name": "actor@name@하루의 동생",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "테라시온 의무관",
+    "name": "actor@name@테라시온 의무관",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "안내 방송",
+    "name": "actor@name@안내 방송",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "생존자 아이",
+    "name": "actor@name@생존자 아이",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "유일한 생존자",
+    "name": "actor@name@유일한 생존자",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "생존자 아이?",
+    "name": "actor@name@생존자 아이?",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "말랑이",
+    "name": "actor@name@말랑이",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "튼튼이",
+    "name": "actor@name@튼튼이",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "날렵이",
+    "name": "actor@name@날렵이",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "근위병",
+    "name": "actor@name@근위병",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "서기관",
+    "name": "actor@name@서기관",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "안내원",
+    "name": "actor@name@안내원",
+    "spine": "30073",
+    "portrait_mini": "face_character_30073",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아르키아논 시스템",
+    "name": "actor@name@시스템 음성 - 아르키아논",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "파르테나",
+    "name": "actor@name@파르테나",
+    "spine": "30074",
+    "portrait_mini": "face_character_30074",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "작전실장",
+    "name": "actor@name@작전실장",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "기품있는 목소리",
+    "name": "actor@name@기품있는 목소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "노인1",
+    "name": "actor@name@노인1",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "노인2",
+    "name": "actor@name@노인2",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "중년1",
+    "name": "actor@name@중년1",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "중년2",
+    "name": "actor@name@중년2",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "젊은이1",
+    "name": "actor@name@젊은이1",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "젊은이2",
+    "name": "actor@name@젊은이2",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "젊은 남자",
+    "name": "actor@name@젊은 남자",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "크리스티앙",
+    "name": "actor@name@크리스티앙",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "다프네",
+    "name": "actor@name@다프네",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "젊은 여자",
+    "name": "actor@name@젊은 여자",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "헤이븐 오퍼레이터",
+    "name": "actor@name@헤이븐 오퍼레이터",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "오퍼레이터B",
+    "name": "actor@name@오퍼레이터B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "십자회 오퍼레이터",
+    "name": "actor@name@성전십자회 오퍼레이터",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "위엄있는 목소리",
+    "name": "actor@name@위엄있는 목소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "레테",
+    "name": "actor@name@레테",
+    "spine": "30073",
+    "portrait_mini": "face_character_30073",
+    "fmod_character_key": "30073"
+  },
+  {
+    "id": "기사단원",
+    "name": "actor@name@기사단원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "감찰부장",
+    "name": "actor@name@감찰부장",
+    "spine": "30078",
+    "portrait_mini": "face_character_30078",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "미니 게임 안내원",
+    "name": "actor@name@미니 게임 안내원",
+    "spine": "30021",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "차가운 목소리",
+    "name": "actor@name@차가운 목소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "뿔이 달린 여성",
+    "name": "actor@name@뿔이 달린 여성",
+    "spine": "30000",
+    "portrait_mini": "face_character_30000",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "병약한 소녀",
+    "name": "actor@name@병약한 소녀",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "정체불명의 목소리",
+    "name": "actor@name@정체불명의 목소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "짜증난 훈련병",
+    "name": "actor@name@짜증난 훈련병",
+    "spine": "30001",
+    "portrait_mini": "face_character_30001",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "느긋한 훈련병",
+    "name": "actor@name@느긋한 훈련병",
+    "spine": "30001",
+    "portrait_mini": "face_character_30001",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "거만한 훈련병",
+    "name": "actor@name@거만한 훈련병",
+    "spine": "30001",
+    "portrait_mini": "face_character_30001",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이언 레인 지휘관",
+    "name": "actor@name@아이언 레인 지휘관",
+    "spine": "30002",
+    "portrait_mini": "face_character_30002",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아이언 레인 퍼스트",
+    "name": "actor@name@아이언 레인 퍼스트",
+    "spine": "30077",
+    "portrait_mini": "face_character_30077",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "그레기온",
+    "name": "actor@name@그레기온",
+    "spine": "30077",
+    "portrait_mini": "face_character_30077",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "어린 루크",
+    "name": "actor@name@어린 루크",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "어린 루카스",
+    "name": "actor@name@어린 루카스",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "훈련병 일동",
+    "name": "actor@name@훈련병 일동",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "베테랑 간수",
+    "name": "actor@name@베테랑 간수",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "젊은 간수",
+    "name": "actor@name@젊은 간수",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "경고 음성",
+    "name": "actor@name@경고 음성",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "보좌관",
+    "name": "actor@name@보좌관",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "웅성이는 신도들",
+    "name": "actor@name@웅성이는 신도들",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "당황한 성황 후보생",
+    "name": "actor@name@당황한 성황 후보생",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "흥분한 성황 후보생",
+    "name": "actor@name@흥분한 성황 후보생",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "예민한 성황 후보생",
+    "name": "actor@name@예민한 성황 후보생",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "새로운 훈련병",
+    "name": "actor@name@새로운 훈련병",
+    "spine": "30001",
+    "portrait_mini": "face_character_30001",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "작은 소녀",
+    "name": "actor@name@작은 소녀",
+    "spine": "1040",
+    "portrait_mini": "face_character_1040",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "키아라",
+    "name": "actor@name@키아라",
+    "spine": "20030",
+    "portrait_mini": "face_character_20030",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "검은 머리의 소녀",
+    "name": "actor@name@검은 머리의 소녀",
+    "spine": "20030",
+    "portrait_mini": "face_character_20030",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "엠마",
+    "name": "actor@name@엠마",
+    "spine": "30080",
+    "portrait_mini": "face_character_30080",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "여성의 목소리",
+    "name": "actor@name@여성의 목소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "소대원",
+    "name": "actor@name@소대원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "과거의 목소리",
+    "name": "actor@name@과거의 목소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "소대원 A",
+    "name": "actor@name@소대원 A",
+    "spine": "30081",
+    "portrait_mini": "face_character_30081",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "소대원 B",
+    "name": "actor@name@소대원 B",
+    "spine": "30081",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "소대원 C",
+    "name": "actor@name@소대원 C",
+    "spine": "30081",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "아론",
+    "name": "actor@name@아론",
+    "spine": "30081",
+    "portrait_mini": "face_character_30081",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "제이스",
+    "name": "actor@name@제이스",
+    "spine": "30081",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "크레이그",
+    "name": "actor@name@크레이그",
+    "spine": "30081",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "의뢰인",
+    "name": "actor@name@의뢰인",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "경비",
+    "name": "actor@name@경비",
+    "spine": "30057",
+    "portrait_mini": "face_character_30057",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "경비 A",
+    "name": "actor@name@경비 A",
+    "spine": "30057",
+    "portrait_mini": "face_character_30057",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "경비 B",
+    "name": "actor@name@경비 B",
+    "spine": "30057",
+    "portrait_mini": "face_character_30057",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "경비 C",
+    "name": "actor@name@경비 C",
+    "spine": "30057",
+    "portrait_mini": "face_character_30057",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "남자",
+    "name": "actor@name@남자",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "여자",
+    "name": "actor@name@여자",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "남자, 여자",
+    "name": "actor@name@남자, 여자",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "낮은 울음소리",
+    "name": "actor@name@낮은 울음소리",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "몬스터",
+    "name": "actor@name@몬스터",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "연구원",
+    "name": "actor@name@연구원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "첩보원",
+    "name": "actor@name@첩보원",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "경비병",
+    "name": "actor@name@경비병",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "세레니엘",
+    "name": "actor@name@세레니엘",
+    "spine": "30075",
+    "portrait_mini": "face_character_30075",
+    "fmod_character_key": "30075"
+  },
+  {
+    "id": "세레니엘 정면",
+    "name": "actor@name@세레니엘 정면",
+    "spine": "30075_front",
+    "portrait_mini": "face_character_30075",
+    "fmod_character_key": "30075"
+  },
+  {
+    "id": "어린 세레니엘",
+    "name": "actor@name@어린 세레니엘",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "나르쟈 정면",
+    "name": "actor@name@나르쟈 정면",
+    "spine": "1052_front",
+    "portrait_mini": "face_character_1052",
+    "fmod_character_key": "1052"
+  },
+  {
+    "id": "이츠쿠",
+    "name": "actor@name@이츠쿠",
+    "spine": "30046",
+    "portrait_mini": "face_character_30046",
+    "fmod_character_key": "30046"
+  },
+  {
+    "id": "페코",
+    "name": "actor@name@페코",
+    "spine": "30076",
+    "portrait_mini": "face_character_30076",
+    "fmod_character_key": "30076"
+  },
+  {
+    "id": "에리카",
+    "name": "actor@name@에리카",
+    "spine": "30054",
+    "portrait_mini": "face_character_30054",
+    "fmod_character_key": "30054"
+  },
+  {
+    "id": "티페라",
+    "name": "actor@name@티페라",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "베렉토르",
+    "name": "actor@name@베렉토르",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "하쿠",
+    "name": "actor@name@하쿠",
+    "spine": "30083",
+    "portrait_mini": "face_character_30083",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "제 1 연구소장",
+    "name": "actor@name@제 1 연구소장",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "카시우스의 카드",
+    "name": "actor@name@카시우스의 카드",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "흔한 범죄자",
+    "name": "actor@name@흔한 범죄자",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "연약한 동생",
+    "name": "actor@name@연약한 동생",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "쿠로카게",
+    "name": "actor@name@쿠로카게",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "테라시온 오퍼레이터",
+    "name": "actor@name@테라시온 오퍼레이터",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "세레니엘의 엄마",
+    "name": "actor@name@세레니엘의 엄마",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "소대장",
+    "name": "actor@name@소대장",
+    "spine": "30080",
+    "portrait_mini": "face_character_30080",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "어린 레노아",
+    "name": "actor@name@어린 레노아",
+    "spine": "30082",
+    "portrait_mini": "face_character_30082",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "십자회 근위병A",
+    "name": "actor@name@십자회 근위병A",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "십자회 근위병B",
+    "name": "actor@name@십자회 근위병B",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  },
+  {
+    "id": "레노아의 아버지",
+    "name": "actor@name@레노아의 아버지",
+    "spine": "NONE",
+    "portrait_mini": "NONE",
+    "fmod_character_key": "-1"
+  }
+]

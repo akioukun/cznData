@@ -1,0 +1,68 @@
+[
+  {
+    "id": "1",
+    "acr_difference_min": "0",
+    "acr_difference_max": "2",
+    "acr_pct_decrease_value": "3"
+  },
+  {
+    "id": "2",
+    "acr_difference_min": "2",
+    "acr_difference_max": "4",
+    "acr_pct_decrease_value": "6"
+  },
+  {
+    "id": "3",
+    "acr_difference_min": "4",
+    "acr_difference_max": "6",
+    "acr_pct_decrease_value": "9"
+  },
+  {
+    "id": "4",
+    "acr_difference_min": "6",
+    "acr_difference_max": "8",
+    "acr_pct_decrease_value": "12"
+  },
+  {
+    "id": "5",
+    "acr_difference_min": "8",
+    "acr_difference_max": "10",
+    "acr_pct_decrease_value": "15"
+  },
+  {
+    "id": "6",
+    "acr_difference_min": "10",
+    "acr_difference_max": "12",
+    "acr_pct_decrease_value": "18"
+  },
+  {
+    "id": "7",
+    "acr_difference_min": "12",
+    "acr_difference_max": "14",
+    "acr_pct_decrease_value": "21"
+  },
+  {
+    "id": "8",
+    "acr_difference_min": "14",
+    "acr_difference_max": "16",
+    "acr_pct_decrease_value": "24"
+  },
+  {
+    "id": "9",
+    "acr_difference_min": "16",
+    "acr_difference_max": "18",
+    "acr_pct_decrease_value": "27"
+  },
+  {
+    "id": "10",
+    "acr_difference_min": "18",
+    "acr_difference_max": "20",
+    "acr_pct_decrease_value": "30"
+  },
+  {
+    "id": "11",
+    "acr_difference_min": "20",
+    "acr_difference_max": "99999",
+    "acr_pct_decrease_value": "35"
+  }
+]

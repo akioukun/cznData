@@ -1,0 +1,335 @@
+[
+  {
+    "id": "f_p_001",
+    "group": "none",
+    "name": "fate_skill@name@f_p_001",
+    "description": "fate_skill@desc@f_p_001",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_p_001_01]"
+  },
+  {
+    "id": "f_b_001",
+    "group": "none",
+    "name": "fate_skill@name@f_b_001",
+    "description": "fate_skill@desc@f_b_001",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_b_001_01]"
+  },
+  {
+    "id": "f_b_002",
+    "group": "none",
+    "name": "fate_skill@name@f_b_002",
+    "description": "fate_skill@desc@f_b_002",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[cs05_0006]",
+    "link_nb_eff_id": "[]"
+  },
+  {
+    "id": "f_b_003",
+    "group": "none",
+    "name": "fate_skill@name@f_b_003",
+    "description": "fate_skill@desc@f_b_003",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[cs05_0007]",
+    "link_nb_eff_id": "[]"
+  },
+  {
+    "id": "f_b_004",
+    "group": "none",
+    "name": "fate_skill@name@f_b_004",
+    "description": "fate_skill@desc@f_b_004",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[cs05_0016]",
+    "link_nb_eff_id": "[]"
+  },
+  {
+    "id": "f_b_005",
+    "group": "none",
+    "name": "fate_skill@name@f_b_005",
+    "description": "fate_skill@desc@f_b_005",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_b_005_01]"
+  },
+  {
+    "id": "f_b_006",
+    "group": "none",
+    "name": "fate_skill@name@f_b_006",
+    "description": "fate_skill@desc@f_b_006",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[cs05_0001]",
+    "link_nb_eff_id": "[]"
+  },
+  {
+    "id": "f_b_007",
+    "group": "none",
+    "name": "fate_skill@name@f_b_007",
+    "description": "fate_skill@desc@f_b_007",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[cs05_0008]",
+    "link_nb_eff_id": "[]"
+  },
+  {
+    "id": "f_b_008",
+    "group": "none",
+    "name": "fate_skill@name@f_b_008",
+    "description": "fate_skill@desc@f_b_008",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[cs05_0019]",
+    "link_nb_eff_id": "[]"
+  },
+  {
+    "id": "f_b_009",
+    "group": "none",
+    "name": "fate_skill@name@f_b_009",
+    "description": "fate_skill@desc@f_b_009",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_b_009_01,nb_f_b_009_01]"
+  },
+  {
+    "id": "f_b_010",
+    "group": "none",
+    "name": "fate_skill@name@f_b_010",
+    "description": "fate_skill@desc@f_b_010",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_b_010_01]"
+  },
+  {
+    "id": "f_b_011",
+    "group": "none",
+    "name": "fate_skill@name@f_b_011",
+    "description": "fate_skill@desc@f_b_011",
+    "child_link_card_id": "[card_ab_00021]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_b_011_01,nb_f_b_011_02]"
+  },
+  {
+    "id": "f_b_012",
+    "group": "none",
+    "name": "fate_skill@name@f_b_012",
+    "description": "fate_skill@desc@f_b_012",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[cs05_0003]",
+    "link_nb_eff_id": "[]"
+  },
+  {
+    "id": "f_b_013",
+    "group": "none",
+    "name": "fate_skill@name@f_b_013",
+    "description": "fate_skill@desc@f_b_013",
+    "child_link_card_id": "[card_ab_00002]",
+    "cs_link_cs_id": "[cs05_0017]",
+    "link_nb_eff_id": "[]"
+  },
+  {
+    "id": "f_b_014",
+    "group": "none",
+    "name": "fate_skill@name@f_b_014",
+    "description": "fate_skill@desc@f_b_014",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[cs05_0018]",
+    "link_nb_eff_id": "[]"
+  },
+  {
+    "id": "f_b_015",
+    "group": "none",
+    "name": "fate_skill@name@f_b_015",
+    "description": "fate_skill@desc@f_b_015",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[cs05_0015]",
+    "link_nb_eff_id": "[]"
+  },
+  {
+    "id": "f_b_016",
+    "group": "none",
+    "name": "fate_skill@name@f_b_016",
+    "description": "fate_skill@desc@f_b_016",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_b_016_01]"
+  },
+  {
+    "id": "f_b_017",
+    "group": "none",
+    "name": "fate_skill@name@f_b_017",
+    "description": "fate_skill@desc@f_b_017",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_b_017_01]"
+  },
+  {
+    "id": "f_b_018",
+    "group": "none",
+    "name": "fate_skill@name@f_b_018",
+    "description": "fate_skill@desc@f_b_018",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_b_018_01]"
+  },
+  {
+    "id": "f_b_019",
+    "group": "none",
+    "name": "fate_skill@name@f_b_019",
+    "description": "fate_skill@desc@f_b_019",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_b_019_01,nb_f_b_019_02]"
+  },
+  {
+    "id": "f_b_020",
+    "group": "none",
+    "name": "fate_skill@name@f_b_020",
+    "description": "fate_skill@desc@f_b_020",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_b_020_01]"
+  },
+  {
+    "id": "f_b_021",
+    "group": "none",
+    "name": "fate_skill@name@f_b_021",
+    "description": "fate_skill@desc@f_b_021",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_b_021_01]"
+  },
+  {
+    "id": "f_b_022",
+    "group": "none",
+    "name": "fate_skill@name@f_b_022",
+    "description": "fate_skill@desc@f_b_022",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_b_022_01]"
+  },
+  {
+    "id": "f_b_023",
+    "group": "none",
+    "name": "fate_skill@name@f_b_023",
+    "description": "fate_skill@desc@f_b_023",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_b_023_01]"
+  },
+  {
+    "id": "f_b_024",
+    "group": "none",
+    "name": "fate_skill@name@f_b_024",
+    "description": "fate_skill@desc@f_b_024",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_b_024_01,nb_f_b_024_02]"
+  },
+  {
+    "id": "f_b_025",
+    "group": "none",
+    "name": "fate_skill@name@f_b_025",
+    "description": "fate_skill@desc@f_b_025",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_b_025_01,nb_f_b_025_02]"
+  },
+  {
+    "id": "f_b_026",
+    "group": "none",
+    "name": "fate_skill@name@f_b_026",
+    "description": "fate_skill@desc@f_b_026",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_b_026_01]"
+  },
+  {
+    "id": "f_b_027",
+    "group": "none",
+    "name": "fate_skill@name@f_b_027",
+    "description": "fate_skill@desc@f_b_027",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_b_027_01,nb_f_b_027_02]"
+  },
+  {
+    "id": "f_b_028",
+    "group": "none",
+    "name": "fate_skill@name@f_b_028",
+    "description": "fate_skill@desc@f_b_028",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_b_028_01,nb_f_b_028_02]"
+  },
+  {
+    "id": "f_ds01_001",
+    "group": "none",
+    "name": "fate_skill@name@f_ds01_001",
+    "description": "fate_skill@desc@f_ds01_001",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_ds01_001_01]"
+  },
+  {
+    "id": "f_ds01_002",
+    "group": "none",
+    "name": "fate_skill@name@f_ds01_002",
+    "description": "fate_skill@desc@f_ds01_002",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_ds01_002_01]"
+  },
+  {
+    "id": "f_ds01_003",
+    "group": "none",
+    "name": "fate_skill@name@f_ds01_003",
+    "description": "fate_skill@desc@f_ds01_003",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[cs05_0004]",
+    "link_nb_eff_id": "[]"
+  },
+  {
+    "id": "f_ds01_004",
+    "group": "none",
+    "name": "fate_skill@name@f_ds01_004",
+    "description": "fate_skill@desc@f_ds01_004",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_ds01_004_01]"
+  },
+  {
+    "id": "f_ds01_005",
+    "group": "none",
+    "name": "fate_skill@name@f_ds01_005",
+    "description": "fate_skill@desc@f_ds01_005",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[]",
+    "link_nb_eff_id": "[nb_f_ds01_005_01]"
+  },
+  {
+    "id": "f_ds01_006",
+    "group": "none",
+    "name": "fate_skill@name@f_ds01_006",
+    "description": "fate_skill@desc@f_ds01_006",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[cs05_0009]",
+    "link_nb_eff_id": "[]"
+  },
+  {
+    "id": "f_ds01_007",
+    "group": "none",
+    "name": "fate_skill@name@f_ds01_007",
+    "description": "fate_skill@desc@f_ds01_007",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[cs05_0010]",
+    "link_nb_eff_id": "[]"
+  },
+  {
+    "id": "f_ds01_008",
+    "group": "none",
+    "name": "fate_skill@name@f_ds01_008",
+    "description": "fate_skill@desc@f_ds01_008",
+    "child_link_card_id": "[]",
+    "cs_link_cs_id": "[cs05_0011]",
+    "link_nb_eff_id": "[]"
+  }
+]

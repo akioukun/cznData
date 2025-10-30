@@ -1,0 +1,1866 @@
+[
+  {
+    "id": "chaos_01_monster_05",
+    "link_model_define_id": "1006012",
+    "link_monster_id": "1006012_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_01_monster_06",
+    "link_model_define_id": "1006019",
+    "link_monster_id": "1006019_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_01_monster_07",
+    "link_model_define_id": "1006001",
+    "link_monster_id": "1006001_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "8"
+  },
+  {
+    "id": "chaos_01_monster_08",
+    "link_model_define_id": "1006002",
+    "link_monster_id": "1006002_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_01_monster_09",
+    "link_model_define_id": "1006018",
+    "link_monster_id": "1006018_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_01_monster_10",
+    "link_model_define_id": "1006017",
+    "link_monster_id": "1006017_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "12"
+  },
+  {
+    "id": "chaos_01_monster_11",
+    "link_model_define_id": "1006010",
+    "link_monster_id": "1006010_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_01_monster_12",
+    "link_model_define_id": "1006003",
+    "link_monster_id": "1006003_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_01_monster_13",
+    "link_model_define_id": "1006020",
+    "link_monster_id": "1006020_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_01_monster_14",
+    "link_model_define_id": "1006009",
+    "link_monster_id": "1006009_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_01_monster_15",
+    "link_model_define_id": "1006026",
+    "link_monster_id": "1006026_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_01_monster_16",
+    "link_model_define_id": "1006004",
+    "link_monster_id": "1006004_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_01_monster_17",
+    "link_model_define_id": "1006008",
+    "link_monster_id": "1006008_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_01_monster_18",
+    "link_model_define_id": "1006011",
+    "link_monster_id": "1006011_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_01_monster_19",
+    "link_model_define_id": "1002019",
+    "link_monster_id": "1002019_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_01_monster_20",
+    "link_model_define_id": "1002021",
+    "link_monster_id": "1002021_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_01_monster_21",
+    "link_model_define_id": "1002020",
+    "link_monster_id": "1002020_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_01_monster_26",
+    "link_model_define_id": "1002004",
+    "link_monster_id": "1002004_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "10"
+  },
+  {
+    "id": "chaos_01_monster_27",
+    "link_model_define_id": "1002013",
+    "link_monster_id": "1002013_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_01_monster_28",
+    "link_model_define_id": "1002012",
+    "link_monster_id": "1002012_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_01_monster_29",
+    "link_model_define_id": "1002011",
+    "link_monster_id": "1002011_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_01_monster_30",
+    "link_model_define_id": "1002002",
+    "link_monster_id": "1002002_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_01_monster_31",
+    "link_model_define_id": "1002005",
+    "link_monster_id": "1002005_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_01_monster_32",
+    "link_model_define_id": "1002010",
+    "link_monster_id": "1002010_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_01_monster_33",
+    "link_model_define_id": "1002003",
+    "link_monster_id": "1002003_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_01_monster_34",
+    "link_model_define_id": "1002001",
+    "link_monster_id": "1002001_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_01_monster_35",
+    "link_model_define_id": "1002009",
+    "link_monster_id": "1002009_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_01_monster_36",
+    "link_model_define_id": "2300002",
+    "link_monster_id": "2300002_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_01_monster_37",
+    "link_model_define_id": "2300003",
+    "link_monster_id": "2300003_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_01_monster_38",
+    "link_model_define_id": "2300004",
+    "link_monster_id": "2300004_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_01_monster_39",
+    "link_model_define_id": "2300001",
+    "link_monster_id": "2300001_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_01_monster_40",
+    "link_model_define_id": "2300006",
+    "link_monster_id": "2300006_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_01_monster_41",
+    "link_model_define_id": "2300007",
+    "link_monster_id": "2300007_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_03_monster_01",
+    "link_model_define_id": "1004017",
+    "link_monster_id": "1004017_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_03_monster_02",
+    "link_model_define_id": "1004016",
+    "link_monster_id": "1004016_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_03_monster_03",
+    "link_model_define_id": "1004007",
+    "link_monster_id": "1004007_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_03_monster_04",
+    "link_model_define_id": "1004006",
+    "link_monster_id": "1004006_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_03_monster_05",
+    "link_model_define_id": "1004015",
+    "link_monster_id": "1004015_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_03_monster_06",
+    "link_model_define_id": "1004002",
+    "link_monster_id": "1004002_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_03_monster_07",
+    "link_model_define_id": "1004012",
+    "link_monster_id": "1004012_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "8"
+  },
+  {
+    "id": "chaos_03_monster_08",
+    "link_model_define_id": "1004020",
+    "link_monster_id": "1004020_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_03_monster_09",
+    "link_model_define_id": "1004001",
+    "link_monster_id": "1004001_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_03_monster_10",
+    "link_model_define_id": "1004021",
+    "link_monster_id": "1004021_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_03_monster_11",
+    "link_model_define_id": "1004003",
+    "link_monster_id": "1004003_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_03_monster_12",
+    "link_model_define_id": "1004010",
+    "link_monster_id": "1004010_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_03_monster_13",
+    "link_model_define_id": "3000256",
+    "link_monster_id": "3000256_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "10"
+  },
+  {
+    "id": "chaos_03_monster_14",
+    "link_model_define_id": "1004004",
+    "link_monster_id": "1004004_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_03_monster_15",
+    "link_model_define_id": "1004005",
+    "link_monster_id": "1004005_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_03_monster_16",
+    "link_model_define_id": "1004011",
+    "link_monster_id": "1004011_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_03_monster_17",
+    "link_model_define_id": "1006005",
+    "link_monster_id": "1006005_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_03_monster_18",
+    "link_model_define_id": "1006006",
+    "link_monster_id": "1006006_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "3"
+  },
+  {
+    "id": "chaos_03_monster_19",
+    "link_model_define_id": "1006013",
+    "link_monster_id": "1006013_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_03_monster_20",
+    "link_model_define_id": "1006015",
+    "link_monster_id": "1006015_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_03_monster_21",
+    "link_model_define_id": "1006012",
+    "link_monster_id": "1006012_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_03_monster_22",
+    "link_model_define_id": "1006001",
+    "link_monster_id": "1006001_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "8"
+  },
+  {
+    "id": "chaos_03_monster_23",
+    "link_model_define_id": "1006002",
+    "link_monster_id": "1006002_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_03_monster_24",
+    "link_model_define_id": "1006018",
+    "link_monster_id": "1006018_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_03_monster_25",
+    "link_model_define_id": "1006017",
+    "link_monster_id": "1006017_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "12"
+  },
+  {
+    "id": "chaos_03_monster_26",
+    "link_model_define_id": "1006010",
+    "link_monster_id": "1006010_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_03_monster_27",
+    "link_model_define_id": "1006003",
+    "link_monster_id": "1006003_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_03_monster_28",
+    "link_model_define_id": "1006020",
+    "link_monster_id": "1006020_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_03_monster_29",
+    "link_model_define_id": "1006009",
+    "link_monster_id": "1006009_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_03_monster_30",
+    "link_model_define_id": "1006026",
+    "link_monster_id": "1006026_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_03_monster_31",
+    "link_model_define_id": "1006004",
+    "link_monster_id": "1006004_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_03_monster_32",
+    "link_model_define_id": "1006008",
+    "link_monster_id": "1006008_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_03_monster_33",
+    "link_model_define_id": "1006011",
+    "link_monster_id": "1006011_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_03_monster_34",
+    "link_model_define_id": "2302101",
+    "link_monster_id": "2302101_02",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_03_monster_35",
+    "link_model_define_id": "2302106",
+    "link_monster_id": "2302106_05",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_03_monster_36",
+    "link_model_define_id": "2302107",
+    "link_monster_id": "2302107_04",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_03_monster_37",
+    "link_model_define_id": "3000248",
+    "link_monster_id": "3000248_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_03_monster_38",
+    "link_model_define_id": "3000250",
+    "link_monster_id": "3000250_50",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_03_monster_39",
+    "link_model_define_id": "3000252",
+    "link_monster_id": "3000252_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_03_monster_40",
+    "link_model_define_id": "3000287",
+    "link_monster_id": "3000287_50",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_01_monster_01",
+    "link_model_define_id": "1006005",
+    "link_monster_id": "1006005_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_01_monster_02",
+    "link_model_define_id": "1006006",
+    "link_monster_id": "1006006_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "3"
+  },
+  {
+    "id": "chaos_01_monster_03",
+    "link_model_define_id": "1006013",
+    "link_monster_id": "1006013_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_01_monster_04",
+    "link_model_define_id": "1006015",
+    "link_monster_id": "1006015_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_01_monster_22",
+    "link_model_define_id": "1002006",
+    "link_monster_id": "1002006_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_01_monster_23",
+    "link_model_define_id": "1002008",
+    "link_monster_id": "1002008_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_01_monster_24",
+    "link_model_define_id": "1002007",
+    "link_monster_id": "1002007_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_01_monster_25",
+    "link_model_define_id": "1002014",
+    "link_monster_id": "1002014_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_02_monster_01",
+    "link_model_define_id": "1001011",
+    "link_monster_id": "1001011_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_02_monster_02",
+    "link_model_define_id": "1001019",
+    "link_monster_id": "1001019_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_02_monster_03",
+    "link_model_define_id": "1001018",
+    "link_monster_id": "1001018_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_02_monster_04",
+    "link_model_define_id": "1001004",
+    "link_monster_id": "1001004_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_02_monster_05",
+    "link_model_define_id": "1001012",
+    "link_monster_id": "1001012_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_02_monster_06",
+    "link_model_define_id": "1001020",
+    "link_monster_id": "1001020_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_02_monster_07",
+    "link_model_define_id": "1001025",
+    "link_monster_id": "1001025_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "8"
+  },
+  {
+    "id": "chaos_02_monster_08",
+    "link_model_define_id": "1001024",
+    "link_monster_id": "1001024_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "16"
+  },
+  {
+    "id": "chaos_02_monster_09",
+    "link_model_define_id": "1001023",
+    "link_monster_id": "1001023_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_02_monster_10",
+    "link_model_define_id": "1001017",
+    "link_monster_id": "1001017_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "12"
+  },
+  {
+    "id": "chaos_02_monster_11",
+    "link_model_define_id": "1001015",
+    "link_monster_id": "1001015_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_02_monster_12",
+    "link_model_define_id": "1001016",
+    "link_monster_id": "1001016_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_02_monster_13",
+    "link_model_define_id": "1001005",
+    "link_monster_id": "1001005_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "10"
+  },
+  {
+    "id": "chaos_02_monster_14",
+    "link_model_define_id": "1001010",
+    "link_monster_id": "1001010_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_02_monster_15",
+    "link_model_define_id": "1001009",
+    "link_monster_id": "1001009_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_02_monster_16",
+    "link_model_define_id": "1001001",
+    "link_monster_id": "1001001_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_02_monster_17",
+    "link_model_define_id": "1001014",
+    "link_monster_id": "1001014_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_02_monster_18",
+    "link_model_define_id": "1001007",
+    "link_monster_id": "1001007_03",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_02_monster_19",
+    "link_model_define_id": "1001002",
+    "link_monster_id": "1001002_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_02_monster_20",
+    "link_model_define_id": "1001008",
+    "link_monster_id": "1001008_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_02_monster_21",
+    "link_model_define_id": "1001003",
+    "link_monster_id": "1001003_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_02_monster_22",
+    "link_model_define_id": "1001006",
+    "link_monster_id": "1001006_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_02_monster_23",
+    "link_model_define_id": "1002006",
+    "link_monster_id": "1002006_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_02_monster_24",
+    "link_model_define_id": "1002008",
+    "link_monster_id": "1002008_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_02_monster_25",
+    "link_model_define_id": "1002007",
+    "link_monster_id": "1002007_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_02_monster_26",
+    "link_model_define_id": "1002014",
+    "link_monster_id": "1002014_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_02_monster_27",
+    "link_model_define_id": "1002004",
+    "link_monster_id": "1002004_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "10"
+  },
+  {
+    "id": "chaos_02_monster_28",
+    "link_model_define_id": "1002013",
+    "link_monster_id": "1002013_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_02_monster_29",
+    "link_model_define_id": "1002012",
+    "link_monster_id": "1002012_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_02_monster_30",
+    "link_model_define_id": "1002011",
+    "link_monster_id": "1002011_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_02_monster_31",
+    "link_model_define_id": "1002002",
+    "link_monster_id": "1002002_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_02_monster_32",
+    "link_model_define_id": "1002005",
+    "link_monster_id": "1002005_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_02_monster_33",
+    "link_model_define_id": "1002010",
+    "link_monster_id": "1002010_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_02_monster_34",
+    "link_model_define_id": "1002003",
+    "link_monster_id": "1002003_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_02_monster_35",
+    "link_model_define_id": "1002001",
+    "link_monster_id": "1002001_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_02_monster_36",
+    "link_model_define_id": "1002009",
+    "link_monster_id": "1002009_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_02_monster_37",
+    "link_model_define_id": "2302001",
+    "link_monster_id": "2302001_02",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_02_monster_38",
+    "link_model_define_id": "2302004",
+    "link_monster_id": "2302004_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_02_monster_39",
+    "link_model_define_id": "2302005",
+    "link_monster_id": "2302005_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_02_monster_40",
+    "link_model_define_id": "2302007",
+    "link_monster_id": "2302007_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_02_monster_41",
+    "link_model_define_id": "2302104",
+    "link_monster_id": "2302104_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_02_monster_42",
+    "link_model_define_id": "2302106",
+    "link_monster_id": "2302106_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_02_monster_43",
+    "link_model_define_id": "2302107",
+    "link_monster_id": "2302107_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_02_monster_44",
+    "link_model_define_id": "2302108",
+    "link_monster_id": "2302108_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_02_monster_45",
+    "link_model_define_id": "3000286",
+    "link_monster_id": "3000286_50",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_04_monster_01",
+    "link_model_define_id": "1005008",
+    "link_monster_id": "1005008_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_04_monster_02",
+    "link_model_define_id": "1005003",
+    "link_monster_id": "1005003_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_04_monster_03",
+    "link_model_define_id": "1005021",
+    "link_monster_id": "1005021_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_04_monster_04",
+    "link_model_define_id": "1005019",
+    "link_monster_id": "1005019_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_04_monster_05",
+    "link_model_define_id": "1005022",
+    "link_monster_id": "1005022_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_04_monster_06",
+    "link_model_define_id": "1005002",
+    "link_monster_id": "1005002_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_04_monster_07",
+    "link_model_define_id": "1005016",
+    "link_monster_id": "1005016_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "8"
+  },
+  {
+    "id": "chaos_04_monster_08",
+    "link_model_define_id": "1005015",
+    "link_monster_id": "1005015_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_04_monster_09",
+    "link_model_define_id": "1005001",
+    "link_monster_id": "1005001_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "8"
+  },
+  {
+    "id": "chaos_04_monster_10",
+    "link_model_define_id": "1005017",
+    "link_monster_id": "1005017_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_04_monster_11",
+    "link_model_define_id": "1005010",
+    "link_monster_id": "1005010_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_04_monster_12",
+    "link_model_define_id": "1005011",
+    "link_monster_id": "1005011_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_04_monster_13",
+    "link_model_define_id": "1005012",
+    "link_monster_id": "1005012_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_04_monster_14",
+    "link_model_define_id": "1005004",
+    "link_monster_id": "1005004_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_04_monster_15",
+    "link_model_define_id": "1005005",
+    "link_monster_id": "1005005_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_04_monster_16",
+    "link_model_define_id": "1005014",
+    "link_monster_id": "1005014_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_04_monster_17",
+    "link_model_define_id": "1003006",
+    "link_monster_id": "1003006_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_04_monster_18",
+    "link_model_define_id": "1003013",
+    "link_monster_id": "1003013_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_04_monster_19",
+    "link_model_define_id": "1003007",
+    "link_monster_id": "1003007_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_04_monster_20",
+    "link_model_define_id": "1003015",
+    "link_monster_id": "1003015_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_04_monster_21",
+    "link_model_define_id": "1003019",
+    "link_monster_id": "1003019_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_04_monster_22",
+    "link_model_define_id": "1003014",
+    "link_monster_id": "1003014_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_04_monster_23",
+    "link_model_define_id": "1003003",
+    "link_monster_id": "1003003_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "8"
+  },
+  {
+    "id": "chaos_04_monster_24",
+    "link_model_define_id": "1003011",
+    "link_monster_id": "1003011_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_04_monster_25",
+    "link_model_define_id": "1003002",
+    "link_monster_id": "1003002_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "8"
+  },
+  {
+    "id": "chaos_04_monster_26",
+    "link_model_define_id": "1003004",
+    "link_monster_id": "1003004_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_04_monster_27",
+    "link_model_define_id": "1003001",
+    "link_monster_id": "1003001_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_04_monster_28",
+    "link_model_define_id": "1003012",
+    "link_monster_id": "1003012_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_04_monster_29",
+    "link_model_define_id": "1003010",
+    "link_monster_id": "1003010_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_04_monster_30",
+    "link_model_define_id": "1003009",
+    "link_monster_id": "1003009_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_04_monster_31",
+    "link_model_define_id": "1003005",
+    "link_monster_id": "1003005_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "8"
+  },
+  {
+    "id": "chaos_04_monster_32",
+    "link_model_define_id": "1003018",
+    "link_monster_id": "1003018_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_04_monster_33",
+    "link_model_define_id": "2302106",
+    "link_monster_id": "2302106_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_04_monster_34",
+    "link_model_define_id": "2302107",
+    "link_monster_id": "2302107_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_04_monster_35",
+    "link_model_define_id": "3000318",
+    "link_monster_id": "3000318_50",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_04_monster_36",
+    "link_model_define_id": "2905001",
+    "link_monster_id": "2905001_06",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_04_monster_37",
+    "link_model_define_id": "3000247",
+    "link_monster_id": "3000247_50",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_04_monster_38",
+    "link_model_define_id": "3000316",
+    "link_monster_id": "3000316_50",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_05_monster_01",
+    "link_model_define_id": "1003006",
+    "link_monster_id": "1003006_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_05_monster_02",
+    "link_model_define_id": "1003013",
+    "link_monster_id": "1003013_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_05_monster_03",
+    "link_model_define_id": "1003007",
+    "link_monster_id": "1003007_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_05_monster_04",
+    "link_model_define_id": "1003015",
+    "link_monster_id": "1003015_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_05_monster_05",
+    "link_model_define_id": "1003019",
+    "link_monster_id": "1003019_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_05_monster_06",
+    "link_model_define_id": "1003014",
+    "link_monster_id": "1003014_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_05_monster_07",
+    "link_model_define_id": "1003003",
+    "link_monster_id": "1003003_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "8"
+  },
+  {
+    "id": "chaos_05_monster_08",
+    "link_model_define_id": "1003011",
+    "link_monster_id": "1003011_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_05_monster_09",
+    "link_model_define_id": "1003002",
+    "link_monster_id": "1003002_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "8"
+  },
+  {
+    "id": "chaos_05_monster_10",
+    "link_model_define_id": "1003004",
+    "link_monster_id": "1003004_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_05_monster_11",
+    "link_model_define_id": "1003001",
+    "link_monster_id": "1003001_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_05_monster_12",
+    "link_model_define_id": "1003012",
+    "link_monster_id": "1003012_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_05_monster_13",
+    "link_model_define_id": "1003010",
+    "link_monster_id": "1003010_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_05_monster_14",
+    "link_model_define_id": "1003009",
+    "link_monster_id": "1003009_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_05_monster_15",
+    "link_model_define_id": "1003005",
+    "link_monster_id": "1003005_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "8"
+  },
+  {
+    "id": "chaos_05_monster_16",
+    "link_model_define_id": "1003018",
+    "link_monster_id": "1003018_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_05_monster_17",
+    "link_model_define_id": "1002006",
+    "link_monster_id": "1002006_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_05_monster_18",
+    "link_model_define_id": "1002008",
+    "link_monster_id": "1002008_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_05_monster_19",
+    "link_model_define_id": "1002007",
+    "link_monster_id": "1002007_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_05_monster_20",
+    "link_model_define_id": "1002014",
+    "link_monster_id": "1002014_01",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_05_monster_21",
+    "link_model_define_id": "1002004",
+    "link_monster_id": "1002004_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "10"
+  },
+  {
+    "id": "chaos_05_monster_22",
+    "link_model_define_id": "1002013",
+    "link_monster_id": "1002013_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_05_monster_23",
+    "link_model_define_id": "1002012",
+    "link_monster_id": "1002012_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_05_monster_24",
+    "link_model_define_id": "1002011",
+    "link_monster_id": "1002011_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_05_monster_25",
+    "link_model_define_id": "1002002",
+    "link_monster_id": "1002002_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_05_monster_26",
+    "link_model_define_id": "1002005",
+    "link_monster_id": "1002005_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_05_monster_27",
+    "link_model_define_id": "1002010",
+    "link_monster_id": "1002010_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_05_monster_28",
+    "link_model_define_id": "1002003",
+    "link_monster_id": "1002003_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_05_monster_29",
+    "link_model_define_id": "1002001",
+    "link_monster_id": "1002001_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_05_monster_30",
+    "link_model_define_id": "1002009",
+    "link_monster_id": "1002009_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_05_monster_31",
+    "link_model_define_id": "2302106",
+    "link_monster_id": "2302106_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_05_monster_32",
+    "link_model_define_id": "2302107",
+    "link_monster_id": "2302107_01",
+    "hidden_monster": "NO",
+    "point": "40",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_05_monster_33",
+    "link_model_define_id": "3000280",
+    "link_monster_id": "3000280_50",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_05_monster_34",
+    "link_model_define_id": "3000281",
+    "link_monster_id": "3000281_50",
+    "hidden_monster": "NO",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_06_monster_01",
+    "link_model_define_id": "1004017",
+    "link_monster_id": "1004017_01",
+    "hidden_monster": "",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_06_monster_02",
+    "link_model_define_id": "1004016",
+    "link_monster_id": "1004016_01",
+    "hidden_monster": "",
+    "point": "60",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_06_monster_03",
+    "link_model_define_id": "1004007",
+    "link_monster_id": "1004007_01",
+    "hidden_monster": "",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_06_monster_04",
+    "link_model_define_id": "1004006",
+    "link_monster_id": "1004006_01",
+    "hidden_monster": "",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_06_monster_05",
+    "link_model_define_id": "1004015",
+    "link_monster_id": "1004015_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_06_monster_06",
+    "link_model_define_id": "1004002",
+    "link_monster_id": "1004002_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_06_monster_07",
+    "link_model_define_id": "1004012",
+    "link_monster_id": "1004012_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "8"
+  },
+  {
+    "id": "chaos_06_monster_08",
+    "link_model_define_id": "1004020",
+    "link_monster_id": "1004020_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_06_monster_09",
+    "link_model_define_id": "1004001",
+    "link_monster_id": "1004001_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_06_monster_10",
+    "link_model_define_id": "1004021",
+    "link_monster_id": "1004021_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_06_monster_11",
+    "link_model_define_id": "1004003",
+    "link_monster_id": "1004003_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_06_monster_12",
+    "link_model_define_id": "1004010",
+    "link_monster_id": "1004010_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_06_monster_13",
+    "link_model_define_id": "3000256",
+    "link_monster_id": "3000256_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "10"
+  },
+  {
+    "id": "chaos_06_monster_14",
+    "link_model_define_id": "1004004",
+    "link_monster_id": "1004004_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_06_monster_15",
+    "link_model_define_id": "1004005",
+    "link_monster_id": "1004005_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_06_monster_16",
+    "link_model_define_id": "1004011",
+    "link_monster_id": "1004011_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_06_monster_17",
+    "link_model_define_id": "1006005",
+    "link_monster_id": "1006005_01",
+    "hidden_monster": "",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_06_monster_18",
+    "link_model_define_id": "1006006",
+    "link_monster_id": "1006006_01",
+    "hidden_monster": "",
+    "point": "60",
+    "max_count": "3"
+  },
+  {
+    "id": "chaos_06_monster_19",
+    "link_model_define_id": "1006013",
+    "link_monster_id": "1006013_01",
+    "hidden_monster": "",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_06_monster_20",
+    "link_model_define_id": "1006015",
+    "link_monster_id": "1006015_01",
+    "hidden_monster": "",
+    "point": "60",
+    "max_count": "1"
+  },
+  {
+    "id": "chaos_06_monster_21",
+    "link_model_define_id": "1006012",
+    "link_monster_id": "1006012_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_06_monster_22",
+    "link_model_define_id": "1006019",
+    "link_monster_id": "1006019_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_06_monster_23",
+    "link_model_define_id": "1006001",
+    "link_monster_id": "1006001_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "8"
+  },
+  {
+    "id": "chaos_06_monster_24",
+    "link_model_define_id": "1006002",
+    "link_monster_id": "1006002_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_06_monster_25",
+    "link_model_define_id": "1006018",
+    "link_monster_id": "1006018_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_06_monster_26",
+    "link_model_define_id": "1006017",
+    "link_monster_id": "1006017_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "12"
+  },
+  {
+    "id": "chaos_06_monster_27",
+    "link_model_define_id": "1006010",
+    "link_monster_id": "1006010_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_06_monster_28",
+    "link_model_define_id": "1006003",
+    "link_monster_id": "1006003_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_06_monster_29",
+    "link_model_define_id": "1006020",
+    "link_monster_id": "1006020_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_06_monster_30",
+    "link_model_define_id": "1006009",
+    "link_monster_id": "1006009_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "4"
+  },
+  {
+    "id": "chaos_06_monster_31",
+    "link_model_define_id": "1006026",
+    "link_monster_id": "1006026_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_06_monster_32",
+    "link_model_define_id": "1006004",
+    "link_monster_id": "1006004_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_06_monster_33",
+    "link_model_define_id": "1006008",
+    "link_monster_id": "1006008_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "6"
+  },
+  {
+    "id": "chaos_06_monster_34",
+    "link_model_define_id": "1006011",
+    "link_monster_id": "1006011_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_06_monster_35",
+    "link_model_define_id": "3000190",
+    "link_monster_id": "3000190_01",
+    "hidden_monster": "",
+    "point": "40",
+    "max_count": "1"
+  }
+]

@@ -1,0 +1,532 @@
+[
+  {
+    "id": "potential_node_require_10_1",
+    "require_basic_currency_count": "10000",
+    "require_potential_material_1_count": "8",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_20_1",
+    "require_basic_currency_count": "3000",
+    "require_potential_material_1_count": "4",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_20_2",
+    "require_basic_currency_count": "3000",
+    "require_potential_material_1_count": "4",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_20_3",
+    "require_basic_currency_count": "3000",
+    "require_potential_material_1_count": "6",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_20_4",
+    "require_basic_currency_count": "3000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "3",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_20_5",
+    "require_basic_currency_count": "3000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "3",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_20_6",
+    "require_basic_currency_count": "12000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "3",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_20_7",
+    "require_basic_currency_count": "12000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "3",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_20_8",
+    "require_basic_currency_count": "12000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "4",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_20_9",
+    "require_basic_currency_count": "12000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "4",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_20_10",
+    "require_basic_currency_count": "12000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "4",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_30_1",
+    "require_basic_currency_count": "16000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "5",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_30_2",
+    "require_basic_currency_count": "16000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "5",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_30_3",
+    "require_basic_currency_count": "20000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "5",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_30_4",
+    "require_basic_currency_count": "20000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "6",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_30_5",
+    "require_basic_currency_count": "20000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "6",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_30_6",
+    "require_basic_currency_count": "20000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "6",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_30_7",
+    "require_basic_currency_count": "28000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "5",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_30_8",
+    "require_basic_currency_count": "28000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "5",
+    "require_potential_material_4_count": "1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_30_9",
+    "require_basic_currency_count": "28000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "6",
+    "require_potential_material_4_count": "1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_30_10",
+    "require_basic_currency_count": "28000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "8",
+    "require_potential_material_4_count": "2",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_31_1",
+    "require_basic_currency_count": "24000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "16",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_40_1",
+    "require_basic_currency_count": "20000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "8",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_40_2",
+    "require_basic_currency_count": "20000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "8",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_40_3",
+    "require_basic_currency_count": "20000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "10",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_40_4",
+    "require_basic_currency_count": "20000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "12",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_40_5",
+    "require_basic_currency_count": "20000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "14",
+    "require_potential_material_3_count": "-1",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_40_6",
+    "require_basic_currency_count": "28000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "8",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_40_7",
+    "require_basic_currency_count": "28000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "8",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_40_8",
+    "require_basic_currency_count": "28000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "10",
+    "require_potential_material_4_count": "1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_40_9",
+    "require_basic_currency_count": "32000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "10",
+    "require_potential_material_4_count": "1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_40_10",
+    "require_basic_currency_count": "32000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "12",
+    "require_potential_material_4_count": "2",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_50_1",
+    "require_basic_currency_count": "28000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "16",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_50_2",
+    "require_basic_currency_count": "28000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "16",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_50_3",
+    "require_basic_currency_count": "38000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "16",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_50_4",
+    "require_basic_currency_count": "38000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "18",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_50_5",
+    "require_basic_currency_count": "38000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "18",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "1",
+    "require_potential_material_6_count": "1"
+  },
+  {
+    "id": "potential_node_require_51_1",
+    "require_basic_currency_count": "60000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "26",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "2",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_60_1",
+    "require_basic_currency_count": "42000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "20",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_60_2",
+    "require_basic_currency_count": "42000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "20",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_60_3",
+    "require_basic_currency_count": "42000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "24",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "-1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_60_4",
+    "require_basic_currency_count": "42000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "24",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "1",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_60_5",
+    "require_basic_currency_count": "42000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "28",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "1",
+    "require_potential_material_6_count": "1"
+  },
+  {
+    "id": "potential_node_require_70_1",
+    "require_basic_currency_count": "80000",
+    "require_potential_material_1_count": "-1",
+    "require_potential_material_2_count": "-1",
+    "require_potential_material_3_count": "36",
+    "require_potential_material_4_count": "-1",
+    "require_potential_material_5_count": "2",
+    "require_potential_material_6_count": "-1"
+  },
+  {
+    "id": "potential_node_require_10",
+    "require_basic_currency_count": "10000",
+    "require_potential_material_1_count": "20",
+    "require_potential_material_2_count": "0",
+    "require_potential_material_3_count": "0",
+    "require_potential_material_4_count": "0",
+    "require_potential_material_5_count": "0",
+    "require_potential_material_6_count": "0"
+  },
+  {
+    "id": "potential_node_require_20",
+    "require_basic_currency_count": "15000",
+    "require_potential_material_1_count": "40",
+    "require_potential_material_2_count": "0",
+    "require_potential_material_3_count": "0",
+    "require_potential_material_4_count": "0",
+    "require_potential_material_5_count": "0",
+    "require_potential_material_6_count": "0"
+  },
+  {
+    "id": "potential_node_require_30",
+    "require_basic_currency_count": "20000",
+    "require_potential_material_1_count": "0",
+    "require_potential_material_2_count": "0",
+    "require_potential_material_3_count": "18",
+    "require_potential_material_4_count": "0",
+    "require_potential_material_5_count": "0",
+    "require_potential_material_6_count": "0"
+  },
+  {
+    "id": "potential_node_require_31",
+    "require_basic_currency_count": "25000",
+    "require_potential_material_1_count": "0",
+    "require_potential_material_2_count": "0",
+    "require_potential_material_3_count": "26",
+    "require_potential_material_4_count": "0",
+    "require_potential_material_5_count": "1",
+    "require_potential_material_6_count": "0"
+  },
+  {
+    "id": "potential_node_require_40",
+    "require_basic_currency_count": "40000",
+    "require_potential_material_1_count": "0",
+    "require_potential_material_2_count": "0",
+    "require_potential_material_3_count": "32",
+    "require_potential_material_4_count": "0",
+    "require_potential_material_5_count": "0",
+    "require_potential_material_6_count": "0"
+  },
+  {
+    "id": "potential_node_require_50",
+    "require_basic_currency_count": "45000",
+    "require_potential_material_1_count": "0",
+    "require_potential_material_2_count": "0",
+    "require_potential_material_3_count": "48",
+    "require_potential_material_4_count": "0",
+    "require_potential_material_5_count": "0",
+    "require_potential_material_6_count": "0"
+  },
+  {
+    "id": "potential_node_require_51",
+    "require_basic_currency_count": "75000",
+    "require_potential_material_1_count": "0",
+    "require_potential_material_2_count": "0",
+    "require_potential_material_3_count": "0",
+    "require_potential_material_4_count": "24",
+    "require_potential_material_5_count": "2",
+    "require_potential_material_6_count": "0"
+  },
+  {
+    "id": "potential_node_require_60",
+    "require_basic_currency_count": "80000",
+    "require_potential_material_1_count": "0",
+    "require_potential_material_2_count": "0",
+    "require_potential_material_3_count": "0",
+    "require_potential_material_4_count": "30",
+    "require_potential_material_5_count": "0",
+    "require_potential_material_6_count": "3"
+  },
+  {
+    "id": "potential_node_require_70",
+    "require_basic_currency_count": "150000",
+    "require_potential_material_1_count": "0",
+    "require_potential_material_2_count": "0",
+    "require_potential_material_3_count": "0",
+    "require_potential_material_4_count": "40",
+    "require_potential_material_5_count": "0",
+    "require_potential_material_6_count": "6"
+  }
+]

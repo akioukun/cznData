@@ -1,0 +1,470 @@
+[
+  {
+    "id": "tt_pg_dummy",
+    "visible": "YES",
+    "group": "none",
+    "file_path": "tutorial/page_img_dummy",
+    "title": "tt_pg@title@dummy",
+    "in_game_desc": "tt_pg@desc@dummy",
+    "out_game_desc": "tt_pg@desc@dummy"
+  },
+  {
+    "id": "tt_pg_014",
+    "visible": "YES",
+    "group": "help_battle_card",
+    "file_path": "tutorial/page_img_battle_character_card",
+    "title": "tt_pg@title@014",
+    "in_game_desc": "tt_pg@desc@014",
+    "out_game_desc": "tt_pg@desc@014"
+  },
+  {
+    "id": "tt_pg_003",
+    "visible": "NO",
+    "group": "tuto_only",
+    "file_path": "tutorial/page_img_battle_stage_elite",
+    "title": "tt_pg@title@003",
+    "in_game_desc": "tt_pg@desc@003",
+    "out_game_desc": "tt_pg@desc@003"
+  },
+  {
+    "id": "tt_pg_002",
+    "visible": "NO",
+    "group": "tuto_only",
+    "file_path": "tutorial/page_img_battle_stage_type",
+    "title": "tt_pg@title@002",
+    "in_game_desc": "tt_pg@desc@002",
+    "out_game_desc": "tt_pg@desc@002"
+  },
+  {
+    "id": "tt_pg_012",
+    "visible": "NO",
+    "group": "tuto_only",
+    "file_path": "tutorial/page_img_battle_card_synergy_2",
+    "title": "tt_pg@title@012",
+    "in_game_desc": "tt_pg@desc@012",
+    "out_game_desc": "tt_pg@desc@012"
+  },
+  {
+    "id": "tt_pg_027",
+    "visible": "NO",
+    "group": "tuto_only",
+    "file_path": "tutorial/page_img_battle_monster_elite_reward",
+    "title": "tt_pg@title@027",
+    "in_game_desc": "tt_pg@desc@027",
+    "out_game_desc": "tt_pg@desc@027"
+  },
+  {
+    "id": "tt_pg_001",
+    "visible": "YES",
+    "group": "help_001",
+    "file_path": "tutorial/page_img_battle_stage_select",
+    "title": "tt_pg@title@001",
+    "in_game_desc": "tt_pg@desc@001",
+    "out_game_desc": "tt_pg@desc@001"
+  },
+  {
+    "id": "tt_pg_037",
+    "visible": "YES",
+    "group": "help_002",
+    "file_path": "tutorial/page_img_battle_stage",
+    "title": "tt_pg@title@037",
+    "in_game_desc": "tt_pg@desc@037",
+    "out_game_desc": "tt_pg@desc@037"
+  },
+  {
+    "id": "tt_pg_003_1",
+    "visible": "YES",
+    "group": "help_003",
+    "file_path": "tutorial/page_img_elite_battle_stage",
+    "title": "tt_pg@title@003",
+    "in_game_desc": "tt_pg@desc@003_1",
+    "out_game_desc": "tt_pg@desc@003_1"
+  },
+  {
+    "id": "tt_pg_038",
+    "visible": "YES",
+    "group": "help_004",
+    "file_path": "tutorial/page_img_boss_battle_stage",
+    "title": "tt_pg@title@038",
+    "in_game_desc": "tt_pg@desc@038",
+    "out_game_desc": "tt_pg@desc@038"
+  },
+  {
+    "id": "tt_pg_004",
+    "visible": "YES",
+    "group": "help_005",
+    "file_path": "tutorial/page_img_battle_stage_safety",
+    "title": "tt_pg@title@004",
+    "in_game_desc": "tt_pg@desc@004",
+    "out_game_desc": "tt_pg@desc@004"
+  },
+  {
+    "id": "tt_pg_005",
+    "visible": "YES",
+    "group": "help_006",
+    "file_path": "tutorial/page_img_battle_stage_safety_merchant",
+    "title": "tt_pg@title@005",
+    "in_game_desc": "tt_pg@desc@005",
+    "out_game_desc": "tt_pg@desc@005"
+  },
+  {
+    "id": "tt_pg_006",
+    "visible": "YES",
+    "group": "help_007",
+    "file_path": "tutorial/page_img_battle_stage_supply",
+    "title": "tt_pg@title@006",
+    "in_game_desc": "tt_pg@desc@006",
+    "out_game_desc": "tt_pg@desc@006"
+  },
+  {
+    "id": "tt_pg_009",
+    "visible": "YES",
+    "group": "help_008",
+    "file_path": "tutorial/page_img_battle_card_use",
+    "title": "tt_pg@title@009",
+    "in_game_desc": "tt_pg@desc@009",
+    "out_game_desc": "tt_pg@desc@009"
+  },
+  {
+    "id": "tt_pg_010",
+    "visible": "YES",
+    "group": "help_009",
+    "file_path": "tutorial/page_img_battle_shuffle",
+    "title": "tt_pg@title@010",
+    "in_game_desc": "tt_pg@desc@010",
+    "out_game_desc": "tt_pg@desc@010"
+  },
+  {
+    "id": "tt_pg_011",
+    "visible": "YES",
+    "group": "help_010",
+    "file_path": "tutorial/page_img_battle_card_synergy_2",
+    "title": "tt_pg@title@011",
+    "in_game_desc": "tt_pg@desc@011",
+    "out_game_desc": "tt_pg@desc@011"
+  },
+  {
+    "id": "tt_pg_013",
+    "visible": "YES",
+    "group": "help_011",
+    "file_path": "tutorial/page_img_battle_hirameki",
+    "title": "tt_pg@title@013",
+    "in_game_desc": "tt_pg@desc@013",
+    "out_game_desc": "tt_pg@desc@013"
+  },
+  {
+    "id": "tt_pg_015",
+    "visible": "YES",
+    "group": "help_012",
+    "file_path": "tutorial/page_img_battle_card_expand",
+    "title": "tt_pg@title@015",
+    "in_game_desc": "tt_pg@desc@015",
+    "out_game_desc": "tt_pg@desc@015"
+  },
+  {
+    "id": "tt_pg_044",
+    "visible": "YES",
+    "group": "help_013",
+    "file_path": "tutorial/page_img_battle_god_expand",
+    "title": "tt_pg@title@044",
+    "in_game_desc": "tt_pg@desc@044",
+    "out_game_desc": "tt_pg@desc@044"
+  },
+  {
+    "id": "tt_pg_017",
+    "visible": "YES",
+    "group": "help_014",
+    "file_path": "tutorial/page_img_battle_stress",
+    "title": "tt_pg@title@017",
+    "in_game_desc": "tt_pg@desc@017",
+    "out_game_desc": "tt_pg@desc@017"
+  },
+  {
+    "id": "tt_pg_045",
+    "visible": "YES",
+    "group": "help_015",
+    "file_path": "tutorial/page_img_battle_stress_control",
+    "title": "tt_pg@title@045",
+    "in_game_desc": "tt_pg@desc@045",
+    "out_game_desc": "tt_pg@desc@045"
+  },
+  {
+    "id": "tt_pg_018",
+    "visible": "YES",
+    "group": "help_016",
+    "file_path": "tutorial/page_img_battle_collapse",
+    "title": "tt_pg@title@018",
+    "in_game_desc": "tt_pg@desc@018",
+    "out_game_desc": "tt_pg@desc@018"
+  },
+  {
+    "id": "tt_pg_019",
+    "visible": "YES",
+    "group": "help_017",
+    "file_path": "tutorial/page_img_battle_collapse_card",
+    "title": "tt_pg@title@019",
+    "in_game_desc": "tt_pg@desc@019",
+    "out_game_desc": "tt_pg@desc@019"
+  },
+  {
+    "id": "tt_pg_039",
+    "visible": "YES",
+    "group": "help_018",
+    "file_path": "tutorial/page_img_battle_collapse_recover",
+    "title": "tt_pg@title@039",
+    "in_game_desc": "tt_pg@desc@039",
+    "out_game_desc": "tt_pg@desc@039"
+  },
+  {
+    "id": "tt_pg_020",
+    "visible": "YES",
+    "group": "help_019",
+    "file_path": "tutorial/page_img_battle_collapse_link_crush",
+    "title": "tt_pg@title@020",
+    "in_game_desc": "tt_pg@desc@020",
+    "out_game_desc": "tt_pg@desc@020"
+  },
+  {
+    "id": "tt_pg_025",
+    "visible": "YES",
+    "group": "help_020",
+    "file_path": "tutorial/page_img_battle_monster_action_mark",
+    "title": "tt_pg@title@025",
+    "in_game_desc": "tt_pg@desc@025",
+    "out_game_desc": "tt_pg@desc@025"
+  },
+  {
+    "id": "tt_pg_036",
+    "visible": "YES",
+    "group": "help_021",
+    "file_path": "tutorial/page_img_battle_monster_action_count",
+    "title": "tt_pg@title@036",
+    "in_game_desc": "tt_pg@desc@036",
+    "out_game_desc": "tt_pg@desc@036"
+  },
+  {
+    "id": "tt_pg_021",
+    "visible": "YES",
+    "group": "help_022",
+    "file_path": "tutorial/page_img_battle_monster_ego",
+    "title": "tt_pg@title@021",
+    "in_game_desc": "tt_pg@desc@021",
+    "out_game_desc": "tt_pg@desc@021"
+  },
+  {
+    "id": "tt_pg_023",
+    "visible": "YES",
+    "group": "help_023",
+    "file_path": "tutorial/page_img_battle_monster_ego_weak",
+    "title": "tt_pg@title@023",
+    "in_game_desc": "tt_pg@desc@023",
+    "out_game_desc": "tt_pg@desc@023"
+  },
+  {
+    "id": "tt_pg_022",
+    "visible": "YES",
+    "group": "help_024",
+    "file_path": "tutorial/page_img_battle_monster_ego_field",
+    "title": "tt_pg@title@022",
+    "in_game_desc": "tt_pg@desc@022",
+    "out_game_desc": "tt_pg@desc@022"
+  },
+  {
+    "id": "tt_pg_024",
+    "visible": "YES",
+    "group": "help_025",
+    "file_path": "tutorial/page_img_battle_monster_ego_break",
+    "title": "tt_pg@title@024",
+    "in_game_desc": "tt_pg@desc@024",
+    "out_game_desc": "tt_pg@desc@024"
+  },
+  {
+    "id": "tt_pg_007",
+    "visible": "YES",
+    "group": "help_026",
+    "file_path": "tutorial/page_img_battle_stage_keyword_monster",
+    "title": "tt_pg@title@007",
+    "in_game_desc": "tt_pg@desc@007",
+    "out_game_desc": "tt_pg@desc@007"
+  },
+  {
+    "id": "tt_pg_040",
+    "visible": "YES",
+    "group": "help_027",
+    "file_path": "tutorial/page_img_battle_subspecies_monster",
+    "title": "tt_pg@title@040",
+    "in_game_desc": "tt_pg@desc@040",
+    "out_game_desc": "tt_pg@desc@040"
+  },
+  {
+    "id": "tt_pg_041",
+    "visible": "YES",
+    "group": "help_028",
+    "file_path": "tutorial/page_img_battle_break_in_monster",
+    "title": "tt_pg@title@041",
+    "in_game_desc": "tt_pg@desc@041",
+    "out_game_desc": "tt_pg@desc@041"
+  },
+  {
+    "id": "tt_pg_026",
+    "visible": "YES",
+    "group": "help_029",
+    "file_path": "tutorial/page_img_battle_monster_speical_battle",
+    "title": "tt_pg@title@026",
+    "in_game_desc": "tt_pg@desc@026",
+    "out_game_desc": "tt_pg@desc@026"
+  },
+  {
+    "id": "tt_pg_016",
+    "visible": "YES",
+    "group": "help_030",
+    "file_path": "tutorial/page_img_battle_fate",
+    "title": "tt_pg@title@016",
+    "in_game_desc": "tt_pg@desc@016",
+    "out_game_desc": "tt_pg@desc@016"
+  },
+  {
+    "id": "tt_pg_042",
+    "visible": "YES",
+    "group": "help_031",
+    "file_path": "tutorial/page_img_battle_character_unique_buff",
+    "title": "tt_pg@title@042",
+    "in_game_desc": "tt_pg@desc@042",
+    "out_game_desc": "tt_pg@desc@042"
+  },
+  {
+    "id": "tt_pg_028",
+    "visible": "YES",
+    "group": "help_032",
+    "file_path": "tutorial/page_img_battle_info_ego_point",
+    "title": "tt_pg@title@028",
+    "in_game_desc": "tt_pg@desc@028",
+    "out_game_desc": "tt_pg@desc@028"
+  },
+  {
+    "id": "tt_pg_029",
+    "visible": "YES",
+    "group": "help_033",
+    "file_path": "tutorial/page_img_battle_info_char_ego_skill",
+    "title": "tt_pg@title@029",
+    "in_game_desc": "tt_pg@desc@029",
+    "out_game_desc": "tt_pg@desc@029"
+  },
+  {
+    "id": "tt_pg_030",
+    "visible": "YES",
+    "group": "help_034",
+    "file_path": "tutorial/page_img_battle_info_patner_ego_skill",
+    "title": "tt_pg@title@030",
+    "in_game_desc": "tt_pg@desc@030",
+    "out_game_desc": "tt_pg@desc@030"
+  },
+  {
+    "id": "tt_pg_031",
+    "visible": "YES",
+    "group": "help_035",
+    "file_path": "tutorial/page_img_battle_info_account_skill",
+    "title": "tt_pg@title@031",
+    "in_game_desc": "tt_pg@desc@031",
+    "out_game_desc": "tt_pg@desc@031"
+  },
+  {
+    "id": "tt_pg_047",
+    "visible": "YES",
+    "group": "help_036",
+    "file_path": "tutorial/page_img_battle_credit",
+    "title": "tt_pg@title@047",
+    "in_game_desc": "tt_pg@desc@047",
+    "out_game_desc": "tt_pg@desc@047"
+  },
+  {
+    "id": "tt_pg_035",
+    "visible": "YES",
+    "group": "help_037",
+    "file_path": "tutorial/page_img_equip",
+    "title": "tt_pg@title@035",
+    "in_game_desc": "tt_pg@desc@035",
+    "out_game_desc": "tt_pg@desc@035"
+  },
+  {
+    "id": "tt_pg_032",
+    "visible": "YES",
+    "group": "help_038",
+    "file_path": "tutorial/page_img_encounter",
+    "title": "tt_pg@title@032",
+    "in_game_desc": "tt_pg@desc@032",
+    "out_game_desc": "tt_pg@desc@032"
+  },
+  {
+    "id": "tt_pg_043",
+    "visible": "YES",
+    "group": "help_039",
+    "file_path": "tutorial/page_img_encounter_rare",
+    "title": "tt_pg@title@043",
+    "in_game_desc": "tt_pg@desc@043",
+    "out_game_desc": "tt_pg@desc@043"
+  },
+  {
+    "id": "tt_pg_048",
+    "visible": "YES",
+    "group": "help_040",
+    "file_path": "tutorial/page_img_encounter_god_messenger",
+    "title": "tt_pg@title@048",
+    "in_game_desc": "tt_pg@desc@048",
+    "out_game_desc": "tt_pg@desc@048"
+  },
+  {
+    "id": "tt_pg_033",
+    "visible": "YES",
+    "group": "help_041",
+    "file_path": "tutorial/page_img_encounter_option",
+    "title": "tt_pg@title@033",
+    "in_game_desc": "tt_pg@desc@033",
+    "out_game_desc": "tt_pg@desc@033"
+  },
+  {
+    "id": "tt_pg_049",
+    "visible": "YES",
+    "group": "help_042",
+    "file_path": "tutorial/page_img_encounter_option_inform",
+    "title": "tt_pg@title@049",
+    "in_game_desc": "tt_pg@desc@049",
+    "out_game_desc": "tt_pg@desc@049"
+  },
+  {
+    "id": "tt_pg_050",
+    "visible": "YES",
+    "group": "help_043",
+    "file_path": "tutorial/page_img_encounter_dice",
+    "title": "tt_pg@title@050",
+    "in_game_desc": "tt_pg@desc@050",
+    "out_game_desc": "tt_pg@desc@050"
+  },
+  {
+    "id": "tt_pg_051",
+    "visible": "YES",
+    "group": "help_044",
+    "file_path": "tutorial/page_img_encounter_dice_technique",
+    "title": "tt_pg@title@051",
+    "in_game_desc": "tt_pg@desc@051",
+    "out_game_desc": "tt_pg@desc@051"
+  },
+  {
+    "id": "tt_pg_052",
+    "visible": "YES",
+    "group": "help_045",
+    "file_path": "tutorial/page_img_encounter_interactor",
+    "title": "tt_pg@title@052",
+    "in_game_desc": "tt_pg@desc@052",
+    "out_game_desc": "tt_pg@desc@052"
+  },
+  {
+    "id": "tt_pg_034",
+    "visible": "YES",
+    "group": "help_046",
+    "file_path": "tutorial/page_img_encounter_battle",
+    "title": "tt_pg@title@034",
+    "in_game_desc": "tt_pg@desc@034",
+    "out_game_desc": "tt_pg@desc@034"
+  }
+]

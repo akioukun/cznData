@@ -1,0 +1,122 @@
+[
+  {
+    "id": "disaster_s01_penalty_01_01",
+    "link_disaster_boss_penalty_define_id": "disaster_s01_penalty_01",
+    "difficulty_level": "NONE",
+    "level": "1",
+    "link_tier_monster_stat_id": "30",
+    "link_powerstep_define_id": "85",
+    "link_unlock_condition_state_id": "[account_title_02]",
+    "turn_start_stress": "3"
+  },
+  {
+    "id": "disaster_s01_penalty_01_02",
+    "link_disaster_boss_penalty_define_id": "disaster_s01_penalty_01",
+    "difficulty_level": "NONE",
+    "level": "2",
+    "link_tier_monster_stat_id": "40",
+    "link_powerstep_define_id": "91",
+    "link_unlock_condition_state_id": "[account_title_03]",
+    "turn_start_stress": "3"
+  },
+  {
+    "id": "disaster_s01_penalty_01_03",
+    "link_disaster_boss_penalty_define_id": "disaster_s01_penalty_01",
+    "difficulty_level": "NONE",
+    "level": "3",
+    "link_tier_monster_stat_id": "50",
+    "link_powerstep_define_id": "105",
+    "link_unlock_condition_state_id": "[account_title_04]",
+    "turn_start_stress": "3"
+  },
+  {
+    "id": "disaster_s01_penalty_01_04",
+    "link_disaster_boss_penalty_define_id": "disaster_s01_penalty_01",
+    "difficulty_level": "NONE",
+    "level": "4",
+    "link_tier_monster_stat_id": "60",
+    "link_powerstep_define_id": "118",
+    "link_unlock_condition_state_id": "[account_title_05]",
+    "turn_start_stress": "3"
+  },
+  {
+    "id": "disaster_s01_penalty_02_01",
+    "link_disaster_boss_penalty_define_id": "disaster_s01_penalty_02",
+    "difficulty_level": "NONE",
+    "level": "1",
+    "link_tier_monster_stat_id": "30",
+    "link_powerstep_define_id": "85",
+    "link_unlock_condition_state_id": "[account_title_02]",
+    "turn_start_stress": "3"
+  },
+  {
+    "id": "disaster_s01_penalty_02_02",
+    "link_disaster_boss_penalty_define_id": "disaster_s01_penalty_02",
+    "difficulty_level": "NONE",
+    "level": "2",
+    "link_tier_monster_stat_id": "40",
+    "link_powerstep_define_id": "91",
+    "link_unlock_condition_state_id": "[account_title_03]",
+    "turn_start_stress": "3"
+  },
+  {
+    "id": "disaster_s01_penalty_02_03",
+    "link_disaster_boss_penalty_define_id": "disaster_s01_penalty_02",
+    "difficulty_level": "NONE",
+    "level": "3",
+    "link_tier_monster_stat_id": "50",
+    "link_powerstep_define_id": "105",
+    "link_unlock_condition_state_id": "[account_title_04]",
+    "turn_start_stress": "3"
+  },
+  {
+    "id": "disaster_s01_penalty_02_04",
+    "link_disaster_boss_penalty_define_id": "disaster_s01_penalty_02",
+    "difficulty_level": "NONE",
+    "level": "4",
+    "link_tier_monster_stat_id": "60",
+    "link_powerstep_define_id": "118",
+    "link_unlock_condition_state_id": "[account_title_05]",
+    "turn_start_stress": "3"
+  },
+  {
+    "id": "disaster_s01_penalty_03_01",
+    "link_disaster_boss_penalty_define_id": "disaster_s01_penalty_03",
+    "difficulty_level": "NONE",
+    "level": "1",
+    "link_tier_monster_stat_id": "30",
+    "link_powerstep_define_id": "85",
+    "link_unlock_condition_state_id": "[account_title_02]",
+    "turn_start_stress": "3"
+  },
+  {
+    "id": "disaster_s01_penalty_03_02",
+    "link_disaster_boss_penalty_define_id": "disaster_s01_penalty_03",
+    "difficulty_level": "NONE",
+    "level": "2",
+    "link_tier_monster_stat_id": "40",
+    "link_powerstep_define_id": "91",
+    "link_unlock_condition_state_id": "[account_title_03]",
+    "turn_start_stress": "3"
+  },
+  {
+    "id": "disaster_s01_penalty_03_03",
+    "link_disaster_boss_penalty_define_id": "disaster_s01_penalty_03",
+    "difficulty_level": "NONE",
+    "level": "3",
+    "link_tier_monster_stat_id": "50",
+    "link_powerstep_define_id": "105",
+    "link_unlock_condition_state_id": "[account_title_04]",
+    "turn_start_stress": "3"
+  },
+  {
+    "id": "disaster_s01_penalty_03_04",
+    "link_disaster_boss_penalty_define_id": "disaster_s01_penalty_03",
+    "difficulty_level": "NONE",
+    "level": "4",
+    "link_tier_monster_stat_id": "60",
+    "link_powerstep_define_id": "118",
+    "link_unlock_condition_state_id": "[account_title_05]",
+    "turn_start_stress": "3"
+  }
+]

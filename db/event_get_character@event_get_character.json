@@ -1,0 +1,14 @@
+[
+  {
+    "id": "event_get_character_1_1",
+    "event_csd": "attach_event_trauma_center",
+    "desc": "event_get_character@desc@event_get_character_1_1",
+    "reward_link_char_base_id": "1056",
+    "reward_link_unlock_condition_state_id": "first_counseling",
+    "link_flag_id": "event_get_character_1",
+    "link_unlock_id": "none",
+    "link_shortcut_id": "town_mentalclinic",
+    "text_lock": "event_get_character@text_lock@event_get_character_1_1",
+    "text_shortcut": "event_get_character@text_shortcut@event_get_character_1_1"
+  }
+]

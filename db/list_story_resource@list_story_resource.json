@@ -1,0 +1,3250 @@
+[
+  {
+    "id": "black",
+    "res_type": "BG",
+    "color": "#000000",
+    "filepath": "none",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "white",
+    "res_type": "BG",
+    "color": "#FFFFFF",
+    "filepath": "none",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "red",
+    "res_type": "BG",
+    "color": "#FF0000",
+    "filepath": "none",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "dim",
+    "res_type": "BG_COVER",
+    "color": "#000000",
+    "filepath": "none",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "dim_white",
+    "res_type": "BG_COVER",
+    "color": "#FFFFFF",
+    "filepath": "none",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "dim_orenge",
+    "res_type": "BG_COVER",
+    "color": "#FF7F50",
+    "filepath": "none",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "dim_red",
+    "res_type": "BG_COVER",
+    "color": "#FF0000",
+    "filepath": "none",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_albino",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_albino",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_albino_shell",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_albino_shell",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_albino_shell_man",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_albino_shell_man",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_amusementpark_day",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_amusementpark_day",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_arcade",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_arcade",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_bar",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_bar",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_beach_day",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_beach_day",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_beach_night",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_beach_night",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_chaos_ship",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_chaos_ship",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_chaos_ruin_city",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_chaos_ruin_city",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_cruscrucian_church",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_cruscrucian_church",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_classroom",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_classroom",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_city_cafeterrace",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_city_cafeterrace",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_city_downtown",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_city_downtown",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_city_street_day",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_city_street_day",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_city_sqaure",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_city_sqaure",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_delta",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_delta",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_dessertcafe_day",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_dessertcafe_day",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_dormitory_room",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_dormitory_room",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_dormitory_room_night",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_dormitory_room_night",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_engine_room",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_engine_room",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_forest_day",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_forest_day",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_forest_night",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_forest_night",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_galaxy",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_galaxy",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_home_normal",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_home_normal",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_hospital_room",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_hospital_room",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_lab_private",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_lab_private",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_laboratory",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_laboratory",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_library",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_library",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_lounge_royal",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_lounge_royal",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_occult_inside",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_occult_inside",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_office_private",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_office_private",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_park",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_park",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_prison",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_prison",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_ruin_inside",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_ruin_inside",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_ruin_outside",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_ruin_outside",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_skyscraper",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_skyscraper",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_teleporter",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_teleporter",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_trainingcenter",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_trainingcenter",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_wizard_storage",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_wizard_storage",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_ironrain_ship_inside",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_ironrain_ship_inside",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_peltion_city_street_day",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_peltion_city_street_day",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_peltion_city_street_night",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_peltion_city_street_night",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_peltion_factory_general",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_peltion_factory_general",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_peltion_factory_ruin",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_peltion_factory_ruin",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_peltion_hallway",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_peltion_hallway",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_peltion_metropolis",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_peltion_metropolis",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_silayma_dinning_royal",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_silayma_dinning_royal",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_silayma_hall_royal",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_silayma_hall_royal",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_silayma_lobby_royal",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_silayma_lobby_royal",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_stellaf_lacasamia",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_stellaf_lacasamia",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_terrascion_ark",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_terrascion_ark",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_terrascion_ship_inside",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_terrascion_ship_inside",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_whitealtair_ship_inside",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_whitealtair_ship_inside",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_ironrain_emblem",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/bg_ironrain_emblem",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_silayma_emblem",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/bg_silayma_emblem",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "story_main_010102_01",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/story_main_010102_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "story_main_010108_01",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/story_main_010108_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "story_main_010101_01",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/story_main_010101_01",
+    "scale": "0.7",
+    "use_locale": "0"
+  },
+  {
+    "id": "story_main_010101_02",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/story_main_010101_02",
+    "scale": "0.8",
+    "use_locale": "0"
+  },
+  {
+    "id": "story_main_010301_01",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/story_main_010301_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "story_main_010301_02",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/story_main_010301_02",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "story_main_010301_03",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/story_main_010301_03",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "story_main_010301_04",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/story_main_010301_04",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "Ischullen_story_1",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/Ischullen_story_1",
+    "scale": "0.5",
+    "use_locale": "0"
+  },
+  {
+    "id": "Ishullen_bg_1",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/Ishullen_bg_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "Ishullen_bg_2",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/Ishullen_bg_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "Ishullen_bg_3",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/Ishullen_bg_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "Ishullen_bg_4",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/Ishullen_bg_4",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "Ishullen_bg_5",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/Ishullen_bg_5",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "Ishullen_bg_6",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/Ishullen_bg_6",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "Ishullen_bg_7",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/Ishullen_bg_7",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "Ishullen_npc_1",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/Ishullen_npc_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "story_main_010205",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "background/story/story_main_010205",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "story_main_010301",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "background/story/story_main_010301",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "hyperion_corridor",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "background/story/hyperion_corridor",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "lounge",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "background/story/lounge",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "lounge_chaos",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "background/story/lounge_chaos",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_peltion_emblem_step1",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "background/story/bg_peltion_emblem_step1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_peltion_emblem_step2",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "background/story/bg_peltion_emblem_step2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_peltion_emblem_step3",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "background/story/bg_peltion_emblem_step3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_peltion_emblem_kaguya",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "background/story/bg_peltion_emblem_kaguya",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_peltion_emblem_110",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "background/story/bg_peltion_emblem_110",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_peltion_emblem_cosmopticon",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "background/story/bg_peltion_emblem_cosmopticon",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_peltion_emblem_gigaarts",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "background/story/bg_peltion_emblem_gigaarts",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_peltion_emblem_kaguya_2sec",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "background/story/bg_peltion_emblem_kaguya_2sec",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_peltion_emblem_110_2sec",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "background/story/bg_peltion_emblem_110_2sec",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_peltion_emblem_cosmo_2sec",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "background/story/bg_peltion_emblem_cosmopticon_2sec",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_peltion_emblem_giga_2sec",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "background/story/bg_peltion_emblem_gigaarts_2sec",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_terrascion_emblem_edenity",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "background/story/bg_terrascion_emblem_edenity",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_beach_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_beach_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_beach_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_beach_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_boss_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_boss_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_boss_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_boss_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_indoor_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_indoor_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_indoor_1_a",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_indoor_1_a",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_indoor_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_indoor_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_indoor_2_a",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_indoor_2_a",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_indoor_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_indoor_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_indoor_3_a",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_indoor_3_a",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor_1_a",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor_1_a",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor_2_a",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor_2_a",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor_3_a",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor_3_a",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_nihilum_phantom_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_nihilum_phantom_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_laino_boss_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_laino_boss_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_laino_boss_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_laino_boss_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_laino_outdoor1_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_laino_outdoor1_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_laino_outdoor1_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_laino_outdoor1_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_laino_outdoor1_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_laino_outdoor1_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_laino_outdoor2_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_laino_outdoor2_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_laino_outdoor2_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_laino_outdoor2_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_laino_outdoor2_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_laino_outdoor2_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_boss_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_boss_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_boss_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_boss_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_outdoor1_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor1_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_outdoor1_1_a",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor1_1_a",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_outdoor1_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor1_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_outdoor1_2_a",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor1_2_a",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_outdoor1_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor1_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_outdoor1_3_a",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor1_3_a",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_outdoor2_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor2_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_outdoor2_1_a",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor2_1_a",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_outdoor2_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor2_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_outdoor2_2_a",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor2_2_a",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_outdoor2_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor2_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_outdoor2_3_a",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor2_3_a",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "camping",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/camping",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_circen",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/circen",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "diallos",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/diallos",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_circen_00",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_circen_00",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_common_00",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_common_00",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_earth_01",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_earth_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_earth_02",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_earth_02",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_earth_03",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_earth_03",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_earth_04",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_earth_04",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_earth_05",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_earth_05",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_earth_06",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_earth_06",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_earth_07",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_earth_07",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_invader_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_invader_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_invader_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_invader_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_spaitz_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_spaitz_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_spaitz_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_spaitz_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_spaitz_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_spaitz_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_spaitz_4",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_spaitz_4",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_spaitz_5",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_spaitz_5",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_spaitz_5_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_spaitz_5_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_spaitz_5_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_spaitz_5_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_spaitz_6",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_spaitz_6",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_spaitz_7",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_spaitz_7",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_spaitz_8",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_spaitz_8",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_spaitz_9",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor0_1",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_spaitz_10",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor0_2",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_spaitz_11",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor0_3",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "mirror_chaos",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/mirror_chaos",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "mysteryspot",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/mysteryspot",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "nebula",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/nebula",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "planet_collection_a",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/planet_collection_a",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "safety_spot",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/safety_spot",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "safety_spot_market",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/safety_spot_market",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "safety_spot_spaitz",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/safety_spot_spaitz",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "safety_spot_laino",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/safety_spot_laino",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "select_scene",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/select_scene",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "ship_inside_sector",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/ship_inside_sector",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "stage_earth_01_01",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/stage_earth_01_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "stage_earth_01_02",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/stage_earth_01_02",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "stage_earth_01_03",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/stage_earth_01_03",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "stage_nihilum_phantom",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/stage_nihilum_phantom",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "stage1_1_a",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/stage1_1_a",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "stage1_1_b",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/stage1_1_b",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "stage1_5_a_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/stage1_5_a_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "global_battle_coord.xyz",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/global_battle_coord.xyz",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_boos_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_boos_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_boos_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_boos_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_outdoor_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_outdoor_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_outdoor_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_outdoor_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_outdoor_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_outdoor_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "s_backstreet",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/s_backstreet",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "s_ship_inside",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/s_ship_inside",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_albino_sound_test",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_albino",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "story_main_010108_PV",
+    "res_type": "MP4",
+    "color": "none",
+    "filepath": "ssr_01_partab_h264_1080p",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "story_tutorial_outgame_00_PV",
+    "res_type": "MP4",
+    "color": "none",
+    "filepath": "out_tuto_first_login_intro_mp4",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "story_character_1010",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/story_character_1010",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "story_character_1049",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/story_character_1049",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "subway_heap",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/subway_heap",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "story_character_1043",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/story_character_1043",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "story_character_1052",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/story_character_1052",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "story_character_1052_01_01",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/story_character_1052_01_01",
+    "scale": "0.4",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_event_9999",
+    "res_type": "LIVE_EVENT",
+    "color": "none",
+    "filepath": "liveevent_data/9999",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_event_1027",
+    "res_type": "LIVE_EVENT",
+    "color": "none",
+    "filepath": "liveevent_data/1027",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_event_1024",
+    "res_type": "LIVE_EVENT",
+    "color": "none",
+    "filepath": "liveevent_data/1024",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_event_1039",
+    "res_type": "LIVE_EVENT",
+    "color": "none",
+    "filepath": "liveevent_data/1039",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_event_1040",
+    "res_type": "LIVE_EVENT",
+    "color": "none",
+    "filepath": "liveevent_data/1040",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "story_character_1041",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/story_character_1041",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_event_1061",
+    "res_type": "LIVE_EVENT",
+    "color": "none",
+    "filepath": "liveevent_data/1061",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_common_litera_academy_day",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_common_litera_academy_day",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_event_1041",
+    "res_type": "LIVE_EVENT",
+    "color": "none",
+    "filepath": "liveevent_data/1041",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_01",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_main_part1_ch01_02",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "model/live_main_part1_ch01_02",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_03",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_03",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_03_1",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_03_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_03_2",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_03_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_05",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_05",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_06",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_06",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_07",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_07",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_02",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_02",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_04",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_04",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_main_part1_ch01_03",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "model/live_main_part1_ch01_03",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_08",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_08",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_09",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_09",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_10",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_10",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_11",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_11",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_12",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_12",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_13",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_13",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_main_part1_ch01_01",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "model/live_main_part1_ch01_01",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_captainroom_01",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_captainroom_01",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_infinityworld_01",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_infinityworld_01",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_omatsuritown_01",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_omatsuritown_01",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_omatsuritown_02",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_omatsuritown_02",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_ecology_01",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_ecology_01",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_14",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_14",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_15",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_15",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_16",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_16",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_17",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_17",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_haven_receptionroom_01",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_haven_receptionroom_01",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_haven_mainstreet_01",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_haven_mainstreet_01",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_haven_village_01",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_haven_village_01",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_event_1055",
+    "res_type": "LIVE_EVENT",
+    "color": "none",
+    "filepath": "liveevent_data/1055",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_event_1010",
+    "res_type": "LIVE_EVENT",
+    "color": "none",
+    "filepath": "liveevent_data/1010",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_event_1004",
+    "res_type": "LIVE_EVENT",
+    "color": "none",
+    "filepath": "liveevent_data/1004",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_event_1033",
+    "res_type": "LIVE_EVENT",
+    "color": "none",
+    "filepath": "liveevent_data/1033",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_18",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_18",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "mp4_main_part1_ch01p2_04",
+    "res_type": "MP4",
+    "color": "none",
+    "filepath": "movie_main_part1_ch01_02",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_event_1009",
+    "res_type": "LIVE_EVENT",
+    "color": "none",
+    "filepath": "liveevent_data/1009",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_19",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_19",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_20",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_20",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_21",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_21",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_main_part1_ch01_04",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "model/live_main_part1_ch01_04",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "mp4_main_part1_ch01_22",
+    "res_type": "MP4",
+    "color": "none",
+    "filepath": "concert_aria",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_22",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_22",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "mp4_main_part1_ch01_15",
+    "res_type": "MP4",
+    "color": "none",
+    "filepath": "rouche_vs_judas",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "custom_bg_quest_system",
+    "res_type": "CUSTOM",
+    "color": "none",
+    "filepath": "model/quest_system_main,effect/quest_system_hologram",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_event_1027_test",
+    "res_type": "LIVE_EVENT",
+    "color": "none",
+    "filepath": "liveevent_data/1027_test",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch02_02",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch02_02",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch_00_02",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "illust_main_part1_ch_00_02",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_main_part1_ch01_02_1",
+    "res_type": "MP4",
+    "color": "none",
+    "filepath": "live_main_part1_ch01_02_1",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_main_part1_ch01_02_2",
+    "res_type": "MP4",
+    "color": "none",
+    "filepath": "live_main_part1_ch01_02_2",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_main_part1_ch00_02",
+    "res_type": "WEBP",
+    "color": "none",
+    "filepath": "cutin/story_webp/live_main_part1_ch00_02",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "clip_main_part1_ch01_01",
+    "res_type": "MP4",
+    "color": "none",
+    "filepath": "clip_main_part1_ch01_01",
+    "scale": "",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_counseling_room_01",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_counseling_room_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_counseling_room_02",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_counseling_room_02",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_terrascion_datacenter_01",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_terrascion_datacenter_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor3_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor3_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor3_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor3_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor3_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor3_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch03_07_1",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch03_07_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch03_07_2",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch03_07_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_main_part1_ch03_07_1",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "model/live_main_part1_ch03_07_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_main_part1_ch03_07_2",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "model/live_main_part1_ch03_07_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_laino_outdoor3_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_laino_outdoor3_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_laino_outdoor3_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_laino_outdoor3_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_laino_outdoor3_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_laino_outdoor3_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_26",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_26",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_23",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_23",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_main_part1_ch01_05",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "model/live_main_part1_ch01_05",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_24",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_24",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch04_01",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch04_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch05_05",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch05_05",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_trauma_1062_01",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_trauma_1062_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_trauma_1062_02",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_trauma_1062_02",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_trauma_1062_03",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_trauma_1062_03",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_trauma_1062_04",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_trauma_1062_04",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_nihilum_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_nihilum_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch05_03",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch05_03",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch01_25",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch01_25",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_empire_archiveroom_01",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_empire_archiveroom_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "clip_main_part1_ch01p01_01",
+    "res_type": "MP4",
+    "color": "none",
+    "filepath": "clip_main_part1_ch01p01_01",
+    "scale": "1",
+    "use_locale": "1"
+  },
+  {
+    "id": "bg_empire_street_01",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_empire_street_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_empire_officeroom_01",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_empire_officeroom_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor1_4",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor1_4",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor1_5",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor1_5",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor1_6",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor1_6",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch05_01",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch05_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch05_02",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch05_02",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch04_02",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch04_02",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch05_04",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch05_04",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "bg_captainoffice",
+    "res_type": "BG",
+    "color": "none",
+    "filepath": "background/story/bg_captainoffice",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch02_03",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch02_03",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch02_04",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch02_04",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch02_05",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch02_05",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch03_01",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch03_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch05_06",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch05_06",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch05_07",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch05_07",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch05_08",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch05_08",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch05_09",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch05_09",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_main_part1_ch05_10",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_main_part1_ch05_10",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_main_part1_ch05_01",
+    "res_type": "SPINE_BG",
+    "color": "none",
+    "filepath": "model/live_main_part1_ch05_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_outdoor0_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor0_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_outdoor0_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor0_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_outdoor0_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor0_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "live_event_1064",
+    "res_type": "LIVE_EVENT",
+    "color": "none",
+    "filepath": "liveevent_data/1064",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_street_luscus",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_street_luscus",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_trauma_1004_01",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_trauma_1004_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_trauma_1004_02",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_trauma_1004_02",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "frame_trauma_1004_01",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/frame_trauma_1004_01",
+    "scale": "0.8",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_sub_part1_ch01_02",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_sub_part1_ch01_02",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_sub_part1_ch01_03",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_sub_part1_ch01_03",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "clip_main_part1_ch01_02",
+    "res_type": "MP4",
+    "color": "none",
+    "filepath": "clip_main_part1_ch01_02",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_indoor3_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_indoor3_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_indoor3_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_indoor3_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_indoor3_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_indoor3_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_indoor3_4",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_indoor3_4",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_indoor3_5",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_indoor3_5",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_indoor3_6",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_indoor3_6",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_terra_lab_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_terra_lab_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_terra_lab_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_terra_lab_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_terra_lab_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_terra_lab_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_terra_lab_4",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_terra_lab_4",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_terra_lab_5",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_terra_lab_5",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_terra_lab_6",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_terra_lab_6",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_terra_lab_7",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_terra_lab_7",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_terra_underlab_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_terra_underlab_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_terra_underlab_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_terra_underlab_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_terra_underlab_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_terra_underlab_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_trauma_1041_01",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_trauma_1041_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_trauma_1041_02",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_trauma_1041_02",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_trauma_1041_03",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_trauma_1041_03",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_trauma_1041_04",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_trauma_1041_04",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_trauma_1041_05",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_trauma_1041_05",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_trauma_1041_06",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_trauma_1041_06",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_trauma_1041_07",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_trauma_1041_07",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_trauma_1041_08",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_trauma_1041_08",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "illust_trauma_1041_09",
+    "res_type": "ILLUST",
+    "color": "none",
+    "filepath": "background/story/illust_trauma_1041_09",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "frame_trauma_1041_01",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/frame_trauma_1041_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "frame_trauma_1041_02",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/frame_trauma_1041_02",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "frame_trauma_1041_03",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/frame_trauma_1041_03",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "frame_trauma_1041_04",
+    "res_type": "FRAME",
+    "color": "none",
+    "filepath": "encounter_illustration/frame_trauma_1041_04",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "clip_sub_part1_ch05_01",
+    "res_type": "MP4",
+    "color": "none",
+    "filepath": "clip_sub_part1_ch05_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_boss_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_boss_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_boss_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_boss_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_outdoor0_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_outdoor0_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_outdoor0_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_outdoor0_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_outdoor0_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_outdoor0_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_outdoor1_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_outdoor1_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_outdoor1_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_outdoor1_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_outdoor1_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_outdoor1_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_outdoor2_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_outdoor2_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_outdoor2_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_outdoor2_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_outdoor2_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_outdoor2_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_outdoor3_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_outdoor3_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_outdoor3_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_outdoor3_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_delta_outdoor3_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_delta_outdoor3_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_indoor2_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_indoor2_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_indoor2_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_indoor2_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_indoor2_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_indoor2_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor0_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor0_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor0_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor0_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor1_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor1_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor1_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor1_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_street_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_street_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_laino_outdoor0_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_laino_outdoor0_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_laino_outdoor0_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_laino_outdoor0_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_laino_outdoor0_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_laino_outdoor0_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_indoor3_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_indoor3_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_indoor3_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_indoor3_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_indoor3_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_indoor3_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_outdoor3_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor3_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_outdoor3_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor3_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_spaitz_outdoor3_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_spaitz_outdoor3_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "commercial_cafe",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/commercial_cafe",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "commercial_restaurant",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/commercial_restaurant",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_chaos_core_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_chaos_core_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_chaos_religion_cult_altar",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_chaos_religion_cult_altar",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_darkstar_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_darkstar_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_delta_01_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_delta_01_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_delta_01_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_delta_01_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_delta_01_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_delta_01_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_diallos_01",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_diallos_01",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_diallos_02",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_diallos_02",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_diallos_03",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_diallos_03",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_diallos_04",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_diallos_04",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_earth_08",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_earth_08",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_event_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_event_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_invader_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_invader_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_nihilum_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_nihilum_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_secred_1",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_secred_1",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "e_secred_2",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/e_secred_2",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "safety_spot_delta",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/safety_spot_delta",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "secred_day",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/secred_day",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "secred_night",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/secred_night",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "medical_center",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/medical_center",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor1_3",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor1_3",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor3_4",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor3_4",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor3_5",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor3_5",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_outdoor3_6",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_outdoor3_6",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "b_earth_street_3_ani",
+    "res_type": "BATTLEFIELD_BG",
+    "color": "none",
+    "filepath": "battlefields/b_earth_street_3_ani",
+    "scale": "1",
+    "use_locale": "0"
+  },
+  {
+    "id": "clip_main_part1_ch05_01",
+    "res_type": "MP4",
+    "color": "none",
+    "filepath": "clip_main_part1_ch05_01",
+    "scale": "1",
+    "use_locale": "0"
+  }
+]

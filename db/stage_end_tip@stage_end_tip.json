@@ -1,0 +1,112 @@
+[
+  {
+    "id": "combatant_level_battle",
+    "priority": "93",
+    "group": "combatant_growth",
+    "link_unlock_id": "unlock_simulation_growth",
+    "tip_type": "TIP_TYPE_COMBATANT_LEVEL_BATTLE",
+    "link_shortcut_id": "simul_growth",
+    "title": "stage_end_tip@title@combatant_level_battle",
+    "icon": "img\icon_comm\icon_comm_simulation"
+  },
+  {
+    "id": "combatant_ascend",
+    "priority": "91",
+    "group": "combatant_growth",
+    "link_unlock_id": "unlock_simulation_combatant",
+    "tip_type": "TIP_TYPE_COMBATANT_ASCEND",
+    "link_shortcut_id": "stage_end_tip_stat",
+    "title": "stage_end_tip@title@combatant_ascend",
+    "icon": "img\icon_levelup"
+  },
+  {
+    "id": "combatant_ascend_battle",
+    "priority": "89",
+    "group": "combatant_growth",
+    "link_unlock_id": "unlock_simulation_combatant",
+    "tip_type": "TIP_TYPE_COMBATANT_ASCEND_BATTLE",
+    "link_shortcut_id": "simul_promotion_c",
+    "title": "stage_end_tip@title@combatant_ascend_battle",
+    "icon": "img\icon_comm\icon_comm_simulation"
+  },
+  {
+    "id": "combatant_potential",
+    "priority": "94",
+    "group": "combatant_potential",
+    "link_unlock_id": "unlock_simulation_ego",
+    "tip_type": "TIP_TYPE_COMBATANT_POTENTIAL",
+    "link_shortcut_id": "stage_end_tip_potential",
+    "title": "stage_end_tip@title@combatant_potential",
+    "icon": "img\icon_levelup"
+  },
+  {
+    "id": "combatant_potential_battle",
+    "priority": "87",
+    "group": "combatant_potential",
+    "link_unlock_id": "unlock_simulation_ego",
+    "tip_type": "TIP_TYPE_COMBATANT_POTENTIAL_BATTLE",
+    "link_shortcut_id": "simul_ego",
+    "title": "stage_end_tip@title@combatant_potential_battle",
+    "icon": "img\icon_comm\icon_comm_simulation"
+  },
+  {
+    "id": "supporter_level_battle",
+    "priority": "92",
+    "group": "supporter_growth",
+    "link_unlock_id": "unlock_simulation_growth",
+    "tip_type": "TIP_TYPE_SUPPORTER_LEVEL_BATTLE",
+    "link_shortcut_id": "simul_growth",
+    "title": "stage_end_tip@title@supporter_level_battle",
+    "icon": "img\icon_comm\icon_comm_simulation"
+  },
+  {
+    "id": "supporter_ascend",
+    "priority": "90",
+    "group": "supporter_growth",
+    "link_unlock_id": "unlock_simulation_supporter",
+    "tip_type": "TIP_TYPE_SUPPORTER_ASCEND",
+    "link_shortcut_id": "stage_end_tip_supporter",
+    "title": "stage_end_tip@title@supporter_ascend",
+    "icon": "img\icon_levelup"
+  },
+  {
+    "id": "supporter_ascend_battle",
+    "priority": "88",
+    "group": "supporter_growth",
+    "link_unlock_id": "unlock_simulation_supporter",
+    "tip_type": "TIP_TYPE_SUPPORTER_ASCEND_BATTLE",
+    "link_shortcut_id": "simul_promotion_s",
+    "title": "stage_end_tip@title@supporter_ascend_battle",
+    "icon": "img\icon_comm\icon_comm_simulation"
+  },
+  {
+    "id": "piece_empty",
+    "priority": "98",
+    "group": "piece",
+    "link_unlock_id": "unlock_simulation_piece",
+    "tip_type": "TIP_TYPE_PIECE_EMPTY",
+    "link_shortcut_id": "stage_end_tip_piece",
+    "title": "stage_end_tip@title@piece_empty",
+    "icon": "img\icon_comm\icon_comm_piece"
+  },
+  {
+    "id": "piece_level",
+    "priority": "95",
+    "group": "piece",
+    "link_unlock_id": "unlock_simulation_piece",
+    "tip_type": "TIP_TYPE_PIECE_LEVEL",
+    "link_shortcut_id": "stage_end_tip_piece",
+    "title": "stage_end_tip@title@piece_level",
+    "icon": "img\icon_comm\icon_comm_piece"
+  },
+  {
+    "id": "piece_battle",
+    "priority": "86",
+    "group": "piece_growth",
+    "link_unlock_id": "unlock_simulation_piece",
+    "tip_type": "TIP_TYPE_PIECE_BATTLE",
+    "link_shortcut_id": "simul_piece",
+    "title": "stage_end_tip@title@piece_battle",
+    "icon": "img\icon_comm\icon_comm_piece"
+  }
+]

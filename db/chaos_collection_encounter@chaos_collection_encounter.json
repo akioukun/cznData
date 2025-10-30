@@ -1,0 +1,1586 @@
+[
+  {
+    "id": "chaos_06_encounter_01",
+    "group": "uk_400_s01_01",
+    "link_encounter_id": "uk_400_s01_01a",
+    "encounter_img": "cc_uk_400_s01_01a",
+    "encounter_desc": "cc_uk_400_s01_01a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_02",
+    "group": "uk_400_s01_01",
+    "link_encounter_id": "uk_400_s01_01b",
+    "encounter_img": "cc_uk_400_s01_01b",
+    "encounter_desc": "cc_uk_400_s01_01b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_03",
+    "group": "uk_400_s01_02",
+    "link_encounter_id": "uk_400_s01_02a",
+    "encounter_img": "cc_uk_400_s01_02a",
+    "encounter_desc": "cc_uk_400_s01_02a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_04",
+    "group": "uk_400_s01_02",
+    "link_encounter_id": "uk_400_s01_02b",
+    "encounter_img": "cc_uk_400_s01_02b",
+    "encounter_desc": "cc_uk_400_s01_02b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_06_encounter_05",
+    "group": "uk_400_s01_03",
+    "link_encounter_id": "uk_400_s01_03a",
+    "encounter_img": "cc_uk_400_s01_03a",
+    "encounter_desc": "cc_uk_400_s01_03a_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_06_encounter_06",
+    "group": "uk_400_s01_04",
+    "link_encounter_id": "uk_400_s01_04a",
+    "encounter_img": "cc_uk_400_s01_04a",
+    "encounter_desc": "cc_uk_400_s01_04a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_07",
+    "group": "uk_400_s01_04",
+    "link_encounter_id": "uk_400_s01_04b",
+    "encounter_img": "cc_uk_400_s01_04b",
+    "encounter_desc": "cc_uk_400_s01_04b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_08",
+    "group": "uk_400_s01_05",
+    "link_encounter_id": "uk_400_s01_05a",
+    "encounter_img": "cc_uk_400_s01_05a",
+    "encounter_desc": "cc_uk_400_s01_05a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_09",
+    "group": "uk_400_s01_05",
+    "link_encounter_id": "uk_400_s01_05b",
+    "encounter_img": "cc_uk_400_s01_05b",
+    "encounter_desc": "cc_uk_400_s01_05b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_10",
+    "group": "uk_400_s01_06",
+    "link_encounter_id": "uk_400_s01_06a",
+    "encounter_img": "cc_uk_400_s01_06a",
+    "encounter_desc": "cc_uk_400_s01_06a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_11",
+    "group": "uk_400_s01_07",
+    "link_encounter_id": "uk_400_s01_07a",
+    "encounter_img": "cc_uk_400_s01_07a",
+    "encounter_desc": "cc_uk_400_s01_07a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_12",
+    "group": "uk_400_s01_07",
+    "link_encounter_id": "uk_400_s01_07b",
+    "encounter_img": "cc_uk_400_s01_07b",
+    "encounter_desc": "cc_uk_400_s01_07b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_13",
+    "group": "uk_400_s01_07",
+    "link_encounter_id": "uk_400_s01_07c",
+    "encounter_img": "cc_uk_400_s01_07c",
+    "encounter_desc": "cc_uk_400_s01_07c_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_14",
+    "group": "uk_400_s01_08",
+    "link_encounter_id": "uk_400_s01_08a",
+    "encounter_img": "cc_uk_400_s01_08a",
+    "encounter_desc": "cc_uk_400_s01_08a_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_06_encounter_15",
+    "group": "uk_400_s01_09",
+    "link_encounter_id": "uk_400_s01_09a",
+    "encounter_img": "cc_uk_400_s01_09a",
+    "encounter_desc": "cc_uk_400_s01_09a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_16",
+    "group": "uk_400_s01_09",
+    "link_encounter_id": "uk_400_s01_09b",
+    "encounter_img": "cc_uk_400_s01_09b",
+    "encounter_desc": "cc_uk_400_s01_09b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_17",
+    "group": "uk_400_s01_09",
+    "link_encounter_id": "uk_400_s01_09c",
+    "encounter_img": "cc_uk_400_s01_09c",
+    "encounter_desc": "cc_uk_400_s01_09c_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_06_encounter_18",
+    "group": "uk_400_s01_10",
+    "link_encounter_id": "uk_400_s01_10a",
+    "encounter_img": "cc_uk_400_s01_10a",
+    "encounter_desc": "cc_uk_400_s01_10a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_19",
+    "group": "uk_400_s01_11",
+    "link_encounter_id": "uk_400_s01_11a",
+    "encounter_img": "cc_uk_400_s01_11a",
+    "encounter_desc": "cc_uk_400_s01_11a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_20",
+    "group": "uk_400_s01_12",
+    "link_encounter_id": "uk_400_s01_12a",
+    "encounter_img": "cc_uk_400_s01_12a",
+    "encounter_desc": "cc_uk_400_s01_12a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_21",
+    "group": "uk_400_s01_12",
+    "link_encounter_id": "uk_400_s01_12b",
+    "encounter_img": "cc_uk_400_s01_12b",
+    "encounter_desc": "cc_uk_400_s01_12b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_22",
+    "group": "uk_400_s01_12",
+    "link_encounter_id": "uk_400_s01_12c",
+    "encounter_img": "cc_uk_400_s01_12c",
+    "encounter_desc": "cc_uk_400_s01_12c_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_23",
+    "group": "uk_400_s01_13",
+    "link_encounter_id": "uk_400_s01_13a",
+    "encounter_img": "cc_uk_400_s01_13a",
+    "encounter_desc": "cc_uk_400_s01_13a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_24",
+    "group": "uk_400_s01_14",
+    "link_encounter_id": "uk_400_s01_14a",
+    "encounter_img": "cc_uk_400_s01_14a",
+    "encounter_desc": "cc_uk_400_s01_14a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_25",
+    "group": "uk_400_s01_14",
+    "link_encounter_id": "uk_400_s01_14b",
+    "encounter_img": "cc_uk_400_s01_14b",
+    "encounter_desc": "cc_uk_400_s01_14b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_06_encounter_26",
+    "group": "uk_400_s01_15",
+    "link_encounter_id": "uk_400_s01_15a",
+    "encounter_img": "cc_uk_400_s01_15a",
+    "encounter_desc": "cc_uk_400_s01_15a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_27",
+    "group": "uk_400_s01_16",
+    "link_encounter_id": "uk_400_s01_16a",
+    "encounter_img": "cc_uk_400_s01_16a",
+    "encounter_desc": "cc_uk_400_s01_16a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_28",
+    "group": "uk_400_s01_16",
+    "link_encounter_id": "uk_400_s01_16b",
+    "encounter_img": "cc_uk_400_s01_16b",
+    "encounter_desc": "cc_uk_400_s01_16b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_29",
+    "group": "uk_400_s01_17",
+    "link_encounter_id": "uk_400_s01_17a",
+    "encounter_img": "cc_uk_400_s01_17a",
+    "encounter_desc": "cc_uk_400_s01_17a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_30",
+    "group": "uk_400_s01_17",
+    "link_encounter_id": "uk_400_s01_17b",
+    "encounter_img": "cc_uk_400_s01_17b",
+    "encounter_desc": "cc_uk_400_s01_17b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_06_encounter_31",
+    "group": "uk_400_s01_18",
+    "link_encounter_id": "uk_400_s01_18a",
+    "encounter_img": "cc_uk_400_s01_18a",
+    "encounter_desc": "cc_uk_400_s01_18a_desc",
+    "point": "100"
+  },
+  {
+    "id": "chaos_06_encounter_32",
+    "group": "uk_e01_s01_01",
+    "link_encounter_id": "uk_e01_s01_01a",
+    "encounter_img": "cc_uk_e01_s01_01a",
+    "encounter_desc": "cc_uk_e01_s01_01a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_33",
+    "group": "uk_e01_s01_02",
+    "link_encounter_id": "uk_e01_s01_02a",
+    "encounter_img": "cc_uk_e01_s01_02a",
+    "encounter_desc": "cc_uk_e01_s01_02a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_34",
+    "group": "uk_e01_s01_03",
+    "link_encounter_id": "uk_e01_s01_03a",
+    "encounter_img": "cc_uk_e01_s01_03a",
+    "encounter_desc": "cc_uk_e01_s01_03a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_35",
+    "group": "uk_e01_s01_04",
+    "link_encounter_id": "uk_e01_s01_04a",
+    "encounter_img": "cc_uk_e01_s01_04a",
+    "encounter_desc": "cc_uk_e01_s01_04a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_36",
+    "group": "uk_e01_s01_05",
+    "link_encounter_id": "uk_e01_s01_05a",
+    "encounter_img": "cc_uk_e01_s01_05a",
+    "encounter_desc": "cc_uk_e01_s01_05a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_06_encounter_37",
+    "group": "uk_e01_s01_06",
+    "link_encounter_id": "uk_e01_s01_06a",
+    "encounter_img": "cc_uk_e01_s01_06a",
+    "encounter_desc": "cc_uk_e01_s01_06a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_01",
+    "group": "uk_300_s02_01",
+    "link_encounter_id": "uk_300_s02_01a",
+    "encounter_img": "cc_uk_300_s02_01a",
+    "encounter_desc": "cc_uk_300_s02_01a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_02",
+    "group": "uk_300_s02_01",
+    "link_encounter_id": "uk_300_s02_01b",
+    "encounter_img": "cc_uk_300_s02_01b",
+    "encounter_desc": "cc_uk_300_s02_01b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_03",
+    "group": "uk_300_s02_01",
+    "link_encounter_id": "uk_300_s02_01c",
+    "encounter_img": "cc_uk_300_s02_01c",
+    "encounter_desc": "cc_uk_300_s02_01c_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_04",
+    "group": "uk_300_s02_02",
+    "link_encounter_id": "uk_300_s02_02",
+    "encounter_img": "cc_uk_300_s02_02",
+    "encounter_desc": "cc_uk_300_s02_02_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_05",
+    "group": "uk_300_s02_03",
+    "link_encounter_id": "uk_300_s02_03a",
+    "encounter_img": "cc_uk_300_s02_03a",
+    "encounter_desc": "cc_uk_300_s02_03a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_06",
+    "group": "uk_300_s02_03",
+    "link_encounter_id": "uk_300_s02_03b",
+    "encounter_img": "cc_uk_300_s02_03b",
+    "encounter_desc": "cc_uk_300_s02_03b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_07",
+    "group": "uk_300_s02_04",
+    "link_encounter_id": "uk_300_s02_04a",
+    "encounter_img": "cc_uk_300_s02_04a",
+    "encounter_desc": "cc_uk_300_s02_04a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_08",
+    "group": "uk_300_s02_04",
+    "link_encounter_id": "uk_300_s02_04b",
+    "encounter_img": "cc_uk_300_s02_04b",
+    "encounter_desc": "cc_uk_300_s02_04b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_01_encounter_09",
+    "group": "uk_300_s02_05",
+    "link_encounter_id": "uk_300_s02_05a",
+    "encounter_img": "cc_uk_300_s02_05a",
+    "encounter_desc": "cc_uk_300_s02_05a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_10",
+    "group": "uk_300_s02_05",
+    "link_encounter_id": "uk_300_s02_05b",
+    "encounter_img": "cc_uk_300_s02_05b",
+    "encounter_desc": "cc_uk_300_s02_05b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_11",
+    "group": "uk_300_s02_06",
+    "link_encounter_id": "uk_300_s02_06a",
+    "encounter_img": "cc_uk_300_s02_06a",
+    "encounter_desc": "cc_uk_300_s02_06a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_12",
+    "group": "uk_300_s02_06",
+    "link_encounter_id": "uk_300_s02_06b",
+    "encounter_img": "cc_uk_300_s02_06b",
+    "encounter_desc": "cc_uk_300_s02_06b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_01_encounter_13",
+    "group": "uk_300_s02_07",
+    "link_encounter_id": "uk_300_s02_07",
+    "encounter_img": "cc_uk_300_s02_07",
+    "encounter_desc": "cc_uk_300_s02_07_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_14",
+    "group": "uk_300_s02_08",
+    "link_encounter_id": "uk_300_s02_08a",
+    "encounter_img": "cc_uk_300_s02_08a",
+    "encounter_desc": "cc_uk_300_s02_08a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_15",
+    "group": "uk_300_s02_08",
+    "link_encounter_id": "uk_300_s02_08b",
+    "encounter_img": "cc_uk_300_s02_08b",
+    "encounter_desc": "cc_uk_300_s02_08b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_16",
+    "group": "uk_300_s02_08",
+    "link_encounter_id": "uk_300_s02_08c",
+    "encounter_img": "cc_uk_300_s02_08c",
+    "encounter_desc": "cc_uk_300_s02_08c_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_17",
+    "group": "uk_300_s02_10",
+    "link_encounter_id": "uk_300_s02_10",
+    "encounter_img": "cc_uk_300_s02_10",
+    "encounter_desc": "cc_uk_300_s02_10_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_18",
+    "group": "uk_300_s02_11",
+    "link_encounter_id": "uk_300_s02_11",
+    "encounter_img": "cc_uk_300_s02_11",
+    "encounter_desc": "cc_uk_300_s02_11_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_19",
+    "group": "uk_300_s02_12",
+    "link_encounter_id": "uk_300_s02_12a",
+    "encounter_img": "cc_uk_300_s02_12a",
+    "encounter_desc": "cc_uk_300_s02_12a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_20",
+    "group": "uk_300_s02_12",
+    "link_encounter_id": "uk_300_s02_12b",
+    "encounter_img": "cc_uk_300_s02_12b",
+    "encounter_desc": "cc_uk_300_s02_12b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_01_encounter_21",
+    "group": "uk_300_s02_13",
+    "link_encounter_id": "uk_300_s02_13a",
+    "encounter_img": "cc_uk_300_s02_13a",
+    "encounter_desc": "cc_uk_300_s02_13a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_22",
+    "group": "uk_300_s02_13",
+    "link_encounter_id": "uk_300_s02_13b",
+    "encounter_img": "cc_uk_300_s02_13b",
+    "encounter_desc": "cc_uk_300_s02_13b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_01_encounter_23",
+    "group": "uk_300_s02_14",
+    "link_encounter_id": "uk_300_s02_14a",
+    "encounter_img": "cc_uk_300_s02_14a",
+    "encounter_desc": "cc_uk_300_s02_14a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_24",
+    "group": "uk_300_s02_14",
+    "link_encounter_id": "uk_300_s02_14b",
+    "encounter_img": "cc_uk_300_s02_14b",
+    "encounter_desc": "cc_uk_300_s02_14b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_01_encounter_25",
+    "group": "uk_300_s02_15",
+    "link_encounter_id": "uk_300_s02_15a",
+    "encounter_img": "cc_uk_300_s02_15a",
+    "encounter_desc": "cc_uk_300_s02_15a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_26",
+    "group": "uk_300_s02_15",
+    "link_encounter_id": "uk_300_s02_15b",
+    "encounter_img": "cc_uk_300_s02_15b",
+    "encounter_desc": "cc_uk_300_s02_15b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_27",
+    "group": "uk_300_s02_16",
+    "link_encounter_id": "uk_300_s02_16a",
+    "encounter_img": "cc_uk_300_s02_16a",
+    "encounter_desc": "cc_uk_300_s02_16a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_01_encounter_28",
+    "group": "uk_300_s02_17",
+    "link_encounter_id": "uk_300_s02_17a",
+    "encounter_img": "cc_uk_300_s02_17a",
+    "encounter_desc": "cc_uk_300_s02_17a_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_02_encounter_01",
+    "group": "uk_302_s02_01",
+    "link_encounter_id": "uk_302_s02_01a",
+    "encounter_img": "cc_uk_302_s02_01a",
+    "encounter_desc": "cc_uk_302_s02_01a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_02",
+    "group": "uk_302_s02_01",
+    "link_encounter_id": "uk_302_s02_01b",
+    "encounter_img": "cc_uk_302_s02_01b",
+    "encounter_desc": "cc_uk_302_s02_01b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_03",
+    "group": "uk_302_s02_01",
+    "link_encounter_id": "uk_302_s02_01d",
+    "encounter_img": "cc_uk_302_s02_01d",
+    "encounter_desc": "cc_uk_302_s02_01d_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_02_encounter_04",
+    "group": "uk_302_s02_01",
+    "link_encounter_id": "uk_302_s02_01e",
+    "encounter_img": "cc_uk_302_s02_01e",
+    "encounter_desc": "cc_uk_302_s02_01e_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_05",
+    "group": "uk_302_s02_01",
+    "link_encounter_id": "uk_302_s02_01w",
+    "encounter_img": "cc_uk_302_s02_01w",
+    "encounter_desc": "cc_uk_302_s02_01w_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_06",
+    "group": "uk_302_s02_02",
+    "link_encounter_id": "uk_302_s02_02a",
+    "encounter_img": "cc_uk_302_s02_02a",
+    "encounter_desc": "cc_uk_302_s02_02a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_07",
+    "group": "uk_302_s02_02",
+    "link_encounter_id": "uk_302_s02_02b",
+    "encounter_img": "cc_uk_302_s02_02b",
+    "encounter_desc": "cc_uk_302_s02_02b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_02_encounter_08",
+    "group": "uk_302_s02_02",
+    "link_encounter_id": "uk_302_s02_02c",
+    "encounter_img": "cc_uk_302_s02_02c",
+    "encounter_desc": "cc_uk_302_s02_02c_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_09",
+    "group": "uk_302_s02_03",
+    "link_encounter_id": "uk_302_s02_03a",
+    "encounter_img": "cc_uk_302_s02_03a",
+    "encounter_desc": "cc_uk_302_s02_03a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_10",
+    "group": "uk_302_s02_03",
+    "link_encounter_id": "uk_302_s02_03c",
+    "encounter_img": "cc_uk_302_s02_03c",
+    "encounter_desc": "cc_uk_302_s02_03c_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_11",
+    "group": "uk_302_s02_03",
+    "link_encounter_id": "uk_302_s02_03d",
+    "encounter_img": "cc_uk_302_s02_03d",
+    "encounter_desc": "cc_uk_302_s02_03d_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_02_encounter_12",
+    "group": "uk_302_s02_03",
+    "link_encounter_id": "uk_302_s02_03f",
+    "encounter_img": "cc_uk_302_s02_03f",
+    "encounter_desc": "cc_uk_302_s02_03f_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_13",
+    "group": "uk_302_s02_04",
+    "link_encounter_id": "uk_302_s02_04a",
+    "encounter_img": "cc_uk_302_s02_04a",
+    "encounter_desc": "cc_uk_302_s02_04a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_14",
+    "group": "uk_302_s02_04",
+    "link_encounter_id": "uk_302_s02_04b",
+    "encounter_img": "cc_uk_302_s02_04b",
+    "encounter_desc": "cc_uk_302_s02_04b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_15",
+    "group": "uk_302_s02_05",
+    "link_encounter_id": "uk_302_s02_05a",
+    "encounter_img": "cc_uk_302_s02_05a",
+    "encounter_desc": "cc_uk_302_s02_05a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_16",
+    "group": "uk_302_s02_05",
+    "link_encounter_id": "uk_302_s02_05b",
+    "encounter_img": "cc_uk_302_s02_05b",
+    "encounter_desc": "cc_uk_302_s02_05b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_17",
+    "group": "uk_302_s02_05",
+    "link_encounter_id": "uk_302_s02_05x",
+    "encounter_img": "cc_uk_302_s02_05x",
+    "encounter_desc": "cc_uk_302_s02_05x_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_18",
+    "group": "uk_302_s02_06",
+    "link_encounter_id": "uk_302_s02_06b",
+    "encounter_img": "cc_uk_302_s02_06b",
+    "encounter_desc": "cc_uk_302_s02_06b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_19",
+    "group": "uk_302_s02_06",
+    "link_encounter_id": "uk_302_s02_06c",
+    "encounter_img": "cc_uk_302_s02_06c",
+    "encounter_desc": "cc_uk_302_s02_06c_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_20",
+    "group": "uk_302_s02_06",
+    "link_encounter_id": "uk_302_s02_06d",
+    "encounter_img": "cc_uk_302_s02_06d",
+    "encounter_desc": "cc_uk_302_s02_06d_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_21",
+    "group": "uk_302_s02_06",
+    "link_encounter_id": "uk_302_s02_06e",
+    "encounter_img": "cc_uk_302_s02_06e",
+    "encounter_desc": "cc_uk_302_s02_06e_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_22",
+    "group": "uk_302_s02_07",
+    "link_encounter_id": "uk_302_s02_07a",
+    "encounter_img": "cc_uk_302_s02_07a",
+    "encounter_desc": "cc_uk_302_s02_07a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_23",
+    "group": "uk_302_s02_07",
+    "link_encounter_id": "uk_302_s02_07b",
+    "encounter_img": "cc_uk_302_s02_07b",
+    "encounter_desc": "cc_uk_302_s02_07b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_02_encounter_24",
+    "group": "uk_302_s02_08",
+    "link_encounter_id": "uk_302_s02_08a",
+    "encounter_img": "cc_uk_302_s02_08a",
+    "encounter_desc": "cc_uk_302_s02_08a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_25",
+    "group": "uk_302_s02_08",
+    "link_encounter_id": "uk_302_s02_08b",
+    "encounter_img": "cc_uk_302_s02_08b",
+    "encounter_desc": "cc_uk_302_s02_08b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_02_encounter_26",
+    "group": "uk_302_s02_12",
+    "link_encounter_id": "uk_302_s02_12a",
+    "encounter_img": "cc_uk_302_s02_12a",
+    "encounter_desc": "cc_uk_302_s02_12a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_27",
+    "group": "uk_302_s02_12",
+    "link_encounter_id": "uk_302_s02_12b",
+    "encounter_img": "cc_uk_302_s02_12b",
+    "encounter_desc": "cc_uk_302_s02_12b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_28",
+    "group": "uk_302_s02_13",
+    "link_encounter_id": "uk_302_s02_13a",
+    "encounter_img": "cc_uk_302_s02_13a",
+    "encounter_desc": "cc_uk_302_s02_13a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_29",
+    "group": "uk_302_s02_13",
+    "link_encounter_id": "uk_302_s02_13b",
+    "encounter_img": "cc_uk_302_s02_13b",
+    "encounter_desc": "cc_uk_302_s02_13b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_02_encounter_30",
+    "group": "uk_302_s02_14",
+    "link_encounter_id": "uk_302_s02_14a",
+    "encounter_img": "cc_uk_302_s02_14a",
+    "encounter_desc": "cc_uk_302_s02_14a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_31",
+    "group": "uk_302_s02_15",
+    "link_encounter_id": "uk_302_s02_15a",
+    "encounter_img": "cc_uk_302_s02_15a",
+    "encounter_desc": "cc_uk_302_s02_15a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_32",
+    "group": "uk_302_s02_15",
+    "link_encounter_id": "uk_302_s02_15b",
+    "encounter_img": "cc_uk_302_s02_15b",
+    "encounter_desc": "cc_uk_302_s02_15b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_33",
+    "group": "uk_302_s02_16",
+    "link_encounter_id": "uk_302_s02_16a",
+    "encounter_img": "cc_uk_302_s02_16a",
+    "encounter_desc": "cc_uk_302_s02_16a_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_02_encounter_34",
+    "group": "uk_302_s02_16",
+    "link_encounter_id": "uk_302_s02_16b",
+    "encounter_img": "cc_uk_302_s02_16b",
+    "encounter_desc": "cc_uk_302_s02_16b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_02_encounter_35",
+    "group": "uk_302_s02_17",
+    "link_encounter_id": "uk_302_s02_17a",
+    "encounter_img": "cc_uk_302_s02_17a",
+    "encounter_desc": "cc_uk_302_s02_17a_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_03_encounter_01",
+    "group": "uk_904_s01_01",
+    "link_encounter_id": "uk_904_s01_01a",
+    "encounter_img": "cc_uk_904_s01_01a",
+    "encounter_desc": "cc_uk_904_s01_01a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_02",
+    "group": "uk_904_s01_01",
+    "link_encounter_id": "uk_904_s01_01b",
+    "encounter_img": "cc_uk_904_s01_01b",
+    "encounter_desc": "cc_uk_904_s01_01b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_03",
+    "group": "uk_904_s01_01",
+    "link_encounter_id": "uk_904_s01_01c",
+    "encounter_img": "cc_uk_904_s01_01c",
+    "encounter_desc": "cc_uk_904_s01_01c_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_04",
+    "group": "uk_904_s01_02",
+    "link_encounter_id": "uk_904_s01_02a",
+    "encounter_img": "cc_uk_904_s01_02a",
+    "encounter_desc": "cc_uk_904_s01_02a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_05",
+    "group": "uk_904_s01_02",
+    "link_encounter_id": "uk_904_s01_02b",
+    "encounter_img": "cc_uk_904_s01_02b",
+    "encounter_desc": "cc_uk_904_s01_02b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_03_encounter_06",
+    "group": "uk_904_s01_03",
+    "link_encounter_id": "uk_904_s01_03a",
+    "encounter_img": "cc_uk_904_s01_03a",
+    "encounter_desc": "cc_uk_904_s01_03a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_07",
+    "group": "uk_904_s01_03",
+    "link_encounter_id": "uk_904_s01_03b",
+    "encounter_img": "cc_uk_904_s01_03b",
+    "encounter_desc": "cc_uk_904_s01_03b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_08",
+    "group": "uk_904_s01_03",
+    "link_encounter_id": "uk_904_s01_03c",
+    "encounter_img": "cc_uk_904_s01_03c",
+    "encounter_desc": "cc_uk_904_s01_03c_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_03_encounter_09",
+    "group": "uk_904_s01_04",
+    "link_encounter_id": "uk_904_s01_04a",
+    "encounter_img": "cc_uk_904_s01_04a",
+    "encounter_desc": "cc_uk_904_s01_04a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_10",
+    "group": "uk_904_s01_05",
+    "link_encounter_id": "uk_904_s01_05a",
+    "encounter_img": "cc_uk_904_s01_05a",
+    "encounter_desc": "cc_uk_904_s01_05a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_11",
+    "group": "uk_904_s01_06",
+    "link_encounter_id": "uk_904_s01_06b",
+    "encounter_img": "cc_uk_904_s01_06b",
+    "encounter_desc": "cc_uk_904_s01_06b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_12",
+    "group": "uk_904_s01_07",
+    "link_encounter_id": "uk_904_s01_07a",
+    "encounter_img": "cc_uk_904_s01_07a",
+    "encounter_desc": "cc_uk_904_s01_07a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_13",
+    "group": "uk_904_s01_07",
+    "link_encounter_id": "uk_904_s01_07b",
+    "encounter_img": "cc_uk_904_s01_07b",
+    "encounter_desc": "cc_uk_904_s01_07b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_14",
+    "group": "uk_904_s01_07",
+    "link_encounter_id": "uk_904_s01_07c",
+    "encounter_img": "cc_uk_904_s01_07c",
+    "encounter_desc": "cc_uk_904_s01_07c_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_15",
+    "group": "uk_904_s01_07",
+    "link_encounter_id": "uk_904_s01_07d",
+    "encounter_img": "cc_uk_904_s01_07d",
+    "encounter_desc": "cc_uk_904_s01_07d_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_16",
+    "group": "uk_904_s01_07",
+    "link_encounter_id": "uk_904_s01_07e",
+    "encounter_img": "cc_uk_904_s01_07e",
+    "encounter_desc": "cc_uk_904_s01_07e_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_03_encounter_17",
+    "group": "uk_904_s01_08",
+    "link_encounter_id": "uk_904_s01_08a",
+    "encounter_img": "cc_uk_904_s01_08a",
+    "encounter_desc": "cc_uk_904_s01_08a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_18",
+    "group": "uk_904_s01_08",
+    "link_encounter_id": "uk_904_s01_08b",
+    "encounter_img": "cc_uk_904_s01_08b",
+    "encounter_desc": "cc_uk_904_s01_08b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_19",
+    "group": "uk_904_s01_08",
+    "link_encounter_id": "uk_904_s01_08c",
+    "encounter_img": "cc_uk_904_s01_08c",
+    "encounter_desc": "cc_uk_904_s01_08c_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_20",
+    "group": "uk_904_s01_08",
+    "link_encounter_id": "uk_904_s01_08d",
+    "encounter_img": "cc_uk_904_s01_08d",
+    "encounter_desc": "cc_uk_904_s01_08d_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_21",
+    "group": "uk_904_s01_08",
+    "link_encounter_id": "uk_904_s01_08e",
+    "encounter_img": "cc_uk_904_s01_08e",
+    "encounter_desc": "cc_uk_904_s01_08e_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_03_encounter_22",
+    "group": "uk_904_s01_08",
+    "link_encounter_id": "uk_904_s01_08f",
+    "encounter_img": "cc_uk_904_s01_08f",
+    "encounter_desc": "cc_uk_904_s01_08f_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_23",
+    "group": "uk_904_s01_09",
+    "link_encounter_id": "uk_904_s01_09a",
+    "encounter_img": "cc_uk_904_s01_09a",
+    "encounter_desc": "cc_uk_904_s01_09a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_24",
+    "group": "uk_904_s01_09",
+    "link_encounter_id": "uk_904_s01_09b",
+    "encounter_img": "cc_uk_904_s01_09b",
+    "encounter_desc": "cc_uk_904_s01_09b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_03_encounter_25",
+    "group": "uk_904_s01_10",
+    "link_encounter_id": "uk_904_s01_10a",
+    "encounter_img": "cc_uk_904_s01_10a",
+    "encounter_desc": "cc_uk_904_s01_10a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_26",
+    "group": "uk_904_s01_10",
+    "link_encounter_id": "uk_904_s01_10b",
+    "encounter_img": "cc_uk_904_s01_10b",
+    "encounter_desc": "cc_uk_904_s01_10b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_03_encounter_27",
+    "group": "uk_904_s01_12",
+    "link_encounter_id": "uk_904_s01_12a",
+    "encounter_img": "cc_uk_904_s01_12a",
+    "encounter_desc": "cc_uk_904_s01_12a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_28",
+    "group": "uk_904_s01_12",
+    "link_encounter_id": "uk_904_s01_12b",
+    "encounter_img": "cc_uk_904_s01_12b",
+    "encounter_desc": "cc_uk_904_s01_12b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_29",
+    "group": "uk_904_s01_13",
+    "link_encounter_id": "uk_904_s01_13a",
+    "encounter_img": "cc_uk_904_s01_13a",
+    "encounter_desc": "cc_uk_904_s01_13a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_30",
+    "group": "uk_904_s01_13",
+    "link_encounter_id": "uk_904_s01_13b",
+    "encounter_img": "cc_uk_904_s01_13b",
+    "encounter_desc": "cc_uk_904_s01_13b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_03_encounter_31",
+    "group": "uk_904_s01_14",
+    "link_encounter_id": "uk_904_s01_14a",
+    "encounter_img": "cc_uk_904_s01_14a",
+    "encounter_desc": "cc_uk_904_s01_14a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_32",
+    "group": "uk_904_s01_14",
+    "link_encounter_id": "uk_904_s01_14b",
+    "encounter_img": "cc_uk_904_s01_14b",
+    "encounter_desc": "cc_uk_904_s01_14b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_03_encounter_33",
+    "group": "uk_904_s01_15",
+    "link_encounter_id": "uk_904_s01_15a",
+    "encounter_img": "cc_uk_904_s01_15a",
+    "encounter_desc": "cc_uk_904_s01_15a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_03_encounter_34",
+    "group": "uk_904_s01_17",
+    "link_encounter_id": "uk_904_s01_17a",
+    "encounter_img": "cc_uk_904_s01_17a",
+    "encounter_desc": "cc_uk_904_s01_17a_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_04_encounter_01",
+    "group": "uk_905_s02_01",
+    "link_encounter_id": "uk_905_s02_01a",
+    "encounter_img": "cc_uk_905_s02_01a",
+    "encounter_desc": "cc_uk_905_s02_01a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_02",
+    "group": "uk_905_s02_01",
+    "link_encounter_id": "uk_905_s02_01b",
+    "encounter_img": "cc_uk_905_s02_01b",
+    "encounter_desc": "cc_uk_905_s02_01b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_04_encounter_03",
+    "group": "uk_905_s02_02",
+    "link_encounter_id": "uk_905_s02_02a",
+    "encounter_img": "cc_uk_905_s02_02a",
+    "encounter_desc": "cc_uk_905_s02_02a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_04",
+    "group": "uk_905_s02_03",
+    "link_encounter_id": "uk_905_s02_03a",
+    "encounter_img": "cc_uk_905_s02_03a",
+    "encounter_desc": "cc_uk_905_s02_03a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_05",
+    "group": "uk_905_s02_03",
+    "link_encounter_id": "uk_905_s02_03b",
+    "encounter_img": "cc_uk_905_s02_03b",
+    "encounter_desc": "cc_uk_905_s02_03b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_06",
+    "group": "uk_905_s02_04",
+    "link_encounter_id": "uk_905_s02_04a",
+    "encounter_img": "cc_uk_905_s02_04a",
+    "encounter_desc": "cc_uk_905_s02_04a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_07",
+    "group": "uk_905_s02_04",
+    "link_encounter_id": "uk_905_s02_04b",
+    "encounter_img": "cc_uk_905_s02_04b",
+    "encounter_desc": "cc_uk_905_s02_04b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_08",
+    "group": "uk_905_s02_04",
+    "link_encounter_id": "uk_905_s02_04c",
+    "encounter_img": "cc_uk_905_s02_04c",
+    "encounter_desc": "cc_uk_905_s02_04c_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_04_encounter_09",
+    "group": "uk_905_s02_05",
+    "link_encounter_id": "uk_905_s02_05a",
+    "encounter_img": "cc_uk_905_s02_05a",
+    "encounter_desc": "cc_uk_905_s02_05a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_10",
+    "group": "uk_905_s02_05",
+    "link_encounter_id": "uk_905_s02_05b",
+    "encounter_img": "cc_uk_905_s02_05b",
+    "encounter_desc": "cc_uk_905_s02_05b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_04_encounter_11",
+    "group": "uk_905_s02_06",
+    "link_encounter_id": "uk_905_s02_06a",
+    "encounter_img": "cc_uk_905_s02_06a",
+    "encounter_desc": "cc_uk_905_s02_06a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_12",
+    "group": "uk_905_s02_06",
+    "link_encounter_id": "uk_905_s02_06b",
+    "encounter_img": "cc_uk_905_s02_06b",
+    "encounter_desc": "cc_uk_905_s02_06b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_13",
+    "group": "uk_905_s02_07",
+    "link_encounter_id": "uk_905_s02_07a",
+    "encounter_img": "cc_uk_905_s02_07a",
+    "encounter_desc": "cc_uk_905_s02_07a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_14",
+    "group": "uk_905_s02_07",
+    "link_encounter_id": "uk_905_s02_07b",
+    "encounter_img": "cc_uk_905_s02_07b",
+    "encounter_desc": "cc_uk_905_s02_07b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_15",
+    "group": "uk_905_s02_07",
+    "link_encounter_id": "uk_905_s02_07c",
+    "encounter_img": "cc_uk_905_s02_07c",
+    "encounter_desc": "cc_uk_905_s02_07c_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_04_encounter_16",
+    "group": "uk_905_s02_08",
+    "link_encounter_id": "uk_905_s02_08a",
+    "encounter_img": "cc_uk_905_s02_08a",
+    "encounter_desc": "cc_uk_905_s02_08a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_17",
+    "group": "uk_905_s02_08",
+    "link_encounter_id": "uk_905_s02_08b",
+    "encounter_img": "cc_uk_905_s02_08b",
+    "encounter_desc": "cc_uk_905_s02_08b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_18",
+    "group": "uk_905_s02_09",
+    "link_encounter_id": "uk_905_s02_09a",
+    "encounter_img": "cc_uk_905_s02_09a",
+    "encounter_desc": "cc_uk_905_s02_09a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_19",
+    "group": "uk_905_s02_09",
+    "link_encounter_id": "uk_905_s02_09b",
+    "encounter_img": "cc_uk_905_s02_09b",
+    "encounter_desc": "cc_uk_905_s02_09b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_20",
+    "group": "uk_905_s02_10",
+    "link_encounter_id": "uk_905_s02_10a",
+    "encounter_img": "cc_uk_905_s02_10a",
+    "encounter_desc": "cc_uk_905_s02_10a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_21",
+    "group": "uk_905_s02_10",
+    "link_encounter_id": "uk_905_s02_10b",
+    "encounter_img": "cc_uk_905_s02_10b",
+    "encounter_desc": "cc_uk_905_s02_10b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_22",
+    "group": "uk_905_s02_10",
+    "link_encounter_id": "uk_905_s02_10c",
+    "encounter_img": "cc_uk_905_s02_10c",
+    "encounter_desc": "cc_uk_905_s02_10c_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_04_encounter_23",
+    "group": "uk_905_s02_11",
+    "link_encounter_id": "uk_905_s02_11a",
+    "encounter_img": "cc_uk_905_s02_11a",
+    "encounter_desc": "cc_uk_905_s02_11a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_24",
+    "group": "uk_905_s02_13",
+    "link_encounter_id": "uk_905_s02_13a",
+    "encounter_img": "cc_uk_905_s02_13a",
+    "encounter_desc": "cc_uk_905_s02_13a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_25",
+    "group": "uk_905_s02_13",
+    "link_encounter_id": "uk_905_s02_13b",
+    "encounter_img": "cc_uk_905_s02_13b",
+    "encounter_desc": "cc_uk_905_s02_13b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_26",
+    "group": "uk_905_s02_13",
+    "link_encounter_id": "uk_905_s02_13c",
+    "encounter_img": "cc_uk_905_s02_13c",
+    "encounter_desc": "cc_uk_905_s02_13c_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_04_encounter_27",
+    "group": "uk_905_s02_14",
+    "link_encounter_id": "uk_905_s02_14a",
+    "encounter_img": "cc_uk_905_s02_14a",
+    "encounter_desc": "cc_uk_905_s02_14a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_28",
+    "group": "uk_905_s02_14",
+    "link_encounter_id": "uk_905_s02_14b",
+    "encounter_img": "cc_uk_905_s02_14b",
+    "encounter_desc": "cc_uk_905_s02_14b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_04_encounter_29",
+    "group": "uk_905_s02_15",
+    "link_encounter_id": "uk_905_s02_15a",
+    "encounter_img": "cc_uk_905_s02_15a",
+    "encounter_desc": "cc_uk_905_s02_15a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_30",
+    "group": "uk_905_s02_16",
+    "link_encounter_id": "uk_905_s02_16a",
+    "encounter_img": "cc_uk_905_s02_16a",
+    "encounter_desc": "cc_uk_905_s02_16a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_04_encounter_31",
+    "group": "uk_905_s02_16",
+    "link_encounter_id": "uk_905_s02_16c",
+    "encounter_img": "cc_uk_905_s02_16c",
+    "encounter_desc": "cc_uk_905_s02_16c_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_04_encounter_32",
+    "group": "uk_905_s02_17",
+    "link_encounter_id": "uk_905_s02_17a",
+    "encounter_img": "cc_uk_905_s02_17a",
+    "encounter_desc": "cc_uk_905_s02_17a_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_05_encounter_01",
+    "group": "uk_900_s02_01",
+    "link_encounter_id": "uk_900_s02_01a",
+    "encounter_img": "cc_uk_900_s02_01a",
+    "encounter_desc": "cc_uk_900_s02_01a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_02",
+    "group": "uk_900_s02_01",
+    "link_encounter_id": "uk_900_s02_01b",
+    "encounter_img": "cc_uk_900_s02_01b",
+    "encounter_desc": "cc_uk_900_s02_01b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_03",
+    "group": "uk_900_s02_01",
+    "link_encounter_id": "uk_900_s02_01c",
+    "encounter_img": "cc_uk_900_s02_01c",
+    "encounter_desc": "cc_uk_900_s02_01c_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_05_encounter_04",
+    "group": "uk_900_s02_02",
+    "link_encounter_id": "uk_900_s02_02a",
+    "encounter_img": "cc_uk_900_s02_02a",
+    "encounter_desc": "cc_uk_900_s02_02a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_05",
+    "group": "uk_900_s02_02",
+    "link_encounter_id": "uk_900_s02_02b",
+    "encounter_img": "cc_uk_900_s02_02b",
+    "encounter_desc": "cc_uk_900_s02_02b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_05_encounter_06",
+    "group": "uk_900_s02_03",
+    "link_encounter_id": "uk_900_s02_03a",
+    "encounter_img": "cc_uk_900_s02_03a",
+    "encounter_desc": "cc_uk_900_s02_03a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_07",
+    "group": "uk_900_s02_03",
+    "link_encounter_id": "uk_900_s02_03b",
+    "encounter_img": "cc_uk_900_s02_03b",
+    "encounter_desc": "cc_uk_900_s02_03b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_08",
+    "group": "uk_900_s02_03",
+    "link_encounter_id": "uk_900_s02_03c",
+    "encounter_img": "cc_uk_900_s02_03c",
+    "encounter_desc": "cc_uk_900_s02_03c_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_09",
+    "group": "uk_900_s02_04",
+    "link_encounter_id": "uk_900_s02_04a",
+    "encounter_img": "cc_uk_900_s02_04a",
+    "encounter_desc": "cc_uk_900_s02_04a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_10",
+    "group": "uk_900_s02_04",
+    "link_encounter_id": "uk_900_s02_04b",
+    "encounter_img": "cc_uk_900_s02_04b",
+    "encounter_desc": "cc_uk_900_s02_04b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_11",
+    "group": "uk_900_s02_04",
+    "link_encounter_id": "uk_900_s02_04c",
+    "encounter_img": "cc_uk_900_s02_04c",
+    "encounter_desc": "cc_uk_900_s02_04c_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_12",
+    "group": "uk_900_s02_05",
+    "link_encounter_id": "uk_900_s02_05a",
+    "encounter_img": "cc_uk_900_s02_05a",
+    "encounter_desc": "cc_uk_900_s02_05a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_13",
+    "group": "uk_900_s02_05",
+    "link_encounter_id": "uk_900_s02_05b",
+    "encounter_img": "cc_uk_900_s02_05b",
+    "encounter_desc": "cc_uk_900_s02_05b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_14",
+    "group": "uk_900_s02_06",
+    "link_encounter_id": "uk_900_s02_06a",
+    "encounter_img": "cc_uk_900_s02_06a",
+    "encounter_desc": "cc_uk_900_s02_06a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_15",
+    "group": "uk_900_s02_06",
+    "link_encounter_id": "uk_900_s02_06b",
+    "encounter_img": "cc_uk_900_s02_06b",
+    "encounter_desc": "cc_uk_900_s02_06b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_16",
+    "group": "uk_900_s02_06",
+    "link_encounter_id": "uk_900_s02_06c",
+    "encounter_img": "cc_uk_900_s02_06c",
+    "encounter_desc": "cc_uk_900_s02_06c_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_05_encounter_17",
+    "group": "uk_900_s02_07",
+    "link_encounter_id": "uk_900_s02_07a",
+    "encounter_img": "cc_uk_900_s02_07a",
+    "encounter_desc": "cc_uk_900_s02_07a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_18",
+    "group": "uk_900_s02_07",
+    "link_encounter_id": "uk_900_s02_07b",
+    "encounter_img": "cc_uk_900_s02_07b",
+    "encounter_desc": "cc_uk_900_s02_07b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_19",
+    "group": "uk_900_s02_07",
+    "link_encounter_id": "uk_900_s02_07c",
+    "encounter_img": "cc_uk_900_s02_07c",
+    "encounter_desc": "cc_uk_900_s02_07c_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_05_encounter_20",
+    "group": "uk_900_s02_09",
+    "link_encounter_id": "uk_900_s02_09a",
+    "encounter_img": "cc_uk_900_s02_09a",
+    "encounter_desc": "cc_uk_900_s02_09a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_21",
+    "group": "uk_900_s02_09",
+    "link_encounter_id": "uk_900_s02_09b",
+    "encounter_img": "cc_uk_900_s02_09b",
+    "encounter_desc": "cc_uk_900_s02_09b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_22",
+    "group": "uk_900_s02_10",
+    "link_encounter_id": "uk_900_s02_10a",
+    "encounter_img": "cc_uk_900_s02_10a",
+    "encounter_desc": "cc_uk_900_s02_10a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_23",
+    "group": "uk_900_s02_10",
+    "link_encounter_id": "uk_900_s02_10b",
+    "encounter_img": "cc_uk_900_s02_10b",
+    "encounter_desc": "cc_uk_900_s02_10b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_05_encounter_24",
+    "group": "uk_900_s02_10",
+    "link_encounter_id": "uk_900_s02_10c",
+    "encounter_img": "cc_uk_900_s02_10c",
+    "encounter_desc": "cc_uk_900_s02_10c_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_25",
+    "group": "uk_900_s02_11",
+    "link_encounter_id": "uk_900_s02_11a",
+    "encounter_img": "cc_uk_900_s02_11a",
+    "encounter_desc": "cc_uk_900_s02_11a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_26",
+    "group": "uk_900_s02_11",
+    "link_encounter_id": "uk_900_s02_11b",
+    "encounter_img": "cc_uk_900_s02_11b",
+    "encounter_desc": "cc_uk_900_s02_11b_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_27",
+    "group": "uk_900_s02_12",
+    "link_encounter_id": "uk_900_s02_12a",
+    "encounter_img": "cc_uk_900_s02_12a",
+    "encounter_desc": "cc_uk_900_s02_12a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_28",
+    "group": "uk_900_s02_14",
+    "link_encounter_id": "uk_900_s02_14a",
+    "encounter_img": "cc_uk_900_s02_14a",
+    "encounter_desc": "cc_uk_900_s02_14a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_29",
+    "group": "uk_900_s02_15",
+    "link_encounter_id": "uk_900_s02_15a",
+    "encounter_img": "cc_uk_900_s02_15a",
+    "encounter_desc": "cc_uk_900_s02_15a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_30",
+    "group": "uk_900_s02_16",
+    "link_encounter_id": "uk_900_s02_16a",
+    "encounter_img": "cc_uk_900_s02_16a",
+    "encounter_desc": "cc_uk_900_s02_16a_desc",
+    "point": "60"
+  },
+  {
+    "id": "chaos_05_encounter_31",
+    "group": "uk_900_s02_16",
+    "link_encounter_id": "uk_900_s02_16b",
+    "encounter_img": "cc_uk_900_s02_16b",
+    "encounter_desc": "cc_uk_900_s02_16b_desc",
+    "point": "80"
+  },
+  {
+    "id": "chaos_05_encounter_32",
+    "group": "uk_900_s02_17",
+    "link_encounter_id": "uk_900_s02_17a",
+    "encounter_img": "cc_uk_900_s02_17a",
+    "encounter_desc": "cc_uk_900_s02_17a_desc",
+    "point": "80"
+  }
+]

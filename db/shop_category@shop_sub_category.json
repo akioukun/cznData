@@ -1,0 +1,52 @@
+[
+  {
+    "id": "shop_gacha_dup_unique",
+    "is_outgame": "YES",
+    "link_shop_category_id": "shop_gacha_dup",
+    "sub_category_name": "shop_category@category_title@shop_gacha_dup_unique",
+    "icon": "NONE",
+    "resource_bg": "NONE",
+    "link_top_menu_id": "p_shop_gacha_dup_unique",
+    "sort": "1"
+  },
+  {
+    "id": "shop_gacha_dup_unique_2",
+    "is_outgame": "YES",
+    "link_shop_category_id": "shop_gacha_dup",
+    "sub_category_name": "shop_category@category_title@shop_gacha_dup_unique_2",
+    "icon": "NONE",
+    "resource_bg": "NONE",
+    "link_top_menu_id": "p_shop_gacha_dup_unique",
+    "sort": "2"
+  },
+  {
+    "id": "shop_gacha_dup_legend",
+    "is_outgame": "YES",
+    "link_shop_category_id": "shop_gacha_dup",
+    "sub_category_name": "shop_category@category_title@shop_gacha_dup_legend",
+    "icon": "NONE",
+    "resource_bg": "NONE",
+    "link_top_menu_id": "p_shop_gacha_dup_legend",
+    "sort": "3"
+  },
+  {
+    "id": "shop_card_factor",
+    "is_outgame": "YES",
+    "link_shop_category_id": "shop_exchange_product",
+    "sub_category_name": "shop_category@category_title@shop_card_factor",
+    "icon": "NONE",
+    "resource_bg": "NONE",
+    "link_top_menu_id": "p_shop_card_factor",
+    "sort": "1"
+  },
+  {
+    "id": "shop_gacha_ticket",
+    "is_outgame": "YES",
+    "link_shop_category_id": "shop_exchange_product",
+    "sub_category_name": "shop_category@category_title@shop_gacha_ticket",
+    "icon": "NONE",
+    "resource_bg": "NONE",
+    "link_top_menu_id": "p_shop_gacha_ticket",
+    "sort": "2"
+  }
+]

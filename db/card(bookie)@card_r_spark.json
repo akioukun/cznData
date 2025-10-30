@@ -1,0 +1,732 @@
+[
+  {
+    "id": "rsp1_c_1049_srt4",
+    "link_card_id": "c_1049_srt4",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_srt4_rsp1",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp2_c_1049_srt4",
+    "link_card_id": "c_1049_srt4",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_srt4_rsp2",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp3_c_1049_srt4",
+    "link_card_id": "c_1049_srt4",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_srt4_rsp3",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp4_c_1049_srt4",
+    "link_card_id": "c_1049_srt4",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_srt4_rsp4",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp5_c_1049_srt4",
+    "link_card_id": "c_1049_srt4",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_srt4_rsp5",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp1_c_1049_uni1",
+    "link_card_id": "c_1049_uni1",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_uni1_rsp1",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp2_c_1049_uni1",
+    "link_card_id": "c_1049_uni1",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_uni1_rsp2",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp3_c_1049_uni1",
+    "link_card_id": "c_1049_uni1",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_uni1_rsp3",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp4_c_1049_uni1",
+    "link_card_id": "c_1049_uni1",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_uni1_rsp4",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp5_c_1049_uni1",
+    "link_card_id": "c_1049_uni1",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_uni1_rsp5",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp1_c_1049_uni2",
+    "link_card_id": "c_1049_uni2",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_uni2_rsp1",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp2_c_1049_uni2",
+    "link_card_id": "c_1049_uni2",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_uni2_rsp2",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp3_c_1049_uni2",
+    "link_card_id": "c_1049_uni2",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_uni2_rsp3",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp4_c_1049_uni2",
+    "link_card_id": "c_1049_uni2",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_uni2_rsp4",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp5_c_1049_uni2",
+    "link_card_id": "c_1049_uni2",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_uni2_rsp5",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp1_c_1049_uni3",
+    "link_card_id": "c_1049_uni3",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_uni3_rsp1",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp2_c_1049_uni3",
+    "link_card_id": "c_1049_uni3",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_uni3_rsp2",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp3_c_1049_uni3",
+    "link_card_id": "c_1049_uni3",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_uni3_rsp3",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp4_c_1049_uni3",
+    "link_card_id": "c_1049_uni3",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_uni3_rsp4",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp5_c_1049_uni3",
+    "link_card_id": "c_1049_uni3",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_uni3_rsp5",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "pot_c_1049_srt1",
+    "link_card_id": "c_1049_srt1",
+    "default_unlock_flag": "NO",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_srt1_pot",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "pot_c_1049_srt2",
+    "link_card_id": "c_1049_srt2",
+    "default_unlock_flag": "NO",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_srt2_pot",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "lbk_c_1049_uni4",
+    "link_card_id": "c_1049_uni4",
+    "default_unlock_flag": "NO",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_uni4_lbk",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "lbk_c_1049_eps",
+    "link_card_id": "c_1049_eps",
+    "default_unlock_flag": "NO",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1049_eps_lbk",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp1_c_1064_srt4",
+    "link_card_id": "c_1064_srt4",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_srt4_rsp1",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp2_c_1064_srt4",
+    "link_card_id": "c_1064_srt4",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_srt4_rsp2",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp3_c_1064_srt4",
+    "link_card_id": "c_1064_srt4",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_srt4_rsp3",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp4_c_1064_srt4",
+    "link_card_id": "c_1064_srt4",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_srt4_rsp4",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp5_c_1064_srt4",
+    "link_card_id": "c_1064_srt4",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_srt4_rsp5",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp1_c_1064_uni1",
+    "link_card_id": "c_1064_uni1",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_uni1_rsp1",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp2_c_1064_uni1",
+    "link_card_id": "c_1064_uni1",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_uni1_rsp2",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp3_c_1064_uni1",
+    "link_card_id": "c_1064_uni1",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_uni1_rsp3",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp4_c_1064_uni1",
+    "link_card_id": "c_1064_uni1",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_uni1_rsp4",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp5_c_1064_uni1",
+    "link_card_id": "c_1064_uni1",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_uni1_rsp5",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp1_c_1064_uni2",
+    "link_card_id": "c_1064_uni2",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_uni2_rsp1",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp2_c_1064_uni2",
+    "link_card_id": "c_1064_uni2",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_uni2_rsp2",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp3_c_1064_uni2",
+    "link_card_id": "c_1064_uni2",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_uni2_rsp3",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp4_c_1064_uni2",
+    "link_card_id": "c_1064_uni2",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_uni2_rsp4",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp5_c_1064_uni2",
+    "link_card_id": "c_1064_uni2",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_uni2_rsp5",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp1_c_1064_uni3",
+    "link_card_id": "c_1064_uni3",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_uni3_rsp1",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp2_c_1064_uni3",
+    "link_card_id": "c_1064_uni3",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_uni3_rsp2",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp3_c_1064_uni3",
+    "link_card_id": "c_1064_uni3",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_uni3_rsp3",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp4_c_1064_uni3",
+    "link_card_id": "c_1064_uni3",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_uni3_rsp4",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp5_c_1064_uni3",
+    "link_card_id": "c_1064_uni3",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_uni3_rsp5",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "pot_c_1064_srt1",
+    "link_card_id": "c_1064_srt1",
+    "default_unlock_flag": "NO",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_srt1_pot",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "pot_c_1064_srt2",
+    "link_card_id": "c_1064_srt2",
+    "default_unlock_flag": "NO",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_srt2_pot",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "pot_c_1064_srt3",
+    "link_card_id": "c_1064_srt3",
+    "default_unlock_flag": "NO",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_srt3_pot",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "lbk_c_1064_uni4",
+    "link_card_id": "c_1064_uni4",
+    "default_unlock_flag": "NO",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_uni4_lbk",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "lbk_c_1064_eps",
+    "link_card_id": "c_1064_eps",
+    "default_unlock_flag": "NO",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1064_eps_lbk",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp1_c_1005_srt4",
+    "link_card_id": "c_1005_srt4",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_srt4_rsp1",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp2_c_1005_srt4",
+    "link_card_id": "c_1005_srt4",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_srt4_rsp2",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp3_c_1005_srt4",
+    "link_card_id": "c_1005_srt4",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_srt4_rsp3",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp4_c_1005_srt4",
+    "link_card_id": "c_1005_srt4",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_srt4_rsp4",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp5_c_1005_srt4",
+    "link_card_id": "c_1005_srt4",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_srt4_rsp5",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp1_c_1005_uni1",
+    "link_card_id": "c_1005_uni1",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_uni1_rsp1",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp2_c_1005_uni1",
+    "link_card_id": "c_1005_uni1",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_uni1_rsp2",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp3_c_1005_uni1",
+    "link_card_id": "c_1005_uni1",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_uni1_rsp3",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp4_c_1005_uni1",
+    "link_card_id": "c_1005_uni1",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_uni1_rsp4",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp5_c_1005_uni1",
+    "link_card_id": "c_1005_uni1",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_uni1_rsp5",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp1_c_1005_uni2",
+    "link_card_id": "c_1005_uni2",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_uni2_rsp1",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp2_c_1005_uni2",
+    "link_card_id": "c_1005_uni2",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_uni2_rsp2",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp3_c_1005_uni2",
+    "link_card_id": "c_1005_uni2",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_uni2_rsp3",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp4_c_1005_uni2",
+    "link_card_id": "c_1005_uni2",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_uni2_rsp4",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp5_c_1005_uni2",
+    "link_card_id": "c_1005_uni2",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_uni2_rsp5",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp1_c_1005_uni3",
+    "link_card_id": "c_1005_uni3",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_uni3_rsp1",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp2_c_1005_uni3",
+    "link_card_id": "c_1005_uni3",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_uni3_rsp2",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp3_c_1005_uni3",
+    "link_card_id": "c_1005_uni3",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_uni3_rsp3",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp4_c_1005_uni3",
+    "link_card_id": "c_1005_uni3",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_uni3_rsp4",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "rsp5_c_1005_uni3",
+    "link_card_id": "c_1005_uni3",
+    "default_unlock_flag": "YES",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_uni3_rsp5",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "pot_c_1005_srt1",
+    "link_card_id": "c_1005_srt1",
+    "default_unlock_flag": "NO",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_srt1_pot",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "pot_c_1005_srt2",
+    "link_card_id": "c_1005_srt2",
+    "default_unlock_flag": "NO",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_srt2_pot",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "lbk_c_1005_uni4",
+    "link_card_id": "c_1005_uni4",
+    "default_unlock_flag": "NO",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_uni4_lbk",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  },
+  {
+    "id": "lbk_c_1005_eps",
+    "link_card_id": "c_1005_eps",
+    "default_unlock_flag": "NO",
+    "description": "none",
+    "battle_ratio": "1",
+    "change_link_card_id": "c_1005_eps_lbk",
+    "exclude_talent": "[]",
+    "include_talent": "[]"
+  }
+]

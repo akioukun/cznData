@@ -1,0 +1,114 @@
+[
+  {
+    "id": "list_hexer_maneater",
+    "link_monster_id": "[1002010_01,1002011_01]",
+    "ps_offset_value": "[1,1]",
+    "monster_phase": "[1,1]",
+    "default_ratio": "[10,10]",
+    "revision_ratio": "[-1,-1]"
+  },
+  {
+    "id": "list_porte_honey",
+    "link_monster_id": "[1001017_01,1001016_01]",
+    "ps_offset_value": "[1,1]",
+    "monster_phase": "[1,1]",
+    "default_ratio": "[10,10]",
+    "revision_ratio": "[-1,-1]"
+  },
+  {
+    "id": "list_spreader",
+    "link_monster_id": "[2302007_01,2302007_02]",
+    "ps_offset_value": "[1,1]",
+    "monster_phase": "[1,1]",
+    "default_ratio": "[93,7]",
+    "revision_ratio": "[-1,-1]"
+  },
+  {
+    "id": "list_spore",
+    "link_monster_id": "[1006002_01,1006018_01]",
+    "ps_offset_value": "[1,1]",
+    "monster_phase": "[1,1]",
+    "default_ratio": "[10,10]",
+    "revision_ratio": "[-1,-1]"
+  },
+  {
+    "id": "list_via",
+    "link_monster_id": "[1003019_01,1003019_04,1003019_05,1003019_06,1003019_07,1003019_08]",
+    "ps_offset_value": "[1,1,1,1,1,1]",
+    "monster_phase": "[1,1,1,1,1,1]",
+    "default_ratio": "[100,100,100,100,100,100]",
+    "revision_ratio": "[-99,-99,-99,-99,-99]"
+  },
+  {
+    "id": "list_lava_2phase",
+    "link_monster_id": "[1005012_01]",
+    "ps_offset_value": "[1]",
+    "monster_phase": "[2]",
+    "default_ratio": "[10]",
+    "revision_ratio": "[-1]"
+  },
+  {
+    "id": "list_1001023_01",
+    "link_monster_id": "[1001023_01]",
+    "ps_offset_value": "[1]",
+    "monster_phase": "[2]",
+    "default_ratio": "[10]",
+    "revision_ratio": "[-1]"
+  },
+  {
+    "id": "list_1001025_01",
+    "link_monster_id": "[1001025_01]",
+    "ps_offset_value": "[1]",
+    "monster_phase": "[2]",
+    "default_ratio": "[10]",
+    "revision_ratio": "[-1]"
+  },
+  {
+    "id": "list_1001024_01",
+    "link_monster_id": "[1001024_01]",
+    "ps_offset_value": "[1]",
+    "monster_phase": "[2]",
+    "default_ratio": "[10]",
+    "revision_ratio": "[-1]"
+  },
+  {
+    "id": "list_3000306_01_p2",
+    "link_monster_id": "[3000306_01]",
+    "ps_offset_value": "[1]",
+    "monster_phase": "[2]",
+    "default_ratio": "[10]",
+    "revision_ratio": "[-1]"
+  },
+  {
+    "id": "list_3000306_01_p3",
+    "link_monster_id": "[3000306_01]",
+    "ps_offset_value": "[1]",
+    "monster_phase": "[3]",
+    "default_ratio": "[10]",
+    "revision_ratio": "[-1]"
+  },
+  {
+    "id": "list_3000247_02",
+    "link_monster_id": "[3000247_02]",
+    "ps_offset_value": "[1]",
+    "monster_phase": "[2]",
+    "default_ratio": "[10]",
+    "revision_ratio": "[-1]"
+  },
+  {
+    "id": "list_3000321_01",
+    "link_monster_id": "[3000321_01]",
+    "ps_offset_value": "[1]",
+    "monster_phase": "[2]",
+    "default_ratio": "[10]",
+    "revision_ratio": "[-1]"
+  },
+  {
+    "id": "list_1005008_01",
+    "link_monster_id": "[1005008_01]",
+    "ps_offset_value": "[1]",
+    "monster_phase": "[3]",
+    "default_ratio": "[10]",
+    "revision_ratio": "[-1]"
+  }
+]

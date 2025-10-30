@@ -1,0 +1,578 @@
+[
+  {
+    "id": "1009_1",
+    "link_char_base_id": "1009",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1009_1",
+    "counseling_log": "story_content_counseling@counseling_log@1009_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1009_2",
+    "link_char_base_id": "1009",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1009_2",
+    "counseling_log": "story_content_counseling@counseling_log@1009_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1009_3",
+    "link_char_base_id": "1009",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1009_3",
+    "counseling_log": "story_content_counseling@counseling_log@1009_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1049_1",
+    "link_char_base_id": "1049",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1049_1",
+    "counseling_log": "story_content_counseling@counseling_log@1049_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1049_2",
+    "link_char_base_id": "1049",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1049_2",
+    "counseling_log": "story_content_counseling@counseling_log@1049_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1049_3",
+    "link_char_base_id": "1049",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1049_3",
+    "counseling_log": "story_content_counseling@counseling_log@1049_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1021_1",
+    "link_char_base_id": "1021",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1021_1",
+    "counseling_log": "story_content_counseling@counseling_log@1021_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1021_2",
+    "link_char_base_id": "1021",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1021_2",
+    "counseling_log": "story_content_counseling@counseling_log@1021_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1021_3",
+    "link_char_base_id": "1021",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1021_3",
+    "counseling_log": "story_content_counseling@counseling_log@1021_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1005_1",
+    "link_char_base_id": "1005",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1005_1",
+    "counseling_log": "story_content_counseling@counseling_log@1005_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1005_2",
+    "link_char_base_id": "1005",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1005_2",
+    "counseling_log": "story_content_counseling@counseling_log@1005_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1005_3",
+    "link_char_base_id": "1005",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1005_3",
+    "counseling_log": "story_content_counseling@counseling_log@1005_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1039_1",
+    "link_char_base_id": "1039",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1039_1",
+    "counseling_log": "story_content_counseling@counseling_log@1039_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1039_2",
+    "link_char_base_id": "1039",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1039_2",
+    "counseling_log": "story_content_counseling@counseling_log@1039_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1039_3",
+    "link_char_base_id": "1039",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1039_3",
+    "counseling_log": "story_content_counseling@counseling_log@1039_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1050_1",
+    "link_char_base_id": "1050",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1050_1",
+    "counseling_log": "story_content_counseling@counseling_log@1050_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1050_2",
+    "link_char_base_id": "1050",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1050_2",
+    "counseling_log": "story_content_counseling@counseling_log@1050_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1050_3",
+    "link_char_base_id": "1050",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1050_3",
+    "counseling_log": "story_content_counseling@counseling_log@1050_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1056_1",
+    "link_char_base_id": "1056",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1056_1",
+    "counseling_log": "story_content_counseling@counseling_log@1056_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1056_2",
+    "link_char_base_id": "1056",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1056_2",
+    "counseling_log": "story_content_counseling@counseling_log@1056_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1056_3",
+    "link_char_base_id": "1056",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1056_3",
+    "counseling_log": "story_content_counseling@counseling_log@1056_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1033_1",
+    "link_char_base_id": "1033",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1033_1",
+    "counseling_log": "story_content_counseling@counseling_log@1033_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1033_2",
+    "link_char_base_id": "1033",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1033_2",
+    "counseling_log": "story_content_counseling@counseling_log@1033_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1033_3",
+    "link_char_base_id": "1033",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1033_3",
+    "counseling_log": "story_content_counseling@counseling_log@1033_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1043_1",
+    "link_char_base_id": "1043",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1043_1",
+    "counseling_log": "story_content_counseling@counseling_log@1043_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1043_2",
+    "link_char_base_id": "1043",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1043_2",
+    "counseling_log": "story_content_counseling@counseling_log@1043_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1043_3",
+    "link_char_base_id": "1043",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1043_3",
+    "counseling_log": "story_content_counseling@counseling_log@1043_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1024_1",
+    "link_char_base_id": "1024",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1024_1",
+    "counseling_log": "story_content_counseling@counseling_log@1024_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1024_2",
+    "link_char_base_id": "1024",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1024_2",
+    "counseling_log": "story_content_counseling@counseling_log@1024_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1024_3",
+    "link_char_base_id": "1024",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1024_3",
+    "counseling_log": "story_content_counseling@counseling_log@1024_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1027_1",
+    "link_char_base_id": "1027",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1027_1",
+    "counseling_log": "story_content_counseling@counseling_log@1027_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1027_2",
+    "link_char_base_id": "1027",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1027_2",
+    "counseling_log": "story_content_counseling@counseling_log@1027_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1027_3",
+    "link_char_base_id": "1027",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1027_3",
+    "counseling_log": "story_content_counseling@counseling_log@1027_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1018_1",
+    "link_char_base_id": "1018",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1018_1",
+    "counseling_log": "story_content_counseling@counseling_log@1018_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1018_2",
+    "link_char_base_id": "1018",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1018_2",
+    "counseling_log": "story_content_counseling@counseling_log@1018_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1018_3",
+    "link_char_base_id": "1018",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1018_3",
+    "counseling_log": "story_content_counseling@counseling_log@1018_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1004_1",
+    "link_char_base_id": "1004",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1004_1",
+    "counseling_log": "story_content_counseling@counseling_log@1004_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1004_2",
+    "link_char_base_id": "1004",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1004_2",
+    "counseling_log": "story_content_counseling@counseling_log@1004_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1004_3",
+    "link_char_base_id": "1004",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1004_3",
+    "counseling_log": "story_content_counseling@counseling_log@1004_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1041_1",
+    "link_char_base_id": "1041",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1041_1",
+    "counseling_log": "story_content_counseling@counseling_log@1041_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1041_2",
+    "link_char_base_id": "1041",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1041_2",
+    "counseling_log": "story_content_counseling@counseling_log@1041_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1041_3",
+    "link_char_base_id": "1041",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1041_3",
+    "counseling_log": "story_content_counseling@counseling_log@1041_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1010_1",
+    "link_char_base_id": "1010",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1010_1",
+    "counseling_log": "story_content_counseling@counseling_log@1010_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1010_2",
+    "link_char_base_id": "1010",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1010_2",
+    "counseling_log": "story_content_counseling@counseling_log@1010_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1010_3",
+    "link_char_base_id": "1010",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1010_3",
+    "counseling_log": "story_content_counseling@counseling_log@1010_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1064_1",
+    "link_char_base_id": "1064",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1064_1",
+    "counseling_log": "story_content_counseling@counseling_log@1064_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1064_2",
+    "link_char_base_id": "1064",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1064_2",
+    "counseling_log": "story_content_counseling@counseling_log@1064_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1064_3",
+    "link_char_base_id": "1064",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1064_3",
+    "counseling_log": "story_content_counseling@counseling_log@1064_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1008_1",
+    "link_char_base_id": "1008",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1008_1",
+    "counseling_log": "story_content_counseling@counseling_log@1008_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1008_2",
+    "link_char_base_id": "1008",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1008_2",
+    "counseling_log": "story_content_counseling@counseling_log@1008_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1008_3",
+    "link_char_base_id": "1008",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1008_3",
+    "counseling_log": "story_content_counseling@counseling_log@1008_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1062_1",
+    "link_char_base_id": "1062",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1062_1",
+    "counseling_log": "story_content_counseling@counseling_log@1062_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1062_2",
+    "link_char_base_id": "1062",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1062_2",
+    "counseling_log": "story_content_counseling@counseling_log@1062_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1062_3",
+    "link_char_base_id": "1062",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1062_3",
+    "counseling_log": "story_content_counseling@counseling_log@1062_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1003_1",
+    "link_char_base_id": "1003",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1003_1",
+    "counseling_log": "story_content_counseling@counseling_log@1003_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1003_2",
+    "link_char_base_id": "1003",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1003_2",
+    "counseling_log": "story_content_counseling@counseling_log@1003_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1003_3",
+    "link_char_base_id": "1003",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1003_3",
+    "counseling_log": "story_content_counseling@counseling_log@1003_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1028_1",
+    "link_char_base_id": "1028",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1028_1",
+    "counseling_log": "story_content_counseling@counseling_log@1028_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1028_2",
+    "link_char_base_id": "1028",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1028_2",
+    "counseling_log": "story_content_counseling@counseling_log@1028_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1028_3",
+    "link_char_base_id": "1028",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1028_3",
+    "counseling_log": "story_content_counseling@counseling_log@1028_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1017_1",
+    "link_char_base_id": "1017",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1017_1",
+    "counseling_log": "story_content_counseling@counseling_log@1017_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1017_2",
+    "link_char_base_id": "1017",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1017_2",
+    "counseling_log": "story_content_counseling@counseling_log@1017_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1017_3",
+    "link_char_base_id": "1017",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1017_3",
+    "counseling_log": "story_content_counseling@counseling_log@1017_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1055_1",
+    "link_char_base_id": "1055",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1055_1",
+    "counseling_log": "story_content_counseling@counseling_log@1055_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1055_2",
+    "link_char_base_id": "1055",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1055_2",
+    "counseling_log": "story_content_counseling@counseling_log@1055_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1055_3",
+    "link_char_base_id": "1055",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1055_3",
+    "counseling_log": "story_content_counseling@counseling_log@1055_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1040_1",
+    "link_char_base_id": "1040",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1040_1",
+    "counseling_log": "story_content_counseling@counseling_log@1040_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1040_2",
+    "link_char_base_id": "1040",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1040_2",
+    "counseling_log": "story_content_counseling@counseling_log@1040_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1040_3",
+    "link_char_base_id": "1040",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1040_3",
+    "counseling_log": "story_content_counseling@counseling_log@1040_3",
+    "reward_friendship": "15"
+  },
+  {
+    "id": "1060_1",
+    "link_char_base_id": "1060",
+    "stability_point": "70",
+    "patient_condition": "story_content_counseling@patient_condition@1060_1",
+    "counseling_log": "story_content_counseling@counseling_log@1060_1",
+    "reward_friendship": "5"
+  },
+  {
+    "id": "1060_2",
+    "link_char_base_id": "1060",
+    "stability_point": "80",
+    "patient_condition": "story_content_counseling@patient_condition@1060_2",
+    "counseling_log": "story_content_counseling@counseling_log@1060_2",
+    "reward_friendship": "10"
+  },
+  {
+    "id": "1060_3",
+    "link_char_base_id": "1060",
+    "stability_point": "90",
+    "patient_condition": "story_content_counseling@patient_condition@1060_3",
+    "counseling_log": "story_content_counseling@counseling_log@1060_3",
+    "reward_friendship": "15"
+  }
+]

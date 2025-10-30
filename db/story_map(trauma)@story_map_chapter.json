@@ -1,0 +1,62 @@
+[
+  {
+    "id": "trc_1062_chp",
+    "type": "trauma_code",
+    "order": "99",
+    "part": "99",
+    "number": "1",
+    "name": "trc_1062_chp@name@1",
+    "desc": "trc_1062_chp@desc@1",
+    "open_link_unlock_condition_state_id": "[]",
+    "link_story_map_node_key": "trc_1062_node",
+    "link_story_map_collect_star_reward_key": "none"
+  },
+  {
+    "id": "trc_1062_evn",
+    "type": "trauma_code",
+    "order": "99",
+    "part": "99",
+    "number": "1",
+    "name": "trc_1062_evn@name@1",
+    "desc": "trc_1062_evn@desc@1",
+    "open_link_unlock_condition_state_id": "[]",
+    "link_story_map_node_key": "trc_1062_e_node",
+    "link_story_map_collect_star_reward_key": "none"
+  },
+  {
+    "id": "trc_1041_chp",
+    "type": "trauma_code",
+    "order": "99",
+    "part": "99",
+    "number": "1",
+    "name": "trc_1041_chp@name@1",
+    "desc": "trc_1041_chp@desc@1",
+    "open_link_unlock_condition_state_id": "[]",
+    "link_story_map_node_key": "trc_1041_node",
+    "link_story_map_collect_star_reward_key": "none"
+  },
+  {
+    "id": "trc_temp_data1",
+    "type": "trauma_code",
+    "order": "99",
+    "part": "99",
+    "number": "99",
+    "name": "trc_temp_data1@name@99",
+    "desc": "trc_temp_data1@desc@99",
+    "open_link_unlock_condition_state_id": "[]",
+    "link_story_map_node_key": "trc_1062_temp1_node",
+    "link_story_map_collect_star_reward_key": "none"
+  },
+  {
+    "id": "trc_temp_data2",
+    "type": "trauma_code",
+    "order": "99",
+    "part": "99",
+    "number": "99",
+    "name": "trc_temp_data2@name@99",
+    "desc": "trc_temp_data2@desc@99",
+    "open_link_unlock_condition_state_id": "[]",
+    "link_story_map_node_key": "trc_1062_temp2_node",
+    "link_story_map_collect_star_reward_key": "none"
+  }
+]

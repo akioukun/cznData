@@ -1,0 +1,9 @@
+[
+  {
+    "id": "uk_905_s02",
+    "pack_type": "PACK_FACTION",
+    "name": "encounter_pack@name@secred",
+    "planet_tag": "none",
+    "link_faction_id": "secred"
+  }
+]

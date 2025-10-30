@@ -1,0 +1,2198 @@
+[
+  {
+    "id": "dml_stage_4",
+    "scheme": "merchant_product",
+    "enum_column": "cost_type",
+    "enum": "COST_TYPE_SINGLE",
+    "multiple_column": "cost_multiple_link",
+    "multiple_target_scheme": "currency_define",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_5",
+    "scheme": "merchant_product",
+    "enum_column": "cost_type",
+    "enum": "COST_TYPE_PRESET",
+    "multiple_column": "cost_multiple_link",
+    "multiple_target_scheme": "merchant_product_cost_preset",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_6",
+    "scheme": "merchant_product",
+    "enum_column": "cost_type",
+    "enum": "COST_TYPE_TRADE",
+    "multiple_column": "cost_multiple_link",
+    "multiple_target_scheme": "merchant_product_trade",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_7",
+    "scheme": "merchant_product_trade",
+    "enum_column": "cost_type",
+    "enum": "COST_TYPE_CURRENCY",
+    "multiple_column": "cost_multiple_link",
+    "multiple_target_scheme": "currency_define",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_8",
+    "scheme": "map_fixed",
+    "enum_column": "type0",
+    "enum": "SPOT_TYPE_START",
+    "multiple_column": "x0_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_9",
+    "scheme": "map_fixed",
+    "enum_column": "type1",
+    "enum": "SPOT_TYPE_START",
+    "multiple_column": "x1_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_10",
+    "scheme": "map_fixed",
+    "enum_column": "type2",
+    "enum": "SPOT_TYPE_START",
+    "multiple_column": "x2_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_11",
+    "scheme": "map_fixed",
+    "enum_column": "type3",
+    "enum": "SPOT_TYPE_START",
+    "multiple_column": "x3_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_12",
+    "scheme": "map_fixed",
+    "enum_column": "type4",
+    "enum": "SPOT_TYPE_START",
+    "multiple_column": "x4_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_13",
+    "scheme": "map_fixed",
+    "enum_column": "type5",
+    "enum": "SPOT_TYPE_START",
+    "multiple_column": "x5_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_14",
+    "scheme": "map_fixed",
+    "enum_column": "type6",
+    "enum": "SPOT_TYPE_START",
+    "multiple_column": "x6_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_15",
+    "scheme": "map_fixed",
+    "enum_column": "type7",
+    "enum": "SPOT_TYPE_START",
+    "multiple_column": "x7_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_16",
+    "scheme": "map_fixed",
+    "enum_column": "type8",
+    "enum": "SPOT_TYPE_START",
+    "multiple_column": "x8_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_17",
+    "scheme": "map_fixed",
+    "enum_column": "type9",
+    "enum": "SPOT_TYPE_START",
+    "multiple_column": "x9_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_18",
+    "scheme": "map_fixed",
+    "enum_column": "type10",
+    "enum": "SPOT_TYPE_START",
+    "multiple_column": "x10_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_19",
+    "scheme": "map_fixed",
+    "enum_column": "type11",
+    "enum": "SPOT_TYPE_START",
+    "multiple_column": "x11_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_20",
+    "scheme": "map_fixed",
+    "enum_column": "type12",
+    "enum": "SPOT_TYPE_START",
+    "multiple_column": "x12_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_21",
+    "scheme": "map_fixed",
+    "enum_column": "type13",
+    "enum": "SPOT_TYPE_START",
+    "multiple_column": "x13_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_22",
+    "scheme": "map_fixed",
+    "enum_column": "type14",
+    "enum": "SPOT_TYPE_START",
+    "multiple_column": "x14_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_23",
+    "scheme": "map_fixed",
+    "enum_column": "type15",
+    "enum": "SPOT_TYPE_START",
+    "multiple_column": "x15_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_24",
+    "scheme": "map_fixed",
+    "enum_column": "type16",
+    "enum": "SPOT_TYPE_START",
+    "multiple_column": "x16_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_25",
+    "scheme": "map_fixed",
+    "enum_column": "type17",
+    "enum": "SPOT_TYPE_START",
+    "multiple_column": "x17_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_26",
+    "scheme": "map_fixed",
+    "enum_column": "type0",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "x0_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_27",
+    "scheme": "map_fixed",
+    "enum_column": "type1",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "x1_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_28",
+    "scheme": "map_fixed",
+    "enum_column": "type2",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "x2_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_29",
+    "scheme": "map_fixed",
+    "enum_column": "type3",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "x3_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_30",
+    "scheme": "map_fixed",
+    "enum_column": "type4",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "x4_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_31",
+    "scheme": "map_fixed",
+    "enum_column": "type5",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "x5_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_32",
+    "scheme": "map_fixed",
+    "enum_column": "type6",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "x6_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_33",
+    "scheme": "map_fixed",
+    "enum_column": "type7",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "x7_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_34",
+    "scheme": "map_fixed",
+    "enum_column": "type8",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "x8_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_35",
+    "scheme": "map_fixed",
+    "enum_column": "type9",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "x9_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_36",
+    "scheme": "map_fixed",
+    "enum_column": "type10",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "x10_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_37",
+    "scheme": "map_fixed",
+    "enum_column": "type11",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "x11_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_38",
+    "scheme": "map_fixed",
+    "enum_column": "type12",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "x12_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_39",
+    "scheme": "map_fixed",
+    "enum_column": "type13",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "x13_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_40",
+    "scheme": "map_fixed",
+    "enum_column": "type14",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "x14_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_41",
+    "scheme": "map_fixed",
+    "enum_column": "type15",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "x15_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_42",
+    "scheme": "map_fixed",
+    "enum_column": "type16",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "x16_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_43",
+    "scheme": "map_fixed",
+    "enum_column": "type17",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "x17_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_44",
+    "scheme": "map_fixed",
+    "enum_column": "type0",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "x0_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_45",
+    "scheme": "map_fixed",
+    "enum_column": "type1",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "x1_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_46",
+    "scheme": "map_fixed",
+    "enum_column": "type2",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "x2_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_47",
+    "scheme": "map_fixed",
+    "enum_column": "type3",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "x3_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_48",
+    "scheme": "map_fixed",
+    "enum_column": "type4",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "x4_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_49",
+    "scheme": "map_fixed",
+    "enum_column": "type5",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "x5_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_50",
+    "scheme": "map_fixed",
+    "enum_column": "type6",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "x6_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_51",
+    "scheme": "map_fixed",
+    "enum_column": "type7",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "x7_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_52",
+    "scheme": "map_fixed",
+    "enum_column": "type8",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "x8_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_53",
+    "scheme": "map_fixed",
+    "enum_column": "type9",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "x9_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_54",
+    "scheme": "map_fixed",
+    "enum_column": "type10",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "x10_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_55",
+    "scheme": "map_fixed",
+    "enum_column": "type11",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "x11_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_56",
+    "scheme": "map_fixed",
+    "enum_column": "type12",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "x12_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_57",
+    "scheme": "map_fixed",
+    "enum_column": "type13",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "x13_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_58",
+    "scheme": "map_fixed",
+    "enum_column": "type14",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "x14_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_59",
+    "scheme": "map_fixed",
+    "enum_column": "type15",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "x15_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_60",
+    "scheme": "map_fixed",
+    "enum_column": "type16",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "x16_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_61",
+    "scheme": "map_fixed",
+    "enum_column": "type17",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "x17_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_62",
+    "scheme": "map_fixed",
+    "enum_column": "type0",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "x0_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_63",
+    "scheme": "map_fixed",
+    "enum_column": "type1",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "x1_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_64",
+    "scheme": "map_fixed",
+    "enum_column": "type2",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "x2_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_65",
+    "scheme": "map_fixed",
+    "enum_column": "type3",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "x3_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_66",
+    "scheme": "map_fixed",
+    "enum_column": "type4",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "x4_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_67",
+    "scheme": "map_fixed",
+    "enum_column": "type5",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "x5_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_68",
+    "scheme": "map_fixed",
+    "enum_column": "type6",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "x6_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_69",
+    "scheme": "map_fixed",
+    "enum_column": "type7",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "x7_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_70",
+    "scheme": "map_fixed",
+    "enum_column": "type8",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "x8_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_71",
+    "scheme": "map_fixed",
+    "enum_column": "type9",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "x9_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_72",
+    "scheme": "map_fixed",
+    "enum_column": "type10",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "x10_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_73",
+    "scheme": "map_fixed",
+    "enum_column": "type11",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "x11_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_74",
+    "scheme": "map_fixed",
+    "enum_column": "type12",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "x12_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_75",
+    "scheme": "map_fixed",
+    "enum_column": "type13",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "x13_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_76",
+    "scheme": "map_fixed",
+    "enum_column": "type14",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "x14_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_77",
+    "scheme": "map_fixed",
+    "enum_column": "type15",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "x15_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_78",
+    "scheme": "map_fixed",
+    "enum_column": "type16",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "x16_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_79",
+    "scheme": "map_fixed",
+    "enum_column": "type17",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "x17_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_80",
+    "scheme": "map_fixed",
+    "enum_column": "type0",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x0_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_81",
+    "scheme": "map_fixed",
+    "enum_column": "type1",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x1_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_82",
+    "scheme": "map_fixed",
+    "enum_column": "type2",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x2_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_83",
+    "scheme": "map_fixed",
+    "enum_column": "type3",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x3_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_84",
+    "scheme": "map_fixed",
+    "enum_column": "type4",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x4_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_85",
+    "scheme": "map_fixed",
+    "enum_column": "type5",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x5_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_86",
+    "scheme": "map_fixed",
+    "enum_column": "type6",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x6_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_87",
+    "scheme": "map_fixed",
+    "enum_column": "type7",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x7_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_88",
+    "scheme": "map_fixed",
+    "enum_column": "type8",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x8_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_89",
+    "scheme": "map_fixed",
+    "enum_column": "type9",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x9_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_90",
+    "scheme": "map_fixed",
+    "enum_column": "type10",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x10_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_91",
+    "scheme": "map_fixed",
+    "enum_column": "type11",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x11_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_92",
+    "scheme": "map_fixed",
+    "enum_column": "type12",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x12_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_93",
+    "scheme": "map_fixed",
+    "enum_column": "type13",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x13_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_94",
+    "scheme": "map_fixed",
+    "enum_column": "type14",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x14_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_95",
+    "scheme": "map_fixed",
+    "enum_column": "type15",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x15_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_96",
+    "scheme": "map_fixed",
+    "enum_column": "type16",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x16_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_97",
+    "scheme": "map_fixed",
+    "enum_column": "type17",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x17_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_98",
+    "scheme": "map_fixed",
+    "enum_column": "type0",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x0_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_99",
+    "scheme": "map_fixed",
+    "enum_column": "type1",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x1_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_100",
+    "scheme": "map_fixed",
+    "enum_column": "type2",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x2_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_101",
+    "scheme": "map_fixed",
+    "enum_column": "type3",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x3_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_102",
+    "scheme": "map_fixed",
+    "enum_column": "type4",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x4_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_103",
+    "scheme": "map_fixed",
+    "enum_column": "type5",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x5_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_104",
+    "scheme": "map_fixed",
+    "enum_column": "type6",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x6_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_105",
+    "scheme": "map_fixed",
+    "enum_column": "type7",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x7_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_106",
+    "scheme": "map_fixed",
+    "enum_column": "type8",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x8_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_107",
+    "scheme": "map_fixed",
+    "enum_column": "type9",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x9_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_108",
+    "scheme": "map_fixed",
+    "enum_column": "type10",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x10_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_109",
+    "scheme": "map_fixed",
+    "enum_column": "type11",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x11_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_110",
+    "scheme": "map_fixed",
+    "enum_column": "type12",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x12_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_111",
+    "scheme": "map_fixed",
+    "enum_column": "type13",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x13_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_112",
+    "scheme": "map_fixed",
+    "enum_column": "type14",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x14_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_113",
+    "scheme": "map_fixed",
+    "enum_column": "type15",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x15_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_114",
+    "scheme": "map_fixed",
+    "enum_column": "type16",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x16_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_115",
+    "scheme": "map_fixed",
+    "enum_column": "type17",
+    "enum": "SPOT_TYPE_SAFETY",
+    "multiple_column": "x17_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_116",
+    "scheme": "map_fixed",
+    "enum_column": "type0",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "x0_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_117",
+    "scheme": "map_fixed",
+    "enum_column": "type1",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "x1_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_118",
+    "scheme": "map_fixed",
+    "enum_column": "type2",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "x2_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_119",
+    "scheme": "map_fixed",
+    "enum_column": "type3",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "x3_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_120",
+    "scheme": "map_fixed",
+    "enum_column": "type4",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "x4_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_121",
+    "scheme": "map_fixed",
+    "enum_column": "type5",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "x5_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_122",
+    "scheme": "map_fixed",
+    "enum_column": "type6",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "x6_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_123",
+    "scheme": "map_fixed",
+    "enum_column": "type7",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "x7_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_124",
+    "scheme": "map_fixed",
+    "enum_column": "type8",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "x8_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_125",
+    "scheme": "map_fixed",
+    "enum_column": "type9",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "x9_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_126",
+    "scheme": "map_fixed",
+    "enum_column": "type10",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "x10_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_127",
+    "scheme": "map_fixed",
+    "enum_column": "type11",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "x11_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_128",
+    "scheme": "map_fixed",
+    "enum_column": "type12",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "x12_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_129",
+    "scheme": "map_fixed",
+    "enum_column": "type13",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "x13_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_130",
+    "scheme": "map_fixed",
+    "enum_column": "type14",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "x14_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_131",
+    "scheme": "map_fixed",
+    "enum_column": "type15",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "x15_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_132",
+    "scheme": "map_fixed",
+    "enum_column": "type16",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "x16_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_133",
+    "scheme": "map_fixed",
+    "enum_column": "type17",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "x17_spot_type_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_134",
+    "scheme": "map_fixed",
+    "enum_column": "type0",
+    "enum": "BATTLE",
+    "multiple_column": "x0_spot_type_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_135",
+    "scheme": "map_fixed",
+    "enum_column": "type1",
+    "enum": "BATTLE",
+    "multiple_column": "x1_spot_type_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_136",
+    "scheme": "map_fixed",
+    "enum_column": "type2",
+    "enum": "BATTLE",
+    "multiple_column": "x2_spot_type_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_137",
+    "scheme": "map_fixed",
+    "enum_column": "type3",
+    "enum": "BATTLE",
+    "multiple_column": "x3_spot_type_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_138",
+    "scheme": "map_fixed",
+    "enum_column": "type4",
+    "enum": "BATTLE",
+    "multiple_column": "x4_spot_type_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_139",
+    "scheme": "map_fixed",
+    "enum_column": "type5",
+    "enum": "BATTLE",
+    "multiple_column": "x5_spot_type_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_140",
+    "scheme": "map_fixed",
+    "enum_column": "type6",
+    "enum": "BATTLE",
+    "multiple_column": "x6_spot_type_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_141",
+    "scheme": "map_fixed",
+    "enum_column": "type7",
+    "enum": "BATTLE",
+    "multiple_column": "x7_spot_type_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_142",
+    "scheme": "map_fixed",
+    "enum_column": "type8",
+    "enum": "BATTLE",
+    "multiple_column": "x8_spot_type_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_143",
+    "scheme": "map_fixed",
+    "enum_column": "type9",
+    "enum": "BATTLE",
+    "multiple_column": "x9_spot_type_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_144",
+    "scheme": "map_fixed",
+    "enum_column": "type10",
+    "enum": "BATTLE",
+    "multiple_column": "x10_spot_type_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_145",
+    "scheme": "map_fixed",
+    "enum_column": "type11",
+    "enum": "BATTLE",
+    "multiple_column": "x11_spot_type_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_146",
+    "scheme": "map_fixed",
+    "enum_column": "type12",
+    "enum": "BATTLE",
+    "multiple_column": "x12_spot_type_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_147",
+    "scheme": "map_fixed",
+    "enum_column": "type13",
+    "enum": "BATTLE",
+    "multiple_column": "x13_spot_type_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_148",
+    "scheme": "map_fixed",
+    "enum_column": "type14",
+    "enum": "BATTLE",
+    "multiple_column": "x14_spot_type_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_149",
+    "scheme": "map_fixed",
+    "enum_column": "type15",
+    "enum": "BATTLE",
+    "multiple_column": "x15_spot_type_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_150",
+    "scheme": "map_fixed",
+    "enum_column": "type16",
+    "enum": "BATTLE",
+    "multiple_column": "x16_spot_type_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_151",
+    "scheme": "map_fixed",
+    "enum_column": "type17",
+    "enum": "BATTLE",
+    "multiple_column": "x17_spot_type_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_152",
+    "scheme": "map_fixed",
+    "enum_column": "type0",
+    "enum": "SIMULATE_BATTLE",
+    "multiple_column": "x0_spot_type_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_153",
+    "scheme": "map_fixed",
+    "enum_column": "type1",
+    "enum": "SIMULATE_BATTLE",
+    "multiple_column": "x1_spot_type_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_154",
+    "scheme": "map_fixed",
+    "enum_column": "type2",
+    "enum": "SIMULATE_BATTLE",
+    "multiple_column": "x2_spot_type_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_155",
+    "scheme": "map_fixed",
+    "enum_column": "type3",
+    "enum": "SIMULATE_BATTLE",
+    "multiple_column": "x3_spot_type_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_156",
+    "scheme": "map_fixed",
+    "enum_column": "type4",
+    "enum": "SIMULATE_BATTLE",
+    "multiple_column": "x4_spot_type_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_157",
+    "scheme": "map_fixed",
+    "enum_column": "type5",
+    "enum": "SIMULATE_BATTLE",
+    "multiple_column": "x5_spot_type_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_158",
+    "scheme": "map_fixed",
+    "enum_column": "type6",
+    "enum": "SIMULATE_BATTLE",
+    "multiple_column": "x6_spot_type_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_159",
+    "scheme": "map_fixed",
+    "enum_column": "type7",
+    "enum": "SIMULATE_BATTLE",
+    "multiple_column": "x7_spot_type_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_160",
+    "scheme": "map_fixed",
+    "enum_column": "type8",
+    "enum": "SIMULATE_BATTLE",
+    "multiple_column": "x8_spot_type_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_161",
+    "scheme": "map_fixed",
+    "enum_column": "type9",
+    "enum": "SIMULATE_BATTLE",
+    "multiple_column": "x9_spot_type_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_162",
+    "scheme": "map_fixed",
+    "enum_column": "type10",
+    "enum": "SIMULATE_BATTLE",
+    "multiple_column": "x10_spot_type_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_163",
+    "scheme": "map_fixed",
+    "enum_column": "type11",
+    "enum": "SIMULATE_BATTLE",
+    "multiple_column": "x11_spot_type_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_164",
+    "scheme": "map_fixed",
+    "enum_column": "type12",
+    "enum": "SIMULATE_BATTLE",
+    "multiple_column": "x12_spot_type_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_165",
+    "scheme": "map_fixed",
+    "enum_column": "type13",
+    "enum": "SIMULATE_BATTLE",
+    "multiple_column": "x13_spot_type_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_166",
+    "scheme": "map_fixed",
+    "enum_column": "type14",
+    "enum": "SIMULATE_BATTLE",
+    "multiple_column": "x14_spot_type_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_167",
+    "scheme": "map_fixed",
+    "enum_column": "type15",
+    "enum": "SIMULATE_BATTLE",
+    "multiple_column": "x15_spot_type_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_168",
+    "scheme": "map_fixed",
+    "enum_column": "type16",
+    "enum": "SIMULATE_BATTLE",
+    "multiple_column": "x16_spot_type_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_169",
+    "scheme": "map_fixed",
+    "enum_column": "type17",
+    "enum": "SIMULATE_BATTLE",
+    "multiple_column": "x17_spot_type_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_170",
+    "scheme": "map_fixed",
+    "enum_column": "type0",
+    "enum": "ENCOUNTER",
+    "multiple_column": "x0_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_171",
+    "scheme": "map_fixed",
+    "enum_column": "type1",
+    "enum": "ENCOUNTER",
+    "multiple_column": "x1_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_172",
+    "scheme": "map_fixed",
+    "enum_column": "type2",
+    "enum": "ENCOUNTER",
+    "multiple_column": "x2_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_173",
+    "scheme": "map_fixed",
+    "enum_column": "type3",
+    "enum": "ENCOUNTER",
+    "multiple_column": "x3_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_174",
+    "scheme": "map_fixed",
+    "enum_column": "type4",
+    "enum": "ENCOUNTER",
+    "multiple_column": "x4_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_175",
+    "scheme": "map_fixed",
+    "enum_column": "type5",
+    "enum": "ENCOUNTER",
+    "multiple_column": "x5_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_176",
+    "scheme": "map_fixed",
+    "enum_column": "type6",
+    "enum": "ENCOUNTER",
+    "multiple_column": "x6_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_177",
+    "scheme": "map_fixed",
+    "enum_column": "type7",
+    "enum": "ENCOUNTER",
+    "multiple_column": "x7_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_178",
+    "scheme": "map_fixed",
+    "enum_column": "type8",
+    "enum": "ENCOUNTER",
+    "multiple_column": "x8_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_179",
+    "scheme": "map_fixed",
+    "enum_column": "type9",
+    "enum": "ENCOUNTER",
+    "multiple_column": "x9_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_180",
+    "scheme": "map_fixed",
+    "enum_column": "type10",
+    "enum": "ENCOUNTER",
+    "multiple_column": "x10_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_181",
+    "scheme": "map_fixed",
+    "enum_column": "type11",
+    "enum": "ENCOUNTER",
+    "multiple_column": "x11_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_182",
+    "scheme": "map_fixed",
+    "enum_column": "type12",
+    "enum": "ENCOUNTER",
+    "multiple_column": "x12_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_183",
+    "scheme": "map_fixed",
+    "enum_column": "type13",
+    "enum": "ENCOUNTER",
+    "multiple_column": "x13_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_184",
+    "scheme": "map_fixed",
+    "enum_column": "type14",
+    "enum": "ENCOUNTER",
+    "multiple_column": "x14_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_185",
+    "scheme": "map_fixed",
+    "enum_column": "type15",
+    "enum": "ENCOUNTER",
+    "multiple_column": "x15_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_186",
+    "scheme": "map_fixed",
+    "enum_column": "type16",
+    "enum": "ENCOUNTER",
+    "multiple_column": "x16_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_187",
+    "scheme": "map_fixed",
+    "enum_column": "type17",
+    "enum": "ENCOUNTER",
+    "multiple_column": "x17_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_188",
+    "scheme": "map_fixed",
+    "enum_column": "type0",
+    "enum": "ENCOUNTER_SET",
+    "multiple_column": "x0_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter_set",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_189",
+    "scheme": "map_fixed",
+    "enum_column": "type1",
+    "enum": "ENCOUNTER_SET",
+    "multiple_column": "x1_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter_set",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_190",
+    "scheme": "map_fixed",
+    "enum_column": "type2",
+    "enum": "ENCOUNTER_SET",
+    "multiple_column": "x2_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter_set",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_191",
+    "scheme": "map_fixed",
+    "enum_column": "type3",
+    "enum": "ENCOUNTER_SET",
+    "multiple_column": "x3_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter_set",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_192",
+    "scheme": "map_fixed",
+    "enum_column": "type4",
+    "enum": "ENCOUNTER_SET",
+    "multiple_column": "x4_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter_set",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_193",
+    "scheme": "map_fixed",
+    "enum_column": "type5",
+    "enum": "ENCOUNTER_SET",
+    "multiple_column": "x5_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter_set",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_194",
+    "scheme": "map_fixed",
+    "enum_column": "type6",
+    "enum": "ENCOUNTER_SET",
+    "multiple_column": "x6_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter_set",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_195",
+    "scheme": "map_fixed",
+    "enum_column": "type7",
+    "enum": "ENCOUNTER_SET",
+    "multiple_column": "x7_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter_set",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_196",
+    "scheme": "map_fixed",
+    "enum_column": "type8",
+    "enum": "ENCOUNTER_SET",
+    "multiple_column": "x8_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter_set",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_197",
+    "scheme": "map_fixed",
+    "enum_column": "type9",
+    "enum": "ENCOUNTER_SET",
+    "multiple_column": "x9_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter_set",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_198",
+    "scheme": "map_fixed",
+    "enum_column": "type10",
+    "enum": "ENCOUNTER_SET",
+    "multiple_column": "x10_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter_set",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_199",
+    "scheme": "map_fixed",
+    "enum_column": "type11",
+    "enum": "ENCOUNTER_SET",
+    "multiple_column": "x11_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter_set",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_200",
+    "scheme": "map_fixed",
+    "enum_column": "type12",
+    "enum": "ENCOUNTER_SET",
+    "multiple_column": "x12_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter_set",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_201",
+    "scheme": "map_fixed",
+    "enum_column": "type13",
+    "enum": "ENCOUNTER_SET",
+    "multiple_column": "x13_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter_set",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_202",
+    "scheme": "map_fixed",
+    "enum_column": "type14",
+    "enum": "ENCOUNTER_SET",
+    "multiple_column": "x14_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter_set",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_203",
+    "scheme": "map_fixed",
+    "enum_column": "type15",
+    "enum": "ENCOUNTER_SET",
+    "multiple_column": "x15_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter_set",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_204",
+    "scheme": "map_fixed",
+    "enum_column": "type16",
+    "enum": "ENCOUNTER_SET",
+    "multiple_column": "x16_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter_set",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_205",
+    "scheme": "map_fixed",
+    "enum_column": "type17",
+    "enum": "ENCOUNTER_SET",
+    "multiple_column": "x17_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter_set",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_206",
+    "scheme": "map_fixed",
+    "enum_column": "type0",
+    "enum": "GROUP_BATTLE",
+    "multiple_column": "x0_spot_type_multiple_link",
+    "multiple_target_scheme": "map_fixed_group_battle",
+    "multiple_target_column": "group"
+  },
+  {
+    "id": "dml_stage_207",
+    "scheme": "map_fixed",
+    "enum_column": "type1",
+    "enum": "GROUP_BATTLE",
+    "multiple_column": "x1_spot_type_multiple_link",
+    "multiple_target_scheme": "map_fixed_group_battle",
+    "multiple_target_column": "group"
+  },
+  {
+    "id": "dml_stage_208",
+    "scheme": "map_fixed",
+    "enum_column": "type2",
+    "enum": "GROUP_BATTLE",
+    "multiple_column": "x2_spot_type_multiple_link",
+    "multiple_target_scheme": "map_fixed_group_battle",
+    "multiple_target_column": "group"
+  },
+  {
+    "id": "dml_stage_209",
+    "scheme": "map_fixed",
+    "enum_column": "type3",
+    "enum": "GROUP_BATTLE",
+    "multiple_column": "x3_spot_type_multiple_link",
+    "multiple_target_scheme": "map_fixed_group_battle",
+    "multiple_target_column": "group"
+  },
+  {
+    "id": "dml_stage_210",
+    "scheme": "map_fixed",
+    "enum_column": "type4",
+    "enum": "GROUP_BATTLE",
+    "multiple_column": "x4_spot_type_multiple_link",
+    "multiple_target_scheme": "map_fixed_group_battle",
+    "multiple_target_column": "group"
+  },
+  {
+    "id": "dml_stage_211",
+    "scheme": "map_fixed",
+    "enum_column": "type5",
+    "enum": "GROUP_BATTLE",
+    "multiple_column": "x5_spot_type_multiple_link",
+    "multiple_target_scheme": "map_fixed_group_battle",
+    "multiple_target_column": "group"
+  },
+  {
+    "id": "dml_stage_212",
+    "scheme": "map_fixed",
+    "enum_column": "type6",
+    "enum": "GROUP_BATTLE",
+    "multiple_column": "x6_spot_type_multiple_link",
+    "multiple_target_scheme": "map_fixed_group_battle",
+    "multiple_target_column": "group"
+  },
+  {
+    "id": "dml_stage_213",
+    "scheme": "map_fixed",
+    "enum_column": "type7",
+    "enum": "GROUP_BATTLE",
+    "multiple_column": "x7_spot_type_multiple_link",
+    "multiple_target_scheme": "map_fixed_group_battle",
+    "multiple_target_column": "group"
+  },
+  {
+    "id": "dml_stage_214",
+    "scheme": "map_fixed",
+    "enum_column": "type8",
+    "enum": "GROUP_BATTLE",
+    "multiple_column": "x8_spot_type_multiple_link",
+    "multiple_target_scheme": "map_fixed_group_battle",
+    "multiple_target_column": "group"
+  },
+  {
+    "id": "dml_stage_215",
+    "scheme": "map_fixed",
+    "enum_column": "type9",
+    "enum": "GROUP_BATTLE",
+    "multiple_column": "x9_spot_type_multiple_link",
+    "multiple_target_scheme": "map_fixed_group_battle",
+    "multiple_target_column": "group"
+  },
+  {
+    "id": "dml_stage_216",
+    "scheme": "map_fixed",
+    "enum_column": "type10",
+    "enum": "GROUP_BATTLE",
+    "multiple_column": "x10_spot_type_multiple_link",
+    "multiple_target_scheme": "map_fixed_group_battle",
+    "multiple_target_column": "group"
+  },
+  {
+    "id": "dml_stage_217",
+    "scheme": "map_fixed",
+    "enum_column": "type11",
+    "enum": "GROUP_BATTLE",
+    "multiple_column": "x11_spot_type_multiple_link",
+    "multiple_target_scheme": "map_fixed_group_battle",
+    "multiple_target_column": "group"
+  },
+  {
+    "id": "dml_stage_218",
+    "scheme": "map_fixed",
+    "enum_column": "type12",
+    "enum": "GROUP_BATTLE",
+    "multiple_column": "x12_spot_type_multiple_link",
+    "multiple_target_scheme": "map_fixed_group_battle",
+    "multiple_target_column": "group"
+  },
+  {
+    "id": "dml_stage_219",
+    "scheme": "map_fixed",
+    "enum_column": "type13",
+    "enum": "GROUP_BATTLE",
+    "multiple_column": "x13_spot_type_multiple_link",
+    "multiple_target_scheme": "map_fixed_group_battle",
+    "multiple_target_column": "group"
+  },
+  {
+    "id": "dml_stage_220",
+    "scheme": "map_fixed",
+    "enum_column": "type14",
+    "enum": "GROUP_BATTLE",
+    "multiple_column": "x14_spot_type_multiple_link",
+    "multiple_target_scheme": "map_fixed_group_battle",
+    "multiple_target_column": "group"
+  },
+  {
+    "id": "dml_stage_221",
+    "scheme": "map_fixed",
+    "enum_column": "type15",
+    "enum": "GROUP_BATTLE",
+    "multiple_column": "x15_spot_type_multiple_link",
+    "multiple_target_scheme": "map_fixed_group_battle",
+    "multiple_target_column": "group"
+  },
+  {
+    "id": "dml_stage_222",
+    "scheme": "map_fixed",
+    "enum_column": "type16",
+    "enum": "GROUP_BATTLE",
+    "multiple_column": "x16_spot_type_multiple_link",
+    "multiple_target_scheme": "map_fixed_group_battle",
+    "multiple_target_column": "group"
+  },
+  {
+    "id": "dml_stage_223",
+    "scheme": "map_fixed",
+    "enum_column": "type17",
+    "enum": "GROUP_BATTLE",
+    "multiple_column": "x17_spot_type_multiple_link",
+    "multiple_target_scheme": "map_fixed_group_battle",
+    "multiple_target_column": "group"
+  },
+  {
+    "id": "dml_stage_224",
+    "scheme": "map_fixed",
+    "enum_column": "type0",
+    "enum": "SUPPLY_ID",
+    "multiple_column": "x0_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_225",
+    "scheme": "map_fixed",
+    "enum_column": "type1",
+    "enum": "SUPPLY_ID",
+    "multiple_column": "x1_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_226",
+    "scheme": "map_fixed",
+    "enum_column": "type2",
+    "enum": "SUPPLY_ID",
+    "multiple_column": "x2_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_227",
+    "scheme": "map_fixed",
+    "enum_column": "type3",
+    "enum": "SUPPLY_ID",
+    "multiple_column": "x3_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_228",
+    "scheme": "map_fixed",
+    "enum_column": "type4",
+    "enum": "SUPPLY_ID",
+    "multiple_column": "x4_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_229",
+    "scheme": "map_fixed",
+    "enum_column": "type5",
+    "enum": "SUPPLY_ID",
+    "multiple_column": "x5_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_230",
+    "scheme": "map_fixed",
+    "enum_column": "type6",
+    "enum": "SUPPLY_ID",
+    "multiple_column": "x6_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_231",
+    "scheme": "map_fixed",
+    "enum_column": "type7",
+    "enum": "SUPPLY_ID",
+    "multiple_column": "x7_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_232",
+    "scheme": "map_fixed",
+    "enum_column": "type8",
+    "enum": "SUPPLY_ID",
+    "multiple_column": "x8_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_233",
+    "scheme": "map_fixed",
+    "enum_column": "type9",
+    "enum": "SUPPLY_ID",
+    "multiple_column": "x9_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_234",
+    "scheme": "map_fixed",
+    "enum_column": "type10",
+    "enum": "SUPPLY_ID",
+    "multiple_column": "x10_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_235",
+    "scheme": "map_fixed",
+    "enum_column": "type11",
+    "enum": "SUPPLY_ID",
+    "multiple_column": "x11_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_236",
+    "scheme": "map_fixed",
+    "enum_column": "type12",
+    "enum": "SUPPLY_ID",
+    "multiple_column": "x12_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_237",
+    "scheme": "map_fixed",
+    "enum_column": "type13",
+    "enum": "SUPPLY_ID",
+    "multiple_column": "x13_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_238",
+    "scheme": "map_fixed",
+    "enum_column": "type14",
+    "enum": "SUPPLY_ID",
+    "multiple_column": "x14_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_239",
+    "scheme": "map_fixed",
+    "enum_column": "type15",
+    "enum": "SUPPLY_ID",
+    "multiple_column": "x15_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_240",
+    "scheme": "map_fixed",
+    "enum_column": "type16",
+    "enum": "SUPPLY_ID",
+    "multiple_column": "x16_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_241",
+    "scheme": "map_fixed",
+    "enum_column": "type17",
+    "enum": "SUPPLY_ID",
+    "multiple_column": "x17_spot_type_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_260",
+    "scheme": "stage_edit",
+    "enum_column": "replace_spot_type",
+    "enum": "SPOT_TYPE_BATTLE",
+    "multiple_column": "replace_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_261",
+    "scheme": "stage_edit",
+    "enum_column": "replace_spot_type",
+    "enum": "SPOT_TYPE_ELITE",
+    "multiple_column": "replace_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_262",
+    "scheme": "stage_edit",
+    "enum_column": "replace_spot_type",
+    "enum": "SPOT_TYPE_BOSS",
+    "multiple_column": "replace_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_263",
+    "scheme": "stage_edit",
+    "enum_column": "replace_spot_type",
+    "enum": "SPOT_TYPE_UNKNOWN",
+    "multiple_column": "replace_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_stage_264",
+    "scheme": "stage_edit",
+    "enum_column": "replace_spot_type",
+    "enum": "SPOT_TYPE_REST",
+    "multiple_column": "replace_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_stage_265",
+    "scheme": "stage_edit",
+    "enum_column": "replace_spot_type",
+    "enum": "SPOT_TYPE_SIMULATE_BATTLE",
+    "multiple_column": "replace_multiple_link",
+    "multiple_target_scheme": "simulate_battle",
+    "multiple_target_column": "id"
+  }
+]

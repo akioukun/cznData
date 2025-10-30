@@ -1,0 +1,830 @@
+[
+  {
+    "id": "story_compo_1009_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1009_01"
+  },
+  {
+    "id": "story_compo_1009_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1009_02"
+  },
+  {
+    "id": "story_compo_1009_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1009_03"
+  },
+  {
+    "id": "story_compo_1009_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1009_04"
+  },
+  {
+    "id": "story_compo_1009_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1009_05"
+  },
+  {
+    "id": "story_compo_1009_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1009_06"
+  },
+  {
+    "id": "story_compo_1049_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1049_01"
+  },
+  {
+    "id": "story_compo_1049_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1049_02"
+  },
+  {
+    "id": "story_compo_1049_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1049_03"
+  },
+  {
+    "id": "story_compo_1049_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1049_04"
+  },
+  {
+    "id": "story_compo_1049_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1049_05"
+  },
+  {
+    "id": "story_compo_1049_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1049_06"
+  },
+  {
+    "id": "story_compo_1021_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1021_01"
+  },
+  {
+    "id": "story_compo_1021_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1021_02"
+  },
+  {
+    "id": "story_compo_1021_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1021_03"
+  },
+  {
+    "id": "story_compo_1021_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1021_04"
+  },
+  {
+    "id": "story_compo_1021_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1021_05"
+  },
+  {
+    "id": "story_compo_1021_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1021_06"
+  },
+  {
+    "id": "story_compo_1005_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1005_01"
+  },
+  {
+    "id": "story_compo_1005_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1005_02"
+  },
+  {
+    "id": "story_compo_1005_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1005_03"
+  },
+  {
+    "id": "story_compo_1005_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1005_04"
+  },
+  {
+    "id": "story_compo_1005_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1005_05"
+  },
+  {
+    "id": "story_compo_1005_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1005_06"
+  },
+  {
+    "id": "story_compo_1039_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1039_01"
+  },
+  {
+    "id": "story_compo_1039_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1039_02"
+  },
+  {
+    "id": "story_compo_1039_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1039_03"
+  },
+  {
+    "id": "story_compo_1039_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1039_04"
+  },
+  {
+    "id": "story_compo_1039_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1039_05"
+  },
+  {
+    "id": "story_compo_1039_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1039_06"
+  },
+  {
+    "id": "story_compo_1050_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1050_01"
+  },
+  {
+    "id": "story_compo_1050_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1050_02"
+  },
+  {
+    "id": "story_compo_1050_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1050_03"
+  },
+  {
+    "id": "story_compo_1050_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1050_04"
+  },
+  {
+    "id": "story_compo_1050_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1050_05"
+  },
+  {
+    "id": "story_compo_1050_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1050_06"
+  },
+  {
+    "id": "story_compo_1056_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1056_01"
+  },
+  {
+    "id": "story_compo_1056_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1056_02"
+  },
+  {
+    "id": "story_compo_1056_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1056_03"
+  },
+  {
+    "id": "story_compo_1056_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1056_04"
+  },
+  {
+    "id": "story_compo_1056_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1056_05"
+  },
+  {
+    "id": "story_compo_1056_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1056_06"
+  },
+  {
+    "id": "story_compo_1033_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1033_01"
+  },
+  {
+    "id": "story_compo_1033_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1033_02"
+  },
+  {
+    "id": "story_compo_1033_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1033_03"
+  },
+  {
+    "id": "story_compo_1033_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1033_04"
+  },
+  {
+    "id": "story_compo_1033_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1033_05"
+  },
+  {
+    "id": "story_compo_1033_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1033_06"
+  },
+  {
+    "id": "story_compo_1043_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1043_01"
+  },
+  {
+    "id": "story_compo_1043_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1043_02"
+  },
+  {
+    "id": "story_compo_1043_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1043_03"
+  },
+  {
+    "id": "story_compo_1043_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1043_04"
+  },
+  {
+    "id": "story_compo_1043_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1043_05"
+  },
+  {
+    "id": "story_compo_1043_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1043_06"
+  },
+  {
+    "id": "story_compo_1024_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1024_01"
+  },
+  {
+    "id": "story_compo_1024_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1024_02"
+  },
+  {
+    "id": "story_compo_1024_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1024_03"
+  },
+  {
+    "id": "story_compo_1024_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1024_04"
+  },
+  {
+    "id": "story_compo_1024_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1024_05"
+  },
+  {
+    "id": "story_compo_1024_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1024_06"
+  },
+  {
+    "id": "story_compo_1027_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1027_01"
+  },
+  {
+    "id": "story_compo_1027_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1027_02"
+  },
+  {
+    "id": "story_compo_1027_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1027_03"
+  },
+  {
+    "id": "story_compo_1027_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1027_04"
+  },
+  {
+    "id": "story_compo_1027_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1027_05"
+  },
+  {
+    "id": "story_compo_1027_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1027_06"
+  },
+  {
+    "id": "story_compo_1018_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1018_01"
+  },
+  {
+    "id": "story_compo_1018_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1018_02"
+  },
+  {
+    "id": "story_compo_1018_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1018_03"
+  },
+  {
+    "id": "story_compo_1018_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1018_04"
+  },
+  {
+    "id": "story_compo_1018_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1018_05"
+  },
+  {
+    "id": "story_compo_1018_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1018_06"
+  },
+  {
+    "id": "story_compo_1004_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1004_01"
+  },
+  {
+    "id": "story_compo_1004_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1004_02"
+  },
+  {
+    "id": "story_compo_1004_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1004_03"
+  },
+  {
+    "id": "story_compo_1004_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1004_04"
+  },
+  {
+    "id": "story_compo_1004_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1004_05"
+  },
+  {
+    "id": "story_compo_1004_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1004_06"
+  },
+  {
+    "id": "story_compo_1041_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1041_01"
+  },
+  {
+    "id": "story_compo_1041_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1041_02"
+  },
+  {
+    "id": "story_compo_1041_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1041_03"
+  },
+  {
+    "id": "story_compo_1041_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1041_04"
+  },
+  {
+    "id": "story_compo_1041_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1041_05"
+  },
+  {
+    "id": "story_compo_1041_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1041_06"
+  },
+  {
+    "id": "story_compo_1010_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1010_01"
+  },
+  {
+    "id": "story_compo_1010_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1010_02"
+  },
+  {
+    "id": "story_compo_1010_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1010_03"
+  },
+  {
+    "id": "story_compo_1010_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1010_04"
+  },
+  {
+    "id": "story_compo_1010_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1010_05"
+  },
+  {
+    "id": "story_compo_1010_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1010_06"
+  },
+  {
+    "id": "story_compo_1064_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1064_01"
+  },
+  {
+    "id": "story_compo_1064_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1064_02"
+  },
+  {
+    "id": "story_compo_1064_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1064_03"
+  },
+  {
+    "id": "story_compo_1064_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1064_04"
+  },
+  {
+    "id": "story_compo_1064_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1064_05"
+  },
+  {
+    "id": "story_compo_1064_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1064_06"
+  },
+  {
+    "id": "story_compo_1008_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1008_01"
+  },
+  {
+    "id": "story_compo_1008_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1008_02"
+  },
+  {
+    "id": "story_compo_1008_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1008_03"
+  },
+  {
+    "id": "story_compo_1008_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1008_04"
+  },
+  {
+    "id": "story_compo_1008_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1008_05"
+  },
+  {
+    "id": "story_compo_1008_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1008_06"
+  },
+  {
+    "id": "story_compo_1062_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1062_01"
+  },
+  {
+    "id": "story_compo_1062_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1062_02"
+  },
+  {
+    "id": "story_compo_1062_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1062_03"
+  },
+  {
+    "id": "story_compo_1062_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1062_04"
+  },
+  {
+    "id": "story_compo_1062_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1062_05"
+  },
+  {
+    "id": "story_compo_1062_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1062_06"
+  },
+  {
+    "id": "story_compo_1003_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1003_01"
+  },
+  {
+    "id": "story_compo_1003_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1003_02"
+  },
+  {
+    "id": "story_compo_1003_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1003_03"
+  },
+  {
+    "id": "story_compo_1003_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1003_04"
+  },
+  {
+    "id": "story_compo_1003_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1003_05"
+  },
+  {
+    "id": "story_compo_1003_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1003_06"
+  },
+  {
+    "id": "story_compo_1028_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1028_01"
+  },
+  {
+    "id": "story_compo_1028_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1028_02"
+  },
+  {
+    "id": "story_compo_1028_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1028_03"
+  },
+  {
+    "id": "story_compo_1028_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1028_04"
+  },
+  {
+    "id": "story_compo_1028_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1028_05"
+  },
+  {
+    "id": "story_compo_1028_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1028_06"
+  },
+  {
+    "id": "story_compo_1017_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1017_01"
+  },
+  {
+    "id": "story_compo_1017_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1017_02"
+  },
+  {
+    "id": "story_compo_1017_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1017_03"
+  },
+  {
+    "id": "story_compo_1017_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1017_04"
+  },
+  {
+    "id": "story_compo_1017_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1017_05"
+  },
+  {
+    "id": "story_compo_1017_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1017_06"
+  },
+  {
+    "id": "story_compo_1055_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1055_01"
+  },
+  {
+    "id": "story_compo_1055_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1055_02"
+  },
+  {
+    "id": "story_compo_1055_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1055_03"
+  },
+  {
+    "id": "story_compo_1055_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1055_04"
+  },
+  {
+    "id": "story_compo_1055_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1055_05"
+  },
+  {
+    "id": "story_compo_1055_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1055_06"
+  },
+  {
+    "id": "story_compo_1040_start_1",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1040_01"
+  },
+  {
+    "id": "story_compo_1040_start_2",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1040_02"
+  },
+  {
+    "id": "story_compo_1040_start_3",
+    "stability_min": "0",
+    "stability_max": "0",
+    "link_story_id": "counseling_1040_03"
+  },
+  {
+    "id": "story_compo_1040_end_1",
+    "stability_min": "70",
+    "stability_max": "79",
+    "link_story_id": "counseling_1040_04"
+  },
+  {
+    "id": "story_compo_1040_end_2",
+    "stability_min": "80",
+    "stability_max": "89",
+    "link_story_id": "counseling_1040_05"
+  },
+  {
+    "id": "story_compo_1040_end_3",
+    "stability_min": "90",
+    "stability_max": "110",
+    "link_story_id": "counseling_1040_06"
+  }
+]

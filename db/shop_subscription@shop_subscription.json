@@ -1,0 +1,13 @@
+[
+  {
+    "id": "subscription_1",
+    "subscription_popup_title": "shop_subscription@title@subscription_1",
+    "subscription_mascot_model": "30010",
+    "initial_reward_link_item_id": "2000003",
+    "initial_reward_item_count": "300",
+    "daily_reward_link_item_id": "2000004",
+    "daily_reward_item_count": "90",
+    "reward_duration": "30",
+    "buyable_reward_duration": "180"
+  }
+]

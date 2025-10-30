@@ -1,0 +1,50 @@
+[
+  {
+    "id": "uk_000_s01_01",
+    "link_encounter_pack_id": "uk_000_s01"
+  },
+  {
+    "id": "uk_000_s01_02",
+    "link_encounter_pack_id": "uk_000_s01"
+  },
+  {
+    "id": "uk_000_s01_04",
+    "link_encounter_pack_id": "uk_000_s01"
+  },
+  {
+    "id": "uk_evt_s01_01",
+    "link_encounter_pack_id": "uk_evt_s01"
+  },
+  {
+    "id": "uk_sys_s00_01",
+    "link_encounter_pack_id": "uk_sys_s00"
+  },
+  {
+    "id": "uk_sys_s00_02",
+    "link_encounter_pack_id": "uk_sys_s00"
+  },
+  {
+    "id": "uk_sys_s00_05",
+    "link_encounter_pack_id": "uk_sys_s00"
+  },
+  {
+    "id": "uk_sys_s00_99",
+    "link_encounter_pack_id": "uk_sys_s00"
+  },
+  {
+    "id": "uk_sys_s01_01",
+    "link_encounter_pack_id": "uk_sys_s01"
+  },
+  {
+    "id": "uk_sys_s02_01",
+    "link_encounter_pack_id": "uk_sys_s02"
+  },
+  {
+    "id": "uk_sys_s03_01",
+    "link_encounter_pack_id": "uk_sys_s03"
+  },
+  {
+    "id": "uk_sys_s04_01",
+    "link_encounter_pack_id": "uk_sys_s04"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "happiness",
+    "min": "1",
+    "max": "100",
+    "init": "30"
+  },
+  {
+    "id": "population",
+    "min": "1",
+    "max": "5",
+    "init": "2"
+  },
+  {
+    "id": "population_count",
+    "min": "1",
+    "max": "100",
+    "init": "30"
+  },
+  {
+    "id": "politics",
+    "min": "1",
+    "max": "100",
+    "init": "30"
+  },
+  {
+    "id": "tax",
+    "min": "1",
+    "max": "20",
+    "init": "5"
+  },
+  {
+    "id": "level_tax_charge_unit",
+    "min": "1",
+    "max": "4",
+    "init": "1"
+  },
+  {
+    "id": "level_tax_charge_crystal",
+    "min": "1",
+    "max": "4",
+    "init": "1"
+  },
+  {
+    "id": "level_policy_count",
+    "min": "1",
+    "max": "8",
+    "init": "3"
+  },
+  {
+    "id": "level_policy_charge_time",
+    "min": "1",
+    "max": "6",
+    "init": "1"
+  },
+  {
+    "id": "tourist",
+    "min": "1",
+    "max": "100",
+    "init": "30"
+  },
+  {
+    "id": "level_tax_max_time",
+    "min": "1",
+    "max": "11",
+    "init": "1"
+  },
+  {
+    "id": "level_visit_char_max",
+    "min": "1",
+    "max": "6",
+    "init": "1"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "graphics_display",
+    "title": "settings_subcategory@title@graphics_display",
+    "platform": "[PC, iOS, Android, etc]",
+    "link_settings_category_id": "graphics",
+    "sort": "1",
+    "enable_show_ingame": "YES"
+  },
+  {
+    "id": "graphics_custom",
+    "title": "settings_subcategory@title@graphics_custom",
+    "platform": "[PC, iOS, Android, etc]",
+    "link_settings_category_id": "graphics",
+    "sort": "2",
+    "enable_show_ingame": "YES"
+  },
+  {
+    "id": "game_notifications",
+    "title": "settings_subcategory@title@game_notifications",
+    "platform": "[iOS, Android, etc]",
+    "link_settings_category_id": "game",
+    "sort": "1",
+    "enable_show_ingame": "YES"
+  },
+  {
+    "id": "game_combat",
+    "title": "settings_subcategory@title@game_combat",
+    "platform": "[PC, iOS, Android, etc]",
+    "link_settings_category_id": "game",
+    "sort": "2",
+    "enable_show_ingame": "YES"
+  },
+  {
+    "id": "sound_settings",
+    "title": "settings_subcategory@title@sound_settings",
+    "platform": "[PC, iOS, Android, etc]",
+    "link_settings_category_id": "sound",
+    "sort": "1",
+    "enable_show_ingame": "YES"
+  },
+  {
+    "id": "sound_detail",
+    "title": "settings_subcategory@title@sound_detail",
+    "platform": "[PC, iOS, Android, etc]",
+    "link_settings_category_id": "sound",
+    "sort": "2",
+    "enable_show_ingame": "YES"
+  },
+  {
+    "id": "language_settings",
+    "title": "settings_subcategory@title@language_settings",
+    "platform": "[PC, iOS, Android, etc]",
+    "link_settings_category_id": "language",
+    "sort": "1",
+    "enable_show_ingame": "NO"
+  }
+]

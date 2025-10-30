@@ -1,0 +1,54 @@
+[
+  {
+    "id": "dmg_revise_rate",
+    "value": "0.36"
+  },
+  {
+    "id": "shield_revise_rate",
+    "value": "0.3"
+  },
+  {
+    "id": "default_stress_max",
+    "value": "50"
+  },
+  {
+    "id": "dmg_decrease_rate_0_value",
+    "value": "-160"
+  },
+  {
+    "id": "dmg_decrease_rate_curv_value",
+    "value": "300"
+  },
+  {
+    "id": "shield_cal_rate_for_base_def",
+    "value": "1"
+  },
+  {
+    "id": "shield_cal_rate_for_add_def",
+    "value": "0.5"
+  },
+  {
+    "id": "rage_base",
+    "value": "1.1"
+  },
+  {
+    "id": "rage_scale",
+    "value": "1.25"
+  },
+  {
+    "id": "battle_rage_turn",
+    "value": "5"
+  },
+  {
+    "id": "elite_rage_turn",
+    "value": "7"
+  },
+  {
+    "id": "boss_rage_turn",
+    "value": "10"
+  },
+  {
+    "id": "powerstep_define_id_default",
+    "value": "100"
+  }
+]

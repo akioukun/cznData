@@ -1,0 +1,182 @@
+[
+  {
+    "id": "discovery_01_01",
+    "discovery_type": "FATE",
+    "discovery_multiple_link": "f_b_016"
+  },
+  {
+    "id": "discovery_01_02",
+    "discovery_type": "CARD",
+    "discovery_multiple_link": "card_ne_00013"
+  },
+  {
+    "id": "discovery_01_03",
+    "discovery_type": "RELIC",
+    "discovery_multiple_link": "eq_pub_006"
+  },
+  {
+    "id": "discovery_01_04",
+    "discovery_type": "FATE",
+    "discovery_multiple_link": "f_b_017"
+  },
+  {
+    "id": "discovery_01_05",
+    "discovery_type": "RELIC",
+    "discovery_multiple_link": "eq_pub_034"
+  },
+  {
+    "id": "discovery_01_06",
+    "discovery_type": "RELIC",
+    "discovery_multiple_link": "eq_pub_032"
+  },
+  {
+    "id": "discovery_02_01",
+    "discovery_type": "FATE",
+    "discovery_multiple_link": "f_b_018"
+  },
+  {
+    "id": "discovery_02_02",
+    "discovery_type": "CARD",
+    "discovery_multiple_link": "card_ne_00012"
+  },
+  {
+    "id": "discovery_02_03",
+    "discovery_type": "RELIC",
+    "discovery_multiple_link": "eq_pub_021"
+  },
+  {
+    "id": "discovery_02_04",
+    "discovery_type": "FATE",
+    "discovery_multiple_link": "f_b_019"
+  },
+  {
+    "id": "discovery_02_05",
+    "discovery_type": "CARD",
+    "discovery_multiple_link": "card_ne_00037"
+  },
+  {
+    "id": "discovery_02_06",
+    "discovery_type": "RELIC",
+    "discovery_multiple_link": "eq_pub_004"
+  },
+  {
+    "id": "discovery_03_01",
+    "discovery_type": "FATE",
+    "discovery_multiple_link": "f_b_020"
+  },
+  {
+    "id": "discovery_03_02",
+    "discovery_type": "CARD",
+    "discovery_multiple_link": "card_ne_00016"
+  },
+  {
+    "id": "discovery_03_03",
+    "discovery_type": "RELIC",
+    "discovery_multiple_link": "eq_pub_010"
+  },
+  {
+    "id": "discovery_03_04",
+    "discovery_type": "FATE",
+    "discovery_multiple_link": "f_b_021"
+  },
+  {
+    "id": "discovery_03_05",
+    "discovery_type": "CARD",
+    "discovery_multiple_link": "card_ne_00029"
+  },
+  {
+    "id": "discovery_03_06",
+    "discovery_type": "RELIC",
+    "discovery_multiple_link": "eq_pub_023"
+  },
+  {
+    "id": "discovery_04_01",
+    "discovery_type": "FATE",
+    "discovery_multiple_link": "f_b_022"
+  },
+  {
+    "id": "discovery_04_02",
+    "discovery_type": "CARD",
+    "discovery_multiple_link": "card_ne_00010"
+  },
+  {
+    "id": "discovery_04_03",
+    "discovery_type": "RELIC",
+    "discovery_multiple_link": "eq_pub_024"
+  },
+  {
+    "id": "discovery_04_04",
+    "discovery_type": "FATE",
+    "discovery_multiple_link": "f_b_023"
+  },
+  {
+    "id": "discovery_04_05",
+    "discovery_type": "CARD",
+    "discovery_multiple_link": "card_ne_00003"
+  },
+  {
+    "id": "discovery_04_06",
+    "discovery_type": "RELIC",
+    "discovery_multiple_link": "eq_pub_033"
+  },
+  {
+    "id": "discovery_05_01",
+    "discovery_type": "FATE",
+    "discovery_multiple_link": "f_b_024"
+  },
+  {
+    "id": "discovery_05_02",
+    "discovery_type": "CARD",
+    "discovery_multiple_link": "card_ne_00035"
+  },
+  {
+    "id": "discovery_05_03",
+    "discovery_type": "RELIC",
+    "discovery_multiple_link": "eq_pub_012"
+  },
+  {
+    "id": "discovery_05_04",
+    "discovery_type": "FATE",
+    "discovery_multiple_link": "f_b_025"
+  },
+  {
+    "id": "discovery_05_05",
+    "discovery_type": "CARD",
+    "discovery_multiple_link": "card_ne_00036"
+  },
+  {
+    "id": "discovery_05_06",
+    "discovery_type": "RELIC",
+    "discovery_multiple_link": "eq_pub_037"
+  },
+  {
+    "id": "discovery_06_01",
+    "discovery_type": "FATE",
+    "discovery_multiple_link": "f_ds01_002"
+  },
+  {
+    "id": "discovery_06_02",
+    "discovery_type": "CARD",
+    "discovery_multiple_link": "card_ds01_00007"
+  },
+  {
+    "id": "discovery_06_03",
+    "discovery_type": "RELIC",
+    "discovery_multiple_link": "eq_ds01_001"
+  },
+  {
+    "id": "discovery_06_04",
+    "discovery_type": "FATE",
+    "discovery_multiple_link": "f_ds01_003"
+  },
+  {
+    "id": "discovery_06_05",
+    "discovery_type": "CARD",
+    "discovery_multiple_link": "card_ds01_00008"
+  },
+  {
+    "id": "discovery_06_06",
+    "discovery_type": "RELIC",
+    "discovery_multiple_link": "eq_ds01_009"
+  }
+]

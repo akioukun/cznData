@@ -1,0 +1,252 @@
+[
+  {
+    "id": "S_ATK",
+    "value_expose_form": "{0}",
+    "max": "MAX"
+  },
+  {
+    "id": "S_DEF",
+    "value_expose_form": "{0}",
+    "max": "MAX"
+  },
+  {
+    "id": "S_HP",
+    "value_expose_form": "{0}",
+    "max": "MAX"
+  },
+  {
+    "id": "S_ATK_INC_ADD_OUT",
+    "value_expose_form": "+{0}",
+    "max": "MAX"
+  },
+  {
+    "id": "S_DEF_INC_ADD_OUT",
+    "value_expose_form": "+{0}",
+    "max": "MAX"
+  },
+  {
+    "id": "S_HP_INC_ADD_OUT",
+    "value_expose_form": "+{0}",
+    "max": "MAX"
+  },
+  {
+    "id": "S_ATK_INC_ADD_IN",
+    "value_expose_form": "+{0}",
+    "max": "MAX"
+  },
+  {
+    "id": "S_DEF_INC_ADD_IN",
+    "value_expose_form": "+{0}",
+    "max": "MAX"
+  },
+  {
+    "id": "S_HP_INC_ADD_IN",
+    "value_expose_form": "+{0}",
+    "max": "MAX"
+  },
+  {
+    "id": "S_ATK_INC_RATE_OUT",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_DEF_INC_RATE_OUT",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_HP_INC_RATE_OUT",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_ATK_INC_RATE_IN",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_DEF_INC_RATE_IN",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_HP_INC_RATE_IN",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_MAX_STRESS",
+    "value_expose_form": "{0}",
+    "max": "MAX"
+  },
+  {
+    "id": "S_CRI",
+    "value_expose_form": "{0}%",
+    "max": "100"
+  },
+  {
+    "id": "S_CRI_DMG_RATE",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_CRI_INC_ADD",
+    "value_expose_form": "+{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_CRI_DMG_RATE_INC_ADD",
+    "value_expose_form": "+{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_EGB_RATE",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_WEAK_EGO_DMG_RATE",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_CHARGING_POWER",
+    "value_expose_form": "{0}",
+    "max": "MAX"
+  },
+  {
+    "id": "S_RED_DMG_RATE",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_GREEN_DMG_RATE",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_BLUE_DMG_RATE",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_ORANGE_DMG_RATE",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_PURPLE_DMG_RATE",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_ADDI_ATK_DMG_RATE",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_DOT_ATK_DMG_RATE",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_CHARGING_POWER_INC_ADD",
+    "value_expose_form": "+{0}",
+    "max": "MAX"
+  },
+  {
+    "id": "S_RED_DMG_RATE_INC_ADD",
+    "value_expose_form": "+{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_GREEN_DMG_RATE_INC_ADD",
+    "value_expose_form": "+{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_BLUE_DMG_RATE_INC_ADD",
+    "value_expose_form": "+{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_ORANGE_DMG_RATE_INC_ADD",
+    "value_expose_form": "+{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_PURPLE_DMG_RATE_INC_ADD",
+    "value_expose_form": "+{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_ADDI_ATK_DMG_RATE_INC_ADD",
+    "value_expose_form": "+{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_DOT_ATK_DMG_RATE_INC_ADD",
+    "value_expose_form": "+{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_ATK_CAL",
+    "value_expose_form": "{0}",
+    "max": "MAX"
+  },
+  {
+    "id": "S_DEF_CAL",
+    "value_expose_form": "{0}",
+    "max": "MAX"
+  },
+  {
+    "id": "S_HP_CAL",
+    "value_expose_form": "{0}",
+    "max": "MAX"
+  },
+  {
+    "id": "S_RED_DMG_RATE_CAL",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_GREEN_DMG_RATE_CAL",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_BLUE_DMG_RATE_CAL",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_ORANGE_DMG_RATE_CAL",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_PURPLE_DMG_RATE_CAL",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_DOT_ATK_DMG_RATE_CAL",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_CHARGING_POWER_CAL",
+    "value_expose_form": "{0}",
+    "max": "MAX"
+  },
+  {
+    "id": "S_ADDI_DMG_RATE_CAL",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  },
+  {
+    "id": "S_ATK_DEF_INC_RATE_OUT",
+    "value_expose_form": "{0}%",
+    "max": "MAX"
+  }
+]

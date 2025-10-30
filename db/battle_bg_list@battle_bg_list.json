@@ -1,0 +1,86 @@
+[
+  {
+    "id": "b_earth_indoor_1",
+    "cliff_flag": "NO"
+  },
+  {
+    "id": "b_earth_indoor_2",
+    "cliff_flag": "NO"
+  },
+  {
+    "id": "b_earth_indoor_3",
+    "cliff_flag": "NO"
+  },
+  {
+    "id": "b_earth_outdoor_1",
+    "cliff_flag": "NO"
+  },
+  {
+    "id": "b_earth_outdoor_2",
+    "cliff_flag": "NO"
+  },
+  {
+    "id": "b_earth_outdoor_3",
+    "cliff_flag": "NO"
+  },
+  {
+    "id": "b_earth_beach_1",
+    "cliff_flag": "NO"
+  },
+  {
+    "id": "b_earth_beach_2",
+    "cliff_flag": "NO"
+  },
+  {
+    "id": "b_earth_boss_1",
+    "cliff_flag": "NO"
+  },
+  {
+    "id": "b_earth_boss_2",
+    "cliff_flag": "YES"
+  },
+  {
+    "id": "b_spaitz_outdoor1_1",
+    "cliff_flag": "NO"
+  },
+  {
+    "id": "b_spaitz_outdoor1_2",
+    "cliff_flag": "NO"
+  },
+  {
+    "id": "b_spaitz_outdoor1_3",
+    "cliff_flag": "NO"
+  },
+  {
+    "id": "b_spaitz_outdoor2_1",
+    "cliff_flag": "NO"
+  },
+  {
+    "id": "b_spaitz_outdoor2_2",
+    "cliff_flag": "NO"
+  },
+  {
+    "id": "b_spaitz_outdoor2_3",
+    "cliff_flag": "NO"
+  },
+  {
+    "id": "b_spaitz_boss_1",
+    "cliff_flag": "YES"
+  },
+  {
+    "id": "b_spaitz_boss_2",
+    "cliff_flag": "YES"
+  },
+  {
+    "id": "b_nihilum_phantom_1",
+    "cliff_flag": "NO"
+  },
+  {
+    "id": "diallos",
+    "cliff_flag": "YES"
+  },
+  {
+    "id": "b_delta_boss_2",
+    "cliff_flag": "YES"
+  }
+]

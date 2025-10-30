@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "battle_ui_line_00001",
+    "from_link_story_map_node_id": "battle_node_01_01_6",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_01_16",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00002",
+    "from_link_story_map_node_id": "battle_node_01_02_6",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_02_16",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00003",
+    "from_link_story_map_node_id": "battle_node_01_03_6",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_03_16",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00004",
+    "from_link_story_map_node_id": "battle_node_01_04_6",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_04_16",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00005",
+    "from_link_story_map_node_id": "battle_node_01_05_6",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_05_16",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00006",
+    "from_link_story_map_node_id": "battle_node_01_01_1",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_01_2",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00007",
+    "from_link_story_map_node_id": "battle_node_01_01_2",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_01_3",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00008",
+    "from_link_story_map_node_id": "battle_node_01_01_3",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_01_4",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00009",
+    "from_link_story_map_node_id": "battle_node_01_01_4",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_01_5",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00010",
+    "from_link_story_map_node_id": "battle_node_01_01_5",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_01_6",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00011",
+    "from_link_story_map_node_id": "battle_node_01_01_1",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_01_01_7",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00012",
+    "from_link_story_map_node_id": "battle_node_01_01_7",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_01_8",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00013",
+    "from_link_story_map_node_id": "battle_node_01_01_2",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_01_01_9",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00014",
+    "from_link_story_map_node_id": "battle_node_01_01_9",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_01_10",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00015",
+    "from_link_story_map_node_id": "battle_node_01_01_4",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_01_01_11",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00016",
+    "from_link_story_map_node_id": "battle_node_01_01_11",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_01_12",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00017",
+    "from_link_story_map_node_id": "battle_node_01_01_12",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_01_13",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00018",
+    "from_link_story_map_node_id": "battle_node_01_01_5",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_01_01_14",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00019",
+    "from_link_story_map_node_id": "battle_node_01_01_14",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_01_15",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00020",
+    "from_link_story_map_node_id": "battle_node_01_02_1",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_02_2",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00021",
+    "from_link_story_map_node_id": "battle_node_01_02_2",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_02_3",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00022",
+    "from_link_story_map_node_id": "battle_node_01_02_3",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_02_4",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00023",
+    "from_link_story_map_node_id": "battle_node_01_02_4",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_02_5",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00024",
+    "from_link_story_map_node_id": "battle_node_01_02_5",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_02_6",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00025",
+    "from_link_story_map_node_id": "battle_node_01_02_1",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_01_02_7",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00026",
+    "from_link_story_map_node_id": "battle_node_01_02_7",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_02_8",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00027",
+    "from_link_story_map_node_id": "battle_node_01_02_2",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_01_02_9",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00028",
+    "from_link_story_map_node_id": "battle_node_01_02_9",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_02_10",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00029",
+    "from_link_story_map_node_id": "battle_node_01_02_4",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_01_02_11",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00030",
+    "from_link_story_map_node_id": "battle_node_01_02_11",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_02_12",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00031",
+    "from_link_story_map_node_id": "battle_node_01_02_12",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_02_13",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00032",
+    "from_link_story_map_node_id": "battle_node_01_02_5",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_01_02_14",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00033",
+    "from_link_story_map_node_id": "battle_node_01_02_14",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_02_15",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00034",
+    "from_link_story_map_node_id": "battle_node_01_03_1",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_03_2",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00035",
+    "from_link_story_map_node_id": "battle_node_01_03_2",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_03_3",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00036",
+    "from_link_story_map_node_id": "battle_node_01_03_3",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_03_4",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00037",
+    "from_link_story_map_node_id": "battle_node_01_03_4",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_03_5",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00038",
+    "from_link_story_map_node_id": "battle_node_01_03_5",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_03_6",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00039",
+    "from_link_story_map_node_id": "battle_node_01_03_1",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_01_03_7",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00040",
+    "from_link_story_map_node_id": "battle_node_01_03_7",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_03_8",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00041",
+    "from_link_story_map_node_id": "battle_node_01_03_2",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_01_03_9",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00042",
+    "from_link_story_map_node_id": "battle_node_01_03_9",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_03_10",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00043",
+    "from_link_story_map_node_id": "battle_node_01_03_4",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_01_03_11",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00044",
+    "from_link_story_map_node_id": "battle_node_01_03_11",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_03_12",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00045",
+    "from_link_story_map_node_id": "battle_node_01_03_12",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_03_13",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00046",
+    "from_link_story_map_node_id": "battle_node_01_03_5",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_01_03_14",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00047",
+    "from_link_story_map_node_id": "battle_node_01_03_14",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_03_15",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00048",
+    "from_link_story_map_node_id": "battle_node_01_04_1",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_04_2",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00049",
+    "from_link_story_map_node_id": "battle_node_01_04_2",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_04_3",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00050",
+    "from_link_story_map_node_id": "battle_node_01_04_3",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_04_4",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00051",
+    "from_link_story_map_node_id": "battle_node_01_04_4",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_04_5",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00052",
+    "from_link_story_map_node_id": "battle_node_01_04_5",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_04_6",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00053",
+    "from_link_story_map_node_id": "battle_node_01_04_1",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_01_04_7",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00054",
+    "from_link_story_map_node_id": "battle_node_01_04_7",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_04_8",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00055",
+    "from_link_story_map_node_id": "battle_node_01_04_2",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_01_04_9",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00056",
+    "from_link_story_map_node_id": "battle_node_01_04_9",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_04_10",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00057",
+    "from_link_story_map_node_id": "battle_node_01_04_5",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_01_04_11",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00058",
+    "from_link_story_map_node_id": "battle_node_01_04_11",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_04_12",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00059",
+    "from_link_story_map_node_id": "battle_node_01_04_4",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_01_04_13",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00060",
+    "from_link_story_map_node_id": "battle_node_01_04_13",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_04_14",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00061",
+    "from_link_story_map_node_id": "battle_node_01_04_14",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_04_15",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00062",
+    "from_link_story_map_node_id": "battle_node_01_05_1",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_05_2",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00063",
+    "from_link_story_map_node_id": "battle_node_01_05_2",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_05_3",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00064",
+    "from_link_story_map_node_id": "battle_node_01_05_3",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_05_4",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00065",
+    "from_link_story_map_node_id": "battle_node_01_05_4",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_05_5",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00066",
+    "from_link_story_map_node_id": "battle_node_01_05_5",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_05_6",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00067",
+    "from_link_story_map_node_id": "battle_node_01_05_1",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_01_05_7",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00068",
+    "from_link_story_map_node_id": "battle_node_01_05_7",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_05_8",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00069",
+    "from_link_story_map_node_id": "battle_node_01_05_2",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_01_05_9",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00070",
+    "from_link_story_map_node_id": "battle_node_01_05_9",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_05_10",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00071",
+    "from_link_story_map_node_id": "battle_node_01_05_4",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_01_05_11",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00072",
+    "from_link_story_map_node_id": "battle_node_01_05_11",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_05_12",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00073",
+    "from_link_story_map_node_id": "battle_node_01_05_12",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_05_13",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00074",
+    "from_link_story_map_node_id": "battle_node_01_05_5",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_01_05_14",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00075",
+    "from_link_story_map_node_id": "battle_node_01_05_14",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_01_05_15",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00076",
+    "from_link_story_map_node_id": "battle_node_hard_01_01_1",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_01_2",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00077",
+    "from_link_story_map_node_id": "battle_node_hard_01_01_2",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_01_3",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00078",
+    "from_link_story_map_node_id": "battle_node_hard_01_01_3",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_01_4",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00079",
+    "from_link_story_map_node_id": "battle_node_hard_01_01_4",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_01_5",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00080",
+    "from_link_story_map_node_id": "battle_node_hard_01_01_5",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_01_6",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00081",
+    "from_link_story_map_node_id": "battle_node_hard_01_01_1",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_hard_01_01_7",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00082",
+    "from_link_story_map_node_id": "battle_node_hard_01_01_7",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_01_8",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00083",
+    "from_link_story_map_node_id": "battle_node_hard_01_01_2",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_hard_01_01_9",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00084",
+    "from_link_story_map_node_id": "battle_node_hard_01_01_9",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_01_10",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00085",
+    "from_link_story_map_node_id": "battle_node_hard_01_01_4",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_hard_01_01_11",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00086",
+    "from_link_story_map_node_id": "battle_node_hard_01_01_11",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_01_12",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00087",
+    "from_link_story_map_node_id": "battle_node_hard_01_01_12",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_01_13",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00088",
+    "from_link_story_map_node_id": "battle_node_hard_01_01_5",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_hard_01_01_14",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00089",
+    "from_link_story_map_node_id": "battle_node_hard_01_01_14",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_01_15",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00090",
+    "from_link_story_map_node_id": "battle_node_hard_01_02_1",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_02_2",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00091",
+    "from_link_story_map_node_id": "battle_node_hard_01_02_2",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_02_3",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00092",
+    "from_link_story_map_node_id": "battle_node_hard_01_02_3",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_02_4",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00093",
+    "from_link_story_map_node_id": "battle_node_hard_01_02_4",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_02_5",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00094",
+    "from_link_story_map_node_id": "battle_node_hard_01_02_5",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_02_6",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00095",
+    "from_link_story_map_node_id": "battle_node_hard_01_02_1",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_hard_01_02_7",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00096",
+    "from_link_story_map_node_id": "battle_node_hard_01_02_7",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_02_8",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00097",
+    "from_link_story_map_node_id": "battle_node_hard_01_02_2",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_hard_01_02_9",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00098",
+    "from_link_story_map_node_id": "battle_node_hard_01_02_9",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_02_10",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00099",
+    "from_link_story_map_node_id": "battle_node_hard_01_02_4",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_hard_01_02_11",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00100",
+    "from_link_story_map_node_id": "battle_node_hard_01_02_11",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_02_12",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00101",
+    "from_link_story_map_node_id": "battle_node_hard_01_02_12",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_02_13",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00102",
+    "from_link_story_map_node_id": "battle_node_hard_01_02_5",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_hard_01_02_14",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00103",
+    "from_link_story_map_node_id": "battle_node_hard_01_02_14",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_02_15",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00104",
+    "from_link_story_map_node_id": "battle_node_hard_01_03_1",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_03_2",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00105",
+    "from_link_story_map_node_id": "battle_node_hard_01_03_2",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_03_3",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00106",
+    "from_link_story_map_node_id": "battle_node_hard_01_03_3",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_03_4",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00107",
+    "from_link_story_map_node_id": "battle_node_hard_01_03_4",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_03_5",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00108",
+    "from_link_story_map_node_id": "battle_node_hard_01_03_5",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_03_6",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00109",
+    "from_link_story_map_node_id": "battle_node_hard_01_03_1",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_hard_01_03_7",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00110",
+    "from_link_story_map_node_id": "battle_node_hard_01_03_7",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_03_8",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00111",
+    "from_link_story_map_node_id": "battle_node_hard_01_03_2",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_hard_01_03_9",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00112",
+    "from_link_story_map_node_id": "battle_node_hard_01_03_9",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_03_10",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00113",
+    "from_link_story_map_node_id": "battle_node_hard_01_03_4",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_hard_01_03_11",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00114",
+    "from_link_story_map_node_id": "battle_node_hard_01_03_11",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_03_12",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00115",
+    "from_link_story_map_node_id": "battle_node_hard_01_03_12",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_03_13",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00116",
+    "from_link_story_map_node_id": "battle_node_hard_01_03_5",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_hard_01_03_14",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00117",
+    "from_link_story_map_node_id": "battle_node_hard_01_03_14",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_03_15",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00118",
+    "from_link_story_map_node_id": "battle_node_hard_01_04_1",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_04_2",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00119",
+    "from_link_story_map_node_id": "battle_node_hard_01_04_2",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_04_3",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00120",
+    "from_link_story_map_node_id": "battle_node_hard_01_04_3",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_04_4",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00121",
+    "from_link_story_map_node_id": "battle_node_hard_01_04_4",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_04_5",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00122",
+    "from_link_story_map_node_id": "battle_node_hard_01_04_5",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_04_6",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00123",
+    "from_link_story_map_node_id": "battle_node_hard_01_04_1",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_hard_01_04_7",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00124",
+    "from_link_story_map_node_id": "battle_node_hard_01_04_7",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_04_8",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00125",
+    "from_link_story_map_node_id": "battle_node_hard_01_04_2",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_hard_01_04_9",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00126",
+    "from_link_story_map_node_id": "battle_node_hard_01_04_9",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_04_10",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00127",
+    "from_link_story_map_node_id": "battle_node_hard_01_04_5",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_hard_01_04_11",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00128",
+    "from_link_story_map_node_id": "battle_node_hard_01_04_11",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_04_12",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00129",
+    "from_link_story_map_node_id": "battle_node_hard_01_04_4",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_hard_01_04_13",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00130",
+    "from_link_story_map_node_id": "battle_node_hard_01_04_13",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_04_14",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00131",
+    "from_link_story_map_node_id": "battle_node_hard_01_04_14",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_04_15",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00132",
+    "from_link_story_map_node_id": "battle_node_hard_01_05_1",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_05_2",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00133",
+    "from_link_story_map_node_id": "battle_node_hard_01_05_2",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_05_3",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00134",
+    "from_link_story_map_node_id": "battle_node_hard_01_05_3",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_05_4",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00135",
+    "from_link_story_map_node_id": "battle_node_hard_01_05_4",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_05_5",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00136",
+    "from_link_story_map_node_id": "battle_node_hard_01_05_5",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_05_6",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00137",
+    "from_link_story_map_node_id": "battle_node_hard_01_05_1",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_hard_01_05_7",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00138",
+    "from_link_story_map_node_id": "battle_node_hard_01_05_7",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_05_8",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00139",
+    "from_link_story_map_node_id": "battle_node_hard_01_05_2",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_hard_01_05_9",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00140",
+    "from_link_story_map_node_id": "battle_node_hard_01_05_9",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_05_10",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00141",
+    "from_link_story_map_node_id": "battle_node_hard_01_05_4",
+    "from_port": "1",
+    "to_link_story_map_node_id": "battle_node_hard_01_05_11",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00142",
+    "from_link_story_map_node_id": "battle_node_hard_01_05_11",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_05_12",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00143",
+    "from_link_story_map_node_id": "battle_node_hard_01_05_12",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_05_13",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00144",
+    "from_link_story_map_node_id": "battle_node_hard_01_05_5",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "battle_node_hard_01_05_14",
+    "to_port": "0"
+  },
+  {
+    "id": "battle_ui_line_00145",
+    "from_link_story_map_node_id": "battle_node_hard_01_05_14",
+    "from_port": "0",
+    "to_link_story_map_node_id": "battle_node_hard_01_05_15",
+    "to_port": "0"
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "battle_node_n_c01_b1_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_01_7",
+    "link_shortcut_id": "battle_node_01_01_7"
+  },
+  {
+    "id": "battle_node_n_c01_b2_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_01_9",
+    "link_shortcut_id": "battle_node_01_01_9"
+  },
+  {
+    "id": "battle_node_n_c01_b4_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_01_11",
+    "link_shortcut_id": "battle_node_01_01_11"
+  },
+  {
+    "id": "battle_node_n_c01_b5_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_01_14",
+    "link_shortcut_id": "battle_node_01_01_14"
+  },
+  {
+    "id": "battle_node_n_c02_b1_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_02_7",
+    "link_shortcut_id": "battle_node_01_02_7"
+  },
+  {
+    "id": "battle_node_n_c02_b2_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_02_9",
+    "link_shortcut_id": "battle_node_01_02_9"
+  },
+  {
+    "id": "battle_node_n_c02_b4_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_02_11",
+    "link_shortcut_id": "battle_node_01_02_11"
+  },
+  {
+    "id": "battle_node_n_c02_b5_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_02_14",
+    "link_shortcut_id": "battle_node_01_02_14"
+  },
+  {
+    "id": "battle_node_n_c03_b1_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_03_7",
+    "link_shortcut_id": "battle_node_01_03_7"
+  },
+  {
+    "id": "battle_node_n_c03_b2_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_03_9",
+    "link_shortcut_id": "battle_node_01_03_9"
+  },
+  {
+    "id": "battle_node_n_c03_b4_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_03_11",
+    "link_shortcut_id": "battle_node_01_03_11"
+  },
+  {
+    "id": "battle_node_n_c03_b5_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_03_14",
+    "link_shortcut_id": "battle_node_01_03_14"
+  },
+  {
+    "id": "battle_node_n_c04_b1_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_04_7",
+    "link_shortcut_id": "battle_node_01_04_7"
+  },
+  {
+    "id": "battle_node_n_c04_b2_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_04_9",
+    "link_shortcut_id": "battle_node_01_04_9"
+  },
+  {
+    "id": "battle_node_n_c04_b4_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_04_13",
+    "link_shortcut_id": "battle_node_01_04_13"
+  },
+  {
+    "id": "battle_node_n_c04_b5_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_04_11",
+    "link_shortcut_id": "battle_node_01_04_11"
+  },
+  {
+    "id": "battle_node_n_c05_b1_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_05_7",
+    "link_shortcut_id": "battle_node_01_05_7"
+  },
+  {
+    "id": "battle_node_n_c05_b2_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_05_9",
+    "link_shortcut_id": "battle_node_01_05_9"
+  },
+  {
+    "id": "battle_node_n_c05_b4_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_05_11",
+    "link_shortcut_id": "battle_node_01_05_11"
+  },
+  {
+    "id": "battle_node_n_c05_b5_1",
+    "desc": "ui_town_policy_reward_node_unlock",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_01_05_14",
+    "link_shortcut_id": "battle_node_01_05_14"
+  },
+  {
+    "id": "battle_node_h_c01_b1_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_01_7",
+    "link_shortcut_id": "battle_node_hard_01_01_7"
+  },
+  {
+    "id": "battle_node_h_c01_b2_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_01_9",
+    "link_shortcut_id": "battle_node_hard_01_01_9"
+  },
+  {
+    "id": "battle_node_h_c01_b4_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_01_11",
+    "link_shortcut_id": "battle_node_hard_01_01_11"
+  },
+  {
+    "id": "battle_node_h_c01_b5_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_01_14",
+    "link_shortcut_id": "battle_node_hard_01_01_14"
+  },
+  {
+    "id": "battle_node_h_c02_b1_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_02_7",
+    "link_shortcut_id": "battle_node_hard_01_02_7"
+  },
+  {
+    "id": "battle_node_h_c02_b2_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_02_9",
+    "link_shortcut_id": "battle_node_hard_01_02_9"
+  },
+  {
+    "id": "battle_node_h_c02_b4_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_02_11",
+    "link_shortcut_id": "battle_node_hard_01_02_11"
+  },
+  {
+    "id": "battle_node_h_c02_b5_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_02_14",
+    "link_shortcut_id": "battle_node_hard_01_02_14"
+  },
+  {
+    "id": "battle_node_h_c03_b1_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_03_7",
+    "link_shortcut_id": "battle_node_hard_01_03_7"
+  },
+  {
+    "id": "battle_node_h_c03_b2_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_03_9",
+    "link_shortcut_id": "battle_node_hard_01_03_9"
+  },
+  {
+    "id": "battle_node_h_c03_b4_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_03_11",
+    "link_shortcut_id": "battle_node_hard_01_03_11"
+  },
+  {
+    "id": "battle_node_h_c03_b5_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_03_14",
+    "link_shortcut_id": "battle_node_hard_01_03_14"
+  },
+  {
+    "id": "battle_node_h_c04_b1_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_04_7",
+    "link_shortcut_id": "battle_node_hard_01_04_7"
+  },
+  {
+    "id": "battle_node_h_c04_b2_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_04_9",
+    "link_shortcut_id": "battle_node_hard_01_04_9"
+  },
+  {
+    "id": "battle_node_h_c04_b4_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_04_13",
+    "link_shortcut_id": "battle_node_hard_01_04_13"
+  },
+  {
+    "id": "battle_node_h_c04_b5_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_04_11",
+    "link_shortcut_id": "battle_node_hard_01_04_11"
+  },
+  {
+    "id": "battle_node_h_c05_b1_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_05_7",
+    "link_shortcut_id": "battle_node_hard_01_05_7"
+  },
+  {
+    "id": "battle_node_h_c05_b2_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_05_9",
+    "link_shortcut_id": "battle_node_hard_01_05_9"
+  },
+  {
+    "id": "battle_node_h_c05_b4_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_05_11",
+    "link_shortcut_id": "battle_node_hard_01_05_11"
+  },
+  {
+    "id": "battle_node_h_c05_b5_1",
+    "desc": "ui_town_policy_reward_node_unlock_hard",
+    "type": "STORY_NODE",
+    "multiple_link": "battle_node_hard_01_05_14",
+    "link_shortcut_id": "battle_node_hard_01_05_14"
+  }
+]

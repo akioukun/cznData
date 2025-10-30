@@ -1,0 +1,2872 @@
+[
+  {
+    "id": "chaos_tutorial_deck_1_001",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1",
+    "order": "1",
+    "link_card_id": "c_1039_srt4",
+    "owner_slot": "2",
+    "after_shuffle_order": "1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1_002",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1",
+    "order": "2",
+    "link_card_id": "c_1039_srt2",
+    "owner_slot": "2",
+    "after_shuffle_order": "9",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1_003",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1",
+    "order": "3",
+    "link_card_id": "c_1009_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "8",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1_004",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1",
+    "order": "4",
+    "link_card_id": "c_1009_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "2",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1_005",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1",
+    "order": "5",
+    "link_card_id": "c_1050_srt3",
+    "owner_slot": "0",
+    "after_shuffle_order": "12",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1_006",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1",
+    "order": "6",
+    "link_card_id": "c_1050_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "7",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1_007",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1",
+    "order": "7",
+    "link_card_id": "c_1050_srt2",
+    "owner_slot": "0",
+    "after_shuffle_order": "4",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1_008",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1",
+    "order": "8",
+    "link_card_id": "c_1050_srt4",
+    "owner_slot": "0",
+    "after_shuffle_order": "6",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1_009",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1",
+    "order": "9",
+    "link_card_id": "c_1009_srt2",
+    "owner_slot": "1",
+    "after_shuffle_order": "10",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1_010",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1",
+    "order": "10",
+    "link_card_id": "c_1009_srt3",
+    "owner_slot": "1",
+    "after_shuffle_order": "11",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1009_001",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1009",
+    "order": "1",
+    "link_card_id": "c_1039_srt1",
+    "owner_slot": "2",
+    "after_shuffle_order": "1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1009_002",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1009",
+    "order": "2",
+    "link_card_id": "c_1039_srt2",
+    "owner_slot": "2",
+    "after_shuffle_order": "2",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1009_003",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1009",
+    "order": "3",
+    "link_card_id": "c_1050_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1009_004",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1009",
+    "order": "4",
+    "link_card_id": "c_1009_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1009_005",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1009",
+    "order": "5",
+    "link_card_id": "c_1009_srt3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1009_006",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1009",
+    "order": "6",
+    "link_card_id": "c_1039_srt4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp5_c_1039_srt4"}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1009_007",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1009",
+    "order": "7",
+    "link_card_id": "c_1050_srt3",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1009_008",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1009",
+    "order": "8",
+    "link_card_id": "c_1009_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp2_c_1009_srt4"}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1009_009",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1009",
+    "order": "9",
+    "link_card_id": "c_1009_uni2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp1_c_1009_uni2"}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1009_010",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1009",
+    "order": "10",
+    "link_card_id": "c_1009_uni3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp4_c_1009_uni3"}"
+  },
+  {
+    "id": "chaos_tutorial_deck_1009_011",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_1009",
+    "order": "11",
+    "link_card_id": "c_1050_uni1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_2_001",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_2",
+    "order": "1",
+    "link_card_id": "c_1039_srt2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_2_002",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_2",
+    "order": "2",
+    "link_card_id": "c_1039_srt4",
+    "owner_slot": "2",
+    "after_shuffle_order": "1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_2_003",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_2",
+    "order": "3",
+    "link_card_id": "c_1050_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_2_004",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_2",
+    "order": "4",
+    "link_card_id": "c_1009_srt3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_2_005",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_2",
+    "order": "5",
+    "link_card_id": "c_1009_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_2_006",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_2",
+    "order": "6",
+    "link_card_id": "c_1039_srt1",
+    "owner_slot": "2",
+    "after_shuffle_order": "11",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_2_007",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_2",
+    "order": "7",
+    "link_card_id": "c_1009_uni3",
+    "owner_slot": "1",
+    "after_shuffle_order": "2",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_2_008",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_2",
+    "order": "8",
+    "link_card_id": "c_1009_srt2",
+    "owner_slot": "1",
+    "after_shuffle_order": "3",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_2_009",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_2",
+    "order": "9",
+    "link_card_id": "c_1050_srt4",
+    "owner_slot": "0",
+    "after_shuffle_order": "4",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_2_010",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_2",
+    "order": "10",
+    "link_card_id": "c_1050_srt2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_2_011",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_2",
+    "order": "11",
+    "link_card_id": "c_1050_uni1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_3_001",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_3",
+    "order": "1",
+    "link_card_id": "c_1039_srt1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_3_002",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_3",
+    "order": "2",
+    "link_card_id": "c_1039_srt2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_3_003",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_3",
+    "order": "3",
+    "link_card_id": "c_1039_srt3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_3_004",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_3",
+    "order": "4",
+    "link_card_id": "c_1050_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_3_005",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_3",
+    "order": "5",
+    "link_card_id": "c_1009_srt3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_3_006",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_3",
+    "order": "6",
+    "link_card_id": "c_1039_srt4",
+    "owner_slot": "2",
+    "after_shuffle_order": "1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_3_007",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_3",
+    "order": "7",
+    "link_card_id": "c_1009_srt2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_3_008",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_3",
+    "order": "8",
+    "link_card_id": "c_1009_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp2_c_1009_srt4"}"
+  },
+  {
+    "id": "chaos_tutorial_deck_3_009",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_3",
+    "order": "9",
+    "link_card_id": "c_1050_srt2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_3_010",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_3",
+    "order": "10",
+    "link_card_id": "c_1050_srt4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_3_011",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_3",
+    "order": "11",
+    "link_card_id": "c_1009_uni3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_3_012",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_3",
+    "order": "12",
+    "link_card_id": "c_1050_uni1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_3_013",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_3",
+    "order": "13",
+    "link_card_id": "c_1050_srt3",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "chaos_tutorial_deck_3_014",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "chaos_tutorial_deck_3",
+    "order": "14",
+    "link_card_id": "c_1009_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_003_000",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_003",
+    "order": "0",
+    "link_card_id": "c_1039_srt4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_003_001",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_003",
+    "order": "1",
+    "link_card_id": "c_1056_uni4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_003_002",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_003",
+    "order": "2",
+    "link_card_id": "c_1050_srt2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_003_003",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_003",
+    "order": "3",
+    "link_card_id": "c_1056_srt2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_003_004",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_003",
+    "order": "4",
+    "link_card_id": "c_1056_srt3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_003_005",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_003",
+    "order": "5",
+    "link_card_id": "c_1039_srt2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_003_006",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_003",
+    "order": "6",
+    "link_card_id": "c_1039_srt1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_003_007",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_003",
+    "order": "7",
+    "link_card_id": "c_1050_srt3",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_003_008",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_003",
+    "order": "8",
+    "link_card_id": "c_1050_uni2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_003_009",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_003",
+    "order": "9",
+    "link_card_id": "c_1039_srt3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_003_010",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_003",
+    "order": "10",
+    "link_card_id": "c_1056_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_003_011",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_003",
+    "order": "11",
+    "link_card_id": "c_1050_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_003_012",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_003",
+    "order": "12",
+    "link_card_id": "c_1056_srt2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_003_013",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_003",
+    "order": "13",
+    "link_card_id": "c_1039_uni2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_003_014",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_003",
+    "order": "14",
+    "link_card_id": "c_1039_uni4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_004_000",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_004",
+    "order": "0",
+    "link_card_id": "c_1050_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_004_001",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_004",
+    "order": "1",
+    "link_card_id": "c_1050_srt3",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_004_002",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_004",
+    "order": "2",
+    "link_card_id": "c_1056_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_004_003",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_004",
+    "order": "3",
+    "link_card_id": "c_1041_uni3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp2_c_1041_uni3"}"
+  },
+  {
+    "id": "deck_story_battle_004_004",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_004",
+    "order": "4",
+    "link_card_id": "c_1041_uni4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_004_005",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_004",
+    "order": "5",
+    "link_card_id": "c_1041_uni2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp2_c_1041_uni2"}"
+  },
+  {
+    "id": "deck_story_battle_004_006",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_004",
+    "order": "6",
+    "link_card_id": "c_1056_uni4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_004_007",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_004",
+    "order": "7",
+    "link_card_id": "c_1050_uni4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_004_008",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_004",
+    "order": "8",
+    "link_card_id": "c_1050_srt4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp1_c_1050_srt4"}"
+  },
+  {
+    "id": "deck_story_battle_004_009",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_004",
+    "order": "9",
+    "link_card_id": "c_1050_uni2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_004_010",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_004",
+    "order": "10",
+    "link_card_id": "c_1050_srt2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_004_011",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_004",
+    "order": "11",
+    "link_card_id": "c_1056_tut1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_004_012",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_004",
+    "order": "12",
+    "link_card_id": "c_1056_srt3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_004_013",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_004",
+    "order": "13",
+    "link_card_id": "c_1041_uni1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp4_c_1041_uni2"}"
+  },
+  {
+    "id": "deck_story_battle_004_014",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_004",
+    "order": "14",
+    "link_card_id": "c_1056_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_004_015",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_004",
+    "order": "15",
+    "link_card_id": "c_1041_srt4_rsp4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_004_016",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_004",
+    "order": "16",
+    "link_card_id": "c_1041_srt1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_004_017",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_004",
+    "order": "17",
+    "link_card_id": "c_1041_srt2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_005_000",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_005",
+    "order": "0",
+    "link_card_id": "c_1009_srt1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_005_001",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_005",
+    "order": "1",
+    "link_card_id": "c_1009_uni1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_005_002",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_005",
+    "order": "2",
+    "link_card_id": "c_1041_uni2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_005_003",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_005",
+    "order": "3",
+    "link_card_id": "c_1017_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_005_004",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_005",
+    "order": "4",
+    "link_card_id": "c_1009_srt3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_005_005",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_005",
+    "order": "5",
+    "link_card_id": "c_1041_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_005_006",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_005",
+    "order": "6",
+    "link_card_id": "c_1041_uni1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_005_007",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_005",
+    "order": "7",
+    "link_card_id": "c_1017_srt4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_005_008",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_005",
+    "order": "8",
+    "link_card_id": "c_1041_srt2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_005_009",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_005",
+    "order": "9",
+    "link_card_id": "c_1017_srt2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_005_010",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_005",
+    "order": "10",
+    "link_card_id": "c_1009_srt4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_005_011",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_005",
+    "order": "11",
+    "link_card_id": "c_1017_srt3",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_005_012",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_005",
+    "order": "12",
+    "link_card_id": "c_1041_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_005_013",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_005",
+    "order": "13",
+    "link_card_id": "c_1041_srt3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_005_014",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_005",
+    "order": "14",
+    "link_card_id": "c_1009_srt2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_005_015",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_005",
+    "order": "15",
+    "link_card_id": "c_1017_uni4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_006_000",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_006",
+    "order": "0",
+    "link_card_id": "c_1009_srt1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_006_001",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_006",
+    "order": "1",
+    "link_card_id": "c_1041_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_006_002",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_006",
+    "order": "2",
+    "link_card_id": "c_1041_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_006_003",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_006",
+    "order": "3",
+    "link_card_id": "c_1017_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_006_004",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_006",
+    "order": "4",
+    "link_card_id": "c_1017_srt3",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_000",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "0",
+    "link_card_id": "c_1041_uni1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_001",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "1",
+    "link_card_id": "c_1041_uni2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_002",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "2",
+    "link_card_id": "c_1017_uni4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_003",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "3",
+    "link_card_id": "c_1017_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_004",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "4",
+    "link_card_id": "c_1009_srt3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_005",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "5",
+    "link_card_id": "c_1041_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_006",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "6",
+    "link_card_id": "c_1041_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_007",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "7",
+    "link_card_id": "c_1017_srt4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_008",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "8",
+    "link_card_id": "c_1041_srt2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_009",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "9",
+    "link_card_id": "c_1009_srt4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_010",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "10",
+    "link_card_id": "c_1017_srt2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_011",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "11",
+    "link_card_id": "c_1017_srt3",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_012",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "12",
+    "link_card_id": "c_1009_srt1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_013",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "13",
+    "link_card_id": "c_1041_srt3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_014",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "14",
+    "link_card_id": "c_1009_srt2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_015",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "15",
+    "link_card_id": "c_1009_uni1",
+    "owner_slot": "2",
+    "after_shuffle_order": "1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_016",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "16",
+    "link_card_id": "c_1041_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "2",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_017",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "17",
+    "link_card_id": "c_1009_srt4",
+    "owner_slot": "2",
+    "after_shuffle_order": "3",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_018",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "18",
+    "link_card_id": "c_1041_uni1",
+    "owner_slot": "1",
+    "after_shuffle_order": "4",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_007_019",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "deck_story_battle_007",
+    "order": "19",
+    "link_card_id": "c_1041_uni2",
+    "owner_slot": "1",
+    "after_shuffle_order": "5",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_008_000",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_battle_008",
+    "order": "0",
+    "link_card_id": "c_1041_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_008_001",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_battle_008",
+    "order": "1",
+    "link_card_id": "c_1041_srt2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_008_002",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_battle_008",
+    "order": "2",
+    "link_card_id": "c_1041_srt3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_008_003",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_battle_008",
+    "order": "3",
+    "link_card_id": "c_1041_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_008_004",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_battle_008",
+    "order": "4",
+    "link_card_id": "c_1041_uni1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_008_005",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_battle_008",
+    "order": "5",
+    "link_card_id": "c_1041_uni2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_008_006",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_battle_008",
+    "order": "6",
+    "link_card_id": "c_1017_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_008_007",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_battle_008",
+    "order": "7",
+    "link_card_id": "c_1017_srt2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_008_008",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_battle_008",
+    "order": "8",
+    "link_card_id": "c_1017_srt3",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_008_009",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_battle_008",
+    "order": "9",
+    "link_card_id": "c_1017_srt4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_008_010",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_battle_008",
+    "order": "10",
+    "link_card_id": "c_1017_uni4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_008_011",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_battle_008",
+    "order": "11",
+    "link_card_id": "c_1009_srt1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_008_012",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_battle_008",
+    "order": "12",
+    "link_card_id": "c_1009_srt2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_008_013",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_battle_008",
+    "order": "13",
+    "link_card_id": "c_1009_srt3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_008_014",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_battle_008",
+    "order": "14",
+    "link_card_id": "c_1009_srt4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_battle_008_015",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_battle_008",
+    "order": "15",
+    "link_card_id": "c_1009_uni1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_000",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "0",
+    "link_card_id": "c_1041_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_001",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "1",
+    "link_card_id": "c_1041_srt2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_002",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "2",
+    "link_card_id": "c_1041_srt3",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_003",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "3",
+    "link_card_id": "c_1041_srt4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_004",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "4",
+    "link_card_id": "c_1041_uni1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_005",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "5",
+    "link_card_id": "c_1041_uni2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_006",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "6",
+    "link_card_id": "c_1041_uni3",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_007",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "7",
+    "link_card_id": "c_1041_uni4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_008",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "8",
+    "link_card_id": "c_1040_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_009",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "9",
+    "link_card_id": "c_1040_srt2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_010",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "10",
+    "link_card_id": "c_1040_srt3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_011",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "11",
+    "link_card_id": "c_1040_uni1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_012",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "12",
+    "link_card_id": "c_1040_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_013",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "13",
+    "link_card_id": "c_1040_uni2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_014",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "14",
+    "link_card_id": "c_1040_uni3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_015",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "15",
+    "link_card_id": "c_1040_uni4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_016",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "16",
+    "link_card_id": "c_1021_srt1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_017",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "17",
+    "link_card_id": "c_1021_srt2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_018",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "18",
+    "link_card_id": "c_1021_srt3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_019",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "19",
+    "link_card_id": "c_1021_srt4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_020",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "20",
+    "link_card_id": "c_1021_uni1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_021",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "21",
+    "link_card_id": "c_1021_uni2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_022",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "22",
+    "link_card_id": "c_1021_uni3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_story_m1_0115_023",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_story_m1_0115",
+    "order": "23",
+    "link_card_id": "c_1021_uni4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_001_000",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_001",
+    "order": "0",
+    "link_card_id": "c_1062_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_001_001",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_001",
+    "order": "1",
+    "link_card_id": "c_1062_srt2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_001_002",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_001",
+    "order": "2",
+    "link_card_id": "c_1062_srt4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp4_c_1062_srt4"}"
+  },
+  {
+    "id": "deck_trc_1062_001_003",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_001",
+    "order": "3",
+    "link_card_id": "c_1062_uni1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_001_004",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_001",
+    "order": "4",
+    "link_card_id": "c_1062_uni2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_001_005",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_001",
+    "order": "5",
+    "link_card_id": "c_1062_uni3",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_001_006",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_001",
+    "order": "6",
+    "link_card_id": "c_1039_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_001_007",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_001",
+    "order": "7",
+    "link_card_id": "c_1039_srt2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_001_008",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_001",
+    "order": "8",
+    "link_card_id": "c_1039_srt3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_001_009",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_001",
+    "order": "9",
+    "link_card_id": "c_1039_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_001_010",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_001",
+    "order": "10",
+    "link_card_id": "c_1039_uni2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_001_011",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_001",
+    "order": "11",
+    "link_card_id": "c_1039_uni3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_001_012",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_001",
+    "order": "12",
+    "link_card_id": "c_1056_srt1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_001_013",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_001",
+    "order": "13",
+    "link_card_id": "c_1056_srt2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_001_014",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_001",
+    "order": "14",
+    "link_card_id": "c_1056_srt3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_001_015",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_001",
+    "order": "15",
+    "link_card_id": "c_1056_srt4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_001_016",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_001",
+    "order": "16",
+    "link_card_id": "c_1056_uni2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_001_017",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_001",
+    "order": "17",
+    "link_card_id": "c_1056_uni3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_002_000",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_002",
+    "order": "0",
+    "link_card_id": "c_1062_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_002_001",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_002",
+    "order": "1",
+    "link_card_id": "c_1062_srt2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_002_002",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_002",
+    "order": "2",
+    "link_card_id": "c_1062_srt4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp4_c_1062_srt4"}"
+  },
+  {
+    "id": "deck_trc_1062_002_003",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_002",
+    "order": "3",
+    "link_card_id": "c_1062_uni1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_002_004",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_002",
+    "order": "4",
+    "link_card_id": "c_1062_uni2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp4_c_1062_uni2"}"
+  },
+  {
+    "id": "deck_trc_1062_002_005",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_002",
+    "order": "5",
+    "link_card_id": "c_1062_uni3",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_002_006",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_002",
+    "order": "6",
+    "link_card_id": "c_1039_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_002_007",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_002",
+    "order": "7",
+    "link_card_id": "c_1039_srt2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_002_008",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_002",
+    "order": "8",
+    "link_card_id": "c_1039_srt3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_002_009",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_002",
+    "order": "9",
+    "link_card_id": "c_1039_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp5_c_1039_srt4"}"
+  },
+  {
+    "id": "deck_trc_1062_002_010",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_002",
+    "order": "10",
+    "link_card_id": "c_1039_uni2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_002_011",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_002",
+    "order": "11",
+    "link_card_id": "c_1039_uni3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_002_012",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_002",
+    "order": "12",
+    "link_card_id": "c_1056_srt1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_002_013",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_002",
+    "order": "13",
+    "link_card_id": "c_1056_srt2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_002_014",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_002",
+    "order": "14",
+    "link_card_id": "c_1056_srt3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_002_015",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_002",
+    "order": "15",
+    "link_card_id": "c_1056_srt4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_002_016",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_002",
+    "order": "16",
+    "link_card_id": "c_1056_uni2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_002_017",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_002",
+    "order": "17",
+    "link_card_id": "c_1056_uni3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_003_000",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "0",
+    "link_card_id": "c_1062_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_003_001",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "1",
+    "link_card_id": "c_1062_srt2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_003_002",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "2",
+    "link_card_id": "c_1062_srt4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp4_c_1062_srt4"}"
+  },
+  {
+    "id": "deck_trc_1062_003_003",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "3",
+    "link_card_id": "c_1062_uni1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp4_c_1062_uni1"}"
+  },
+  {
+    "id": "deck_trc_1062_003_004",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "4",
+    "link_card_id": "c_1062_uni2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp4_c_1062_uni2"}"
+  },
+  {
+    "id": "deck_trc_1062_003_005",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "5",
+    "link_card_id": "c_1062_uni3",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_003_006",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "6",
+    "link_card_id": "c_1062_uni4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_003_007",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "7",
+    "link_card_id": "c_1039_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_003_008",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "8",
+    "link_card_id": "c_1039_srt2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_003_009",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "9",
+    "link_card_id": "c_1039_srt3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_003_010",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "10",
+    "link_card_id": "c_1039_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp5_c_1039_srt4"}"
+  },
+  {
+    "id": "deck_trc_1062_003_011",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "11",
+    "link_card_id": "c_1039_uni2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp5_c_1039_uni2"}"
+  },
+  {
+    "id": "deck_trc_1062_003_012",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "12",
+    "link_card_id": "c_1039_uni3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_003_013",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "13",
+    "link_card_id": "c_1056_srt1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_003_014",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "14",
+    "link_card_id": "c_1056_srt2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_003_015",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "15",
+    "link_card_id": "c_1056_srt3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_003_016",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "16",
+    "link_card_id": "c_1056_srt4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_trc_1062_003_017",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "17",
+    "link_card_id": "c_1056_uni2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{"r_spark":"rsp3_c_1056_uni2"}"
+  },
+  {
+    "id": "deck_trc_1062_003_018",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_trc_1062_003",
+    "order": "18",
+    "link_card_id": "c_1056_uni3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf_000",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf",
+    "order": "0",
+    "link_card_id": "c_1028_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf_001",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf",
+    "order": "1",
+    "link_card_id": "c_1028_srt2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf_002",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf",
+    "order": "2",
+    "link_card_id": "c_1028_srt3",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf_003",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf",
+    "order": "3",
+    "link_card_id": "c_1028_srt4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf_004",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf",
+    "order": "4",
+    "link_card_id": "c_1040_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf_005",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf",
+    "order": "5",
+    "link_card_id": "c_1040_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf_006",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf",
+    "order": "6",
+    "link_card_id": "c_1040_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf_007",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf",
+    "order": "7",
+    "link_card_id": "c_1040_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf_008",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf",
+    "order": "8",
+    "link_card_id": "c_1021_srt1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf_009",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf",
+    "order": "9",
+    "link_card_id": "c_1021_srt2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf_010",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf",
+    "order": "10",
+    "link_card_id": "c_1021_srt3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf_011",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf",
+    "order": "11",
+    "link_card_id": "c_1021_srt4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf2_000",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf2",
+    "order": "0",
+    "link_card_id": "c_1040_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf2_001",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf2",
+    "order": "1",
+    "link_card_id": "c_1040_srt2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf2_002",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf2",
+    "order": "2",
+    "link_card_id": "c_1040_srt3",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf2_003",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf2",
+    "order": "3",
+    "link_card_id": "c_1040_uni1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf2_004",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf2",
+    "order": "4",
+    "link_card_id": "c_1041_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf2_005",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf2",
+    "order": "5",
+    "link_card_id": "c_1041_srt2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf2_006",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf2",
+    "order": "6",
+    "link_card_id": "c_1041_srt3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf2_007",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf2",
+    "order": "7",
+    "link_card_id": "c_1041_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf2_008",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf2",
+    "order": "8",
+    "link_card_id": "c_1039_srt1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf2_009",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf2",
+    "order": "9",
+    "link_card_id": "c_1039_srt2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf2_010",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf2",
+    "order": "10",
+    "link_card_id": "c_1039_srt3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf2_011",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf2",
+    "order": "11",
+    "link_card_id": "c_1039_srt4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf2_012",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf2",
+    "order": "12",
+    "link_card_id": "c_1040_uni2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf2_013",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf2",
+    "order": "13",
+    "link_card_id": "c_1041_uni1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf2_014",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf2",
+    "order": "14",
+    "link_card_id": "c_1041_uni2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "deck_wolf2_015",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "deck_wolf2",
+    "order": "15",
+    "link_card_id": "c_1039_uni2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_000",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "0",
+    "link_card_id": "c_1056_srt2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_001",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "1",
+    "link_card_id": "c_1050_srt2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_002",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "2",
+    "link_card_id": "c_1050_srt3",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_003",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "3",
+    "link_card_id": "c_1039_srt1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_004",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "4",
+    "link_card_id": "c_1039_srt2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_005",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "5",
+    "link_card_id": "c_1056_srt3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_006",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "6",
+    "link_card_id": "c_1056_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_007",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "7",
+    "link_card_id": "c_1050_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_008",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "8",
+    "link_card_id": "c_1039_srt3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_009",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "9",
+    "link_card_id": "c_1039_srt4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_010",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "10",
+    "link_card_id": "c_1056_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_011",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "11",
+    "link_card_id": "c_1050_srt4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_012",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "12",
+    "link_card_id": "c_1050_srt3",
+    "owner_slot": "0",
+    "after_shuffle_order": "1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_013",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "13",
+    "link_card_id": "c_1050_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "2",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_014",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "14",
+    "link_card_id": "c_1039_srt4",
+    "owner_slot": "2",
+    "after_shuffle_order": "3",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_015",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "15",
+    "link_card_id": "c_1056_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "4",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_016",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "16",
+    "link_card_id": "c_1039_srt1",
+    "owner_slot": "2",
+    "after_shuffle_order": "5",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_017",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "17",
+    "link_card_id": "c_1050_srt3",
+    "owner_slot": "0",
+    "after_shuffle_order": "6",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_018",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "18",
+    "link_card_id": "c_1039_srt3",
+    "owner_slot": "2",
+    "after_shuffle_order": "7",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_019",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "19",
+    "link_card_id": "c_1050_srt2",
+    "owner_slot": "0",
+    "after_shuffle_order": "8",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_001_020",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_001",
+    "order": "20",
+    "link_card_id": "c_1056_srt2",
+    "owner_slot": "1",
+    "after_shuffle_order": "9",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_002_000",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_002",
+    "order": "0",
+    "link_card_id": "c_1039_srt2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_002_001",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_002",
+    "order": "1",
+    "link_card_id": "c_1056_srt3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_002_002",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_002",
+    "order": "2",
+    "link_card_id": "c_1050_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_002_003",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_002",
+    "order": "3",
+    "link_card_id": "c_1050_srt2",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_002_004",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_002",
+    "order": "4",
+    "link_card_id": "c_1050_srt3",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_1041_001",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "tutorial_deck_1041",
+    "order": "1",
+    "link_card_id": "c_1041_uni3_rsp2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_1041_002",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "tutorial_deck_1041",
+    "order": "2",
+    "link_card_id": "c_1041_uni2_rsp4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_1041_003",
+    "deck_list_type": "LIST_TYPE_NONE",
+    "group": "tutorial_deck_1041",
+    "order": "3",
+    "link_card_id": "c_1041_uni4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_expand_000",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_expand",
+    "order": "0",
+    "link_card_id": "c_1056_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_expand_001",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_expand",
+    "order": "1",
+    "link_card_id": "c_1056_srt3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_expand_002",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_expand",
+    "order": "2",
+    "link_card_id": "c_1056_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_expand_003",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_expand",
+    "order": "3",
+    "link_card_id": "c_1050_srt4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_expand_004",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_expand",
+    "order": "4",
+    "link_card_id": "c_1039_srt3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_lord_000",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_lord",
+    "order": "0",
+    "link_card_id": "c_1056_srt1",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_lord_001",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_lord",
+    "order": "1",
+    "link_card_id": "c_1056_srt3",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_lord_002",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_lord",
+    "order": "2",
+    "link_card_id": "c_1039_srt3",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_lord_003",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_lord",
+    "order": "3",
+    "link_card_id": "c_1050_srt4",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_lord_004",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_lord",
+    "order": "4",
+    "link_card_id": "c_1050_srt1",
+    "owner_slot": "0",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_lord_005",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_lord",
+    "order": "5",
+    "link_card_id": "c_1056_srt2",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_lord_006",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_lord",
+    "order": "6",
+    "link_card_id": "c_1056_srt4",
+    "owner_slot": "1",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_lord_007",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_lord",
+    "order": "7",
+    "link_card_id": "c_1039_srt2",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_lord_008",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_lord",
+    "order": "8",
+    "link_card_id": "c_1039_srt1",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  },
+  {
+    "id": "tutorial_deck_lord_009",
+    "deck_list_type": "LIST_TYPE_ORDER",
+    "group": "tutorial_deck_lord",
+    "order": "9",
+    "link_card_id": "c_1039_srt4",
+    "owner_slot": "2",
+    "after_shuffle_order": "-1",
+    "additional_opt": "{}"
+  }
+]

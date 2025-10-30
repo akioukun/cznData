@@ -1,0 +1,122 @@
+[
+  {
+    "id": "terrascion_sub_none",
+    "name": "sub_faction@terrascion_sub_none"
+  },
+  {
+    "id": "terrascion_sub_1",
+    "name": "sub_faction@terrascion_sub_1"
+  },
+  {
+    "id": "terrascion_sub_2",
+    "name": "sub_faction@terrascion_sub_2"
+  },
+  {
+    "id": "terrascion_sub_3",
+    "name": "sub_faction@terrascion_sub_3"
+  },
+  {
+    "id": "terrascion_sub_4",
+    "name": "sub_faction@terrascion_sub_4"
+  },
+  {
+    "id": "terrascion_sub_5",
+    "name": "sub_faction@terrascion_sub_5"
+  },
+  {
+    "id": "iron_rain_sub_none",
+    "name": "sub_faction@iron_rain_sub_none"
+  },
+  {
+    "id": "iron_rain_sub_1",
+    "name": "sub_faction@iron_rain_sub_1"
+  },
+  {
+    "id": "iron_rain_sub_2",
+    "name": "sub_faction@iron_rain_sub_2"
+  },
+  {
+    "id": "iron_rain_sub_3",
+    "name": "sub_faction@iron_rain_sub_3"
+  },
+  {
+    "id": "iron_rain_sub_4",
+    "name": "sub_faction@iron_rain_sub_4"
+  },
+  {
+    "id": "iron_rain_sub_5",
+    "name": "sub_faction@iron_rain_sub_5"
+  },
+  {
+    "id": "peltion_sub_none",
+    "name": "sub_faction@peltion_sub_none"
+  },
+  {
+    "id": "peltion_sub_1",
+    "name": "sub_faction@peltion_sub_1"
+  },
+  {
+    "id": "peltion_sub_2",
+    "name": "sub_faction@peltion_sub_2"
+  },
+  {
+    "id": "peltion_sub_3",
+    "name": "sub_faction@peltion_sub_3"
+  },
+  {
+    "id": "peltion_sub_4",
+    "name": "sub_faction@peltion_sub_4"
+  },
+  {
+    "id": "holy_warcross_sub_none",
+    "name": "sub_faction@holy_warcross_sub_none"
+  },
+  {
+    "id": "holy_warcross_sub_1",
+    "name": "sub_faction@holy_warcross_sub_1"
+  },
+  {
+    "id": "stella_familia_sub_none",
+    "name": "sub_faction@stella_familia_sub_none"
+  },
+  {
+    "id": "stella_familia_sub_1",
+    "name": "sub_faction@stella_familia_sub_1"
+  },
+  {
+    "id": "stella_familia_sub_2",
+    "name": "sub_faction@stella_familia_sub_2"
+  },
+  {
+    "id": "stella_familia_sub_3",
+    "name": "sub_faction@stella_familia_sub_3"
+  },
+  {
+    "id": "stella_familia_sub_4",
+    "name": "sub_faction@stella_familia_sub_4"
+  },
+  {
+    "id": "silayma_sub_none",
+    "name": "sub_faction@silayma_sub_none"
+  },
+  {
+    "id": "silayma_sub_1",
+    "name": "sub_faction@silayma_sub_1"
+  },
+  {
+    "id": "silayma_sub_2",
+    "name": "sub_faction@silayma_sub_2"
+  },
+  {
+    "id": "silayma_sub_3",
+    "name": "sub_faction@silayma_sub_3"
+  },
+  {
+    "id": "silayma_sub_4",
+    "name": "sub_faction@silayma_sub_4"
+  },
+  {
+    "id": "vagabond_sub_none",
+    "name": "sub_faction@vagabond_sub_none"
+  }
+]

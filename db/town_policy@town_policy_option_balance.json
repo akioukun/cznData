@@ -1,0 +1,2072 @@
+[
+  {
+    "id": "balance_add_happiness_1",
+    "link_town_research_id": "[]",
+    "level_0": "1",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_happiness_2",
+    "link_town_research_id": "[]",
+    "level_0": "2",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_happiness_3",
+    "link_town_research_id": "[]",
+    "level_0": "3",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_happiness_4",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_happiness_5",
+    "link_town_research_id": "[]",
+    "level_0": "5",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_happiness_6",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_happiness_7",
+    "link_town_research_id": "[]",
+    "level_0": "8",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_happiness_8",
+    "link_town_research_id": "[]",
+    "level_0": "10",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_happiness_9",
+    "link_town_research_id": "[]",
+    "level_0": "12",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_happiness_10",
+    "link_town_research_id": "[]",
+    "level_0": "14",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_happiness_11",
+    "link_town_research_id": "[]",
+    "level_0": "16",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_happiness_12",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_happiness_13",
+    "link_town_research_id": "[]",
+    "level_0": "20",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_happiness_1",
+    "link_town_research_id": "[]",
+    "level_0": "1",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_happiness_2",
+    "link_town_research_id": "[]",
+    "level_0": "2",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_happiness_3",
+    "link_town_research_id": "[]",
+    "level_0": "3",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_happiness_4",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_happiness_5",
+    "link_town_research_id": "[]",
+    "level_0": "5",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_happiness_6",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_politics_1",
+    "link_town_research_id": "[]",
+    "level_0": "1",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_politics_2",
+    "link_town_research_id": "[]",
+    "level_0": "2",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_politics_3",
+    "link_town_research_id": "[]",
+    "level_0": "3",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_politics_4",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_politics_5",
+    "link_town_research_id": "[]",
+    "level_0": "5",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_politics_6",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_politics_7",
+    "link_town_research_id": "[]",
+    "level_0": "8",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_politics_8",
+    "link_town_research_id": "[]",
+    "level_0": "10",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_politics_9",
+    "link_town_research_id": "[]",
+    "level_0": "12",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_politics_10",
+    "link_town_research_id": "[]",
+    "level_0": "14",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_politics_11",
+    "link_town_research_id": "[]",
+    "level_0": "16",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_politics_12",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_politics_13",
+    "link_town_research_id": "[]",
+    "level_0": "20",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_politics_1",
+    "link_town_research_id": "[]",
+    "level_0": "1",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_politics_2",
+    "link_town_research_id": "[]",
+    "level_0": "2",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_politics_3",
+    "link_town_research_id": "[]",
+    "level_0": "3",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_politics_4",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_politics_5",
+    "link_town_research_id": "[]",
+    "level_0": "5",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_politics_6",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_population_1",
+    "link_town_research_id": "[]",
+    "level_0": "1",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_population_2",
+    "link_town_research_id": "[]",
+    "level_0": "2",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_population_3",
+    "link_town_research_id": "[]",
+    "level_0": "3",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_population_4",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_population_5",
+    "link_town_research_id": "[]",
+    "level_0": "5",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_population_6",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_population_7",
+    "link_town_research_id": "[]",
+    "level_0": "8",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_population_8",
+    "link_town_research_id": "[]",
+    "level_0": "10",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_population_9",
+    "link_town_research_id": "[]",
+    "level_0": "12",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_population_10",
+    "link_town_research_id": "[]",
+    "level_0": "14",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_population_11",
+    "link_town_research_id": "[]",
+    "level_0": "16",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_population_12",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_population_13",
+    "link_town_research_id": "[]",
+    "level_0": "20",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_population_1",
+    "link_town_research_id": "[]",
+    "level_0": "1",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_population_2",
+    "link_town_research_id": "[]",
+    "level_0": "2",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_population_3",
+    "link_town_research_id": "[]",
+    "level_0": "3",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_population_4",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_population_5",
+    "link_town_research_id": "[]",
+    "level_0": "5",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_population_6",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_tourist_1",
+    "link_town_research_id": "[]",
+    "level_0": "1",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_tourist_2",
+    "link_town_research_id": "[]",
+    "level_0": "2",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_tourist_3",
+    "link_town_research_id": "[]",
+    "level_0": "3",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_tourist_4",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_tourist_5",
+    "link_town_research_id": "[]",
+    "level_0": "5",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_tourist_6",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_tourist_7",
+    "link_town_research_id": "[]",
+    "level_0": "8",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_tourist_8",
+    "link_town_research_id": "[]",
+    "level_0": "10",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_tourist_9",
+    "link_town_research_id": "[]",
+    "level_0": "12",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_tourist_10",
+    "link_town_research_id": "[]",
+    "level_0": "14",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_tourist_11",
+    "link_town_research_id": "[]",
+    "level_0": "16",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_tourist_12",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_tourist_13",
+    "link_town_research_id": "[]",
+    "level_0": "20",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_tourist_1",
+    "link_town_research_id": "[]",
+    "level_0": "1",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_tourist_2",
+    "link_town_research_id": "[]",
+    "level_0": "2",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_tourist_3",
+    "link_town_research_id": "[]",
+    "level_0": "3",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_tourist_4",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_tourist_5",
+    "link_town_research_id": "[]",
+    "level_0": "5",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_subtract_tourist_6",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2000001_1",
+    "link_town_research_id": "[]",
+    "level_0": "10000",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2000001_2",
+    "link_town_research_id": "[]",
+    "level_0": "20000",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2000001_3",
+    "link_town_research_id": "[]",
+    "level_0": "40000",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2000001_4",
+    "link_town_research_id": "[]",
+    "level_0": "60000",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2000001_5",
+    "link_town_research_id": "[]",
+    "level_0": "100000",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3100002_1",
+    "link_town_research_id": "[]",
+    "level_0": "3",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3100002_2",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3100002_3",
+    "link_town_research_id": "[]",
+    "level_0": "5",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3100002_4",
+    "link_town_research_id": "[]",
+    "level_0": "7",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3100002_5",
+    "link_town_research_id": "[]",
+    "level_0": "10",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3100022_1",
+    "link_town_research_id": "[]",
+    "level_0": "3",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3100022_2",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3100022_3",
+    "link_town_research_id": "[]",
+    "level_0": "5",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3100022_4",
+    "link_town_research_id": "[]",
+    "level_0": "7",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3100022_5",
+    "link_town_research_id": "[]",
+    "level_0": "10",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130001_1",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130001_2",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130001_3",
+    "link_town_research_id": "[]",
+    "level_0": "9",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130001_4",
+    "link_town_research_id": "[]",
+    "level_0": "13",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130001_5",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130011_1",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130011_2",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130011_3",
+    "link_town_research_id": "[]",
+    "level_0": "9",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130011_4",
+    "link_town_research_id": "[]",
+    "level_0": "13",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130011_5",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130021_1",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130021_2",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130021_3",
+    "link_town_research_id": "[]",
+    "level_0": "9",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130021_4",
+    "link_town_research_id": "[]",
+    "level_0": "13",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130021_5",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130031_1",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130031_2",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130031_3",
+    "link_town_research_id": "[]",
+    "level_0": "9",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130031_4",
+    "link_town_research_id": "[]",
+    "level_0": "13",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130031_5",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130041_1",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130041_2",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130041_3",
+    "link_town_research_id": "[]",
+    "level_0": "9",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130041_4",
+    "link_town_research_id": "[]",
+    "level_0": "13",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130041_5",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130051_1",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130051_2",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130051_3",
+    "link_town_research_id": "[]",
+    "level_0": "9",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130051_4",
+    "link_town_research_id": "[]",
+    "level_0": "13",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3130051_5",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140001_1",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140001_2",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140001_3",
+    "link_town_research_id": "[]",
+    "level_0": "9",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140001_4",
+    "link_town_research_id": "[]",
+    "level_0": "13",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140001_5",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140011_1",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140011_2",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140011_3",
+    "link_town_research_id": "[]",
+    "level_0": "9",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140011_4",
+    "link_town_research_id": "[]",
+    "level_0": "13",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140011_5",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140021_1",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140021_2",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140021_3",
+    "link_town_research_id": "[]",
+    "level_0": "9",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140021_4",
+    "link_town_research_id": "[]",
+    "level_0": "13",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140021_5",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140031_1",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140031_2",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140031_3",
+    "link_town_research_id": "[]",
+    "level_0": "9",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140031_4",
+    "link_town_research_id": "[]",
+    "level_0": "13",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140031_5",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140041_1",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140041_2",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140041_3",
+    "link_town_research_id": "[]",
+    "level_0": "9",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140041_4",
+    "link_town_research_id": "[]",
+    "level_0": "13",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140041_5",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140051_1",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140051_2",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140051_3",
+    "link_town_research_id": "[]",
+    "level_0": "9",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140051_4",
+    "link_town_research_id": "[]",
+    "level_0": "13",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3140051_5",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120001_1",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120001_2",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120001_3",
+    "link_town_research_id": "[]",
+    "level_0": "9",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120001_4",
+    "link_town_research_id": "[]",
+    "level_0": "13",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120001_5",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120011_1",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120011_2",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120011_3",
+    "link_town_research_id": "[]",
+    "level_0": "9",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120011_4",
+    "link_town_research_id": "[]",
+    "level_0": "13",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120011_5",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120021_1",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120021_2",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120021_3",
+    "link_town_research_id": "[]",
+    "level_0": "9",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120021_4",
+    "link_town_research_id": "[]",
+    "level_0": "13",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120021_5",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120031_1",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120031_2",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120031_3",
+    "link_town_research_id": "[]",
+    "level_0": "9",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120031_4",
+    "link_town_research_id": "[]",
+    "level_0": "13",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120031_5",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120051_1",
+    "link_town_research_id": "[]",
+    "level_0": "4",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120051_2",
+    "link_town_research_id": "[]",
+    "level_0": "6",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120051_3",
+    "link_town_research_id": "[]",
+    "level_0": "9",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120051_4",
+    "link_town_research_id": "[]",
+    "level_0": "13",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3120051_5",
+    "link_town_research_id": "[]",
+    "level_0": "18",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3110001_1",
+    "link_town_research_id": "[]",
+    "level_0": "1",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3110001_2",
+    "link_town_research_id": "[]",
+    "level_0": "2",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3110004_1",
+    "link_town_research_id": "[]",
+    "level_0": "1",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3110004_2",
+    "link_town_research_id": "[]",
+    "level_0": "2",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3300001_1",
+    "link_town_research_id": "[]",
+    "level_0": "1",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3300001_2",
+    "link_town_research_id": "[]",
+    "level_0": "2",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3300002_1",
+    "link_town_research_id": "[]",
+    "level_0": "1",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3300002_2",
+    "link_town_research_id": "[]",
+    "level_0": "2",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3300003_1",
+    "link_town_research_id": "[]",
+    "level_0": "1",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3300003_2",
+    "link_town_research_id": "[]",
+    "level_0": "2",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3300004_1",
+    "link_town_research_id": "[]",
+    "level_0": "1",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3300004_2",
+    "link_town_research_id": "[]",
+    "level_0": "2",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3300005_1",
+    "link_town_research_id": "[]",
+    "level_0": "1",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_3300005_2",
+    "link_town_research_id": "[]",
+    "level_0": "2",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2100001_1",
+    "link_town_research_id": "[]",
+    "level_0": "3",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2100001_2",
+    "link_town_research_id": "[]",
+    "level_0": "5",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2100001_3",
+    "link_town_research_id": "[]",
+    "level_0": "8",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2100001_4",
+    "link_town_research_id": "[]",
+    "level_0": "12",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2100002_1",
+    "link_town_research_id": "[]",
+    "level_0": "3",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2100002_2",
+    "link_town_research_id": "[]",
+    "level_0": "5",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2100002_3",
+    "link_town_research_id": "[]",
+    "level_0": "8",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2100002_4",
+    "link_town_research_id": "[]",
+    "level_0": "12",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2100003_1",
+    "link_town_research_id": "[]",
+    "level_0": "3",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2100003_2",
+    "link_town_research_id": "[]",
+    "level_0": "5",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2100003_3",
+    "link_town_research_id": "[]",
+    "level_0": "8",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2100003_4",
+    "link_town_research_id": "[]",
+    "level_0": "12",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2000018_1",
+    "link_town_research_id": "[]",
+    "level_0": "1",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2000018_2",
+    "link_town_research_id": "[]",
+    "level_0": "2",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2000031_1",
+    "link_town_research_id": "[]",
+    "level_0": "10",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2000031_2",
+    "link_town_research_id": "[]",
+    "level_0": "20",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  },
+  {
+    "id": "balance_add_2000031_3",
+    "link_town_research_id": "[]",
+    "level_0": "30",
+    "level_1": "-1",
+    "level_2": "-1",
+    "level_3": "-1",
+    "level_4": "-1",
+    "level_5": "-1"
+  }
+]

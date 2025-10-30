@@ -1,0 +1,62 @@
+[
+  {
+    "id": "event_trauma_001",
+    "condition_type": "EVENT_TRAUMA__ID",
+    "opt_1": "[]",
+    "opt_1_multiple_link": "[evn_trc_1062_1]",
+    "opt_2": "[]",
+    "opt_2_multiple_link": "[]",
+    "opt_3": "[]",
+    "opt_3_multiple_link": "[]"
+  },
+  {
+    "id": "event_disaster_001",
+    "condition_type": "EVENT_DISASTER__ID",
+    "opt_1": "[]",
+    "opt_1_multiple_link": "[disaster_s01]",
+    "opt_2": "[]",
+    "opt_2_multiple_link": "[]",
+    "opt_3": "[]",
+    "opt_3_multiple_link": "[]"
+  },
+  {
+    "id": "event_disaster_001_chapter_2",
+    "condition_type": "EVENT_DISASTER_STORY__ID_CHAPTER",
+    "opt_1": "[]",
+    "opt_1_multiple_link": "[disaster_s01]",
+    "opt_2": "[2]",
+    "opt_2_multiple_link": "[]",
+    "opt_3": "[]",
+    "opt_3_multiple_link": "[]"
+  },
+  {
+    "id": "event_disaster_001_chapter_3",
+    "condition_type": "EVENT_DISASTER_STORY__ID_CHAPTER",
+    "opt_1": "[]",
+    "opt_1_multiple_link": "[disaster_s01]",
+    "opt_2": "[3]",
+    "opt_2_multiple_link": "[]",
+    "opt_3": "[]",
+    "opt_3_multiple_link": "[]"
+  },
+  {
+    "id": "event_disaster_001_boss_1",
+    "condition_type": "EVENT_DISASTER_BOSS__ID_NUM",
+    "opt_1": "[]",
+    "opt_1_multiple_link": "[disaster_s01]",
+    "opt_2": "[1]",
+    "opt_2_multiple_link": "[]",
+    "opt_3": "[]",
+    "opt_3_multiple_link": "[]"
+  },
+  {
+    "id": "event_disaster_001_boss_2",
+    "condition_type": "EVENT_DISASTER_BOSS__ID_NUM",
+    "opt_1": "[]",
+    "opt_1_multiple_link": "[disaster_s01]",
+    "opt_2": "[2]",
+    "opt_2_multiple_link": "[]",
+    "opt_3": "[]",
+    "opt_3_multiple_link": "[]"
+  }
+]

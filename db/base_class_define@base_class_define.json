@@ -1,0 +1,44 @@
+[
+  {
+    "id": "striker",
+    "formation": "FORMATION_FRONT",
+    "class_name": "base_class_define@class_name@striker",
+    "class_description": "base_class_define@class_description@striker",
+    "class_icon": "icon_job_striker"
+  },
+  {
+    "id": "knight",
+    "formation": "FORMATION_FRONT",
+    "class_name": "base_class_define@class_name@knight",
+    "class_description": "base_class_define@class_description@knight",
+    "class_icon": "icon_job_knight"
+  },
+  {
+    "id": "ranger",
+    "formation": "FORMATION_MIDDLE",
+    "class_name": "base_class_define@class_name@ranger",
+    "class_description": "base_class_define@class_description@ranger",
+    "class_icon": "icon_job_ranger"
+  },
+  {
+    "id": "hunter",
+    "formation": "FORMATION_MIDDLE",
+    "class_name": "base_class_define@class_name@hunter",
+    "class_description": "base_class_define@class_description@hunter",
+    "class_icon": "icon_job_hunter"
+  },
+  {
+    "id": "psionic",
+    "formation": "FORMATION_REAR",
+    "class_name": "base_class_define@class_name@psionic",
+    "class_description": "base_class_define@class_description@psionic",
+    "class_icon": "icon_job_psionic"
+  },
+  {
+    "id": "controller",
+    "formation": "FORMATION_REAR",
+    "class_name": "base_class_define@class_name@controller",
+    "class_description": "base_class_define@class_description@controller",
+    "class_icon": "icon_job_controller"
+  }
+]

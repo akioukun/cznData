@@ -1,0 +1,24 @@
+[
+  {
+    "id": "npc_01",
+    "coord_type": "COORD_TYPE_SLOT",
+    "coord": "npc_0",
+    "model": "uk_spaitz_npc_pubesco",
+    "animation": "action1_idle",
+    "reverse": "YES",
+    "link_nb_eff_id": "[]",
+    "link_cs_id": "[cs00_0001]",
+    "cs_value": "[3]"
+  },
+  {
+    "id": "npc_02",
+    "coord_type": "COORD_TYPE_NODE",
+    "coord": "m_node_far",
+    "model": "luscus_detect",
+    "animation": "animation",
+    "reverse": "NO",
+    "link_nb_eff_id": "[]",
+    "link_cs_id": "[]",
+    "cs_value": "[]"
+  }
+]

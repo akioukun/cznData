@@ -1,0 +1,677 @@
+[
+  {
+    "id": "cnb_icc_curr_ge20",
+    "condition": "CONDITION_INGAME_CURRENCY_CHECK",
+    "stack_condition_opt": "ingame_currency",
+    "stack_opt_multiple_link": "ingame_currency",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "20"
+  },
+  {
+    "id": "cnb_icc_curr_ge30",
+    "condition": "CONDITION_INGAME_CURRENCY_CHECK",
+    "stack_condition_opt": "ingame_currency",
+    "stack_opt_multiple_link": "ingame_currency",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "30"
+  },
+  {
+    "id": "cnb_icc_curr_ge40",
+    "condition": "CONDITION_INGAME_CURRENCY_CHECK",
+    "stack_condition_opt": "ingame_currency",
+    "stack_opt_multiple_link": "ingame_currency",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "40"
+  },
+  {
+    "id": "cnb_icc_curr_ge60",
+    "condition": "CONDITION_INGAME_CURRENCY_CHECK",
+    "stack_condition_opt": "ingame_currency",
+    "stack_opt_multiple_link": "ingame_currency",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "60"
+  },
+  {
+    "id": "cnb_icc_curr_ge120",
+    "condition": "CONDITION_INGAME_CURRENCY_CHECK",
+    "stack_condition_opt": "ingame_currency",
+    "stack_opt_multiple_link": "ingame_currency",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "120"
+  },
+  {
+    "id": "cnb_cur_type_elite0",
+    "condition": "CONDITION_CURRENT_SPOT_TYPE",
+    "stack_condition_opt": "SPOT_TYPE_ELITE",
+    "stack_opt_multiple_link": "none",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_NONE",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_cur_type_boss0",
+    "condition": "CONDITION_CURRENT_SPOT_TYPE",
+    "stack_condition_opt": "SPOT_TYPE_BOSS",
+    "stack_opt_multiple_link": "none",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_NONE",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_hv_tech_trickery_ge1",
+    "condition": "CONDITION_HAVE_TECH",
+    "stack_condition_opt": "trickery",
+    "stack_opt_multiple_link": "trickery",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_hv_tech_foresight_ge1",
+    "condition": "CONDITION_HAVE_TECH",
+    "stack_condition_opt": "foresight",
+    "stack_opt_multiple_link": "foresight",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_hv_tech_analysis_ge1",
+    "condition": "CONDITION_HAVE_TECH",
+    "stack_condition_opt": "analysis",
+    "stack_opt_multiple_link": "analysis",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_id_t_hv_curse_ge1",
+    "condition": "CONDITION_HAVE_CARD_FILTER",
+    "stack_condition_opt": "id_t_hv_curse",
+    "stack_opt_multiple_link": "id_t_hv_curse",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_node_550",
+    "condition": "CONDITION_NODE_CHECK",
+    "stack_condition_opt": "55",
+    "stack_opt_multiple_link": "none",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_NONE",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_node_1560",
+    "condition": "CONDITION_NODE_CHECK",
+    "stack_condition_opt": "156",
+    "stack_opt_multiple_link": "none",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_NONE",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_node_1640",
+    "condition": "CONDITION_NODE_CHECK",
+    "stack_condition_opt": "164",
+    "stack_opt_multiple_link": "none",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_NONE",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_node_1250",
+    "condition": "CONDITION_NODE_CHECK",
+    "stack_condition_opt": "125",
+    "stack_opt_multiple_link": "none",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_NONE",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_spc_pid_dlt_tumor_eq0",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_delta_tumor",
+    "stack_opt_multiple_link": "pid_delta_tumor",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_id_hv_start_card_c_ge1",
+    "condition": "CONDITION_HAVE_CARD_FILTER",
+    "stack_condition_opt": "id_t_hv_start_card_c",
+    "stack_opt_multiple_link": "id_t_hv_start_card_c",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_none0",
+    "condition": "CONDITION_NONE",
+    "stack_condition_opt": "none",
+    "stack_opt_multiple_link": "none",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_NONE",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_hv_eq_nih_001_ge1",
+    "condition": "CONDITION_HAVE_RELIC",
+    "stack_condition_opt": "eq_nih_001",
+    "stack_opt_multiple_link": "eq_nih_001",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_hv_eq_nih_002_ge1",
+    "condition": "CONDITION_HAVE_RELIC",
+    "stack_condition_opt": "eq_nih_002",
+    "stack_opt_multiple_link": "eq_nih_002",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_spc_pid_nih_food_dummy_eq2",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_nih_food_dummy",
+    "stack_opt_multiple_link": "pid_nih_food_dummy",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "2"
+  },
+  {
+    "id": "cnb_spc_pid_nih_food_eq1",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_nih_scrounger_food",
+    "stack_opt_multiple_link": "pid_nih_scrounger_food",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_spc_pid_nih_food_eq2",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_nih_scrounger_food",
+    "stack_opt_multiple_link": "pid_nih_scrounger_food",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "2"
+  },
+  {
+    "id": "cnb_hv_eq_nih_004_ge1",
+    "condition": "CONDITION_HAVE_RELIC",
+    "stack_condition_opt": "eq_nih_004",
+    "stack_opt_multiple_link": "eq_nih_004",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_spc_pid_nih_void_eq1",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_nih_void_search",
+    "stack_opt_multiple_link": "pid_nih_void_search",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_spc_pid_nih_void_eq2",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_nih_void_search",
+    "stack_opt_multiple_link": "pid_nih_void_search",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "2"
+  },
+  {
+    "id": "cnb_spc_pid_nih_void_eq3",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_nih_void_search",
+    "stack_opt_multiple_link": "pid_nih_void_search",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "3"
+  },
+  {
+    "id": "cnb_hv_eq_nih_006_ge1",
+    "condition": "CONDITION_HAVE_RELIC",
+    "stack_condition_opt": "eq_nih_006",
+    "stack_opt_multiple_link": "eq_nih_006",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_spc_pid_msn07_fail_eq0",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_msn07_fail_inv_assist",
+    "stack_opt_multiple_link": "pid_msn07_fail_inv_assist",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_spc_pid_msn07_fail_eq1",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_msn07_fail_inv_assist",
+    "stack_opt_multiple_link": "pid_msn07_fail_inv_assist",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_spc_pid_msn07_fail_eq2",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_msn07_fail_inv_assist",
+    "stack_opt_multiple_link": "pid_msn07_fail_inv_assist",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "2"
+  },
+  {
+    "id": "cnb_spc_pid_sec_tow_eq0",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_sec_tow",
+    "stack_opt_multiple_link": "pid_sec_tow",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_spc_pid_sec_tow_eq1",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_sec_tow",
+    "stack_opt_multiple_link": "pid_sec_tow",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_spc_pid_sec_tow_eq2",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_sec_tow",
+    "stack_opt_multiple_link": "pid_sec_tow",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "2"
+  },
+  {
+    "id": "cnb_spc_pid_sec_tow_eq3",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_sec_tow",
+    "stack_opt_multiple_link": "pid_sec_tow",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "3"
+  },
+  {
+    "id": "cnb_spc_pid_dia_sword_eq0",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_dll_light_sword",
+    "stack_opt_multiple_link": "pid_dll_light_sword",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_spc_pid_dia_sword_eq1",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_dll_light_sword",
+    "stack_opt_multiple_link": "pid_dll_light_sword",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_spc_pid_dia_sword_eq2",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_dll_light_sword",
+    "stack_opt_multiple_link": "pid_dll_light_sword",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "2"
+  },
+  {
+    "id": "cnb_spc_pid_dia_ob_eq0",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_dll_oblation",
+    "stack_opt_multiple_link": "pid_dll_oblation",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_spc_pid_dia_ob_eq1",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_dll_oblation",
+    "stack_opt_multiple_link": "pid_dll_oblation",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_spc_pid_dia_ob_eq2",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_dll_oblation",
+    "stack_opt_multiple_link": "pid_dll_oblation",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "2"
+  },
+  {
+    "id": "cnb_spc_pid_dia_ob_eq3",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_dll_oblation",
+    "stack_opt_multiple_link": "pid_dll_oblation",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "3"
+  },
+  {
+    "id": "cnb_spc_pid_dia_ob_le2",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_dll_oblation",
+    "stack_opt_multiple_link": "pid_dll_oblation",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_LE",
+    "condition_value": "2"
+  },
+  {
+    "id": "cnb_spc_pid_dia_test_lev_eq0",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_dll_test_level",
+    "stack_opt_multiple_link": "pid_dll_test_level",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_spc_pid_dia_test_lev_eq1",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_dll_test_level",
+    "stack_opt_multiple_link": "pid_dll_test_level",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_spc_pid_dia_test_lev_eq2",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_dll_test_level",
+    "stack_opt_multiple_link": "pid_dll_test_level",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "2"
+  },
+  {
+    "id": "cnb_icc_curr_ge80",
+    "condition": "CONDITION_INGAME_CURRENCY_CHECK",
+    "stack_condition_opt": "ingame_currency",
+    "stack_opt_multiple_link": "ingame_currency",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "80"
+  },
+  {
+    "id": "cnb_hv_eq_chr_012_ge1",
+    "condition": "CONDITION_HAVE_RELIC",
+    "stack_condition_opt": "eq_chr_012",
+    "stack_opt_multiple_link": "eq_chr_012",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_hv_eq_chr_016_ge1",
+    "condition": "CONDITION_HAVE_RELIC",
+    "stack_condition_opt": "eq_chr_016",
+    "stack_opt_multiple_link": "eq_chr_016",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_spc_pid_sec_fire_burn_eq0",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_sec_fire_burn",
+    "stack_opt_multiple_link": "pid_sec_fire_burn",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_spc_pid_sec_fire_burn_eq1",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_sec_fire_burn",
+    "stack_opt_multiple_link": "pid_sec_fire_burn",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_spc_pid_sec_fire_burn_eq2",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_sec_fire_burn",
+    "stack_opt_multiple_link": "pid_sec_fire_burn",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "2"
+  },
+  {
+    "id": "cnb_spc_pid_sec_fire_burn_eq3",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_sec_fire_burn",
+    "stack_opt_multiple_link": "pid_sec_fire_burn",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "3"
+  },
+  {
+    "id": "cnb_bstc_eq0",
+    "condition": "CONDITION_BEFORE_SPOT_TYPE_COMPARE",
+    "stack_condition_opt": "none",
+    "stack_opt_multiple_link": "none",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_nb_eff_fate_basic_025",
+    "condition": "CONDITION_NB_EFF_CONTINUE",
+    "stack_condition_opt": "none",
+    "stack_opt_multiple_link": "nb_f_b_025_02",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_zero_skill_030801",
+    "condition": "CONDITION_ZERO_SKILL_CHECK",
+    "stack_condition_opt": "none",
+    "stack_opt_multiple_link": "skill_08_06_01",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_NONE",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_pid_nih_focus_le2",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_nih_focus",
+    "stack_opt_multiple_link": "pid_nih_focus",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_LE",
+    "condition_value": "2"
+  },
+  {
+    "id": "cnb_pid_nih_focus_eq3",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_nih_focus",
+    "stack_opt_multiple_link": "pid_nih_focus",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "3"
+  },
+  {
+    "id": "cnb_pid_nih_void_stack_eq0",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_nih_void_stack",
+    "stack_opt_multiple_link": "pid_nih_void_stack",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_pid_nih_void_stack_eq1",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_nih_void_stack",
+    "stack_opt_multiple_link": "pid_nih_void_stack",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_pid_nih_void_stack_eq2",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_nih_void_stack",
+    "stack_opt_multiple_link": "pid_nih_void_stack",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "2"
+  },
+  {
+    "id": "cnb_spc_pid_chr_exp_eq2",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_chr_exp",
+    "stack_opt_multiple_link": "pid_chr_exp",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "2"
+  },
+  {
+    "id": "cnb_spc_pid_sec_life_ene_eq0",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_sec_life_ene",
+    "stack_opt_multiple_link": "pid_sec_life_ene",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "0"
+  },
+  {
+    "id": "cnb_spc_pid_sec_life_ene_eq1",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_sec_life_ene",
+    "stack_opt_multiple_link": "pid_sec_life_ene",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_spc_pid_sec_life_ene_eq2",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_sec_life_ene",
+    "stack_opt_multiple_link": "pid_sec_life_ene",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "2"
+  },
+  {
+    "id": "cnb_spc_pid_inv_right_ans_eq2",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_inv_right_ans",
+    "stack_opt_multiple_link": "pid_inv_right_answer",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "2"
+  },
+  {
+    "id": "cnb_spc_pid_inv_right_ans_eq3",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_inv_right_ans",
+    "stack_opt_multiple_link": "pid_inv_right_answer",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "3"
+  },
+  {
+    "id": "cnb_hp_pct_ge20",
+    "condition": "CONDITION_HP_PCT",
+    "stack_condition_opt": "none",
+    "stack_opt_multiple_link": "none",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "20"
+  },
+  {
+    "id": "cnb_scs_ck_scs_00051_ge1",
+    "condition": "CONDITION_STAGECS_CHECK",
+    "stack_condition_opt": "scs_00051",
+    "stack_opt_multiple_link": "none",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_scs_ck_scs_00051_ge2",
+    "condition": "CONDITION_STAGECS_CHECK",
+    "stack_condition_opt": "scs_00051",
+    "stack_opt_multiple_link": "none",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "2"
+  },
+  {
+    "id": "cnb_scs_ck_scs_00051_ge3",
+    "condition": "CONDITION_STAGECS_CHECK",
+    "stack_condition_opt": "scs_00051",
+    "stack_opt_multiple_link": "none",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "3"
+  },
+  {
+    "id": "cnb_scs_ck_scs_00051_ge4",
+    "condition": "CONDITION_STAGECS_CHECK",
+    "stack_condition_opt": "scs_00051",
+    "stack_opt_multiple_link": "none",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "4"
+  },
+  {
+    "id": "cnb_scs_ck_scs_00051_ge5",
+    "condition": "CONDITION_STAGECS_CHECK",
+    "stack_condition_opt": "scs_00051",
+    "stack_opt_multiple_link": "none",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "5"
+  },
+  {
+    "id": "cnb_hv_eq_g01_001_ge1",
+    "condition": "CONDITION_HAVE_RELIC",
+    "stack_condition_opt": "eq_g01_001",
+    "stack_opt_multiple_link": "eq_g01_001",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_GE",
+    "condition_value": "1"
+  },
+  {
+    "id": "cnb_pid_dis_hidden_boss_eq1",
+    "condition": "CONDITION_STAGE_PARAM_CHECK",
+    "stack_condition_opt": "pid_dis_hidden_boss",
+    "stack_opt_multiple_link": "pid_dis_hidden_boss",
+    "stack_condition_order": "none",
+    "condition_value_ineq": "INEQUALITY_EQ",
+    "condition_value": "1"
+  }
+]

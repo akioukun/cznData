@@ -1,0 +1,947 @@
+[
+  {
+    "id": "reward_1001021",
+    "drop_tag_new": "[public,invader_boss,invader_boss_1]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1001020",
+    "drop_tag_new": "[public,invader_piece]",
+    "reward_link_card_id": "card_mon_00017"
+  },
+  {
+    "id": "reward_1001017",
+    "drop_tag_new": "[public,invader_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1001016",
+    "drop_tag_new": "[public,invader_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1001015",
+    "drop_tag_new": "[public,psionic_partner,invader_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1001014",
+    "drop_tag_new": "[public,invader_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1001013",
+    "drop_tag_new": "[public,invader_boss,invader_boss_2,invader_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1001011",
+    "drop_tag_new": "[public,orange,invader_piece]",
+    "reward_link_card_id": "card_mon_00018"
+  },
+  {
+    "id": "reward_1001010",
+    "drop_tag_new": "[public,hunter_partner,invader_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1001009",
+    "drop_tag_new": "[public,hunter_partner,invader_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1001008",
+    "drop_tag_new": "[public,invader_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1001007",
+    "drop_tag_new": "[public,invader_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1001006",
+    "drop_tag_new": "[public,invader_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1001004",
+    "drop_tag_new": "[public,invader_piece]",
+    "reward_link_card_id": "card_mon_00019"
+  },
+  {
+    "id": "reward_1001003",
+    "drop_tag_new": "[public,invader_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1001001",
+    "drop_tag_new": "[public,invader_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1001012",
+    "drop_tag_new": "[public,simulation_5]",
+    "reward_link_card_id": "card_mon_00020"
+  },
+  {
+    "id": "reward_1001005",
+    "drop_tag_new": "[public,invader_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1001002",
+    "drop_tag_new": "[public,invader_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1004019",
+    "drop_tag_new": "[public,nihilum_boss,nihilum_boss_1,nihilum_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1004016",
+    "drop_tag_new": "[public,purple,nihilum_piece]",
+    "reward_link_card_id": "card_mon_00004"
+  },
+  {
+    "id": "reward_1004017",
+    "drop_tag_new": "[public,nihilum_piece]",
+    "reward_link_card_id": "card_mon_00003"
+  },
+  {
+    "id": "reward_1004001",
+    "drop_tag_new": "[public,psionic,nihilum_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1004012",
+    "drop_tag_new": "[public,nihilum_piece,commander_partner]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1004011",
+    "drop_tag_new": "[public,nihilum_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1004010",
+    "drop_tag_new": "[public,nihilum_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1004020",
+    "drop_tag_new": "[public,nihilum_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1004021",
+    "drop_tag_new": "[public,nihilum_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1004009",
+    "drop_tag_new": "[public,nihilum_boss,nihilum_boss_2,nihilum_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1004008",
+    "drop_tag_new": "[public,secred_boss,secred_boss_1]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1004002",
+    "drop_tag_new": "[public,nihilum_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1004003",
+    "drop_tag_new": "[public,nihilum_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1004005",
+    "drop_tag_new": "[public,nihilum_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1004004",
+    "drop_tag_new": "[public,nihilum_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1004006",
+    "drop_tag_new": "[public,simulation_4]",
+    "reward_link_card_id": "card_mon_00001"
+  },
+  {
+    "id": "reward_1004007",
+    "drop_tag_new": "[public,nihilum_piece]",
+    "reward_link_card_id": "card_mon_00002"
+  },
+  {
+    "id": "reward_3000256",
+    "drop_tag_new": "[public,nihilum_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1005001",
+    "drop_tag_new": "[public,ranger,secred_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1005002",
+    "drop_tag_new": "[public,secred_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1005003",
+    "drop_tag_new": "[public,secred_piece,green]",
+    "reward_link_card_id": "card_mon_00016"
+  },
+  {
+    "id": "reward_1005004",
+    "drop_tag_new": "[public,secred_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1005005",
+    "drop_tag_new": "[public,secred_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1005006",
+    "drop_tag_new": "[public,secred_boss,secred_boss_1]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1005007",
+    "drop_tag_new": "[public,secred_boss,secred_boss_2,secred_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1005008",
+    "drop_tag_new": "[public,secred_piece]",
+    "reward_link_card_id": "card_mon_00015"
+  },
+  {
+    "id": "reward_1005009",
+    "drop_tag_new": "[public,secred_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1005010",
+    "drop_tag_new": "[public,secred_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1005011",
+    "drop_tag_new": "[public,secred_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1005012",
+    "drop_tag_new": "[public,secred_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1005022",
+    "drop_tag_new": "[public,secred_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1005014",
+    "drop_tag_new": "[public,secred_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1005015",
+    "drop_tag_new": "[public,hunter,secred_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1005016",
+    "drop_tag_new": "[public,secred_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1005017",
+    "drop_tag_new": "[public,secred_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1005019",
+    "drop_tag_new": "[public,secred_piece]",
+    "reward_link_card_id": "card_mon_00014"
+  },
+  {
+    "id": "reward_1005021",
+    "drop_tag_new": "[public,simulation_3]",
+    "reward_link_card_id": "card_mon_00013"
+  },
+  {
+    "id": "reward_1002019",
+    "drop_tag_new": "[public,chaos_religion_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1002021",
+    "drop_tag_new": "[public,chaos_religion_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1002020",
+    "drop_tag_new": "[public,chaos_religion_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1002018",
+    "drop_tag_new": "[public,chaos_religion_boss,chaos_religion_boss_1,chaos_religion_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1002017",
+    "drop_tag_new": "[public,chaos_religion_boss,chaos_religion_boss_2]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000320",
+    "drop_tag_new": "[public,chaos_religion_boss,chaos_religion_boss_1,chaos_religion_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1002006",
+    "drop_tag_new": "[public,chaos_religion_piece]",
+    "reward_link_card_id": "card_mon_00023"
+  },
+  {
+    "id": "reward_1002008",
+    "drop_tag_new": "[public,simulation_6]",
+    "reward_link_card_id": "card_mon_00024"
+  },
+  {
+    "id": "reward_1002007",
+    "drop_tag_new": "[public,chaos_religion_piece]",
+    "reward_link_card_id": "card_mon_00022"
+  },
+  {
+    "id": "reward_1002014",
+    "drop_tag_new": "[public,chaos_religion_piece]",
+    "reward_link_card_id": "card_mon_00021"
+  },
+  {
+    "id": "reward_1002004",
+    "drop_tag_new": "[public,etc_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1002013",
+    "drop_tag_new": "[public,chaos_religion_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1002012",
+    "drop_tag_new": "[public,chaos_religion_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1002011",
+    "drop_tag_new": "[public,chaos_religion_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1002002",
+    "drop_tag_new": "[public,chaos_religion_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1002005",
+    "drop_tag_new": "[public,chaos_religion_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1002010",
+    "drop_tag_new": "[public,chaos_religion_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1002003",
+    "drop_tag_new": "[public,chaos_religion_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1002001",
+    "drop_tag_new": "[public,chaos_religion_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1002009",
+    "drop_tag_new": "[public,chaos_religion_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1003017",
+    "drop_tag_new": "[public,diallos_boss,diallos_boss_2,diallos_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1003016",
+    "drop_tag_new": "[public,diallos_boss,diallos_boss_2,diallos_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1003013",
+    "drop_tag_new": "[public,blue,diallos_piece]",
+    "reward_link_card_id": "card_mon_00008"
+  },
+  {
+    "id": "reward_1003006",
+    "drop_tag_new": "[public,diallos_piece]",
+    "reward_link_card_id": "card_mon_00006"
+  },
+  {
+    "id": "reward_1003001",
+    "drop_tag_new": "[public,diallos_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1003004",
+    "drop_tag_new": "[public,diallos_piece,defender_partner]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1003018",
+    "drop_tag_new": "[public,diallos_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1003009",
+    "drop_tag_new": "[public,diallos_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1003005",
+    "drop_tag_new": "[public,diallos_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1003002",
+    "drop_tag_new": "[public,controller_partner,diallos_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1003003",
+    "drop_tag_new": "[public,ranger_partner,diallos_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1003010",
+    "drop_tag_new": "[public,diallos_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1003012",
+    "drop_tag_new": "[public,diallos_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1003015",
+    "drop_tag_new": "[public,diallos_piece]",
+    "reward_link_card_id": "card_mon_00005"
+  },
+  {
+    "id": "reward_1003011",
+    "drop_tag_new": "[public,diallos_piece]",
+    "reward_link_card_id": "card_mon_00025"
+  },
+  {
+    "id": "reward_1003007",
+    "drop_tag_new": "[public,simulation_2]",
+    "reward_link_card_id": "card_mon_00007"
+  },
+  {
+    "id": "reward_1003008",
+    "drop_tag_new": "[public,diallos_boss,diallos_boss_1]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1003014",
+    "drop_tag_new": "[public,diallos_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1003019",
+    "drop_tag_new": "[public]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1006003",
+    "drop_tag_new": "[public,etc_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1006020",
+    "drop_tag_new": "[public,etc_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1006001",
+    "drop_tag_new": "[public,etc_piece,supporter_exp,combat_exp]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1006010",
+    "drop_tag_new": "[public,commander,etc_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1006022",
+    "drop_tag_new": "[public,etc_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1006008",
+    "drop_tag_new": "[public,etc_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1006004",
+    "drop_tag_new": "[public,etc_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1006011",
+    "drop_tag_new": "[public,etc_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1006009",
+    "drop_tag_new": "[public,etc_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1006005",
+    "drop_tag_new": "[public,etc_piece]",
+    "reward_link_card_id": "card_mon_00010"
+  },
+  {
+    "id": "reward_1006006",
+    "drop_tag_new": "[public,red,etc_piece]",
+    "reward_link_card_id": "card_mon_00011"
+  },
+  {
+    "id": "reward_1006013",
+    "drop_tag_new": "[public,simulation_1]",
+    "reward_link_card_id": "card_mon_00009"
+  },
+  {
+    "id": "reward_1006012",
+    "drop_tag_new": "[public,etc_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1006017",
+    "drop_tag_new": "[public,controller,etc_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1006007",
+    "drop_tag_new": "[public,variant_boss,variant_boss_1]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1006016",
+    "drop_tag_new": "[public,variant_boss,variant_boss_2,etc_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1006026",
+    "drop_tag_new": "[public,etc_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1006015",
+    "drop_tag_new": "[public,etc_piece]",
+    "reward_link_card_id": "card_mon_00012"
+  },
+  {
+    "id": "reward_1006018",
+    "drop_tag_new": "[public,etc_piece,defender]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1006002",
+    "drop_tag_new": "[public,etc_piece,defender]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2100108",
+    "drop_tag_new": "[public,etc_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2100101",
+    "drop_tag_new": "[public,etc_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2302107",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2302106",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2104102",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2104105",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2104109",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2104114",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2104111",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2104108",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2104113",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2104115",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2100107",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2100106",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2104110",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2104117",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2100109",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2300002",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2300003",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2300004",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2300001",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2900001",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2900002",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2900003",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2300006",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2300007",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2302003",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2302001",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2302006",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2302108",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000115",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2302005",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000111",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2302103",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2100110",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2302004",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2302007",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2905001",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000185",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000183",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000190",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000196",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000197",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000011",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1001025",
+    "drop_tag_new": "[public,invader_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1001024",
+    "drop_tag_new": "[public,invader_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2104119",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2104120",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000235",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000237",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000239",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1001023",
+    "drop_tag_new": "[supporter_exp,combat_exp]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1007024",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1007023",
+    "drop_tag_new": "[]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000247",
+    "drop_tag_new": "[secred_boss,secred_boss_1]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000258",
+    "drop_tag_new": "[public]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000252",
+    "drop_tag_new": "[public]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000248",
+    "drop_tag_new": "[public]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_2302101",
+    "drop_tag_new": "[public]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000250",
+    "drop_tag_new": "[public]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000254",
+    "drop_tag_new": "[public]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1004008_simulation",
+    "drop_tag_new": "[simulation_4]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1005006_simulation",
+    "drop_tag_new": "[simulation_3]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1002018_simulation",
+    "drop_tag_new": "[simulation_6]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1003008_simulation",
+    "drop_tag_new": "[simulation_2]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1001021_simulation",
+    "drop_tag_new": "[simulation_5]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1006007_simulation",
+    "drop_tag_new": "[simulation_1]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000287",
+    "drop_tag_new": "[public]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000291_simulation",
+    "drop_tag_new": "[simulation_boss_2]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_1004019_simulation",
+    "drop_tag_new": "[simulation_boss_1]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000267",
+    "drop_tag_new": "[codex_crystal]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000306",
+    "drop_tag_new": "[public,secred_boss,secred_boss_1,nihilum_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000305",
+    "drop_tag_new": "[public,diallos_boss,diallos_boss_1,diallos_piece]",
+    "reward_link_card_id": "none"
+  },
+  {
+    "id": "reward_3000321",
+    "drop_tag_new": "[secred_boss,secred_boss_1]",
+    "reward_link_card_id": "none"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "npc_town_cafe_30063",
+    "name": "npc_define@name@npc_town_cafe_30063",
+    "type": "TOWN_CAFE",
+    "model": "30063",
+    "link_npc_script_id": "[30063_default]"
+  },
+  {
+    "id": "npc_town_restaurant_30064",
+    "name": "npc_define@name@npc_town_restaurant_30064",
+    "type": "TOWN_RESTAURANT",
+    "model": "30064",
+    "link_npc_script_id": "[30064_default]"
+  },
+  {
+    "id": "npc_town_restaurant_30070",
+    "name": "npc_define@name@npc_town_restaurant_30070",
+    "type": "TOWN_RESTAURANT",
+    "model": "30070",
+    "link_npc_script_id": "[30070_default]"
+  },
+  {
+    "id": "npc_town_mentalclinic_30037",
+    "name": "npc_define@name@npc_town_mentalclinic_30037",
+    "type": "TOWN_MENTALCLINIC",
+    "model": "30037",
+    "link_npc_script_id": "[30037_default,30037_recover]"
+  },
+  {
+    "id": "npc_town_medical_center_30072",
+    "name": "npc_define@name@npc_town_medical_center_30072",
+    "type": "TOWN_MEDICAL_CENTER",
+    "model": "30072",
+    "link_npc_script_id": "[]"
+  },
+  {
+    "id": "npc_town_policy_1071",
+    "name": "npc_define@name@npc_town_policy_1071",
+    "type": "TOWN_POLICY",
+    "model": "1071",
+    "link_npc_script_id": "[1071_policy_ing,1071_policy_end,1071_policy_mission]"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "default_1",
+    "group": "default",
+    "script": "psychosis_npc_script@script@default_1"
+  },
+  {
+    "id": "default_2",
+    "group": "default",
+    "script": "psychosis_npc_script@script@default_2"
+  },
+  {
+    "id": "default_3",
+    "group": "default",
+    "script": "psychosis_npc_script@script@default_3"
+  },
+  {
+    "id": "recover_1",
+    "group": "recover",
+    "script": "psychosis_npc_script@script@recover_1"
+  },
+  {
+    "id": "recover_2",
+    "group": "recover",
+    "script": "psychosis_npc_script@script@recover_2"
+  },
+  {
+    "id": "recover_3",
+    "group": "recover",
+    "script": "psychosis_npc_script@script@recover_3"
+  }
+]

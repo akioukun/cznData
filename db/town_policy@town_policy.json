@@ -1,0 +1,4582 @@
+[
+  {
+    "id": "policy_1003_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1003_1",
+    "choice_1_link_town_policy_choice_id": "policy_1003_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1003_1_2"
+  },
+  {
+    "id": "policy_1003_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1003_2",
+    "choice_1_link_town_policy_choice_id": "policy_1003_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1003_2_2"
+  },
+  {
+    "id": "policy_1003_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1003_3",
+    "choice_1_link_town_policy_choice_id": "policy_1003_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1003_3_2"
+  },
+  {
+    "id": "policy_1003_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1003_4",
+    "choice_1_link_town_policy_choice_id": "policy_1003_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1003_4_2"
+  },
+  {
+    "id": "policy_1003_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1003_5",
+    "choice_1_link_town_policy_choice_id": "policy_1003_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1003_5_2"
+  },
+  {
+    "id": "policy_1003_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1003_6",
+    "choice_1_link_town_policy_choice_id": "policy_1003_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1003_6_2"
+  },
+  {
+    "id": "policy_1039_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1039_1",
+    "choice_1_link_town_policy_choice_id": "policy_1039_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1039_1_2"
+  },
+  {
+    "id": "policy_1039_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1039_2",
+    "choice_1_link_town_policy_choice_id": "policy_1039_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1039_2_2"
+  },
+  {
+    "id": "policy_1039_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1039_3",
+    "choice_1_link_town_policy_choice_id": "policy_1039_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1039_3_2"
+  },
+  {
+    "id": "policy_1039_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1039_4",
+    "choice_1_link_town_policy_choice_id": "policy_1039_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1039_4_2"
+  },
+  {
+    "id": "policy_1039_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1039_5",
+    "choice_1_link_town_policy_choice_id": "policy_1039_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1039_5_2"
+  },
+  {
+    "id": "policy_1039_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1039_6",
+    "choice_1_link_town_policy_choice_id": "policy_1039_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1039_6_2"
+  },
+  {
+    "id": "policy_1027_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1027_1",
+    "choice_1_link_town_policy_choice_id": "policy_1027_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1027_1_2"
+  },
+  {
+    "id": "policy_1027_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1027_2",
+    "choice_1_link_town_policy_choice_id": "policy_1027_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1027_2_2"
+  },
+  {
+    "id": "policy_1027_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1027_3",
+    "choice_1_link_town_policy_choice_id": "policy_1027_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1027_3_2"
+  },
+  {
+    "id": "policy_1027_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1027_4",
+    "choice_1_link_town_policy_choice_id": "policy_1027_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1027_4_2"
+  },
+  {
+    "id": "policy_1027_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1027_5",
+    "choice_1_link_town_policy_choice_id": "policy_1027_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1027_5_2"
+  },
+  {
+    "id": "policy_1027_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1027_6",
+    "choice_1_link_town_policy_choice_id": "policy_1027_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1027_6_2"
+  },
+  {
+    "id": "policy_1010_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1010_1",
+    "choice_1_link_town_policy_choice_id": "policy_1010_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1010_1_2"
+  },
+  {
+    "id": "policy_1010_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1010_2",
+    "choice_1_link_town_policy_choice_id": "policy_1010_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1010_2_2"
+  },
+  {
+    "id": "policy_1010_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1010_3",
+    "choice_1_link_town_policy_choice_id": "policy_1010_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1010_3_2"
+  },
+  {
+    "id": "policy_1010_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1010_4",
+    "choice_1_link_town_policy_choice_id": "policy_1010_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1010_4_2"
+  },
+  {
+    "id": "policy_1010_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1010_5",
+    "choice_1_link_town_policy_choice_id": "policy_1010_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1010_5_2"
+  },
+  {
+    "id": "policy_1010_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1010_6",
+    "choice_1_link_town_policy_choice_id": "policy_1010_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1010_6_2"
+  },
+  {
+    "id": "policy_1028_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1028_1",
+    "choice_1_link_town_policy_choice_id": "policy_1028_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1028_1_2"
+  },
+  {
+    "id": "policy_1028_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1028_2",
+    "choice_1_link_town_policy_choice_id": "policy_1028_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1028_2_2"
+  },
+  {
+    "id": "policy_1028_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1028_3",
+    "choice_1_link_town_policy_choice_id": "policy_1028_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1028_3_2"
+  },
+  {
+    "id": "policy_1028_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1028_4",
+    "choice_1_link_town_policy_choice_id": "policy_1028_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1028_4_2"
+  },
+  {
+    "id": "policy_1028_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1028_5",
+    "choice_1_link_town_policy_choice_id": "policy_1028_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1028_5_2"
+  },
+  {
+    "id": "policy_1028_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1028_6",
+    "choice_1_link_town_policy_choice_id": "policy_1028_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1028_6_2"
+  },
+  {
+    "id": "policy_1062_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1062_1",
+    "choice_1_link_town_policy_choice_id": "policy_1062_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1062_1_2"
+  },
+  {
+    "id": "policy_1062_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1062_2",
+    "choice_1_link_town_policy_choice_id": "policy_1062_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1062_2_2"
+  },
+  {
+    "id": "policy_1062_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1062_3",
+    "choice_1_link_town_policy_choice_id": "policy_1062_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1062_3_2"
+  },
+  {
+    "id": "policy_1062_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1062_4",
+    "choice_1_link_town_policy_choice_id": "policy_1062_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1062_4_2"
+  },
+  {
+    "id": "policy_1062_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1062_5",
+    "choice_1_link_town_policy_choice_id": "policy_1062_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1062_5_2"
+  },
+  {
+    "id": "policy_1062_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1062_6",
+    "choice_1_link_town_policy_choice_id": "policy_1062_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1062_6_2"
+  },
+  {
+    "id": "policy_1041_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1041_1",
+    "choice_1_link_town_policy_choice_id": "policy_1041_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1041_1_2"
+  },
+  {
+    "id": "policy_1041_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1041_2",
+    "choice_1_link_town_policy_choice_id": "policy_1041_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1041_2_2"
+  },
+  {
+    "id": "policy_1041_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1041_3",
+    "choice_1_link_town_policy_choice_id": "policy_1041_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1041_3_2"
+  },
+  {
+    "id": "policy_1041_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1041_4",
+    "choice_1_link_town_policy_choice_id": "policy_1041_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1041_4_2"
+  },
+  {
+    "id": "policy_1041_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1041_5",
+    "choice_1_link_town_policy_choice_id": "policy_1041_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1041_5_2"
+  },
+  {
+    "id": "policy_1041_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1041_6",
+    "choice_1_link_town_policy_choice_id": "policy_1041_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1041_6_2"
+  },
+  {
+    "id": "policy_1004_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1004_1",
+    "choice_1_link_town_policy_choice_id": "policy_1004_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1004_1_2"
+  },
+  {
+    "id": "policy_1004_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1004_2",
+    "choice_1_link_town_policy_choice_id": "policy_1004_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1004_2_2"
+  },
+  {
+    "id": "policy_1004_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1004_3",
+    "choice_1_link_town_policy_choice_id": "policy_1004_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1004_3_2"
+  },
+  {
+    "id": "policy_1004_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1004_4",
+    "choice_1_link_town_policy_choice_id": "policy_1004_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1004_4_2"
+  },
+  {
+    "id": "policy_1004_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1004_5",
+    "choice_1_link_town_policy_choice_id": "policy_1004_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1004_5_2"
+  },
+  {
+    "id": "policy_1004_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1004_6",
+    "choice_1_link_town_policy_choice_id": "policy_1004_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1004_6_2"
+  },
+  {
+    "id": "policy_1056_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1056_1",
+    "choice_1_link_town_policy_choice_id": "policy_1056_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1056_1_2"
+  },
+  {
+    "id": "policy_1056_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1056_2",
+    "choice_1_link_town_policy_choice_id": "policy_1056_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1056_2_2"
+  },
+  {
+    "id": "policy_1056_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1056_3",
+    "choice_1_link_town_policy_choice_id": "policy_1056_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1056_3_2"
+  },
+  {
+    "id": "policy_1056_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1056_4",
+    "choice_1_link_town_policy_choice_id": "policy_1056_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1056_4_2"
+  },
+  {
+    "id": "policy_1056_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1056_5",
+    "choice_1_link_town_policy_choice_id": "policy_1056_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1056_5_2"
+  },
+  {
+    "id": "policy_1056_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1056_6",
+    "choice_1_link_town_policy_choice_id": "policy_1056_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1056_6_2"
+  },
+  {
+    "id": "policy_1018_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1018_1",
+    "choice_1_link_town_policy_choice_id": "policy_1018_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1018_1_2"
+  },
+  {
+    "id": "policy_1018_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1018_2",
+    "choice_1_link_town_policy_choice_id": "policy_1018_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1018_2_2"
+  },
+  {
+    "id": "policy_1018_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1018_3",
+    "choice_1_link_town_policy_choice_id": "policy_1018_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1018_3_2"
+  },
+  {
+    "id": "policy_1018_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1018_4",
+    "choice_1_link_town_policy_choice_id": "policy_1018_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1018_4_2"
+  },
+  {
+    "id": "policy_1018_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1018_5",
+    "choice_1_link_town_policy_choice_id": "policy_1018_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1018_5_2"
+  },
+  {
+    "id": "policy_1018_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1018_6",
+    "choice_1_link_town_policy_choice_id": "policy_1018_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1018_6_2"
+  },
+  {
+    "id": "policy_1064_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1064_1",
+    "choice_1_link_town_policy_choice_id": "policy_1064_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1064_1_2"
+  },
+  {
+    "id": "policy_1064_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1064_2",
+    "choice_1_link_town_policy_choice_id": "policy_1064_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1064_2_2"
+  },
+  {
+    "id": "policy_1064_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1064_3",
+    "choice_1_link_town_policy_choice_id": "policy_1064_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1064_3_2"
+  },
+  {
+    "id": "policy_1064_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1064_4",
+    "choice_1_link_town_policy_choice_id": "policy_1064_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1064_4_2"
+  },
+  {
+    "id": "policy_1064_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1064_5",
+    "choice_1_link_town_policy_choice_id": "policy_1064_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1064_5_2"
+  },
+  {
+    "id": "policy_1064_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1064_6",
+    "choice_1_link_town_policy_choice_id": "policy_1064_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1064_6_2"
+  },
+  {
+    "id": "policy_1040_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1040_1",
+    "choice_1_link_town_policy_choice_id": "policy_1040_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1040_1_2"
+  },
+  {
+    "id": "policy_1040_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1040_2",
+    "choice_1_link_town_policy_choice_id": "policy_1040_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1040_2_2"
+  },
+  {
+    "id": "policy_1040_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1040_3",
+    "choice_1_link_town_policy_choice_id": "policy_1040_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1040_3_2"
+  },
+  {
+    "id": "policy_1040_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1040_4",
+    "choice_1_link_town_policy_choice_id": "policy_1040_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1040_4_2"
+  },
+  {
+    "id": "policy_1040_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1040_5",
+    "choice_1_link_town_policy_choice_id": "policy_1040_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1040_5_2"
+  },
+  {
+    "id": "policy_1040_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1040_6",
+    "choice_1_link_town_policy_choice_id": "policy_1040_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1040_6_2"
+  },
+  {
+    "id": "policy_1049_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1049_1",
+    "choice_1_link_town_policy_choice_id": "policy_1049_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1049_1_2"
+  },
+  {
+    "id": "policy_1049_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1049_2",
+    "choice_1_link_town_policy_choice_id": "policy_1049_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1049_2_2"
+  },
+  {
+    "id": "policy_1049_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1049_3",
+    "choice_1_link_town_policy_choice_id": "policy_1049_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1049_3_2"
+  },
+  {
+    "id": "policy_1049_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1049_4",
+    "choice_1_link_town_policy_choice_id": "policy_1049_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1049_4_2"
+  },
+  {
+    "id": "policy_1049_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1049_5",
+    "choice_1_link_town_policy_choice_id": "policy_1049_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1049_5_2"
+  },
+  {
+    "id": "policy_1049_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1049_6",
+    "choice_1_link_town_policy_choice_id": "policy_1049_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1049_6_2"
+  },
+  {
+    "id": "policy_1050_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1050_1",
+    "choice_1_link_town_policy_choice_id": "policy_1050_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1050_1_2"
+  },
+  {
+    "id": "policy_1050_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1050_2",
+    "choice_1_link_town_policy_choice_id": "policy_1050_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1050_2_2"
+  },
+  {
+    "id": "policy_1050_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1050_3",
+    "choice_1_link_town_policy_choice_id": "policy_1050_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1050_3_2"
+  },
+  {
+    "id": "policy_1050_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1050_4",
+    "choice_1_link_town_policy_choice_id": "policy_1050_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1050_4_2"
+  },
+  {
+    "id": "policy_1050_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1050_5",
+    "choice_1_link_town_policy_choice_id": "policy_1050_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1050_5_2"
+  },
+  {
+    "id": "policy_1050_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1050_6",
+    "choice_1_link_town_policy_choice_id": "policy_1050_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1050_6_2"
+  },
+  {
+    "id": "policy_1009_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1009_1",
+    "choice_1_link_town_policy_choice_id": "policy_1009_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1009_1_2"
+  },
+  {
+    "id": "policy_1009_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1009_2",
+    "choice_1_link_town_policy_choice_id": "policy_1009_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1009_2_2"
+  },
+  {
+    "id": "policy_1009_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1009_3",
+    "choice_1_link_town_policy_choice_id": "policy_1009_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1009_3_2"
+  },
+  {
+    "id": "policy_1009_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1009_4",
+    "choice_1_link_town_policy_choice_id": "policy_1009_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1009_4_2"
+  },
+  {
+    "id": "policy_1009_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1009_5",
+    "choice_1_link_town_policy_choice_id": "policy_1009_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1009_5_2"
+  },
+  {
+    "id": "policy_1009_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1009_6",
+    "choice_1_link_town_policy_choice_id": "policy_1009_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1009_6_2"
+  },
+  {
+    "id": "policy_1008_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1008_1",
+    "choice_1_link_town_policy_choice_id": "policy_1008_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1008_1_2"
+  },
+  {
+    "id": "policy_1008_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1008_2",
+    "choice_1_link_town_policy_choice_id": "policy_1008_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1008_2_2"
+  },
+  {
+    "id": "policy_1008_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1008_3",
+    "choice_1_link_town_policy_choice_id": "policy_1008_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1008_3_2"
+  },
+  {
+    "id": "policy_1008_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1008_4",
+    "choice_1_link_town_policy_choice_id": "policy_1008_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1008_4_2"
+  },
+  {
+    "id": "policy_1008_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1008_5",
+    "choice_1_link_town_policy_choice_id": "policy_1008_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1008_5_2"
+  },
+  {
+    "id": "policy_1008_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1008_6",
+    "choice_1_link_town_policy_choice_id": "policy_1008_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1008_6_2"
+  },
+  {
+    "id": "policy_1043_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1043_1",
+    "choice_1_link_town_policy_choice_id": "policy_1043_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1043_1_2"
+  },
+  {
+    "id": "policy_1043_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1043_2",
+    "choice_1_link_town_policy_choice_id": "policy_1043_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1043_2_2"
+  },
+  {
+    "id": "policy_1043_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1043_3",
+    "choice_1_link_town_policy_choice_id": "policy_1043_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1043_3_2"
+  },
+  {
+    "id": "policy_1043_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1043_4",
+    "choice_1_link_town_policy_choice_id": "policy_1043_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1043_4_2"
+  },
+  {
+    "id": "policy_1043_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1043_5",
+    "choice_1_link_town_policy_choice_id": "policy_1043_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1043_5_2"
+  },
+  {
+    "id": "policy_1043_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1043_6",
+    "choice_1_link_town_policy_choice_id": "policy_1043_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1043_6_2"
+  },
+  {
+    "id": "policy_1024_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1024_1",
+    "choice_1_link_town_policy_choice_id": "policy_1024_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1024_1_2"
+  },
+  {
+    "id": "policy_1024_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1024_2",
+    "choice_1_link_town_policy_choice_id": "policy_1024_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1024_2_2"
+  },
+  {
+    "id": "policy_1024_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1024_3",
+    "choice_1_link_town_policy_choice_id": "policy_1024_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1024_3_2"
+  },
+  {
+    "id": "policy_1024_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1024_4",
+    "choice_1_link_town_policy_choice_id": "policy_1024_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1024_4_2"
+  },
+  {
+    "id": "policy_1024_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1024_5",
+    "choice_1_link_town_policy_choice_id": "policy_1024_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1024_5_2"
+  },
+  {
+    "id": "policy_1024_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1024_6",
+    "choice_1_link_town_policy_choice_id": "policy_1024_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1024_6_2"
+  },
+  {
+    "id": "policy_1017_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1017_1",
+    "choice_1_link_town_policy_choice_id": "policy_1017_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1017_1_2"
+  },
+  {
+    "id": "policy_1017_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1017_2",
+    "choice_1_link_town_policy_choice_id": "policy_1017_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1017_2_2"
+  },
+  {
+    "id": "policy_1017_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1017_3",
+    "choice_1_link_town_policy_choice_id": "policy_1017_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1017_3_2"
+  },
+  {
+    "id": "policy_1017_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1017_4",
+    "choice_1_link_town_policy_choice_id": "policy_1017_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1017_4_2"
+  },
+  {
+    "id": "policy_1017_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1017_5",
+    "choice_1_link_town_policy_choice_id": "policy_1017_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1017_5_2"
+  },
+  {
+    "id": "policy_1017_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1017_6",
+    "choice_1_link_town_policy_choice_id": "policy_1017_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1017_6_2"
+  },
+  {
+    "id": "policy_1055_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1055_1",
+    "choice_1_link_town_policy_choice_id": "policy_1055_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1055_1_2"
+  },
+  {
+    "id": "policy_1055_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1055_2",
+    "choice_1_link_town_policy_choice_id": "policy_1055_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1055_2_2"
+  },
+  {
+    "id": "policy_1055_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1055_3",
+    "choice_1_link_town_policy_choice_id": "policy_1055_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1055_3_2"
+  },
+  {
+    "id": "policy_1055_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1055_4",
+    "choice_1_link_town_policy_choice_id": "policy_1055_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1055_4_2"
+  },
+  {
+    "id": "policy_1055_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1055_5",
+    "choice_1_link_town_policy_choice_id": "policy_1055_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1055_5_2"
+  },
+  {
+    "id": "policy_1055_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1055_6",
+    "choice_1_link_town_policy_choice_id": "policy_1055_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1055_6_2"
+  },
+  {
+    "id": "policy_1033_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1033_1",
+    "choice_1_link_town_policy_choice_id": "policy_1033_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1033_1_2"
+  },
+  {
+    "id": "policy_1033_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1033_2",
+    "choice_1_link_town_policy_choice_id": "policy_1033_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1033_2_2"
+  },
+  {
+    "id": "policy_1033_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1033_3",
+    "choice_1_link_town_policy_choice_id": "policy_1033_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1033_3_2"
+  },
+  {
+    "id": "policy_1033_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1033_4",
+    "choice_1_link_town_policy_choice_id": "policy_1033_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1033_4_2"
+  },
+  {
+    "id": "policy_1033_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1033_5",
+    "choice_1_link_town_policy_choice_id": "policy_1033_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1033_5_2"
+  },
+  {
+    "id": "policy_1033_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1033_6",
+    "choice_1_link_town_policy_choice_id": "policy_1033_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1033_6_2"
+  },
+  {
+    "id": "policy_1005_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1005_1",
+    "choice_1_link_town_policy_choice_id": "policy_1005_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1005_1_2"
+  },
+  {
+    "id": "policy_1005_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1005_2",
+    "choice_1_link_town_policy_choice_id": "policy_1005_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1005_2_2"
+  },
+  {
+    "id": "policy_1005_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1005_3",
+    "choice_1_link_town_policy_choice_id": "policy_1005_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1005_3_2"
+  },
+  {
+    "id": "policy_1005_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1005_4",
+    "choice_1_link_town_policy_choice_id": "policy_1005_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1005_4_2"
+  },
+  {
+    "id": "policy_1005_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1005_5",
+    "choice_1_link_town_policy_choice_id": "policy_1005_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1005_5_2"
+  },
+  {
+    "id": "policy_1005_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1005_6",
+    "choice_1_link_town_policy_choice_id": "policy_1005_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1005_6_2"
+  },
+  {
+    "id": "policy_1021_1",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1021_1",
+    "choice_1_link_town_policy_choice_id": "policy_1021_1_1",
+    "choice_2_link_town_policy_choice_id": "policy_1021_1_2"
+  },
+  {
+    "id": "policy_1021_2",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1021_2",
+    "choice_1_link_town_policy_choice_id": "policy_1021_2_1",
+    "choice_2_link_town_policy_choice_id": "policy_1021_2_2"
+  },
+  {
+    "id": "policy_1021_3",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1021_3",
+    "choice_1_link_town_policy_choice_id": "policy_1021_3_1",
+    "choice_2_link_town_policy_choice_id": "policy_1021_3_2"
+  },
+  {
+    "id": "policy_1021_4",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1021_4",
+    "choice_1_link_town_policy_choice_id": "policy_1021_4_1",
+    "choice_2_link_town_policy_choice_id": "policy_1021_4_2"
+  },
+  {
+    "id": "policy_1021_5",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1021_5",
+    "choice_1_link_town_policy_choice_id": "policy_1021_5_1",
+    "choice_2_link_town_policy_choice_id": "policy_1021_5_2"
+  },
+  {
+    "id": "policy_1021_6",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_false",
+    "is_advisor": "",
+    "town_indicator_type": "",
+    "title": "town_policy@title@policy_1021_6",
+    "choice_1_link_town_policy_choice_id": "policy_1021_6_1",
+    "choice_2_link_town_policy_choice_id": "policy_1021_6_2"
+  },
+  {
+    "id": "policy_1000_01_01",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_01_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_01_2"
+  },
+  {
+    "id": "policy_1000_01_02",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_02_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_02_2"
+  },
+  {
+    "id": "policy_1000_01_03",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_03",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_03_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_03_2"
+  },
+  {
+    "id": "policy_1000_01_04",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_04_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_04_2"
+  },
+  {
+    "id": "policy_1000_01_05",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_05_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_05_2"
+  },
+  {
+    "id": "policy_1000_01_06",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_06_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_06_2"
+  },
+  {
+    "id": "policy_1000_01_07",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_07_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_07_2"
+  },
+  {
+    "id": "policy_1000_01_08",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_1000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_08_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_08_2"
+  },
+  {
+    "id": "policy_1000_01_09",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_2000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_09_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_09_2"
+  },
+  {
+    "id": "policy_1000_01_10",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_2000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_10_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_10_2"
+  },
+  {
+    "id": "policy_1000_01_11",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_2000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_11_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_11_2"
+  },
+  {
+    "id": "policy_1000_01_12",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_2000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_12_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_12_2"
+  },
+  {
+    "id": "policy_1000_01_13",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_13_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_13_2"
+  },
+  {
+    "id": "policy_1000_01_14",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_14_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_14_2"
+  },
+  {
+    "id": "policy_1000_01_15",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_15_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_15_2"
+  },
+  {
+    "id": "policy_1000_01_16",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_16_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_16_2"
+  },
+  {
+    "id": "policy_1000_01_17",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_5000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_17_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_17_2"
+  },
+  {
+    "id": "policy_1000_01_18",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_5000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_18_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_18_2"
+  },
+  {
+    "id": "policy_1000_01_19",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_5000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_19_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_19_2"
+  },
+  {
+    "id": "policy_1000_01_20",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_5000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_20_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_20_2"
+  },
+  {
+    "id": "policy_1000_01_21",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_21_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_21_2"
+  },
+  {
+    "id": "policy_1000_01_22",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_22_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_22_2"
+  },
+  {
+    "id": "policy_1000_01_23",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_23_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_23_2"
+  },
+  {
+    "id": "policy_1000_01_24",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_24_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_24_2"
+  },
+  {
+    "id": "policy_1000_01_25",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_25_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_25_2"
+  },
+  {
+    "id": "policy_1000_01_26",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_26_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_26_2"
+  },
+  {
+    "id": "policy_1000_01_27",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_27_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_27_2"
+  },
+  {
+    "id": "policy_1000_01_28",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_1000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_28_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_28_2"
+  },
+  {
+    "id": "policy_1000_01_29",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_29_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_29_2"
+  },
+  {
+    "id": "policy_1000_01_30",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_30_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_30_2"
+  },
+  {
+    "id": "policy_1000_01_31",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_31_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_31_2"
+  },
+  {
+    "id": "policy_1000_01_32",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_32_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_32_2"
+  },
+  {
+    "id": "policy_1000_01_33",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_2000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_33_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_33_2"
+  },
+  {
+    "id": "policy_1000_01_34",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_34_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_34_2"
+  },
+  {
+    "id": "policy_1000_01_35",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_35_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_35_2"
+  },
+  {
+    "id": "policy_1000_01_36",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_36_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_36_2"
+  },
+  {
+    "id": "policy_1000_01_37",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_37_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_37_2"
+  },
+  {
+    "id": "policy_1000_01_38",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_38_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_38_2"
+  },
+  {
+    "id": "policy_1000_01_39",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_39_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_39_2"
+  },
+  {
+    "id": "policy_1000_01_40",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_40_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_40_2"
+  },
+  {
+    "id": "policy_1000_01_41",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_41_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_41_2"
+  },
+  {
+    "id": "policy_1000_01_42",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_42_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_42_2"
+  },
+  {
+    "id": "policy_1000_01_43",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_43_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_43_2"
+  },
+  {
+    "id": "policy_1000_01_44",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_44_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_44_2"
+  },
+  {
+    "id": "policy_1000_01_45",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_3000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_45_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_45_2"
+  },
+  {
+    "id": "policy_1000_01_46",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_46_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_46_2"
+  },
+  {
+    "id": "policy_1000_01_47",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_47_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_47_2"
+  },
+  {
+    "id": "policy_1000_01_48",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_48_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_48_2"
+  },
+  {
+    "id": "policy_1000_01_49",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_5000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_49_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_49_2"
+  },
+  {
+    "id": "policy_1000_01_50",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_5000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_50_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_50_2"
+  },
+  {
+    "id": "policy_1000_01_51",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_4000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_51_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_51_2"
+  },
+  {
+    "id": "policy_1000_01_52",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_52_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_52_2"
+  },
+  {
+    "id": "policy_1000_01_53",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_2000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_53_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_53_2"
+  },
+  {
+    "id": "policy_1000_01_54",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_54_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_54_2"
+  },
+  {
+    "id": "policy_1000_01_55",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_55_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_55_2"
+  },
+  {
+    "id": "policy_1000_01_56",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_56_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_56_2"
+  },
+  {
+    "id": "policy_1000_01_57",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_1000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_57_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_57_2"
+  },
+  {
+    "id": "policy_1000_01_58",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_1000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_58_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_58_2"
+  },
+  {
+    "id": "policy_1000_01_59",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_59_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_59_2"
+  },
+  {
+    "id": "policy_1000_01_60",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_5000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_60_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_60_2"
+  },
+  {
+    "id": "policy_1000_01_61",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_3000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_61_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_61_2"
+  },
+  {
+    "id": "policy_1000_01_62",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_62_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_62_2"
+  },
+  {
+    "id": "policy_1000_01_63",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_63_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_63_2"
+  },
+  {
+    "id": "policy_1000_01_64",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_1000_01_64_1",
+    "choice_2_link_town_policy_choice_id": "choice_1000_01_64_2"
+  },
+  {
+    "id": "policy_2000_01_01",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_2000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_01_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_01_2"
+  },
+  {
+    "id": "policy_2000_01_02",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_2000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_02_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_02_2"
+  },
+  {
+    "id": "policy_2000_01_03",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_2000_01_03",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_03_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_03_2"
+  },
+  {
+    "id": "policy_2000_01_04",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_2000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_04_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_04_2"
+  },
+  {
+    "id": "policy_2000_01_05",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_2000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_05_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_05_2"
+  },
+  {
+    "id": "policy_2000_01_06",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_2000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_06_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_06_2"
+  },
+  {
+    "id": "policy_2000_01_07",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_2000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_07_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_07_2"
+  },
+  {
+    "id": "policy_2000_01_08",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_2000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_08_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_08_2"
+  },
+  {
+    "id": "policy_2000_01_09",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_09_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_09_2"
+  },
+  {
+    "id": "policy_2000_01_10",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_10_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_10_2"
+  },
+  {
+    "id": "policy_2000_01_11",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_11_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_11_2"
+  },
+  {
+    "id": "policy_2000_01_12",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_12_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_12_2"
+  },
+  {
+    "id": "policy_2000_01_13",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_13_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_13_2"
+  },
+  {
+    "id": "policy_2000_01_14",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_14_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_14_2"
+  },
+  {
+    "id": "policy_2000_01_15",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_15_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_15_2"
+  },
+  {
+    "id": "policy_2000_01_16",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_16_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_16_2"
+  },
+  {
+    "id": "policy_2000_01_17",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_5000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_17_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_17_2"
+  },
+  {
+    "id": "policy_2000_01_18",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_5000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_18_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_18_2"
+  },
+  {
+    "id": "policy_2000_01_19",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_5000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_19_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_19_2"
+  },
+  {
+    "id": "policy_2000_01_20",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_5000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_20_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_20_2"
+  },
+  {
+    "id": "policy_2000_01_21",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_21_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_21_2"
+  },
+  {
+    "id": "policy_2000_01_22",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_22_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_22_2"
+  },
+  {
+    "id": "policy_2000_01_23",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_23_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_23_2"
+  },
+  {
+    "id": "policy_2000_01_24",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_24_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_24_2"
+  },
+  {
+    "id": "policy_2000_01_25",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_25_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_25_2"
+  },
+  {
+    "id": "policy_2000_01_26",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_26_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_26_2"
+  },
+  {
+    "id": "policy_2000_01_27",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_27_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_27_2"
+  },
+  {
+    "id": "policy_2000_01_28",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_1000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_28_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_28_2"
+  },
+  {
+    "id": "policy_2000_01_29",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_29_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_29_2"
+  },
+  {
+    "id": "policy_2000_01_30",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_30_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_30_2"
+  },
+  {
+    "id": "policy_2000_01_31",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_31_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_31_2"
+  },
+  {
+    "id": "policy_2000_01_32",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_32_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_32_2"
+  },
+  {
+    "id": "policy_2000_01_33",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_2000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_33_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_33_2"
+  },
+  {
+    "id": "policy_2000_01_34",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_34_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_34_2"
+  },
+  {
+    "id": "policy_2000_01_35",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_35_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_35_2"
+  },
+  {
+    "id": "policy_2000_01_36",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_36_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_36_2"
+  },
+  {
+    "id": "policy_2000_01_37",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_37_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_37_2"
+  },
+  {
+    "id": "policy_2000_01_38",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_38_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_38_2"
+  },
+  {
+    "id": "policy_2000_01_39",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_39_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_39_2"
+  },
+  {
+    "id": "policy_2000_01_40",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_40_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_40_2"
+  },
+  {
+    "id": "policy_2000_01_41",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_41_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_41_2"
+  },
+  {
+    "id": "policy_2000_01_42",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_42_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_42_2"
+  },
+  {
+    "id": "policy_2000_01_43",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_43_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_43_2"
+  },
+  {
+    "id": "policy_2000_01_44",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_44_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_44_2"
+  },
+  {
+    "id": "policy_2000_01_45",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_3000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_45_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_45_2"
+  },
+  {
+    "id": "policy_2000_01_46",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_46_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_46_2"
+  },
+  {
+    "id": "policy_2000_01_47",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_47_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_47_2"
+  },
+  {
+    "id": "policy_2000_01_48",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_48_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_48_2"
+  },
+  {
+    "id": "policy_2000_01_49",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_5000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_49_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_49_2"
+  },
+  {
+    "id": "policy_2000_01_50",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_5000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_50_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_50_2"
+  },
+  {
+    "id": "policy_2000_01_51",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_4000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_51_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_51_2"
+  },
+  {
+    "id": "policy_2000_01_52",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_52_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_52_2"
+  },
+  {
+    "id": "policy_2000_01_53",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_2000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_53_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_53_2"
+  },
+  {
+    "id": "policy_2000_01_54",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_54_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_54_2"
+  },
+  {
+    "id": "policy_2000_01_55",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_55_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_55_2"
+  },
+  {
+    "id": "policy_2000_01_56",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_56_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_56_2"
+  },
+  {
+    "id": "policy_2000_01_57",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_1000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_57_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_57_2"
+  },
+  {
+    "id": "policy_2000_01_58",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_1000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_58_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_58_2"
+  },
+  {
+    "id": "policy_2000_01_59",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_59_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_59_2"
+  },
+  {
+    "id": "policy_2000_01_60",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_5000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_60_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_60_2"
+  },
+  {
+    "id": "policy_2000_01_61",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_3000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_61_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_61_2"
+  },
+  {
+    "id": "policy_2000_01_62",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_62_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_62_2"
+  },
+  {
+    "id": "policy_2000_01_63",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_63_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_63_2"
+  },
+  {
+    "id": "policy_2000_01_64",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_2000_01_64_1",
+    "choice_2_link_town_policy_choice_id": "choice_2000_01_64_2"
+  },
+  {
+    "id": "policy_3000_01_01",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_4000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_01_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_01_2"
+  },
+  {
+    "id": "policy_3000_01_02",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_4000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_02_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_02_2"
+  },
+  {
+    "id": "policy_3000_01_03",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_4000_01_03",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_03_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_03_2"
+  },
+  {
+    "id": "policy_3000_01_04",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_04_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_04_2"
+  },
+  {
+    "id": "policy_3000_01_05",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_4000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_05_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_05_2"
+  },
+  {
+    "id": "policy_3000_01_06",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_4000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_06_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_06_2"
+  },
+  {
+    "id": "policy_3000_01_07",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_07_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_07_2"
+  },
+  {
+    "id": "policy_3000_01_08",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_08_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_08_2"
+  },
+  {
+    "id": "policy_3000_01_09",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_09_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_09_2"
+  },
+  {
+    "id": "policy_3000_01_10",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_10_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_10_2"
+  },
+  {
+    "id": "policy_3000_01_11",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_11_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_11_2"
+  },
+  {
+    "id": "policy_3000_01_12",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_12_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_12_2"
+  },
+  {
+    "id": "policy_3000_01_13",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_2000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_13_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_13_2"
+  },
+  {
+    "id": "policy_3000_01_14",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_2000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_14_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_14_2"
+  },
+  {
+    "id": "policy_3000_01_15",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_2000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_15_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_15_2"
+  },
+  {
+    "id": "policy_3000_01_16",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_2000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_16_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_16_2"
+  },
+  {
+    "id": "policy_3000_01_17",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_5000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_17_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_17_2"
+  },
+  {
+    "id": "policy_3000_01_18",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_5000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_18_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_18_2"
+  },
+  {
+    "id": "policy_3000_01_19",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_5000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_19_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_19_2"
+  },
+  {
+    "id": "policy_3000_01_20",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_5000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_20_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_20_2"
+  },
+  {
+    "id": "policy_3000_01_21",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_21_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_21_2"
+  },
+  {
+    "id": "policy_3000_01_22",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_22_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_22_2"
+  },
+  {
+    "id": "policy_3000_01_23",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_23_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_23_2"
+  },
+  {
+    "id": "policy_3000_01_24",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_24_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_24_2"
+  },
+  {
+    "id": "policy_3000_01_25",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_25_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_25_2"
+  },
+  {
+    "id": "policy_3000_01_26",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_26_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_26_2"
+  },
+  {
+    "id": "policy_3000_01_27",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_27_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_27_2"
+  },
+  {
+    "id": "policy_3000_01_28",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_1000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_28_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_28_2"
+  },
+  {
+    "id": "policy_3000_01_29",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_29_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_29_2"
+  },
+  {
+    "id": "policy_3000_01_30",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_30_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_30_2"
+  },
+  {
+    "id": "policy_3000_01_31",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_31_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_31_2"
+  },
+  {
+    "id": "policy_3000_01_32",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_32_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_32_2"
+  },
+  {
+    "id": "policy_3000_01_33",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_2000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_33_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_33_2"
+  },
+  {
+    "id": "policy_3000_01_34",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_34_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_34_2"
+  },
+  {
+    "id": "policy_3000_01_35",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_35_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_35_2"
+  },
+  {
+    "id": "policy_3000_01_36",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_36_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_36_2"
+  },
+  {
+    "id": "policy_3000_01_37",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_37_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_37_2"
+  },
+  {
+    "id": "policy_3000_01_38",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_38_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_38_2"
+  },
+  {
+    "id": "policy_3000_01_39",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_39_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_39_2"
+  },
+  {
+    "id": "policy_3000_01_40",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_40_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_40_2"
+  },
+  {
+    "id": "policy_3000_01_41",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_41_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_41_2"
+  },
+  {
+    "id": "policy_3000_01_42",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_42_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_42_2"
+  },
+  {
+    "id": "policy_3000_01_43",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_43_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_43_2"
+  },
+  {
+    "id": "policy_3000_01_44",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_44_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_44_2"
+  },
+  {
+    "id": "policy_3000_01_45",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_3000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_45_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_45_2"
+  },
+  {
+    "id": "policy_3000_01_46",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_46_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_46_2"
+  },
+  {
+    "id": "policy_3000_01_47",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_47_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_47_2"
+  },
+  {
+    "id": "policy_3000_01_48",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_48_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_48_2"
+  },
+  {
+    "id": "policy_3000_01_49",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_5000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_49_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_49_2"
+  },
+  {
+    "id": "policy_3000_01_50",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_5000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_50_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_50_2"
+  },
+  {
+    "id": "policy_3000_01_51",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_4000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_51_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_51_2"
+  },
+  {
+    "id": "policy_3000_01_52",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_52_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_52_2"
+  },
+  {
+    "id": "policy_3000_01_53",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_2000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_53_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_53_2"
+  },
+  {
+    "id": "policy_3000_01_54",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_54_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_54_2"
+  },
+  {
+    "id": "policy_3000_01_55",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_55_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_55_2"
+  },
+  {
+    "id": "policy_3000_01_56",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_56_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_56_2"
+  },
+  {
+    "id": "policy_3000_01_57",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_1000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_57_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_57_2"
+  },
+  {
+    "id": "policy_3000_01_58",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_1000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_58_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_58_2"
+  },
+  {
+    "id": "policy_3000_01_59",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_59_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_59_2"
+  },
+  {
+    "id": "policy_3000_01_60",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_5000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_60_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_60_2"
+  },
+  {
+    "id": "policy_3000_01_61",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_3000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_61_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_61_2"
+  },
+  {
+    "id": "policy_3000_01_62",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_62_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_62_2"
+  },
+  {
+    "id": "policy_3000_01_63",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_63_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_63_2"
+  },
+  {
+    "id": "policy_3000_01_64",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_3000_01_64_1",
+    "choice_2_link_town_policy_choice_id": "choice_3000_01_64_2"
+  },
+  {
+    "id": "policy_4000_01_01",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_5000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_01_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_01_2"
+  },
+  {
+    "id": "policy_4000_01_02",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_5000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_02_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_02_2"
+  },
+  {
+    "id": "policy_4000_01_03",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_5000_01_03",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_03_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_03_2"
+  },
+  {
+    "id": "policy_4000_01_04",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_5000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_04_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_04_2"
+  },
+  {
+    "id": "policy_4000_01_05",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_5000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_05_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_05_2"
+  },
+  {
+    "id": "policy_4000_01_06",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_5000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_06_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_06_2"
+  },
+  {
+    "id": "policy_4000_01_07",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_5000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_07_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_07_2"
+  },
+  {
+    "id": "policy_4000_01_08",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_4000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_08_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_08_2"
+  },
+  {
+    "id": "policy_4000_01_09",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_09_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_09_2"
+  },
+  {
+    "id": "policy_4000_01_10",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_10_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_10_2"
+  },
+  {
+    "id": "policy_4000_01_11",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_11_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_11_2"
+  },
+  {
+    "id": "policy_4000_01_12",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_12_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_12_2"
+  },
+  {
+    "id": "policy_4000_01_13",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_2000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_13_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_13_2"
+  },
+  {
+    "id": "policy_4000_01_14",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_2000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_14_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_14_2"
+  },
+  {
+    "id": "policy_4000_01_15",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_2000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_15_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_15_2"
+  },
+  {
+    "id": "policy_4000_01_16",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_2000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_16_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_16_2"
+  },
+  {
+    "id": "policy_4000_01_17",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_17_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_17_2"
+  },
+  {
+    "id": "policy_4000_01_18",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_18_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_18_2"
+  },
+  {
+    "id": "policy_4000_01_19",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_4000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_19_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_19_2"
+  },
+  {
+    "id": "policy_4000_01_20",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_20_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_20_2"
+  },
+  {
+    "id": "policy_4000_01_21",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_21_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_21_2"
+  },
+  {
+    "id": "policy_4000_01_22",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_22_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_22_2"
+  },
+  {
+    "id": "policy_4000_01_23",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_23_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_23_2"
+  },
+  {
+    "id": "policy_4000_01_24",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_24_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_24_2"
+  },
+  {
+    "id": "policy_4000_01_25",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_25_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_25_2"
+  },
+  {
+    "id": "policy_4000_01_26",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_26_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_26_2"
+  },
+  {
+    "id": "policy_4000_01_27",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_27_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_27_2"
+  },
+  {
+    "id": "policy_4000_01_28",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_1000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_28_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_28_2"
+  },
+  {
+    "id": "policy_4000_01_29",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_29_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_29_2"
+  },
+  {
+    "id": "policy_4000_01_30",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_30_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_30_2"
+  },
+  {
+    "id": "policy_4000_01_31",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_31_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_31_2"
+  },
+  {
+    "id": "policy_4000_01_32",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_32_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_32_2"
+  },
+  {
+    "id": "policy_4000_01_33",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_2000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_33_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_33_2"
+  },
+  {
+    "id": "policy_4000_01_34",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_34_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_34_2"
+  },
+  {
+    "id": "policy_4000_01_35",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_35_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_35_2"
+  },
+  {
+    "id": "policy_4000_01_36",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_36_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_36_2"
+  },
+  {
+    "id": "policy_4000_01_37",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_37_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_37_2"
+  },
+  {
+    "id": "policy_4000_01_38",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_38_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_38_2"
+  },
+  {
+    "id": "policy_4000_01_39",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_39_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_39_2"
+  },
+  {
+    "id": "policy_4000_01_40",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_40_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_40_2"
+  },
+  {
+    "id": "policy_4000_01_41",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_41_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_41_2"
+  },
+  {
+    "id": "policy_4000_01_42",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_42_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_42_2"
+  },
+  {
+    "id": "policy_4000_01_43",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_43_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_43_2"
+  },
+  {
+    "id": "policy_4000_01_44",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_44_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_44_2"
+  },
+  {
+    "id": "policy_4000_01_45",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_3000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_45_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_45_2"
+  },
+  {
+    "id": "policy_4000_01_46",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_46_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_46_2"
+  },
+  {
+    "id": "policy_4000_01_47",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_47_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_47_2"
+  },
+  {
+    "id": "policy_4000_01_48",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_48_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_48_2"
+  },
+  {
+    "id": "policy_4000_01_49",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_5000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_49_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_49_2"
+  },
+  {
+    "id": "policy_4000_01_50",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_5000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_50_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_50_2"
+  },
+  {
+    "id": "policy_4000_01_51",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_4000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_51_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_51_2"
+  },
+  {
+    "id": "policy_4000_01_52",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_52_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_52_2"
+  },
+  {
+    "id": "policy_4000_01_53",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_2000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_53_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_53_2"
+  },
+  {
+    "id": "policy_4000_01_54",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_54_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_54_2"
+  },
+  {
+    "id": "policy_4000_01_55",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_55_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_55_2"
+  },
+  {
+    "id": "policy_4000_01_56",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_56_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_56_2"
+  },
+  {
+    "id": "policy_4000_01_57",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_1000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_57_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_57_2"
+  },
+  {
+    "id": "policy_4000_01_58",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_1000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_58_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_58_2"
+  },
+  {
+    "id": "policy_4000_01_59",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_59_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_59_2"
+  },
+  {
+    "id": "policy_4000_01_60",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_5000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_60_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_60_2"
+  },
+  {
+    "id": "policy_4000_01_61",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_3000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_61_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_61_2"
+  },
+  {
+    "id": "policy_4000_01_62",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_62_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_62_2"
+  },
+  {
+    "id": "policy_4000_01_63",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_63_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_63_2"
+  },
+  {
+    "id": "policy_4000_01_64",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_4000_01_64_1",
+    "choice_2_link_town_policy_choice_id": "choice_4000_01_64_2"
+  },
+  {
+    "id": "policy_5000_01_01",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_1000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_01_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_01_2"
+  },
+  {
+    "id": "policy_5000_01_02",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_1000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_02_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_02_2"
+  },
+  {
+    "id": "policy_5000_01_03",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_1000_01_03",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_03_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_03_2"
+  },
+  {
+    "id": "policy_5000_01_04",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_1000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_04_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_04_2"
+  },
+  {
+    "id": "policy_5000_01_05",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_05_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_05_2"
+  },
+  {
+    "id": "policy_5000_01_06",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_06_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_06_2"
+  },
+  {
+    "id": "policy_5000_01_07",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_07_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_07_2"
+  },
+  {
+    "id": "policy_5000_01_08",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_5000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_08_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_08_2"
+  },
+  {
+    "id": "policy_5000_01_09",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_09_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_09_2"
+  },
+  {
+    "id": "policy_5000_01_10",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_10_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_10_2"
+  },
+  {
+    "id": "policy_5000_01_11",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_11_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_11_2"
+  },
+  {
+    "id": "policy_5000_01_12",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_12_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_12_2"
+  },
+  {
+    "id": "policy_5000_01_13",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_2000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_13_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_13_2"
+  },
+  {
+    "id": "policy_5000_01_14",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_2000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_14_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_14_2"
+  },
+  {
+    "id": "policy_5000_01_15",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_2000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_15_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_15_2"
+  },
+  {
+    "id": "policy_5000_01_16",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_2000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_16_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_16_2"
+  },
+  {
+    "id": "policy_5000_01_17",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_17_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_17_2"
+  },
+  {
+    "id": "policy_5000_01_18",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_18_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_18_2"
+  },
+  {
+    "id": "policy_5000_01_19",
+    "policy_grade": "unique",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_4000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_19_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_19_2"
+  },
+  {
+    "id": "policy_5000_01_20",
+    "policy_grade": "legend",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_20_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_20_2"
+  },
+  {
+    "id": "policy_5000_01_21",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_5000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_21_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_21_2"
+  },
+  {
+    "id": "policy_5000_01_22",
+    "policy_grade": "rare",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_5000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_22_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_22_2"
+  },
+  {
+    "id": "policy_5000_01_23",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_5000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_23_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_23_2"
+  },
+  {
+    "id": "policy_5000_01_24",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "policy_condition_true",
+    "is_advisor": "TRUE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_5000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_24_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_24_2"
+  },
+  {
+    "id": "policy_5000_01_25",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_25_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_25_2"
+  },
+  {
+    "id": "policy_5000_01_26",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_26_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_26_2"
+  },
+  {
+    "id": "policy_5000_01_27",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_27_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_27_2"
+  },
+  {
+    "id": "policy_5000_01_28",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_1000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_28_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_28_2"
+  },
+  {
+    "id": "policy_5000_01_29",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_29_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_29_2"
+  },
+  {
+    "id": "policy_5000_01_30",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_30_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_30_2"
+  },
+  {
+    "id": "policy_5000_01_31",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_31_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_31_2"
+  },
+  {
+    "id": "policy_5000_01_32",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_32_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_32_2"
+  },
+  {
+    "id": "policy_5000_01_33",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_2000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_33_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_33_2"
+  },
+  {
+    "id": "policy_5000_01_34",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_3000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_34_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_34_2"
+  },
+  {
+    "id": "policy_5000_01_35",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_35_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_35_2"
+  },
+  {
+    "id": "policy_5000_01_36",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_36_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_36_2"
+  },
+  {
+    "id": "policy_5000_01_37",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_37_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_37_2"
+  },
+  {
+    "id": "policy_5000_01_38",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_38_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_38_2"
+  },
+  {
+    "id": "policy_5000_01_39",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_39_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_39_2"
+  },
+  {
+    "id": "policy_5000_01_40",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_40_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_40_2"
+  },
+  {
+    "id": "policy_5000_01_41",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_41_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_41_2"
+  },
+  {
+    "id": "policy_5000_01_42",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_42_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_42_2"
+  },
+  {
+    "id": "policy_5000_01_43",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_43_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_43_2"
+  },
+  {
+    "id": "policy_5000_01_44",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_44_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_44_2"
+  },
+  {
+    "id": "policy_5000_01_45",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_3000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_45_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_45_2"
+  },
+  {
+    "id": "policy_5000_01_46",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_46_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_46_2"
+  },
+  {
+    "id": "policy_5000_01_47",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_47_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_47_2"
+  },
+  {
+    "id": "policy_5000_01_48",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_48_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_48_2"
+  },
+  {
+    "id": "policy_5000_01_49",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c01_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_5000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_49_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_49_2"
+  },
+  {
+    "id": "policy_5000_01_50",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c02_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_5000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_50_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_50_2"
+  },
+  {
+    "id": "policy_5000_01_51",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c03_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_4000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_51_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_51_2"
+  },
+  {
+    "id": "policy_5000_01_52",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c04_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_52_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_52_2"
+  },
+  {
+    "id": "policy_5000_01_53",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c01_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_2000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_53_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_53_2"
+  },
+  {
+    "id": "policy_5000_01_54",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c02_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_54_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_54_2"
+  },
+  {
+    "id": "policy_5000_01_55",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c03_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_55_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_55_2"
+  },
+  {
+    "id": "policy_5000_01_56",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c04_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_1000_01_06",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_56_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_56_2"
+  },
+  {
+    "id": "policy_5000_01_57",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_1000_01_01",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_57_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_57_2"
+  },
+  {
+    "id": "policy_5000_01_58",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b1_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "happiness",
+    "title": "town_policy@title@policy_1000_01_02",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_58_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_58_2"
+  },
+  {
+    "id": "policy_5000_01_59",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_1000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_59_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_59_2"
+  },
+  {
+    "id": "policy_5000_01_60",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b2_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "politics",
+    "title": "town_policy@title@policy_5000_01_08",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_60_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_60_2"
+  },
+  {
+    "id": "policy_5000_01_61",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_3000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_61_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_61_2"
+  },
+  {
+    "id": "policy_5000_01_62",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b4_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "population",
+    "title": "town_policy@title@policy_3000_01_05",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_62_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_62_2"
+  },
+  {
+    "id": "policy_5000_01_63",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_n_c05_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_4000_01_04",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_63_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_63_2"
+  },
+  {
+    "id": "policy_5000_01_64",
+    "policy_grade": "common",
+    "require_link_town_policy_condition_id": "battle_node_h_c05_b5_1",
+    "is_advisor": "FALSE",
+    "town_indicator_type": "tourist",
+    "title": "town_policy@title@policy_4000_01_07",
+    "choice_1_link_town_policy_choice_id": "choice_5000_01_64_1",
+    "choice_2_link_town_policy_choice_id": "choice_5000_01_64_2"
+  }
+]

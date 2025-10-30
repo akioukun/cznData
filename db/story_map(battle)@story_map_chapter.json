@@ -1,0 +1,122 @@
+[
+  {
+    "id": "battle_chapter_1_01",
+    "type": "main_story",
+    "order": "1",
+    "part": "1",
+    "number": "1",
+    "name": "story_map_chapter@name@m0101",
+    "desc": "story_map_chapter@desc@m0101",
+    "open_link_unlock_condition_state_id": "[unlock_story_node_01_01_5]",
+    "link_story_map_node_key": "battle_node_01_01",
+    "link_story_map_collect_star_reward_key": "story_chapter_1_01"
+  },
+  {
+    "id": "battle_chapter_1_02",
+    "type": "main_story",
+    "order": "2",
+    "part": "1",
+    "number": "2",
+    "name": "story_map_chapter@name@m0102",
+    "desc": "story_map_chapter@desc@m0102",
+    "open_link_unlock_condition_state_id": "[account_title_01]",
+    "link_story_map_node_key": "battle_node_01_02",
+    "link_story_map_collect_star_reward_key": "story_chapter_1_02"
+  },
+  {
+    "id": "battle_chapter_1_03",
+    "type": "main_story",
+    "order": "3",
+    "part": "1",
+    "number": "3",
+    "name": "story_map_chapter@name@m0103",
+    "desc": "story_map_chapter@desc@m0103",
+    "open_link_unlock_condition_state_id": "[account_title_02]",
+    "link_story_map_node_key": "battle_node_01_03",
+    "link_story_map_collect_star_reward_key": "story_chapter_1_03"
+  },
+  {
+    "id": "battle_chapter_1_04",
+    "type": "main_story",
+    "order": "4",
+    "part": "1",
+    "number": "4",
+    "name": "story_map_chapter@name@m0104",
+    "desc": "story_map_chapter@desc@m0104",
+    "open_link_unlock_condition_state_id": "[account_title_03]",
+    "link_story_map_node_key": "battle_node_01_04",
+    "link_story_map_collect_star_reward_key": "story_chapter_1_04"
+  },
+  {
+    "id": "battle_chapter_1_05",
+    "type": "main_story",
+    "order": "5",
+    "part": "1",
+    "number": "5",
+    "name": "story_map_chapter@name@m0105",
+    "desc": "story_map_chapter@desc@m0105",
+    "open_link_unlock_condition_state_id": "[account_title_04]",
+    "link_story_map_node_key": "battle_node_01_05",
+    "link_story_map_collect_star_reward_key": "story_chapter_1_05"
+  },
+  {
+    "id": "battle_chapter_hd_1_01",
+    "type": "main_story",
+    "order": "1",
+    "part": "1",
+    "number": "1",
+    "name": "story_map_chapter@name@m0101",
+    "desc": "story_map_chapter@desc@m0101",
+    "open_link_unlock_condition_state_id": "[account_title_02]",
+    "link_story_map_node_key": "battle_node_hard_01_01",
+    "link_story_map_collect_star_reward_key": "story_chapter_hard_1_01"
+  },
+  {
+    "id": "battle_chapter_hd_1_02",
+    "type": "main_story",
+    "order": "2",
+    "part": "1",
+    "number": "2",
+    "name": "story_map_chapter@name@m0102",
+    "desc": "story_map_chapter@desc@m0102",
+    "open_link_unlock_condition_state_id": "[account_title_02,battle_node_hard_01_01_6]",
+    "link_story_map_node_key": "battle_node_hard_01_02",
+    "link_story_map_collect_star_reward_key": "story_chapter_hard_1_02"
+  },
+  {
+    "id": "battle_chapter_hd_1_03",
+    "type": "main_story",
+    "order": "3",
+    "part": "1",
+    "number": "3",
+    "name": "story_map_chapter@name@m0103",
+    "desc": "story_map_chapter@desc@m0103",
+    "open_link_unlock_condition_state_id": "[account_title_03,battle_node_hard_01_02_6]",
+    "link_story_map_node_key": "battle_node_hard_01_03",
+    "link_story_map_collect_star_reward_key": "story_chapter_hard_1_03"
+  },
+  {
+    "id": "battle_chapter_hd_1_04",
+    "type": "main_story",
+    "order": "4",
+    "part": "1",
+    "number": "4",
+    "name": "story_map_chapter@name@m0104",
+    "desc": "story_map_chapter@desc@m0104",
+    "open_link_unlock_condition_state_id": "[account_title_04,battle_node_hard_01_03_6]",
+    "link_story_map_node_key": "battle_node_hard_01_04",
+    "link_story_map_collect_star_reward_key": "story_chapter_hard_1_04"
+  },
+  {
+    "id": "battle_chapter_hd_1_05",
+    "type": "main_story",
+    "order": "5",
+    "part": "1",
+    "number": "5",
+    "name": "story_map_chapter@name@m0105",
+    "desc": "story_map_chapter@desc@m0105",
+    "open_link_unlock_condition_state_id": "[account_title_05,battle_node_hard_01_04_6]",
+    "link_story_map_node_key": "battle_node_hard_01_05",
+    "link_story_map_collect_star_reward_key": "story_chapter_hard_1_05"
+  }
+]

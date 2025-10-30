@@ -1,0 +1,506 @@
+[
+  {
+    "id": "story_ui_line_00001",
+    "from_link_story_map_node_id": "story_node_01_01_1",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_01_2",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00002",
+    "from_link_story_map_node_id": "story_node_01_01_2",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_01_3",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00003",
+    "from_link_story_map_node_id": "story_node_01_01_3",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_01_4",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00004",
+    "from_link_story_map_node_id": "story_node_01_01_4",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_01_5",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00005",
+    "from_link_story_map_node_id": "story_node_01_01_5",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_01_6",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00006",
+    "from_link_story_map_node_id": "story_node_01_01_6",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_01_7",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00007",
+    "from_link_story_map_node_id": "story_node_01_01_7",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_01_8",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00009",
+    "from_link_story_map_node_id": "story_node_01_01_5",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "story_node_01_01_10",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00013",
+    "from_link_story_map_node_id": "story_node_01_01_6",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "story_node_01_01_14",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00020",
+    "from_link_story_map_node_id": "story_node_01_02_1",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_02_2",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00021",
+    "from_link_story_map_node_id": "story_node_01_02_2",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_02_3",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00022",
+    "from_link_story_map_node_id": "story_node_01_02_3",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_02_4",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00023",
+    "from_link_story_map_node_id": "story_node_01_02_4",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_02_6",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00024",
+    "from_link_story_map_node_id": "story_node_01_02_2",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "story_node_01_02_14",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00025",
+    "from_link_story_map_node_id": "story_node_01_02_1",
+    "from_port": "1",
+    "to_link_story_map_node_id": "story_node_01_02_7",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00028",
+    "from_link_story_map_node_id": "story_node_01_02_2",
+    "from_port": "1",
+    "to_link_story_map_node_id": "story_node_01_02_9",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00030",
+    "from_link_story_map_node_id": "story_node_01_02_4",
+    "from_port": "1",
+    "to_link_story_map_node_id": "story_node_01_02_11",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00044",
+    "from_link_story_map_node_id": "story_node_01_03_1",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_03_2",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00045",
+    "from_link_story_map_node_id": "story_node_01_03_2",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_03_3",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00046",
+    "from_link_story_map_node_id": "story_node_01_03_3",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_03_4",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00047",
+    "from_link_story_map_node_id": "story_node_01_03_4",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_03_5",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00048",
+    "from_link_story_map_node_id": "story_node_01_03_5",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_03_6",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00049",
+    "from_link_story_map_node_id": "story_node_01_03_6",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_03_7",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00050",
+    "from_link_story_map_node_id": "story_node_01_03_1",
+    "from_port": "1",
+    "to_link_story_map_node_id": "story_node_01_03_8",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00051",
+    "from_link_story_map_node_id": "story_node_01_03_2",
+    "from_port": "1",
+    "to_link_story_map_node_id": "story_node_01_03_9",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00053",
+    "from_link_story_map_node_id": "story_node_01_03_5",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "story_node_01_03_11",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00054",
+    "from_link_story_map_node_id": "story_node_01_03_7",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "story_node_01_03_12",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00058",
+    "from_link_story_map_node_id": "story_node_01_04_1",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_04_2",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00059",
+    "from_link_story_map_node_id": "story_node_01_04_2",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_04_3",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00060",
+    "from_link_story_map_node_id": "story_node_01_04_3",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_04_5",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00062",
+    "from_link_story_map_node_id": "story_node_01_04_1",
+    "from_port": "1",
+    "to_link_story_map_node_id": "story_node_01_04_6",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00063",
+    "from_link_story_map_node_id": "story_node_01_04_2",
+    "from_port": "1",
+    "to_link_story_map_node_id": "story_node_01_04_7",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00064",
+    "from_link_story_map_node_id": "story_node_01_04_3",
+    "from_port": "1",
+    "to_link_story_map_node_id": "story_node_01_04_8",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00066",
+    "from_link_story_map_node_id": "story_node_01_04_5",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "story_node_01_04_10",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00077",
+    "from_link_story_map_node_id": "story_node_01_05_1",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_05_2",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00078",
+    "from_link_story_map_node_id": "story_node_01_05_2",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_05_4",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00080",
+    "from_link_story_map_node_id": "story_node_01_05_4",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_05_5",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00081",
+    "from_link_story_map_node_id": "story_node_01_05_5",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_05_6",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00082",
+    "from_link_story_map_node_id": "story_node_01_05_1",
+    "from_port": "1",
+    "to_link_story_map_node_id": "story_node_01_05_7",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00083",
+    "from_link_story_map_node_id": "story_node_01_05_2",
+    "from_port": "1",
+    "to_link_story_map_node_id": "story_node_01_05_8",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00084",
+    "from_link_story_map_node_id": "story_node_01_05_2",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "story_node_01_05_9",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00085",
+    "from_link_story_map_node_id": "story_node_01_05_4",
+    "from_port": "1",
+    "to_link_story_map_node_id": "story_node_01_05_10",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00086",
+    "from_link_story_map_node_id": "story_node_01_05_6",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "story_node_01_05_11",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00087",
+    "from_link_story_map_node_id": "story_node_01_05_11",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_05_12",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00070",
+    "from_link_story_map_node_id": "story_node_01_05_6",
+    "from_port": "1",
+    "to_link_story_map_node_id": "story_node_01_05_15",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00089",
+    "from_link_story_map_node_id": "story_node_01_06_1",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_06_2",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00090",
+    "from_link_story_map_node_id": "story_node_01_06_2",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_06_3",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00091",
+    "from_link_story_map_node_id": "story_node_01_06_3",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_06_4",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00092",
+    "from_link_story_map_node_id": "story_node_01_06_4",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_06_5",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00093",
+    "from_link_story_map_node_id": "story_node_01_06_5",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_06_6",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00094",
+    "from_link_story_map_node_id": "story_node_01_06_6",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_06_7",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00095",
+    "from_link_story_map_node_id": "story_node_01_06_7",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_06_8",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00096",
+    "from_link_story_map_node_id": "story_node_01_06_8",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_06_9",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00097",
+    "from_link_story_map_node_id": "story_node_01_06_5",
+    "from_port": "1",
+    "to_link_story_map_node_id": "story_node_01_06_10",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00098",
+    "from_link_story_map_node_id": "story_node_01_06_9",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "story_node_01_06_11",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00099",
+    "from_link_story_map_node_id": "story_node_01_07_1",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_07_2",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00100",
+    "from_link_story_map_node_id": "story_node_01_07_2",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_07_3",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00101",
+    "from_link_story_map_node_id": "story_node_01_07_3",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_07_4",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00102",
+    "from_link_story_map_node_id": "story_node_01_07_4",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_07_5",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00103",
+    "from_link_story_map_node_id": "story_node_01_07_5",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_07_6",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00104",
+    "from_link_story_map_node_id": "story_node_01_07_6",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_07_7",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00105",
+    "from_link_story_map_node_id": "story_node_01_07_4",
+    "from_port": "1",
+    "to_link_story_map_node_id": "story_node_01_07_8",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00106",
+    "from_link_story_map_node_id": "story_node_01_07_6",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "story_node_01_07_9",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00107",
+    "from_link_story_map_node_id": "story_node_01_08_1",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_08_2",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00108",
+    "from_link_story_map_node_id": "story_node_01_08_2",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_08_3",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00109",
+    "from_link_story_map_node_id": "story_node_01_08_3",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_08_4",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00110",
+    "from_link_story_map_node_id": "story_node_01_08_4",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_08_5",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00111",
+    "from_link_story_map_node_id": "story_node_01_08_5",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_08_6",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00112",
+    "from_link_story_map_node_id": "story_node_01_08_6",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_08_7",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00113",
+    "from_link_story_map_node_id": "story_node_01_08_7",
+    "from_port": "0",
+    "to_link_story_map_node_id": "story_node_01_08_8",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00114",
+    "from_link_story_map_node_id": "story_node_01_08_4",
+    "from_port": "1",
+    "to_link_story_map_node_id": "story_node_01_08_9",
+    "to_port": "0"
+  },
+  {
+    "id": "story_ui_line_00115",
+    "from_link_story_map_node_id": "story_node_01_08_5",
+    "from_port": "-1",
+    "to_link_story_map_node_id": "story_node_01_08_10",
+    "to_port": "0"
+  }
+]

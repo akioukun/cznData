@@ -1,0 +1,100 @@
+[
+  {
+    "id": "schedule_1",
+    "start_condition": "DATE",
+    "start_condition_value": "240813_160000",
+    "end_condition": "DATE",
+    "end_condition_value": "250913_030000"
+  },
+  {
+    "id": "schedule_2",
+    "start_condition": "NEW_REGISTER",
+    "start_condition_value": "",
+    "end_condition": "DURATION",
+    "end_condition_value": "60"
+  },
+  {
+    "id": "schedule_3",
+    "start_condition": "NEW_REGISTER",
+    "start_condition_value": "",
+    "end_condition": "DATE",
+    "end_condition_value": "-1"
+  },
+  {
+    "id": "gacha_240801_241001",
+    "start_condition": "DATE",
+    "start_condition_value": "240801_030000",
+    "end_condition": "DATE",
+    "end_condition_value": "241001_030000"
+  },
+  {
+    "id": "gacha_241001_241201",
+    "start_condition": "DATE",
+    "start_condition_value": "241001_030000",
+    "end_condition": "DATE",
+    "end_condition_value": "241201_030000"
+  },
+  {
+    "id": "gacha_240801_241025",
+    "start_condition": "DATE",
+    "start_condition_value": "240801_030000",
+    "end_condition": "DATE",
+    "end_condition_value": "241025_030000"
+  },
+  {
+    "id": "gacha_240801_241121",
+    "start_condition": "DATE",
+    "start_condition_value": "240801_030000",
+    "end_condition": "DATE",
+    "end_condition_value": "241121_150000"
+  },
+  {
+    "id": "gacha_241107_251020",
+    "start_condition": "DATE",
+    "start_condition_value": "241107_150000",
+    "end_condition": "DATE",
+    "end_condition_value": "250102_150000"
+  },
+  {
+    "id": "gacha_241107_260101",
+    "start_condition": "DATE",
+    "start_condition_value": "241107_150000",
+    "end_condition": "DATE",
+    "end_condition_value": "260101_150000"
+  },
+  {
+    "id": "gacha_241107_270101",
+    "start_condition": "DATE",
+    "start_condition_value": "241107_150000",
+    "end_condition": "DATE",
+    "end_condition_value": "270101_150000"
+  },
+  {
+    "id": "schedule_trc_1062",
+    "start_condition": "DATE",
+    "start_condition_value": "240813_160000",
+    "end_condition": "DATE",
+    "end_condition_value": "250913_030000"
+  },
+  {
+    "id": "schedule_hs_02_01",
+    "start_condition": "DATE",
+    "start_condition_value": "250102_030000",
+    "end_condition": "DATE",
+    "end_condition_value": "250706_030000"
+  },
+  {
+    "id": "disaster_s01_preview",
+    "start_condition": "DATE",
+    "start_condition_value": "250102_030000",
+    "end_condition": "DATE",
+    "end_condition_value": "260706_030000"
+  },
+  {
+    "id": "schedule_chaos_01",
+    "start_condition": "DATE",
+    "start_condition_value": "250818_030000",
+    "end_condition": "DATE",
+    "end_condition_value": "2501231_030000"
+  }
+]

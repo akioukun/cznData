@@ -1,0 +1,499 @@
+[
+  {
+    "id": "combatant_attack",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[attack_01,attack_02,attack_03]",
+    "collapse_link_char_voice_id": "collapse_combatant_all",
+    "fmod_event_collapse": "[collapse_attack_01,collapse_attack_02]"
+  },
+  {
+    "id": "combatant_defense",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[defense_01,defense_02]",
+    "collapse_link_char_voice_id": "collapse_combatant_all",
+    "fmod_event_collapse": "[collapse_attack_01,collapse_attack_02]"
+  },
+  {
+    "id": "combatant_buff",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[buff_01,buff_02]",
+    "collapse_link_char_voice_id": "collapse_combatant_all",
+    "fmod_event_collapse": "[collapse_attack_01,collapse_attack_02]"
+  },
+  {
+    "id": "combatant_debuff",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[skill_01,skill_02]",
+    "collapse_link_char_voice_id": "collapse_combatant_all",
+    "fmod_event_collapse": "[collapse_attack_01,collapse_attack_02]"
+  },
+  {
+    "id": "combatant_b_idle",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[idle_01,idle_02]",
+    "collapse_link_char_voice_id": "collapse_combatant_b_idle",
+    "fmod_event_collapse": "[collapse_idle_01,collapse_idle_02]"
+  },
+  {
+    "id": "combatant_camp_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[camp_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_captain_call_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[captain_call_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_collapse_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[collapse_01]",
+    "collapse_link_char_voice_id": "collapse_combatant_voice_01",
+    "fmod_event_collapse": "[collapse_01]"
+  },
+  {
+    "id": "combatant_collapse_02",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[collapse_02]",
+    "collapse_link_char_voice_id": "collapse_combatant_voice_02",
+    "fmod_event_collapse": "[collapse_02]"
+  },
+  {
+    "id": "combatant_collapse_dead",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[death_collapse_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_cut_in_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[skill_cutin_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_death",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[death_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_gacha_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[gacha_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_growth_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[growth_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_growth_02",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[growth_02]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_hit",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[hit_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_lobby_enter_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[lobby_enter_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_manage_enter_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[manage_enter_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_small_talk",
+    "voice_array_type": "VOICE_ARRAY_RANDOM_ONCE",
+    "fmod_event": "[small_talk_01,small_talk_02,small_talk_03,small_talk_04]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_small_talk_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[small_talk_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_small_talk_02",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[small_talk_02]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_small_talk_03",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[small_talk_03]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_small_talk_04",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[small_talk_04]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_stage_enter_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[stage_enter_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_stage_fail_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[stage_fail_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_stage_success_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[stage_success_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_stress_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[stress_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_stress_02",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[stress_02]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_team_join_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[team_join_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_title_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[title]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_turn_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[turn_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "collapse_combatant_all",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[collapse_attack_01,collapse_attack_02]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[collapse_attack_01,collapse_attack_02]"
+  },
+  {
+    "id": "collapse_combatant_b_idle",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[collapse_idle_01,collapse_idle_02]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[collapse_idle_01,collapse_idle_02]"
+  },
+  {
+    "id": "collapse_combatant_voice_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[collapse_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[collapse_01]"
+  },
+  {
+    "id": "collapse_combatant_voice_02",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[collapse_02]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[collapse_02]"
+  },
+  {
+    "id": "s_skill_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[skill_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_unique_all_attack",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[skill_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_unique_buff",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[skill_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_unique_debuff",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[skill_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_camp_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[camp_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_captain_call_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[captain_call_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_cut_in_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[skill_cutin_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_gacha_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[gacha_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_growth_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[growth_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_growth_02",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[growth_02]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_lobby_enter_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[lobby_enter_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_manage_enter_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[manage_enter_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_small_talk",
+    "voice_array_type": "VOICE_ARRAY_RANDOM_ONCE",
+    "fmod_event": "[small_talk_01,small_talk_02,small_talk_03,small_talk_04]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_small_talk_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[small_talk_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_small_talk_02",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[small_talk_02]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_small_talk_03",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[small_talk_03]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_small_talk_04",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[small_talk_04]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_stage_enter_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[stage_enter_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_stage_fail_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[stage_fail_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_stage_success_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[stage_success_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_team_join_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[team_join_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_title_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[title]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_begin_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[begin_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_begin_02",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[begin_02]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_begin_03",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[begin_03]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_break_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[break_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_critical_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[critical_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_cheer_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[cheer_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_crisis_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[crisis_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_warning_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[warning_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_clear_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[clear_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_over_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[over_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_unique_technical_attack",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[skill_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_unique_strong_attack",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[skill_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "s_unique_strong_defense",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[skill_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  },
+  {
+    "id": "combatant_cut_in_collapse_01",
+    "voice_array_type": "VOICE_ARRAY_ORDER",
+    "fmod_event": "[skill_collapse_01]",
+    "collapse_link_char_voice_id": "none",
+    "fmod_event_collapse": "[]"
+  }
+]

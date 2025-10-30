@@ -1,0 +1,34 @@
+[
+  {
+    "id": "subscription_1",
+    "content_desc": "shop_schedule@content_desc@subscription_1",
+    "start_time": "250901",
+    "start_hour": "0300",
+    "end_time": "991231",
+    "end_hour": "0300"
+  },
+  {
+    "id": "pick_up_251015",
+    "content_desc": "shop_schedule@content_desc@pick_up_251015",
+    "start_time": "250901",
+    "start_hour": "0300",
+    "end_time": "251112",
+    "end_hour": "0300"
+  },
+  {
+    "id": "pick_up_251105",
+    "content_desc": "shop_schedule@content_desc@pick_up_251105",
+    "start_time": "251112",
+    "start_hour": "1100",
+    "end_time": "251203",
+    "end_hour": "0300"
+  },
+  {
+    "id": "pick_up_251126",
+    "content_desc": "shop_schedule@content_desc@pick_up_251126",
+    "start_time": "251203",
+    "start_hour": "1100",
+    "end_time": "251224",
+    "end_hour": "0300"
+  }
+]

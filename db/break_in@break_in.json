@@ -1,0 +1,12 @@
+[
+  {
+    "id": "bi_0001",
+    "link_battle_id": "[base_00242,base_00243]",
+    "area": "[1,2]",
+    "ratio": "[1,1]",
+    "break_in_first_spot": "5",
+    "break_in_col_cnt_revise": "[7]",
+    "break_in_ck_fail_revise": "1",
+    "break_in_max_cnt": "1"
+  }
+]

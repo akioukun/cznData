@@ -1,0 +1,362 @@
+[
+  {
+    "id": "1033_1",
+    "link_cs_id": "cs01_0466",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "WITH_NUM",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1033",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1049_1",
+    "link_cs_id": "cs01_0521",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "QUEST_0_TRIPLE",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1049_0_{0}",
+    "icon_extend": "[on,off]"
+  },
+  {
+    "id": "1049_2",
+    "link_cs_id": "cs01_0525",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "QUEST_0_TRIPLE",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1049_0_{0}",
+    "icon_extend": "[on,off]"
+  },
+  {
+    "id": "1049_3",
+    "link_cs_id": "cs01_0529",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "QUEST_0_TRIPLE",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1049_0_{0}",
+    "icon_extend": "[on,off]"
+  },
+  {
+    "id": "1049_4",
+    "link_cs_id": "cs01_0522",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "QUEST_1_TRIPLE",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1049_1_{0}",
+    "icon_extend": "[on,off]"
+  },
+  {
+    "id": "1049_5",
+    "link_cs_id": "cs01_0526",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "QUEST_1_TRIPLE",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1049_1_{0}",
+    "icon_extend": "[on,off]"
+  },
+  {
+    "id": "1049_6",
+    "link_cs_id": "cs01_0530",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "QUEST_1_TRIPLE",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1049_1_{0}",
+    "icon_extend": "[on,off]"
+  },
+  {
+    "id": "1049_7",
+    "link_cs_id": "cs01_0523",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "QUEST_STRAIGHT",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1049_{0}",
+    "icon_extend": "[0_on,0_off,1_on,1_off,2_on,2_off]"
+  },
+  {
+    "id": "1049_8",
+    "link_cs_id": "cs01_0527",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "QUEST_STRAIGHT",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1049_{0}",
+    "icon_extend": "[0_on,0_off,1_on,1_off,2_on,2_off]"
+  },
+  {
+    "id": "1049_9",
+    "link_cs_id": "cs01_0531",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "QUEST_STRAIGHT",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1049_{0}",
+    "icon_extend": "[0_on,0_off,1_on,1_off,2_on,2_off]"
+  },
+  {
+    "id": "1049_10",
+    "link_cs_id": "cs01_0524",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "QUEST_FULLHOUSE",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1049_p_{0}",
+    "icon_extend": "[on,off]"
+  },
+  {
+    "id": "1049_11",
+    "link_cs_id": "cs01_0528",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "QUEST_FULLHOUSE",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1049_p_{0}",
+    "icon_extend": "[on,off]"
+  },
+  {
+    "id": "1049_12",
+    "link_cs_id": "cs01_0532",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "QUEST_FULLHOUSE",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1049_p_{0}",
+    "icon_extend": "[on,off]"
+  },
+  {
+    "id": "1050_1",
+    "link_cs_id": "cs01_0152",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "WITH_NUM",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1050",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1050_2",
+    "link_cs_id": "cs01_0227",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "WITH_NUM",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1050",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1050_3",
+    "link_cs_id": "cs01_0241",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "WITH_NUM",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1050",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1055_1",
+    "link_cs_id": "cs01_0204",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "WITH_NUM",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1055",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1055_2",
+    "link_cs_id": "cs01_0205",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "WITH_NUM",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1055",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1055_3",
+    "link_cs_id": "cs01_0487",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "WITH_NUM",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1055",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1055_4",
+    "link_cs_id": "cs01_0488",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "WITH_NUM",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1055",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1062_1",
+    "link_cs_id": "cs06_0024",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "ICON_ONLY",
+    "show_icon_max": "3",
+    "icon": "icon_char_uniq_1062",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1062_2",
+    "link_cs_id": "cs06_0025",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "ICON_ONLY",
+    "show_icon_max": "3",
+    "icon": "icon_char_uniq_1062",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1062_3",
+    "link_cs_id": "cs06_0026",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "ICON_ONLY",
+    "show_icon_max": "3",
+    "icon": "icon_char_uniq_1062",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1040_1",
+    "link_cs_id": "cs06_0054",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "ICON_ONLY",
+    "show_icon_max": "3",
+    "icon": "icon_char_uniq_1040",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1043_1",
+    "link_cs_id": "cs01_0508",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "WITH_NUM",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1043",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1018_1",
+    "link_cs_id": "cs01_0185",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "ICON_ONLY",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1018",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1008_1",
+    "link_cs_id": "cs01_0552",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "ICON_ONLY",
+    "show_icon_max": "3",
+    "icon": "icon_char_uniq_1008",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1018",
+    "link_cs_id": "none",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "ICON_ONLY",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1018_off",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1033",
+    "link_cs_id": "none",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "WITH_NUM",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1033_off",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1050",
+    "link_cs_id": "none",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "WITH_NUM",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1050_off",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1055",
+    "link_cs_id": "none",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "WITH_NUM",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1055_off",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1062",
+    "link_cs_id": "none",
+    "link_init_unique_ui_id": "1062_limit",
+    "show_icon_type": "ICON_ONLY",
+    "show_icon_max": "3",
+    "icon": "icon_char_uniq_1062_off",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1040",
+    "link_cs_id": "none",
+    "link_init_unique_ui_id": "1040_limit",
+    "show_icon_type": "ICON_ONLY",
+    "show_icon_max": "3",
+    "icon": "icon_char_uniq_1040_off",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1043",
+    "link_cs_id": "none",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "WITH_NUM",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1043_off",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1008",
+    "link_cs_id": "none",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "ICON_ONLY",
+    "show_icon_max": "3",
+    "icon": "icon_char_uniq_1008_off",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1039",
+    "link_cs_id": "cs01_0455",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "ICON_ONLY_CS_MAX",
+    "show_icon_max": "-1",
+    "icon": "icon_char_uniq_1039",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1017_1",
+    "link_cs_id": "cs01_0591",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "WITH_NUM",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1017",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1017",
+    "link_cs_id": "none",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "WITH_NUM",
+    "show_icon_max": "1",
+    "icon": "icon_char_uniq_1017_off",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1003",
+    "link_cs_id": "none",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "ICON_ONLY",
+    "show_icon_max": "5",
+    "icon": "icon_char_uniq_1003_off",
+    "icon_extend": "[]"
+  },
+  {
+    "id": "1003_1",
+    "link_cs_id": "cs00_0252",
+    "link_init_unique_ui_id": "none",
+    "show_icon_type": "ICON_ONLY",
+    "show_icon_max": "5",
+    "icon": "icon_char_uniq_1003",
+    "icon_extend": "[]"
+  }
+]

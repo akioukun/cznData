@@ -1,0 +1,152 @@
+[
+  {
+    "id": "cs00_0004",
+    "cs_preview_type": "PREVIEW_DAMAGE",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "cs00_0004"
+  },
+  {
+    "id": "cs00_0010",
+    "cs_preview_type": "PREVIEW_SHIELD",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "cs00_0010"
+  },
+  {
+    "id": "cs00_0055",
+    "cs_preview_type": "PREVIEW_PAIN_REFRESH",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "cs00_0055"
+  },
+  {
+    "id": "cs00_0056",
+    "cs_preview_type": "PREVIEW_PAIN_REFRESH",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "cs00_0056"
+  },
+  {
+    "id": "cs00_0060",
+    "cs_preview_type": "PREVIEW_DAMAGE",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "cs00_0060"
+  },
+  {
+    "id": "cs00_0077",
+    "cs_preview_type": "PREVIEW_DAMAGE",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "cs00_0077"
+  },
+  {
+    "id": "cs00_0049",
+    "cs_preview_type": "PREVIEW_DAMAGE",
+    "cs_type": "CS_TYPE_CARD_CS",
+    "link_cs_id": "cs00_0049"
+  },
+  {
+    "id": "eq_p_inv_004_01",
+    "cs_preview_type": "PREVIEW_SHIELD",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "eq_p_inv_004_01"
+  },
+  {
+    "id": "cs00_0076",
+    "cs_preview_type": "PREVIEW_SHIELD",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "cs00_0076"
+  },
+  {
+    "id": "cs01_0095",
+    "cs_preview_type": "PREVIEW_SHIELD",
+    "cs_type": "CS_TYPE_CARD_CS",
+    "link_cs_id": "cs01_0095"
+  },
+  {
+    "id": "cs01_0048",
+    "cs_preview_type": "PREVIEW_ATTACK",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "cs01_0048"
+  },
+  {
+    "id": "cs01_0049",
+    "cs_preview_type": "PREVIEW_ATTACK",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "cs01_0049"
+  },
+  {
+    "id": "cs01_0124",
+    "cs_preview_type": "PREVIEW_HAND_COUNT_SHIELD_IN_CLIENT",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "cs01_0124"
+  },
+  {
+    "id": "cs01_0082",
+    "cs_preview_type": "PREVIEW_HAND_COUNT_SHIELD_IN_CLIENT",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "cs01_0082"
+  },
+  {
+    "id": "cs01_0161",
+    "cs_preview_type": "PREVIEW_DAMAGE",
+    "cs_type": "CS_TYPE_CARD_CS",
+    "link_cs_id": "cs01_0161"
+  },
+  {
+    "id": "cs02_0126",
+    "cs_preview_type": "PREVIEW_ATTACK",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "cs02_0126"
+  },
+  {
+    "id": "20026_c2_lv1_01",
+    "cs_preview_type": "PREVIEW_DAMAGE",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "20026_c2_lv1_01"
+  },
+  {
+    "id": "20026_c2_lv2_01",
+    "cs_preview_type": "PREVIEW_DAMAGE",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "20026_c2_lv2_01"
+  },
+  {
+    "id": "20026_c2_lv3_01",
+    "cs_preview_type": "PREVIEW_DAMAGE",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "20026_c2_lv3_01"
+  },
+  {
+    "id": "20026_c2_lv4_01",
+    "cs_preview_type": "PREVIEW_DAMAGE",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "20026_c2_lv4_01"
+  },
+  {
+    "id": "20026_c2_lv5_01",
+    "cs_preview_type": "PREVIEW_DAMAGE",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "20026_c2_lv5_01"
+  },
+  {
+    "id": "cs00_0051",
+    "cs_preview_type": "PREVIEW_DAMAGE",
+    "cs_type": "CS_TYPE_CARD_CS",
+    "link_cs_id": "cs00_0051"
+  },
+  {
+    "id": "cs00_0215",
+    "cs_preview_type": "PREVIEW_SHIELD",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "cs00_0215"
+  },
+  {
+    "id": "eq_pub_020_01",
+    "cs_preview_type": "PREVIEW_SHIELD_WHEN_HAVE_NO_SHIELD",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "eq_pub_020_01"
+  },
+  {
+    "id": "eq_nih_009_02",
+    "cs_preview_type": "PREVIEW_SHIELD",
+    "cs_type": "CS_TYPE_UNIT_CS",
+    "link_cs_id": "eq_nih_009_02"
+  }
+]

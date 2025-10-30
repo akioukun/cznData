@@ -1,0 +1,58 @@
+[
+  {
+    "id": "disaster_s01_01",
+    "day": "1",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "50",
+    "new_img": "event/img_disaster_preview_news_1",
+    "news_text": "event_disaster_preview@news_text@disaster_s01_01"
+  },
+  {
+    "id": "disaster_s01_02",
+    "day": "2",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "50",
+    "new_img": "event/img_disaster_preview_news_2",
+    "news_text": "event_disaster_preview@news_text@disaster_s01_02"
+  },
+  {
+    "id": "disaster_s01_03",
+    "day": "3",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "50",
+    "new_img": "event/img_disaster_preview_news_3",
+    "news_text": "event_disaster_preview@news_text@disaster_s01_03"
+  },
+  {
+    "id": "disaster_s01_04",
+    "day": "4",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "50",
+    "new_img": "event/img_disaster_preview_news_4",
+    "news_text": "event_disaster_preview@news_text@disaster_s01_04"
+  },
+  {
+    "id": "disaster_s01_05",
+    "day": "5",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "50",
+    "new_img": "event/img_disaster_preview_news_5",
+    "news_text": "event_disaster_preview@news_text@disaster_s01_05"
+  },
+  {
+    "id": "disaster_s01_06",
+    "day": "6",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "50",
+    "new_img": "event/img_disaster_preview_news_6",
+    "news_text": "event_disaster_preview@news_text@disaster_s01_06"
+  },
+  {
+    "id": "disaster_s01_07",
+    "day": "7",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "50",
+    "new_img": "event/img_disaster_preview_news_7",
+    "news_text": "event_disaster_preview@news_text@disaster_s01_07"
+  }
+]

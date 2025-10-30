@@ -1,0 +1,82 @@
+[
+  {
+    "id": "disaster_s01_rank_01_01",
+    "link_disaster_boss_rank_define_id": "disaster_s01_rank_01",
+    "difficulty_level": "NONE",
+    "level": "1",
+    "link_tier_monster_stat_id": "30",
+    "link_powerstep_define_id": "109",
+    "link_unlock_condition_state_id": "[account_title_01]",
+    "turn_start_stress": "3"
+  },
+  {
+    "id": "disaster_s01_rank_01_02",
+    "link_disaster_boss_rank_define_id": "disaster_s01_rank_01",
+    "difficulty_level": "NONE",
+    "level": "2",
+    "link_tier_monster_stat_id": "40",
+    "link_powerstep_define_id": "127",
+    "link_unlock_condition_state_id": "[account_title_02]",
+    "turn_start_stress": "3"
+  },
+  {
+    "id": "disaster_s01_rank_01_03",
+    "link_disaster_boss_rank_define_id": "disaster_s01_rank_01",
+    "difficulty_level": "NONE",
+    "level": "3",
+    "link_tier_monster_stat_id": "50",
+    "link_powerstep_define_id": "144",
+    "link_unlock_condition_state_id": "[account_title_03]",
+    "turn_start_stress": "3"
+  },
+  {
+    "id": "disaster_s01_rank_01_04",
+    "link_disaster_boss_rank_define_id": "disaster_s01_rank_01",
+    "difficulty_level": "NONE",
+    "level": "4",
+    "link_tier_monster_stat_id": "60",
+    "link_powerstep_define_id": "161",
+    "link_unlock_condition_state_id": "[account_title_04]",
+    "turn_start_stress": "3"
+  },
+  {
+    "id": "disaster_s01_rank_02_01",
+    "link_disaster_boss_rank_define_id": "disaster_s01_rank_02",
+    "difficulty_level": "NONE",
+    "level": "1",
+    "link_tier_monster_stat_id": "30",
+    "link_powerstep_define_id": "109",
+    "link_unlock_condition_state_id": "[account_title_01]",
+    "turn_start_stress": "3"
+  },
+  {
+    "id": "disaster_s01_rank_02_02",
+    "link_disaster_boss_rank_define_id": "disaster_s01_rank_02",
+    "difficulty_level": "NONE",
+    "level": "2",
+    "link_tier_monster_stat_id": "40",
+    "link_powerstep_define_id": "127",
+    "link_unlock_condition_state_id": "[account_title_02]",
+    "turn_start_stress": "3"
+  },
+  {
+    "id": "disaster_s01_rank_02_03",
+    "link_disaster_boss_rank_define_id": "disaster_s01_rank_02",
+    "difficulty_level": "NONE",
+    "level": "3",
+    "link_tier_monster_stat_id": "50",
+    "link_powerstep_define_id": "144",
+    "link_unlock_condition_state_id": "[account_title_03]",
+    "turn_start_stress": "3"
+  },
+  {
+    "id": "disaster_s01_rank_02_04",
+    "link_disaster_boss_rank_define_id": "disaster_s01_rank_02",
+    "difficulty_level": "NONE",
+    "level": "4",
+    "link_tier_monster_stat_id": "60",
+    "link_powerstep_define_id": "161",
+    "link_unlock_condition_state_id": "[account_title_04]",
+    "turn_start_stress": "3"
+  }
+]

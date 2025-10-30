@@ -1,0 +1,44 @@
+[
+  {
+    "id": "speech_town_1071_01",
+    "link_char_base_id": "1071",
+    "type": "ENTER",
+    "text_1": "speech@text_1@speech_town_1071_01",
+    "face_1": "smile",
+    "sound_effect_1": "none",
+    "text_2": "speech@text_2@speech_town_1071_01",
+    "face_2": "smile",
+    "sound_effect_2": "none",
+    "text_3": "speech@text_3@speech_town_1071_01",
+    "face_3": "smile",
+    "sound_effect_3": "none"
+  },
+  {
+    "id": "speech_town_1071_02",
+    "link_char_base_id": "1071",
+    "type": "BUY",
+    "text_1": "speech@text_1@speech_town_1071_02",
+    "face_1": "special",
+    "sound_effect_1": "none",
+    "text_2": "speech@text_2@speech_town_1071_02",
+    "face_2": "special",
+    "sound_effect_2": "none",
+    "text_3": "speech@text_3@speech_town_1071_02",
+    "face_3": "special",
+    "sound_effect_3": "none"
+  },
+  {
+    "id": "speech_town_1071_03",
+    "link_char_base_id": "1071",
+    "type": "WAIT",
+    "text_1": "speech@text_1@speech_town_1071_03",
+    "face_1": "normal",
+    "sound_effect_1": "none",
+    "text_2": "speech@text_2@speech_town_1071_03",
+    "face_2": "normal",
+    "sound_effect_2": "none",
+    "text_3": "speech@text_3@speech_town_1071_03",
+    "face_3": "normal",
+    "sound_effect_3": "none"
+  }
+]

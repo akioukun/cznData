@@ -1,0 +1,605 @@
+[
+  {
+    "id": "currency_define_001",
+    "scheme": "currency_define",
+    "enum_column": "type",
+    "enum": "NONE",
+    "multiple_column": "multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "currency_define_002",
+    "scheme": "currency_define",
+    "enum_column": "type",
+    "enum": "ITEM",
+    "multiple_column": "multiple_link",
+    "multiple_target_scheme": "item",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "currency_define_003",
+    "scheme": "currency_define",
+    "enum_column": "type",
+    "enum": "RELIC",
+    "multiple_column": "multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "currency_define_004",
+    "scheme": "currency_define",
+    "enum_column": "type",
+    "enum": "STAGE_PARAMETER",
+    "multiple_column": "multiple_link",
+    "multiple_target_scheme": "stage_parameter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "piece_set_option_001",
+    "scheme": "piece_set_option",
+    "enum_column": "set2_type",
+    "enum": "SET_TYPE_STAT",
+    "multiple_column": "set2_option_multiple_link",
+    "multiple_target_scheme": "stat_list",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "piece_set_option_002",
+    "scheme": "piece_set_option",
+    "enum_column": "set4_type",
+    "enum": "SET_TYPE_STAT",
+    "multiple_column": "set4_option_multiple_link",
+    "multiple_target_scheme": "stat_list",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "piece_set_option_003",
+    "scheme": "piece_set_option",
+    "enum_column": "set6_type",
+    "enum": "SET_TYPE_STAT",
+    "multiple_column": "set6_option_multiple_link",
+    "multiple_target_scheme": "stat_list",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "piece_set_option_004",
+    "scheme": "piece_set_option",
+    "enum_column": "set2_type",
+    "enum": "SET_TYPE_CS",
+    "multiple_column": "set2_option_multiple_link",
+    "multiple_target_scheme": "cs",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "piece_set_option_005",
+    "scheme": "piece_set_option",
+    "enum_column": "set4_type",
+    "enum": "SET_TYPE_CS",
+    "multiple_column": "set4_option_multiple_link",
+    "multiple_target_scheme": "cs",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "piece_set_option_006",
+    "scheme": "piece_set_option",
+    "enum_column": "set6_type",
+    "enum": "SET_TYPE_CS",
+    "multiple_column": "set6_option_multiple_link",
+    "multiple_target_scheme": "cs",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "piece_set_option_007",
+    "scheme": "piece_set_option",
+    "enum_column": "set2_type",
+    "enum": "SET_TYPE_NB_EFF",
+    "multiple_column": "set2_option_multiple_link",
+    "multiple_target_scheme": "nb_eff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "piece_set_option_008",
+    "scheme": "piece_set_option",
+    "enum_column": "set4_type",
+    "enum": "SET_TYPE_NB_EFF",
+    "multiple_column": "set4_option_multiple_link",
+    "multiple_target_scheme": "nb_eff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "piece_set_option_009",
+    "scheme": "piece_set_option",
+    "enum_column": "set6_type",
+    "enum": "SET_TYPE_NB_EFF",
+    "multiple_column": "set6_option_multiple_link",
+    "multiple_target_scheme": "nb_eff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "piece_set_option_010",
+    "scheme": "piece_set_option",
+    "enum_column": "set2_type",
+    "enum": "SET_TYPE_TEAM_STAT",
+    "multiple_column": "set2_option_multiple_link",
+    "multiple_target_scheme": "stat_list",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "piece_set_option_011",
+    "scheme": "piece_set_option",
+    "enum_column": "set4_type",
+    "enum": "SET_TYPE_TEAM_STAT",
+    "multiple_column": "set4_option_multiple_link",
+    "multiple_target_scheme": "stat_list",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "piece_set_option_012",
+    "scheme": "piece_set_option",
+    "enum_column": "set6_type",
+    "enum": "SET_TYPE_TEAM_STAT",
+    "multiple_column": "set6_option_multiple_link",
+    "multiple_target_scheme": "stat_list",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "short_cut_001",
+    "scheme": "shortcut",
+    "enum_column": "shortcut_type",
+    "enum": "SHORTCUT_STORY_MAP_CHAOS",
+    "multiple_column": "multiple_link",
+    "multiple_target_scheme": "story_map_chapter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "short_cut_002",
+    "scheme": "shortcut",
+    "enum_column": "shortcut_type",
+    "enum": "SHORTCUT_EVENT",
+    "multiple_column": "multiple_link",
+    "multiple_target_scheme": "event",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_001",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "MAIN_QUEST_CLEAR",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "quest_system",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_002",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "KEY_QUEST_CLEAR",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "quest_system",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_003",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "EVENT_QUEST_CLEAR",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "quest_system",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_004",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "CHAOS_LEVEL",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "unlock_cond_005",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "ACCOUNT_LEVEL",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "unlock_cond_007",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "STORY_CLEAR",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "story_map_node",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_008",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "STORY_CHOICE_1",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "story",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_009",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "STORY_CHOICE_2",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "story",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_010",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "STORY_CHOICE_3",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "story",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_011",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "FRIENDSHIP_STORY_CLEAR",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "story",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_012",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "ACHIEVEMENT_COMPLETE",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "achievement",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_013",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "TUTORIAL_OUTGAME",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "tutorial_outgame",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_014",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "ACCUMULATE_CONDITION_COUNT",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "accumulate_condition",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_015",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "FRIENDSHIP_LEVEL_2",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "char_base",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_016",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "FRIENDSHIP_LEVEL_5",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "char_base",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_017",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "TUTORIAL_QUEST_CLEAR",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "quest_system",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_018",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "ENCOUNTER_OPTION_EFF_CHECK",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "encounter_option_eff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_019",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "TRAUMA_ENCOUNTER_OPTION_EFF_CHECK",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "trauma_code",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_021",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "TRAUMA_ENCOUNTER_OPTION_EFF_CHECK",
+    "multiple_column": "condition_detail_multiple_link",
+    "multiple_target_scheme": "encounter_option_eff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_022",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "TRAUMA_STORY_CLEAR",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "story_map_node",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_023",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "TRAUMA_STORY_CLEAR",
+    "multiple_column": "condition_detail_multiple_link",
+    "multiple_target_scheme": "trauma_code",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_024",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "TRAUMA_EVENT_STORY_CLEAR",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "story_map_node",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_025",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "TRAUMA_EVENT_STORY_CLEAR",
+    "multiple_column": "condition_detail_multiple_link",
+    "multiple_target_scheme": "event_trauma_code",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_026",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "TRAUMA_SCHEDULE_CLEAR",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "trauma_code_schedule",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_030",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "PLAY_DTMODE",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "unlock_cond_031",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "FRIENDSHIP_LEVEL",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "char_base",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_032",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "GET_LIVE_EVENT_ANY",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "unlock_cond_033",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "SEASON_PASS_BUY_PREMIUM",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "season_pass",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_034",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "SIMULATION_CONTENT_LIST_CLEAR",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "simulation_content_list",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_035",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "OUTGAME_CONDITION_CLEAR",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "outgame_condition",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_036",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "TRAUMA_CODE_ACHIEVEMENT_COMPLETE",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "trauma_code",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_037",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "ENTER_STAGE_COMPONENT",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "stage_component",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_038",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "TOWN_STORY_VISIT_CLEAR",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "town_story_visit",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_041",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "ZERO_ORB_CHAOS_LEVEL",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "zero_orb_chaos_level",
+    "multiple_target_column": "chaos_level"
+  },
+  {
+    "id": "unlock_cond_043",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "ZERO_ORB_ACHIEVEMENT_CLEAR",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "zero_orb_achievement",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_045",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "ITEM_STYLE_OWNED",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "item",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_046",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "EMBODY_CHAOS_CLEAR",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "embody_chaos_list",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_047",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "STORY_CLEAR",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "story_map_node",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_048",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "STORY_CHAOS_FIND",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "story_map_node",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_049",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "DISASTER_CHAOS_CLEAR",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "disaster_season",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_051",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "DISASTER_CHAOS_CLEAR",
+    "multiple_column": "condition_detail_multiple_link",
+    "multiple_target_scheme": "disaster_chaos_list",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_053",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "DISASTER_PENALTY_CLEAR_COUNT",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "disaster_season",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_054",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "DISASTER_PENALTY_CLEAR_COUNT",
+    "multiple_column": "condition_detail_multiple_link",
+    "multiple_target_scheme": "disaster_boss_penalty_define",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_055",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "ACTIVE_ALL_ZERO_ORB_SKILL_BUNDLE",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "zero_orb_skill_bundle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_056",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "TOWN_POLICY_HIDE",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "town_hide",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_057",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "DISASTER_CHAOS_CLEAR_ANYTHING",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "disaster_season",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_058",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "DISASTER_CHAOS_CLEAR_ANYTHING",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "disaster_season",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_059",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "DISASTER_CHAOS_CLEAR_ANYTHING",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "disaster_season",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "unlock_cond_061",
+    "scheme": "unlock_condition_state",
+    "enum_column": "condition_type",
+    "enum": "CHAOS_PLAY_ONCE",
+    "multiple_column": "condition_multiple_link",
+    "multiple_target_scheme": "chaos",
+    "multiple_target_column": "id"
+  }
+]

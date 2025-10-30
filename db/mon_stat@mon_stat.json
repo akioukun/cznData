@@ -1,0 +1,4685 @@
+[
+  {
+    "id": "test_normal",
+    "stat_atk": "20",
+    "stat_def": "20",
+    "stat_hp": "357",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "test_hard",
+    "stat_atk": "28",
+    "stat_def": "28",
+    "stat_hp": "500",
+    "dmg_decrease_rate": "1"
+  },
+  {
+    "id": "test_nightmare",
+    "stat_atk": "39",
+    "stat_def": "39",
+    "stat_hp": "700",
+    "dmg_decrease_rate": "1"
+  },
+  {
+    "id": "tutorial",
+    "stat_atk": "130",
+    "stat_def": "52",
+    "stat_hp": "352.3",
+    "dmg_decrease_rate": "0.3955"
+  },
+  {
+    "id": "stat_131",
+    "stat_atk": "73.63",
+    "stat_def": "73.23",
+    "stat_hp": "1098.53",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_132",
+    "stat_atk": "73.93",
+    "stat_def": "73.55",
+    "stat_hp": "1103.37",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_133",
+    "stat_atk": "74.23",
+    "stat_def": "73.88",
+    "stat_hp": "1108.2",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_134",
+    "stat_atk": "74.53",
+    "stat_def": "74.2",
+    "stat_hp": "1113.04",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_135",
+    "stat_atk": "74.84",
+    "stat_def": "74.52",
+    "stat_hp": "1117.88",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_136",
+    "stat_atk": "75.14",
+    "stat_def": "74.84",
+    "stat_hp": "1122.71",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_137",
+    "stat_atk": "75.44",
+    "stat_def": "75.16",
+    "stat_hp": "1127.55",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_138",
+    "stat_atk": "75.75",
+    "stat_def": "75.49",
+    "stat_hp": "1132.39",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_139",
+    "stat_atk": "76.05",
+    "stat_def": "75.81",
+    "stat_hp": "1137.23",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_140",
+    "stat_atk": "76.35",
+    "stat_def": "76.13",
+    "stat_hp": "1142.06",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_141",
+    "stat_atk": "76.65",
+    "stat_def": "76.45",
+    "stat_hp": "1146.9",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_142",
+    "stat_atk": "76.96",
+    "stat_def": "76.78",
+    "stat_hp": "1151.74",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_143",
+    "stat_atk": "77.26",
+    "stat_def": "77.1",
+    "stat_hp": "1156.57",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_144",
+    "stat_atk": "77.56",
+    "stat_def": "77.42",
+    "stat_hp": "1161.41",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_145",
+    "stat_atk": "77.86",
+    "stat_def": "77.74",
+    "stat_hp": "1166.25",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_146",
+    "stat_atk": "78.17",
+    "stat_def": "78.07",
+    "stat_hp": "1171.08",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_147",
+    "stat_atk": "78.47",
+    "stat_def": "78.39",
+    "stat_hp": "1175.92",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_148",
+    "stat_atk": "78.77",
+    "stat_def": "78.71",
+    "stat_hp": "1180.76",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_149",
+    "stat_atk": "79.07",
+    "stat_def": "79.03",
+    "stat_hp": "1185.6",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_150",
+    "stat_atk": "79.38",
+    "stat_def": "79.36",
+    "stat_hp": "1190.43",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_151",
+    "stat_atk": "89.05",
+    "stat_def": "89.05",
+    "stat_hp": "1335.89",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_152",
+    "stat_atk": "91.99",
+    "stat_def": "91.99",
+    "stat_hp": "1379.9",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_153",
+    "stat_atk": "94.92",
+    "stat_def": "94.92",
+    "stat_hp": "1423.9",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_154",
+    "stat_atk": "97.85",
+    "stat_def": "97.85",
+    "stat_hp": "1467.91",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_155",
+    "stat_atk": "100.79",
+    "stat_def": "100.79",
+    "stat_hp": "1511.92",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_156",
+    "stat_atk": "103.72",
+    "stat_def": "103.72",
+    "stat_hp": "1555.92",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_157",
+    "stat_atk": "106.66",
+    "stat_def": "106.66",
+    "stat_hp": "1599.93",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_158",
+    "stat_atk": "109.59",
+    "stat_def": "109.59",
+    "stat_hp": "1643.94",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_159",
+    "stat_atk": "112.52",
+    "stat_def": "112.52",
+    "stat_hp": "1687.94",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_160",
+    "stat_atk": "115.46",
+    "stat_def": "115.46",
+    "stat_hp": "1731.95",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_161",
+    "stat_atk": "118.39",
+    "stat_def": "118.39",
+    "stat_hp": "1775.95",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_162",
+    "stat_atk": "121.33",
+    "stat_def": "121.33",
+    "stat_hp": "1819.96",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_163",
+    "stat_atk": "124.26",
+    "stat_def": "124.26",
+    "stat_hp": "1863.97",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_164",
+    "stat_atk": "127.19",
+    "stat_def": "127.19",
+    "stat_hp": "1907.97",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_165",
+    "stat_atk": "130.13",
+    "stat_def": "130.13",
+    "stat_hp": "1951.98",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_166",
+    "stat_atk": "133.06",
+    "stat_def": "133.06",
+    "stat_hp": "1995.99",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_167",
+    "stat_atk": "136",
+    "stat_def": "136",
+    "stat_hp": "2039.99",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_168",
+    "stat_atk": "138.93",
+    "stat_def": "138.93",
+    "stat_hp": "2084",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_169",
+    "stat_atk": "141.86",
+    "stat_def": "141.86",
+    "stat_hp": "2128.01",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_170",
+    "stat_atk": "144.8",
+    "stat_def": "144.8",
+    "stat_hp": "2172.01",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_171",
+    "stat_atk": "147.73",
+    "stat_def": "147.73",
+    "stat_hp": "2216.02",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_172",
+    "stat_atk": "150.67",
+    "stat_def": "150.67",
+    "stat_hp": "2260.03",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_173",
+    "stat_atk": "153.6",
+    "stat_def": "153.6",
+    "stat_hp": "2304.03",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_174",
+    "stat_atk": "156.53",
+    "stat_def": "156.53",
+    "stat_hp": "2348.04",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_175",
+    "stat_atk": "159.47",
+    "stat_def": "159.47",
+    "stat_hp": "2392.05",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_176",
+    "stat_atk": "162.4",
+    "stat_def": "162.4",
+    "stat_hp": "2436.05",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_177",
+    "stat_atk": "165.34",
+    "stat_def": "165.34",
+    "stat_hp": "2480.06",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_178",
+    "stat_atk": "168.27",
+    "stat_def": "168.27",
+    "stat_hp": "2524.07",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_179",
+    "stat_atk": "171.2",
+    "stat_def": "171.2",
+    "stat_hp": "2568.07",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_180",
+    "stat_atk": "174.14",
+    "stat_def": "174.14",
+    "stat_hp": "2612.08",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "gold_7",
+    "stat_atk": "1183",
+    "stat_def": "459",
+    "stat_hp": "2574",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "gold_8",
+    "stat_atk": "1400",
+    "stat_def": "556",
+    "stat_hp": "3045",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "gold_9",
+    "stat_atk": "1632",
+    "stat_def": "662",
+    "stat_hp": "3557",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "gold_10",
+    "stat_atk": "1877",
+    "stat_def": "772",
+    "stat_hp": "4096",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "combat_exp_7",
+    "stat_atk": "566",
+    "stat_def": "220",
+    "stat_hp": "1233",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "combat_exp_8",
+    "stat_atk": "670",
+    "stat_def": "266",
+    "stat_hp": "1458",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "combat_exp_9",
+    "stat_atk": "782",
+    "stat_def": "317",
+    "stat_hp": "1703",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "combat_exp_10",
+    "stat_atk": "899",
+    "stat_def": "370",
+    "stat_hp": "1961",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "supporter_exp_7",
+    "stat_atk": "1183",
+    "stat_def": "459",
+    "stat_hp": "2574",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "supporter_exp_8",
+    "stat_atk": "1400",
+    "stat_def": "556",
+    "stat_hp": "3045",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "supporter_exp_9",
+    "stat_atk": "1632",
+    "stat_def": "662",
+    "stat_hp": "3557",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "supporter_exp_10",
+    "stat_atk": "1877",
+    "stat_def": "772",
+    "stat_hp": "4096",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "striker_7",
+    "stat_atk": "1183",
+    "stat_def": "459",
+    "stat_hp": "2574",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "striker_8",
+    "stat_atk": "1400",
+    "stat_def": "556",
+    "stat_hp": "3045",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "striker_9",
+    "stat_atk": "1632",
+    "stat_def": "662",
+    "stat_hp": "3557",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "striker_10",
+    "stat_atk": "1877",
+    "stat_def": "772",
+    "stat_hp": "4096",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "defender_7",
+    "stat_atk": "1183",
+    "stat_def": "459",
+    "stat_hp": "2574",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "defender_8",
+    "stat_atk": "1400",
+    "stat_def": "556",
+    "stat_hp": "3045",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "defender_9",
+    "stat_atk": "1632",
+    "stat_def": "662",
+    "stat_hp": "3557",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "defender_10",
+    "stat_atk": "1877",
+    "stat_def": "772",
+    "stat_hp": "4096",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "ranger_7",
+    "stat_atk": "1183",
+    "stat_def": "459",
+    "stat_hp": "2574",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "ranger_8",
+    "stat_atk": "1400",
+    "stat_def": "556",
+    "stat_hp": "3045",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "ranger_9",
+    "stat_atk": "1632",
+    "stat_def": "662",
+    "stat_hp": "3557",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "ranger_10",
+    "stat_atk": "1877",
+    "stat_def": "772",
+    "stat_hp": "4096",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "hunter_7",
+    "stat_atk": "1183",
+    "stat_def": "459",
+    "stat_hp": "2574",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "hunter_8",
+    "stat_atk": "1400",
+    "stat_def": "556",
+    "stat_hp": "3045",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "hunter_9",
+    "stat_atk": "1632",
+    "stat_def": "662",
+    "stat_hp": "3557",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "hunter_10",
+    "stat_atk": "1877",
+    "stat_def": "772",
+    "stat_hp": "4096",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "psionic_7",
+    "stat_atk": "1183",
+    "stat_def": "459",
+    "stat_hp": "2574",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "psionic_8",
+    "stat_atk": "1400",
+    "stat_def": "556",
+    "stat_hp": "3045",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "psionic_9",
+    "stat_atk": "1632",
+    "stat_def": "662",
+    "stat_hp": "3557",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "psionic_10",
+    "stat_atk": "1877",
+    "stat_def": "772",
+    "stat_hp": "4096",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "controller_7",
+    "stat_atk": "1183",
+    "stat_def": "459",
+    "stat_hp": "2574",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "controller_8",
+    "stat_atk": "1400",
+    "stat_def": "556",
+    "stat_hp": "3045",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "controller_9",
+    "stat_atk": "1632",
+    "stat_def": "662",
+    "stat_hp": "3557",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "controller_10",
+    "stat_atk": "1877",
+    "stat_def": "772",
+    "stat_hp": "4096",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "striker_s_7",
+    "stat_atk": "1183",
+    "stat_def": "459",
+    "stat_hp": "2574",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "striker_s_8",
+    "stat_atk": "1400",
+    "stat_def": "556",
+    "stat_hp": "3045",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "striker_s_9",
+    "stat_atk": "1632",
+    "stat_def": "662",
+    "stat_hp": "3557",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "striker_s_10",
+    "stat_atk": "1877",
+    "stat_def": "772",
+    "stat_hp": "4096",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "defender_s_7",
+    "stat_atk": "985",
+    "stat_def": "382",
+    "stat_hp": "2143",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "defender_s_8",
+    "stat_atk": "1165",
+    "stat_def": "463",
+    "stat_hp": "2535",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "defender_s_9",
+    "stat_atk": "1359",
+    "stat_def": "551",
+    "stat_hp": "2961",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "defender_s_10",
+    "stat_atk": "1563",
+    "stat_def": "643",
+    "stat_hp": "3410",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "ranger_s_7",
+    "stat_atk": "1183",
+    "stat_def": "459",
+    "stat_hp": "2574",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "ranger_s_8",
+    "stat_atk": "1400",
+    "stat_def": "556",
+    "stat_hp": "3045",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "ranger_s_9",
+    "stat_atk": "1632",
+    "stat_def": "662",
+    "stat_hp": "3557",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "ranger_s_10",
+    "stat_atk": "1877",
+    "stat_def": "772",
+    "stat_hp": "4096",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "hunter_s_7",
+    "stat_atk": "1183",
+    "stat_def": "459",
+    "stat_hp": "2574",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "hunter_s_8",
+    "stat_atk": "1400",
+    "stat_def": "556",
+    "stat_hp": "3045",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "hunter_s_9",
+    "stat_atk": "1632",
+    "stat_def": "662",
+    "stat_hp": "3557",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "hunter_s_10",
+    "stat_atk": "1877",
+    "stat_def": "772",
+    "stat_hp": "4096",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "psionic_s_7",
+    "stat_atk": "1183",
+    "stat_def": "459",
+    "stat_hp": "2574",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "psionic_s_8",
+    "stat_atk": "1400",
+    "stat_def": "556",
+    "stat_hp": "3045",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "psionic_s_9",
+    "stat_atk": "1632",
+    "stat_def": "662",
+    "stat_hp": "3557",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "psionic_s_10",
+    "stat_atk": "1877",
+    "stat_def": "772",
+    "stat_hp": "4096",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "controller_s_7",
+    "stat_atk": "1183",
+    "stat_def": "459",
+    "stat_hp": "2574",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "controller_s_8",
+    "stat_atk": "1400",
+    "stat_def": "556",
+    "stat_hp": "3045",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "controller_s_9",
+    "stat_atk": "1632",
+    "stat_def": "662",
+    "stat_hp": "3557",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "controller_s_10",
+    "stat_atk": "1877",
+    "stat_def": "772",
+    "stat_hp": "4096",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "red_7",
+    "stat_atk": "985",
+    "stat_def": "382",
+    "stat_hp": "2143",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "red_8",
+    "stat_atk": "1165",
+    "stat_def": "463",
+    "stat_hp": "2535",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "red_9",
+    "stat_atk": "1359",
+    "stat_def": "551",
+    "stat_hp": "2961",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "red_10",
+    "stat_atk": "1563",
+    "stat_def": "643",
+    "stat_hp": "3410",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "green_7",
+    "stat_atk": "985",
+    "stat_def": "382",
+    "stat_hp": "2143",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "green_8",
+    "stat_atk": "1165",
+    "stat_def": "463",
+    "stat_hp": "2535",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "green_9",
+    "stat_atk": "1359",
+    "stat_def": "551",
+    "stat_hp": "2961",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "green_10",
+    "stat_atk": "1563",
+    "stat_def": "643",
+    "stat_hp": "3410",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "orange_7",
+    "stat_atk": "985",
+    "stat_def": "382",
+    "stat_hp": "2143",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "orange_8",
+    "stat_atk": "1165",
+    "stat_def": "463",
+    "stat_hp": "2535",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "orange_9",
+    "stat_atk": "1359",
+    "stat_def": "551",
+    "stat_hp": "2961",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "orange_10",
+    "stat_atk": "1563",
+    "stat_def": "643",
+    "stat_hp": "3410",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "purple_7",
+    "stat_atk": "985",
+    "stat_def": "382",
+    "stat_hp": "2143",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "purple_8",
+    "stat_atk": "1165",
+    "stat_def": "463",
+    "stat_hp": "2535",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "purple_9",
+    "stat_atk": "1359",
+    "stat_def": "551",
+    "stat_hp": "2961",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "purple_10",
+    "stat_atk": "1563",
+    "stat_def": "643",
+    "stat_hp": "3410",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "blue_7",
+    "stat_atk": "985",
+    "stat_def": "382",
+    "stat_hp": "2143",
+    "dmg_decrease_rate": "0.2735"
+  },
+  {
+    "id": "blue_8",
+    "stat_atk": "1165",
+    "stat_def": "463",
+    "stat_hp": "2535",
+    "dmg_decrease_rate": "0.2612"
+  },
+  {
+    "id": "blue_9",
+    "stat_atk": "1359",
+    "stat_def": "551",
+    "stat_hp": "2961",
+    "dmg_decrease_rate": "0.25"
+  },
+  {
+    "id": "blue_10",
+    "stat_atk": "1563",
+    "stat_def": "643",
+    "stat_hp": "3410",
+    "dmg_decrease_rate": "0.2402"
+  },
+  {
+    "id": "trauma_code_story_1062_01",
+    "stat_atk": "234",
+    "stat_def": "85",
+    "stat_hp": "539",
+    "dmg_decrease_rate": "0.3349"
+  },
+  {
+    "id": "trauma_code_story_1062_02",
+    "stat_atk": "257",
+    "stat_def": "94",
+    "stat_hp": "593",
+    "dmg_decrease_rate": "0.3349"
+  },
+  {
+    "id": "trauma_code_story_1062_03",
+    "stat_atk": "281",
+    "stat_def": "102",
+    "stat_hp": "647",
+    "dmg_decrease_rate": "0.3349"
+  },
+  {
+    "id": "trauma_code_story_1062_04",
+    "stat_atk": "240",
+    "stat_def": "87",
+    "stat_hp": "553",
+    "dmg_decrease_rate": "0.3349"
+  },
+  {
+    "id": "trauma_code_story_1062_05",
+    "stat_atk": "304",
+    "stat_def": "110",
+    "stat_hp": "715",
+    "dmg_decrease_rate": "0.3263"
+  },
+  {
+    "id": "trauma_code_story_1062_06",
+    "stat_atk": "356",
+    "stat_def": "129",
+    "stat_hp": "839",
+    "dmg_decrease_rate": "0.3263"
+  },
+  {
+    "id": "trauma_code_story_1062_07",
+    "stat_atk": "257",
+    "stat_def": "94",
+    "stat_hp": "593",
+    "dmg_decrease_rate": "0.3349"
+  },
+  {
+    "id": "trauma_code_story_1062_08",
+    "stat_atk": "397",
+    "stat_def": "144",
+    "stat_hp": "935",
+    "dmg_decrease_rate": "0.3263"
+  },
+  {
+    "id": "trauma_code_story_1041_01",
+    "stat_atk": "234",
+    "stat_def": "85",
+    "stat_hp": "539",
+    "dmg_decrease_rate": "0.3349"
+  },
+  {
+    "id": "trauma_code_story_1041_02",
+    "stat_atk": "234",
+    "stat_def": "85",
+    "stat_hp": "539",
+    "dmg_decrease_rate": "0.3349"
+  },
+  {
+    "id": "trauma_code_story_1041_03",
+    "stat_atk": "192",
+    "stat_def": "94",
+    "stat_hp": "593",
+    "dmg_decrease_rate": "0.3349"
+  },
+  {
+    "id": "trauma_code_story_1041_04",
+    "stat_atk": "257",
+    "stat_def": "94",
+    "stat_hp": "593",
+    "dmg_decrease_rate": "0.3349"
+  },
+  {
+    "id": "trauma_code_story_1041_05",
+    "stat_atk": "234",
+    "stat_def": "85",
+    "stat_hp": "539",
+    "dmg_decrease_rate": "0.3349"
+  },
+  {
+    "id": "trauma_code_story_1041_06",
+    "stat_atk": "281",
+    "stat_def": "102",
+    "stat_hp": "647",
+    "dmg_decrease_rate": "0.3349"
+  },
+  {
+    "id": "trauma_code_story_1041_07",
+    "stat_atk": "257",
+    "stat_def": "94",
+    "stat_hp": "593",
+    "dmg_decrease_rate": "0.3349"
+  },
+  {
+    "id": "trauma_code_story_1041_08",
+    "stat_atk": "210",
+    "stat_def": "102",
+    "stat_hp": "647",
+    "dmg_decrease_rate": "0.3349"
+  },
+  {
+    "id": "trauma_code_story_1041_09",
+    "stat_atk": "304",
+    "stat_def": "110",
+    "stat_hp": "715",
+    "dmg_decrease_rate": "0.3263"
+  },
+  {
+    "id": "trauma_code_story_1041_10",
+    "stat_atk": "304",
+    "stat_def": "110",
+    "stat_hp": "715",
+    "dmg_decrease_rate": "0.3263"
+  },
+  {
+    "id": "gold_1",
+    "stat_atk": "141",
+    "stat_def": "65",
+    "stat_hp": "327",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "gold_2",
+    "stat_atk": "262",
+    "stat_def": "109",
+    "stat_hp": "705",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "gold_3",
+    "stat_atk": "447",
+    "stat_def": "164",
+    "stat_hp": "1251",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "gold_4",
+    "stat_atk": "680",
+    "stat_def": "244",
+    "stat_hp": "2066",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "gold_5",
+    "stat_atk": "925",
+    "stat_def": "322",
+    "stat_hp": "2977",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "gold_6",
+    "stat_atk": "1247",
+    "stat_def": "419",
+    "stat_hp": "4181",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "combat_exp_1",
+    "stat_atk": "141",
+    "stat_def": "65",
+    "stat_hp": "327",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "combat_exp_2",
+    "stat_atk": "262",
+    "stat_def": "109",
+    "stat_hp": "705",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "combat_exp_3",
+    "stat_atk": "447",
+    "stat_def": "164",
+    "stat_hp": "1251",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "combat_exp_4",
+    "stat_atk": "680",
+    "stat_def": "244",
+    "stat_hp": "2066",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "combat_exp_5",
+    "stat_atk": "925",
+    "stat_def": "322",
+    "stat_hp": "2977",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "combat_exp_6",
+    "stat_atk": "1247",
+    "stat_def": "419",
+    "stat_hp": "4181",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "supporter_exp_1",
+    "stat_atk": "141",
+    "stat_def": "65",
+    "stat_hp": "327",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "supporter_exp_2",
+    "stat_atk": "262",
+    "stat_def": "109",
+    "stat_hp": "705",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "supporter_exp_3",
+    "stat_atk": "447",
+    "stat_def": "164",
+    "stat_hp": "1251",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "supporter_exp_4",
+    "stat_atk": "680",
+    "stat_def": "244",
+    "stat_hp": "2066",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "supporter_exp_5",
+    "stat_atk": "925",
+    "stat_def": "322",
+    "stat_hp": "2977",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "supporter_exp_6",
+    "stat_atk": "1247",
+    "stat_def": "419",
+    "stat_hp": "4181",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "striker_1",
+    "stat_atk": "141",
+    "stat_def": "65",
+    "stat_hp": "327",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "striker_2",
+    "stat_atk": "262",
+    "stat_def": "109",
+    "stat_hp": "705",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "striker_3",
+    "stat_atk": "447",
+    "stat_def": "164",
+    "stat_hp": "1251",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "striker_4",
+    "stat_atk": "680",
+    "stat_def": "244",
+    "stat_hp": "2066",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "striker_5",
+    "stat_atk": "925",
+    "stat_def": "322",
+    "stat_hp": "2977",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "striker_6",
+    "stat_atk": "1247",
+    "stat_def": "419",
+    "stat_hp": "4181",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "defender_1",
+    "stat_atk": "141",
+    "stat_def": "65",
+    "stat_hp": "327",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "defender_2",
+    "stat_atk": "262",
+    "stat_def": "109",
+    "stat_hp": "705",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "defender_3",
+    "stat_atk": "447",
+    "stat_def": "164",
+    "stat_hp": "1251",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "defender_4",
+    "stat_atk": "680",
+    "stat_def": "244",
+    "stat_hp": "2066",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "defender_5",
+    "stat_atk": "925",
+    "stat_def": "322",
+    "stat_hp": "2977",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "defender_6",
+    "stat_atk": "1247",
+    "stat_def": "419",
+    "stat_hp": "4181",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "ranger_1",
+    "stat_atk": "141",
+    "stat_def": "65",
+    "stat_hp": "327",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "ranger_2",
+    "stat_atk": "262",
+    "stat_def": "109",
+    "stat_hp": "705",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "ranger_3",
+    "stat_atk": "447",
+    "stat_def": "164",
+    "stat_hp": "1251",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "ranger_4",
+    "stat_atk": "680",
+    "stat_def": "244",
+    "stat_hp": "2066",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "ranger_5",
+    "stat_atk": "925",
+    "stat_def": "322",
+    "stat_hp": "2977",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "ranger_6",
+    "stat_atk": "1247",
+    "stat_def": "419",
+    "stat_hp": "4181",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "hunter_1",
+    "stat_atk": "141",
+    "stat_def": "65",
+    "stat_hp": "327",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "hunter_2",
+    "stat_atk": "262",
+    "stat_def": "109",
+    "stat_hp": "705",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "hunter_3",
+    "stat_atk": "447",
+    "stat_def": "164",
+    "stat_hp": "1251",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "hunter_4",
+    "stat_atk": "680",
+    "stat_def": "244",
+    "stat_hp": "2066",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "hunter_5",
+    "stat_atk": "925",
+    "stat_def": "322",
+    "stat_hp": "2977",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "hunter_6",
+    "stat_atk": "1247",
+    "stat_def": "419",
+    "stat_hp": "4181",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "psionic_1",
+    "stat_atk": "141",
+    "stat_def": "65",
+    "stat_hp": "327",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "psionic_2",
+    "stat_atk": "262",
+    "stat_def": "109",
+    "stat_hp": "705",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "psionic_3",
+    "stat_atk": "447",
+    "stat_def": "164",
+    "stat_hp": "1251",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "psionic_4",
+    "stat_atk": "680",
+    "stat_def": "244",
+    "stat_hp": "2066",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "psionic_5",
+    "stat_atk": "925",
+    "stat_def": "322",
+    "stat_hp": "2977",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "psionic_6",
+    "stat_atk": "1247",
+    "stat_def": "419",
+    "stat_hp": "4181",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "controller_1",
+    "stat_atk": "141",
+    "stat_def": "65",
+    "stat_hp": "327",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "controller_2",
+    "stat_atk": "262",
+    "stat_def": "109",
+    "stat_hp": "705",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "controller_3",
+    "stat_atk": "447",
+    "stat_def": "164",
+    "stat_hp": "1251",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "controller_4",
+    "stat_atk": "680",
+    "stat_def": "244",
+    "stat_hp": "2066",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "controller_5",
+    "stat_atk": "925",
+    "stat_def": "322",
+    "stat_hp": "2977",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "controller_6",
+    "stat_atk": "1247",
+    "stat_def": "419",
+    "stat_hp": "4181",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "striker_s_1",
+    "stat_atk": "141",
+    "stat_def": "65",
+    "stat_hp": "327",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "striker_s_2",
+    "stat_atk": "262",
+    "stat_def": "109",
+    "stat_hp": "705",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "striker_s_3",
+    "stat_atk": "447",
+    "stat_def": "164",
+    "stat_hp": "1251",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "striker_s_4",
+    "stat_atk": "680",
+    "stat_def": "244",
+    "stat_hp": "2066",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "striker_s_5",
+    "stat_atk": "925",
+    "stat_def": "322",
+    "stat_hp": "2977",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "striker_s_6",
+    "stat_atk": "1247",
+    "stat_def": "419",
+    "stat_hp": "4181",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "defender_s_1",
+    "stat_atk": "117",
+    "stat_def": "54",
+    "stat_hp": "272",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "defender_s_2",
+    "stat_atk": "218",
+    "stat_def": "91",
+    "stat_hp": "587",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "defender_s_3",
+    "stat_atk": "372",
+    "stat_def": "137",
+    "stat_hp": "1041",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "defender_s_4",
+    "stat_atk": "566",
+    "stat_def": "203",
+    "stat_hp": "1720",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "defender_s_5",
+    "stat_atk": "770",
+    "stat_def": "268",
+    "stat_hp": "2479",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "defender_s_6",
+    "stat_atk": "1039",
+    "stat_def": "349",
+    "stat_hp": "3481",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "ranger_s_1",
+    "stat_atk": "141",
+    "stat_def": "65",
+    "stat_hp": "327",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "ranger_s_2",
+    "stat_atk": "262",
+    "stat_def": "109",
+    "stat_hp": "705",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "ranger_s_3",
+    "stat_atk": "447",
+    "stat_def": "164",
+    "stat_hp": "1251",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "ranger_s_4",
+    "stat_atk": "680",
+    "stat_def": "244",
+    "stat_hp": "2066",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "ranger_s_5",
+    "stat_atk": "925",
+    "stat_def": "322",
+    "stat_hp": "2977",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "ranger_s_6",
+    "stat_atk": "1247",
+    "stat_def": "419",
+    "stat_hp": "4181",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "hunter_s_1",
+    "stat_atk": "141",
+    "stat_def": "65",
+    "stat_hp": "327",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "hunter_s_2",
+    "stat_atk": "262",
+    "stat_def": "109",
+    "stat_hp": "705",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "hunter_s_3",
+    "stat_atk": "447",
+    "stat_def": "164",
+    "stat_hp": "1251",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "hunter_s_4",
+    "stat_atk": "680",
+    "stat_def": "244",
+    "stat_hp": "2066",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "hunter_s_5",
+    "stat_atk": "925",
+    "stat_def": "322",
+    "stat_hp": "2977",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "hunter_s_6",
+    "stat_atk": "1247",
+    "stat_def": "419",
+    "stat_hp": "4181",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "psionic_s_1",
+    "stat_atk": "141",
+    "stat_def": "65",
+    "stat_hp": "327",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "psionic_s_2",
+    "stat_atk": "262",
+    "stat_def": "109",
+    "stat_hp": "705",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "psionic_s_3",
+    "stat_atk": "447",
+    "stat_def": "164",
+    "stat_hp": "1251",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "psionic_s_4",
+    "stat_atk": "680",
+    "stat_def": "244",
+    "stat_hp": "2066",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "psionic_s_5",
+    "stat_atk": "925",
+    "stat_def": "322",
+    "stat_hp": "2977",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "psionic_s_6",
+    "stat_atk": "1247",
+    "stat_def": "419",
+    "stat_hp": "4181",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "controller_s_1",
+    "stat_atk": "141",
+    "stat_def": "65",
+    "stat_hp": "327",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "controller_s_2",
+    "stat_atk": "262",
+    "stat_def": "109",
+    "stat_hp": "705",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "controller_s_3",
+    "stat_atk": "447",
+    "stat_def": "164",
+    "stat_hp": "1251",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "controller_s_4",
+    "stat_atk": "680",
+    "stat_def": "244",
+    "stat_hp": "2066",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "controller_s_5",
+    "stat_atk": "925",
+    "stat_def": "322",
+    "stat_hp": "2977",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "controller_s_6",
+    "stat_atk": "1247",
+    "stat_def": "419",
+    "stat_hp": "4181",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "red_1",
+    "stat_atk": "117",
+    "stat_def": "54",
+    "stat_hp": "272",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "red_2",
+    "stat_atk": "218",
+    "stat_def": "91",
+    "stat_hp": "587",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "red_3",
+    "stat_atk": "372",
+    "stat_def": "137",
+    "stat_hp": "1041",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "red_4",
+    "stat_atk": "566",
+    "stat_def": "203",
+    "stat_hp": "1720",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "red_5",
+    "stat_atk": "770",
+    "stat_def": "268",
+    "stat_hp": "2479",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "red_6",
+    "stat_atk": "1039",
+    "stat_def": "349",
+    "stat_hp": "3481",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "green_1",
+    "stat_atk": "117",
+    "stat_def": "54",
+    "stat_hp": "272",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "green_2",
+    "stat_atk": "218",
+    "stat_def": "91",
+    "stat_hp": "587",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "green_3",
+    "stat_atk": "372",
+    "stat_def": "137",
+    "stat_hp": "1041",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "green_4",
+    "stat_atk": "566",
+    "stat_def": "203",
+    "stat_hp": "1720",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "green_5",
+    "stat_atk": "770",
+    "stat_def": "268",
+    "stat_hp": "2479",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "green_6",
+    "stat_atk": "1039",
+    "stat_def": "349",
+    "stat_hp": "3481",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "orange_1",
+    "stat_atk": "117",
+    "stat_def": "54",
+    "stat_hp": "272",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "orange_2",
+    "stat_atk": "218",
+    "stat_def": "91",
+    "stat_hp": "587",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "orange_3",
+    "stat_atk": "372",
+    "stat_def": "137",
+    "stat_hp": "1041",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "orange_4",
+    "stat_atk": "566",
+    "stat_def": "203",
+    "stat_hp": "1720",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "orange_5",
+    "stat_atk": "770",
+    "stat_def": "268",
+    "stat_hp": "2479",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "orange_6",
+    "stat_atk": "1039",
+    "stat_def": "349",
+    "stat_hp": "3481",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "purple_1",
+    "stat_atk": "117",
+    "stat_def": "54",
+    "stat_hp": "272",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "purple_2",
+    "stat_atk": "218",
+    "stat_def": "91",
+    "stat_hp": "587",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "purple_3",
+    "stat_atk": "372",
+    "stat_def": "137",
+    "stat_hp": "1041",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "purple_4",
+    "stat_atk": "566",
+    "stat_def": "203",
+    "stat_hp": "1720",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "purple_5",
+    "stat_atk": "770",
+    "stat_def": "268",
+    "stat_hp": "2479",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "purple_6",
+    "stat_atk": "1039",
+    "stat_def": "349",
+    "stat_hp": "3481",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "blue_1",
+    "stat_atk": "117",
+    "stat_def": "54",
+    "stat_hp": "272",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "blue_2",
+    "stat_atk": "218",
+    "stat_def": "91",
+    "stat_hp": "587",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "blue_3",
+    "stat_atk": "372",
+    "stat_def": "137",
+    "stat_hp": "1041",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "blue_4",
+    "stat_atk": "566",
+    "stat_def": "203",
+    "stat_hp": "1720",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "blue_5",
+    "stat_atk": "770",
+    "stat_def": "268",
+    "stat_hp": "2479",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "blue_6",
+    "stat_atk": "1039",
+    "stat_def": "349",
+    "stat_hp": "3481",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "piece_1_1",
+    "stat_atk": "158",
+    "stat_def": "73",
+    "stat_hp": "367",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "piece_1_2",
+    "stat_atk": "254",
+    "stat_def": "105",
+    "stat_hp": "682",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "piece_1_3",
+    "stat_atk": "382",
+    "stat_def": "140",
+    "stat_hp": "1070",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "piece_1_4",
+    "stat_atk": "669",
+    "stat_def": "240",
+    "stat_hp": "2034",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "piece_1_5",
+    "stat_atk": "1027",
+    "stat_def": "357",
+    "stat_hp": "3304",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "piece_1_6",
+    "stat_atk": "1387",
+    "stat_def": "466",
+    "stat_hp": "4650",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "piece_1_7",
+    "stat_atk": "1726",
+    "stat_def": "558",
+    "stat_hp": "5915",
+    "dmg_decrease_rate": "0.3454"
+  },
+  {
+    "id": "piece_1_8",
+    "stat_atk": "1920",
+    "stat_def": "615",
+    "stat_hp": "6582",
+    "dmg_decrease_rate": "0.3404"
+  },
+  {
+    "id": "piece_1_9",
+    "stat_atk": "2119",
+    "stat_def": "677",
+    "stat_hp": "7283",
+    "dmg_decrease_rate": "0.335"
+  },
+  {
+    "id": "piece_1_10",
+    "stat_atk": "2356",
+    "stat_def": "751",
+    "stat_hp": "8128",
+    "dmg_decrease_rate": "0.3282"
+  },
+  {
+    "id": "piece_2_1",
+    "stat_atk": "158",
+    "stat_def": "73",
+    "stat_hp": "367",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "piece_2_2",
+    "stat_atk": "254",
+    "stat_def": "105",
+    "stat_hp": "682",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "piece_2_3",
+    "stat_atk": "382",
+    "stat_def": "140",
+    "stat_hp": "1070",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "piece_2_4",
+    "stat_atk": "669",
+    "stat_def": "240",
+    "stat_hp": "2034",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "piece_2_5",
+    "stat_atk": "1027",
+    "stat_def": "357",
+    "stat_hp": "3304",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "piece_2_6",
+    "stat_atk": "1387",
+    "stat_def": "466",
+    "stat_hp": "4650",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "piece_2_7",
+    "stat_atk": "1726",
+    "stat_def": "558",
+    "stat_hp": "5915",
+    "dmg_decrease_rate": "0.3454"
+  },
+  {
+    "id": "piece_2_8",
+    "stat_atk": "1920",
+    "stat_def": "615",
+    "stat_hp": "6582",
+    "dmg_decrease_rate": "0.3404"
+  },
+  {
+    "id": "piece_2_9",
+    "stat_atk": "2119",
+    "stat_def": "677",
+    "stat_hp": "7283",
+    "dmg_decrease_rate": "0.335"
+  },
+  {
+    "id": "piece_2_10",
+    "stat_atk": "2356",
+    "stat_def": "751",
+    "stat_hp": "8128",
+    "dmg_decrease_rate": "0.3282"
+  },
+  {
+    "id": "piece_3_1",
+    "stat_atk": "158",
+    "stat_def": "73",
+    "stat_hp": "367",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "piece_3_2",
+    "stat_atk": "254",
+    "stat_def": "105",
+    "stat_hp": "682",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "piece_3_3",
+    "stat_atk": "382",
+    "stat_def": "140",
+    "stat_hp": "1070",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "piece_3_4",
+    "stat_atk": "669",
+    "stat_def": "240",
+    "stat_hp": "2034",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "piece_3_5",
+    "stat_atk": "1027",
+    "stat_def": "357",
+    "stat_hp": "3304",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "piece_3_6",
+    "stat_atk": "1387",
+    "stat_def": "466",
+    "stat_hp": "4650",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "piece_3_7",
+    "stat_atk": "1726",
+    "stat_def": "558",
+    "stat_hp": "5915",
+    "dmg_decrease_rate": "0.3454"
+  },
+  {
+    "id": "piece_3_8",
+    "stat_atk": "1920",
+    "stat_def": "615",
+    "stat_hp": "6582",
+    "dmg_decrease_rate": "0.3404"
+  },
+  {
+    "id": "piece_3_9",
+    "stat_atk": "2119",
+    "stat_def": "677",
+    "stat_hp": "7283",
+    "dmg_decrease_rate": "0.335"
+  },
+  {
+    "id": "piece_3_10",
+    "stat_atk": "2356",
+    "stat_def": "751",
+    "stat_hp": "8128",
+    "dmg_decrease_rate": "0.3282"
+  },
+  {
+    "id": "piece_4_1",
+    "stat_atk": "158",
+    "stat_def": "73",
+    "stat_hp": "367",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "piece_4_2",
+    "stat_atk": "254",
+    "stat_def": "105",
+    "stat_hp": "682",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "piece_4_3",
+    "stat_atk": "382",
+    "stat_def": "140",
+    "stat_hp": "1070",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "piece_4_4",
+    "stat_atk": "669",
+    "stat_def": "240",
+    "stat_hp": "2034",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "piece_4_5",
+    "stat_atk": "1027",
+    "stat_def": "357",
+    "stat_hp": "3304",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "piece_4_6",
+    "stat_atk": "1387",
+    "stat_def": "466",
+    "stat_hp": "4650",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "piece_4_7",
+    "stat_atk": "1726",
+    "stat_def": "558",
+    "stat_hp": "5915",
+    "dmg_decrease_rate": "0.3454"
+  },
+  {
+    "id": "piece_4_8",
+    "stat_atk": "1920",
+    "stat_def": "615",
+    "stat_hp": "6582",
+    "dmg_decrease_rate": "0.3404"
+  },
+  {
+    "id": "piece_4_9",
+    "stat_atk": "2119",
+    "stat_def": "677",
+    "stat_hp": "7283",
+    "dmg_decrease_rate": "0.335"
+  },
+  {
+    "id": "piece_4_10",
+    "stat_atk": "2356",
+    "stat_def": "751",
+    "stat_hp": "8128",
+    "dmg_decrease_rate": "0.3282"
+  },
+  {
+    "id": "piece_5_1",
+    "stat_atk": "158",
+    "stat_def": "73",
+    "stat_hp": "367",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "piece_5_2",
+    "stat_atk": "254",
+    "stat_def": "105",
+    "stat_hp": "682",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "piece_5_3",
+    "stat_atk": "382",
+    "stat_def": "140",
+    "stat_hp": "1070",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "piece_5_4",
+    "stat_atk": "669",
+    "stat_def": "240",
+    "stat_hp": "2034",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "piece_5_5",
+    "stat_atk": "1027",
+    "stat_def": "357",
+    "stat_hp": "3304",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "piece_5_6",
+    "stat_atk": "1387",
+    "stat_def": "466",
+    "stat_hp": "4650",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "piece_5_7",
+    "stat_atk": "1726",
+    "stat_def": "558",
+    "stat_hp": "5915",
+    "dmg_decrease_rate": "0.3454"
+  },
+  {
+    "id": "piece_5_8",
+    "stat_atk": "1920",
+    "stat_def": "615",
+    "stat_hp": "6582",
+    "dmg_decrease_rate": "0.3404"
+  },
+  {
+    "id": "piece_5_9",
+    "stat_atk": "2119",
+    "stat_def": "677",
+    "stat_hp": "7283",
+    "dmg_decrease_rate": "0.335"
+  },
+  {
+    "id": "piece_5_10",
+    "stat_atk": "2356",
+    "stat_def": "751",
+    "stat_hp": "8128",
+    "dmg_decrease_rate": "0.3282"
+  },
+  {
+    "id": "piece_6_1",
+    "stat_atk": "158",
+    "stat_def": "73",
+    "stat_hp": "367",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "piece_6_2",
+    "stat_atk": "254",
+    "stat_def": "105",
+    "stat_hp": "682",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "piece_6_3",
+    "stat_atk": "382",
+    "stat_def": "140",
+    "stat_hp": "1070",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "piece_6_4",
+    "stat_atk": "669",
+    "stat_def": "240",
+    "stat_hp": "2034",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "piece_6_5",
+    "stat_atk": "1027",
+    "stat_def": "357",
+    "stat_hp": "3304",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "piece_6_6",
+    "stat_atk": "1387",
+    "stat_def": "466",
+    "stat_hp": "4650",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "piece_6_7",
+    "stat_atk": "1726",
+    "stat_def": "558",
+    "stat_hp": "5915",
+    "dmg_decrease_rate": "0.3454"
+  },
+  {
+    "id": "piece_6_8",
+    "stat_atk": "1920",
+    "stat_def": "615",
+    "stat_hp": "6582",
+    "dmg_decrease_rate": "0.3404"
+  },
+  {
+    "id": "piece_6_9",
+    "stat_atk": "2119",
+    "stat_def": "677",
+    "stat_hp": "7283",
+    "dmg_decrease_rate": "0.335"
+  },
+  {
+    "id": "piece_6_10",
+    "stat_atk": "2356",
+    "stat_def": "751",
+    "stat_hp": "8128",
+    "dmg_decrease_rate": "0.3282"
+  },
+  {
+    "id": "boss_1_1",
+    "stat_atk": "132",
+    "stat_def": "61",
+    "stat_hp": "307",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "boss_1_2",
+    "stat_atk": "212",
+    "stat_def": "88",
+    "stat_hp": "570",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "boss_1_3",
+    "stat_atk": "319",
+    "stat_def": "117",
+    "stat_hp": "894",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "boss_1_4",
+    "stat_atk": "507",
+    "stat_def": "182",
+    "stat_hp": "1540",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "boss_1_5",
+    "stat_atk": "742",
+    "stat_def": "258",
+    "stat_hp": "2387",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "boss_1_6",
+    "stat_atk": "1036",
+    "stat_def": "348",
+    "stat_hp": "3473",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "boss_1_7",
+    "stat_atk": "1332",
+    "stat_def": "431",
+    "stat_hp": "4565",
+    "dmg_decrease_rate": "0.3454"
+  },
+  {
+    "id": "boss_1_8",
+    "stat_atk": "1524",
+    "stat_def": "488",
+    "stat_hp": "5225",
+    "dmg_decrease_rate": "0.3404"
+  },
+  {
+    "id": "boss_1_9",
+    "stat_atk": "1724",
+    "stat_def": "551",
+    "stat_hp": "5926",
+    "dmg_decrease_rate": "0.335"
+  },
+  {
+    "id": "boss_1_10",
+    "stat_atk": "1959",
+    "stat_def": "624",
+    "stat_hp": "6757",
+    "dmg_decrease_rate": "0.3282"
+  },
+  {
+    "id": "boss_2_1",
+    "stat_atk": "132",
+    "stat_def": "61",
+    "stat_hp": "307",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "boss_2_2",
+    "stat_atk": "212",
+    "stat_def": "88",
+    "stat_hp": "570",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "boss_2_3",
+    "stat_atk": "319",
+    "stat_def": "117",
+    "stat_hp": "894",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "boss_2_4",
+    "stat_atk": "507",
+    "stat_def": "182",
+    "stat_hp": "1540",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "boss_2_5",
+    "stat_atk": "742",
+    "stat_def": "258",
+    "stat_hp": "2387",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "boss_2_6",
+    "stat_atk": "1036",
+    "stat_def": "348",
+    "stat_hp": "3473",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "boss_2_7",
+    "stat_atk": "1332",
+    "stat_def": "431",
+    "stat_hp": "4565",
+    "dmg_decrease_rate": "0.3454"
+  },
+  {
+    "id": "boss_2_8",
+    "stat_atk": "1524",
+    "stat_def": "488",
+    "stat_hp": "5225",
+    "dmg_decrease_rate": "0.3404"
+  },
+  {
+    "id": "boss_2_9",
+    "stat_atk": "1724",
+    "stat_def": "551",
+    "stat_hp": "5926",
+    "dmg_decrease_rate": "0.335"
+  },
+  {
+    "id": "boss_2_10",
+    "stat_atk": "1959",
+    "stat_def": "624",
+    "stat_hp": "6757",
+    "dmg_decrease_rate": "0.3282"
+  },
+  {
+    "id": "story_map_01_s01",
+    "stat_atk": "81",
+    "stat_def": "37",
+    "stat_hp": "187",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "story_map_01_s02",
+    "stat_atk": "81",
+    "stat_def": "37",
+    "stat_hp": "187",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "story_map_01_s03",
+    "stat_atk": "81",
+    "stat_def": "37",
+    "stat_hp": "187",
+    "dmg_decrease_rate": "0.4953"
+  },
+  {
+    "id": "story_map_01_s04",
+    "stat_atk": "95",
+    "stat_def": "42",
+    "stat_hp": "226",
+    "dmg_decrease_rate": "0.4919"
+  },
+  {
+    "id": "story_map_01_s05",
+    "stat_atk": "103",
+    "stat_def": "45",
+    "stat_hp": "252",
+    "dmg_decrease_rate": "0.4873"
+  },
+  {
+    "id": "story_map_01_s06",
+    "stat_atk": "112",
+    "stat_def": "48",
+    "stat_hp": "276",
+    "dmg_decrease_rate": "0.4839"
+  },
+  {
+    "id": "story_map_01_s07",
+    "stat_atk": "128",
+    "stat_def": "57",
+    "stat_hp": "314",
+    "dmg_decrease_rate": "0.4873"
+  },
+  {
+    "id": "story_map_01_s08",
+    "stat_atk": "135",
+    "stat_def": "59",
+    "stat_hp": "331",
+    "dmg_decrease_rate": "0.485"
+  },
+  {
+    "id": "story_map_01_s09",
+    "stat_atk": "140",
+    "stat_def": "60",
+    "stat_hp": "345",
+    "dmg_decrease_rate": "0.4839"
+  },
+  {
+    "id": "story_map_01_s10",
+    "stat_atk": "146",
+    "stat_def": "62",
+    "stat_hp": "363",
+    "dmg_decrease_rate": "0.4806"
+  },
+  {
+    "id": "story_map_01_s11",
+    "stat_atk": "143",
+    "stat_def": "61",
+    "stat_hp": "354",
+    "dmg_decrease_rate": "0.4839"
+  },
+  {
+    "id": "story_map_01_s12",
+    "stat_atk": "150",
+    "stat_def": "64",
+    "stat_hp": "373",
+    "dmg_decrease_rate": "0.4806"
+  },
+  {
+    "id": "story_map_01_s13",
+    "stat_atk": "156",
+    "stat_def": "65",
+    "stat_hp": "388",
+    "dmg_decrease_rate": "0.4795"
+  },
+  {
+    "id": "story_map_01_s14",
+    "stat_atk": "160",
+    "stat_def": "67",
+    "stat_hp": "398",
+    "dmg_decrease_rate": "0.4795"
+  },
+  {
+    "id": "story_map_01_s15",
+    "stat_atk": "184",
+    "stat_def": "76",
+    "stat_hp": "495",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "story_map_l_1",
+    "stat_atk": "156",
+    "stat_def": "65",
+    "stat_hp": "418",
+    "dmg_decrease_rate": "0.4688"
+  },
+  {
+    "id": "story_map_02_s01",
+    "stat_atk": "150",
+    "stat_def": "62",
+    "stat_hp": "404",
+    "dmg_decrease_rate": "0.4667"
+  },
+  {
+    "id": "story_map_02_s02",
+    "stat_atk": "155",
+    "stat_def": "63",
+    "stat_hp": "420",
+    "dmg_decrease_rate": "0.4647"
+  },
+  {
+    "id": "story_map_02_s03",
+    "stat_atk": "161",
+    "stat_def": "64",
+    "stat_hp": "433",
+    "dmg_decrease_rate": "0.4636"
+  },
+  {
+    "id": "story_map_02_s04",
+    "stat_atk": "185",
+    "stat_def": "72",
+    "stat_hp": "497",
+    "dmg_decrease_rate": "0.4596"
+  },
+  {
+    "id": "story_map_02_s05",
+    "stat_atk": "190",
+    "stat_def": "74",
+    "stat_hp": "514",
+    "dmg_decrease_rate": "0.4576"
+  },
+  {
+    "id": "story_map_02_s06",
+    "stat_atk": "197",
+    "stat_def": "75",
+    "stat_hp": "529",
+    "dmg_decrease_rate": "0.4566"
+  },
+  {
+    "id": "story_map_02_s07",
+    "stat_atk": "219",
+    "stat_def": "85",
+    "stat_hp": "588",
+    "dmg_decrease_rate": "0.4596"
+  },
+  {
+    "id": "story_map_02_s08",
+    "stat_atk": "225",
+    "stat_def": "87",
+    "stat_hp": "609",
+    "dmg_decrease_rate": "0.4576"
+  },
+  {
+    "id": "story_map_02_s09",
+    "stat_atk": "233",
+    "stat_def": "88",
+    "stat_hp": "626",
+    "dmg_decrease_rate": "0.4566"
+  },
+  {
+    "id": "story_map_02_s10",
+    "stat_atk": "241",
+    "stat_def": "90",
+    "stat_hp": "649",
+    "dmg_decrease_rate": "0.4546"
+  },
+  {
+    "id": "story_map_02_s11",
+    "stat_atk": "239",
+    "stat_def": "90",
+    "stat_hp": "642",
+    "dmg_decrease_rate": "0.4566"
+  },
+  {
+    "id": "story_map_02_s12",
+    "stat_atk": "247",
+    "stat_def": "92",
+    "stat_hp": "665",
+    "dmg_decrease_rate": "0.4546"
+  },
+  {
+    "id": "story_map_02_s13",
+    "stat_atk": "257",
+    "stat_def": "94",
+    "stat_hp": "690",
+    "dmg_decrease_rate": "0.4526"
+  },
+  {
+    "id": "story_map_02_s14",
+    "stat_atk": "264",
+    "stat_def": "97",
+    "stat_hp": "707",
+    "dmg_decrease_rate": "0.4526"
+  },
+  {
+    "id": "story_map_02_s15",
+    "stat_atk": "291",
+    "stat_def": "107",
+    "stat_hp": "816",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "story_map_l_2",
+    "stat_atk": "263",
+    "stat_def": "97",
+    "stat_hp": "737",
+    "dmg_decrease_rate": "0.4431"
+  },
+  {
+    "id": "story_map_03_s01",
+    "stat_atk": "286",
+    "stat_def": "103",
+    "stat_hp": "796",
+    "dmg_decrease_rate": "0.4422"
+  },
+  {
+    "id": "story_map_03_s02",
+    "stat_atk": "293",
+    "stat_def": "105",
+    "stat_hp": "818",
+    "dmg_decrease_rate": "0.4403"
+  },
+  {
+    "id": "story_map_03_s03",
+    "stat_atk": "297",
+    "stat_def": "107",
+    "stat_hp": "840",
+    "dmg_decrease_rate": "0.4385"
+  },
+  {
+    "id": "story_map_03_s04",
+    "stat_atk": "317",
+    "stat_def": "113",
+    "stat_hp": "906",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "story_map_03_s05",
+    "stat_atk": "323",
+    "stat_def": "116",
+    "stat_hp": "931",
+    "dmg_decrease_rate": "0.433"
+  },
+  {
+    "id": "story_map_03_s06",
+    "stat_atk": "330",
+    "stat_def": "117",
+    "stat_hp": "953",
+    "dmg_decrease_rate": "0.4321"
+  },
+  {
+    "id": "story_map_03_s07",
+    "stat_atk": "374",
+    "stat_def": "133",
+    "stat_hp": "1071",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "story_map_03_s08",
+    "stat_atk": "381",
+    "stat_def": "137",
+    "stat_hp": "1100",
+    "dmg_decrease_rate": "0.433"
+  },
+  {
+    "id": "story_map_03_s09",
+    "stat_atk": "399",
+    "stat_def": "143",
+    "stat_hp": "1151",
+    "dmg_decrease_rate": "0.433"
+  },
+  {
+    "id": "story_map_03_s10",
+    "stat_atk": "408",
+    "stat_def": "144",
+    "stat_hp": "1178",
+    "dmg_decrease_rate": "0.4321"
+  },
+  {
+    "id": "story_map_03_s11",
+    "stat_atk": "415",
+    "stat_def": "147",
+    "stat_hp": "1209",
+    "dmg_decrease_rate": "0.4304"
+  },
+  {
+    "id": "story_map_03_s12",
+    "stat_atk": "433",
+    "stat_def": "153",
+    "stat_hp": "1262",
+    "dmg_decrease_rate": "0.4304"
+  },
+  {
+    "id": "story_map_03_s13",
+    "stat_atk": "444",
+    "stat_def": "157",
+    "stat_hp": "1304",
+    "dmg_decrease_rate": "0.4277"
+  },
+  {
+    "id": "story_map_03_s14",
+    "stat_atk": "462",
+    "stat_def": "164",
+    "stat_hp": "1358",
+    "dmg_decrease_rate": "0.4277"
+  },
+  {
+    "id": "story_map_03_s15",
+    "stat_atk": "524",
+    "stat_def": "188",
+    "stat_hp": "1593",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "story_map_l_3",
+    "stat_atk": "461",
+    "stat_def": "165",
+    "stat_hp": "1401",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "story_map_04_s01",
+    "stat_atk": "429",
+    "stat_def": "152",
+    "stat_hp": "1304",
+    "dmg_decrease_rate": "0.411"
+  },
+  {
+    "id": "story_map_04_s02",
+    "stat_atk": "438",
+    "stat_def": "157",
+    "stat_hp": "1342",
+    "dmg_decrease_rate": "0.4078"
+  },
+  {
+    "id": "story_map_04_s03",
+    "stat_atk": "447",
+    "stat_def": "159",
+    "stat_hp": "1373",
+    "dmg_decrease_rate": "0.4062"
+  },
+  {
+    "id": "story_map_04_s04",
+    "stat_atk": "489",
+    "stat_def": "172",
+    "stat_hp": "1517",
+    "dmg_decrease_rate": "0.4023"
+  },
+  {
+    "id": "story_map_04_s05",
+    "stat_atk": "499",
+    "stat_def": "177",
+    "stat_hp": "1557",
+    "dmg_decrease_rate": "0.3993"
+  },
+  {
+    "id": "story_map_04_s06",
+    "stat_atk": "509",
+    "stat_def": "179",
+    "stat_hp": "1593",
+    "dmg_decrease_rate": "0.3978"
+  },
+  {
+    "id": "story_map_04_s07",
+    "stat_atk": "582",
+    "stat_def": "205",
+    "stat_hp": "1808",
+    "dmg_decrease_rate": "0.4023"
+  },
+  {
+    "id": "story_map_04_s08",
+    "stat_atk": "595",
+    "stat_def": "211",
+    "stat_hp": "1856",
+    "dmg_decrease_rate": "0.3993"
+  },
+  {
+    "id": "story_map_04_s09",
+    "stat_atk": "607",
+    "stat_def": "214",
+    "stat_hp": "1899",
+    "dmg_decrease_rate": "0.3978"
+  },
+  {
+    "id": "story_map_04_s10",
+    "stat_atk": "619",
+    "stat_def": "218",
+    "stat_hp": "1946",
+    "dmg_decrease_rate": "0.3955"
+  },
+  {
+    "id": "story_map_04_s11",
+    "stat_atk": "631",
+    "stat_def": "222",
+    "stat_hp": "1975",
+    "dmg_decrease_rate": "0.3978"
+  },
+  {
+    "id": "story_map_04_s12",
+    "stat_atk": "644",
+    "stat_def": "226",
+    "stat_hp": "2024",
+    "dmg_decrease_rate": "0.3955"
+  },
+  {
+    "id": "story_map_04_s13",
+    "stat_atk": "669",
+    "stat_def": "235",
+    "stat_hp": "2103",
+    "dmg_decrease_rate": "0.3955"
+  },
+  {
+    "id": "story_map_04_s14",
+    "stat_atk": "689",
+    "stat_def": "241",
+    "stat_hp": "2169",
+    "dmg_decrease_rate": "0.3926"
+  },
+  {
+    "id": "story_map_04_s15",
+    "stat_atk": "735",
+    "stat_def": "256",
+    "stat_hp": "2364",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "story_map_l_4",
+    "stat_atk": "680",
+    "stat_def": "237",
+    "stat_hp": "2188",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "story_map_05_s01",
+    "stat_atk": "664",
+    "stat_def": "231",
+    "stat_hp": "2144",
+    "dmg_decrease_rate": "0.3833"
+  },
+  {
+    "id": "story_map_05_s02",
+    "stat_atk": "677",
+    "stat_def": "235",
+    "stat_hp": "2195",
+    "dmg_decrease_rate": "0.3812"
+  },
+  {
+    "id": "story_map_05_s03",
+    "stat_atk": "690",
+    "stat_def": "237",
+    "stat_hp": "2239",
+    "dmg_decrease_rate": "0.3798"
+  },
+  {
+    "id": "story_map_05_s04",
+    "stat_atk": "745",
+    "stat_def": "255",
+    "stat_hp": "2434",
+    "dmg_decrease_rate": "0.3757"
+  },
+  {
+    "id": "story_map_05_s05",
+    "stat_atk": "758",
+    "stat_def": "259",
+    "stat_hp": "2488",
+    "dmg_decrease_rate": "0.3737"
+  },
+  {
+    "id": "story_map_05_s06",
+    "stat_atk": "773",
+    "stat_def": "264",
+    "stat_hp": "2535",
+    "dmg_decrease_rate": "0.3717"
+  },
+  {
+    "id": "story_map_05_s07",
+    "stat_atk": "890",
+    "stat_def": "305",
+    "stat_hp": "2909",
+    "dmg_decrease_rate": "0.3757"
+  },
+  {
+    "id": "story_map_05_s08",
+    "stat_atk": "906",
+    "stat_def": "310",
+    "stat_hp": "2973",
+    "dmg_decrease_rate": "0.3737"
+  },
+  {
+    "id": "story_map_05_s09",
+    "stat_atk": "924",
+    "stat_def": "315",
+    "stat_hp": "3030",
+    "dmg_decrease_rate": "0.3717"
+  },
+  {
+    "id": "story_map_05_s10",
+    "stat_atk": "942",
+    "stat_def": "320",
+    "stat_hp": "3098",
+    "dmg_decrease_rate": "0.3698"
+  },
+  {
+    "id": "story_map_05_s11",
+    "stat_atk": "953",
+    "stat_def": "325",
+    "stat_hp": "3124",
+    "dmg_decrease_rate": "0.3717"
+  },
+  {
+    "id": "story_map_05_s12",
+    "stat_atk": "971",
+    "stat_def": "330",
+    "stat_hp": "3194",
+    "dmg_decrease_rate": "0.3698"
+  },
+  {
+    "id": "story_map_05_s13",
+    "stat_atk": "992",
+    "stat_def": "335",
+    "stat_hp": "3281",
+    "dmg_decrease_rate": "0.3678"
+  },
+  {
+    "id": "story_map_05_s14",
+    "stat_atk": "1022",
+    "stat_def": "345",
+    "stat_hp": "3380",
+    "dmg_decrease_rate": "0.3678"
+  },
+  {
+    "id": "story_map_05_s15",
+    "stat_atk": "1083",
+    "stat_def": "364",
+    "stat_hp": "3628",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "story_map_l_5",
+    "stat_atk": "1019",
+    "stat_def": "342",
+    "stat_hp": "3416",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "story_map_hard_01_s01",
+    "stat_atk": "426",
+    "stat_def": "153",
+    "stat_hp": "1186",
+    "dmg_decrease_rate": "0.4422"
+  },
+  {
+    "id": "story_map_hard_01_s02",
+    "stat_atk": "437",
+    "stat_def": "156",
+    "stat_hp": "1219",
+    "dmg_decrease_rate": "0.4403"
+  },
+  {
+    "id": "story_map_hard_01_s03",
+    "stat_atk": "442",
+    "stat_def": "159",
+    "stat_hp": "1251",
+    "dmg_decrease_rate": "0.4385"
+  },
+  {
+    "id": "story_map_hard_01_s04",
+    "stat_atk": "451",
+    "stat_def": "162",
+    "stat_hp": "1287",
+    "dmg_decrease_rate": "0.4366"
+  },
+  {
+    "id": "story_map_hard_01_s05",
+    "stat_atk": "460",
+    "stat_def": "164",
+    "stat_hp": "1316",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "story_map_hard_01_s06",
+    "stat_atk": "469",
+    "stat_def": "168",
+    "stat_hp": "1352",
+    "dmg_decrease_rate": "0.433"
+  },
+  {
+    "id": "story_map_hard_01_s07",
+    "stat_atk": "453",
+    "stat_def": "162",
+    "stat_hp": "1265",
+    "dmg_decrease_rate": "0.4403"
+  },
+  {
+    "id": "story_map_hard_01_s08",
+    "stat_atk": "459",
+    "stat_def": "165",
+    "stat_hp": "1298",
+    "dmg_decrease_rate": "0.4385"
+  },
+  {
+    "id": "story_map_hard_01_s09",
+    "stat_atk": "468",
+    "stat_def": "168",
+    "stat_hp": "1334",
+    "dmg_decrease_rate": "0.4366"
+  },
+  {
+    "id": "story_map_hard_01_s10",
+    "stat_atk": "477",
+    "stat_def": "170",
+    "stat_hp": "1365",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "story_map_hard_01_s11",
+    "stat_atk": "459",
+    "stat_def": "165",
+    "stat_hp": "1298",
+    "dmg_decrease_rate": "0.4385"
+  },
+  {
+    "id": "story_map_hard_01_s12",
+    "stat_atk": "468",
+    "stat_def": "168",
+    "stat_hp": "1334",
+    "dmg_decrease_rate": "0.4366"
+  },
+  {
+    "id": "story_map_hard_01_s13",
+    "stat_atk": "477",
+    "stat_def": "170",
+    "stat_hp": "1365",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "story_map_hard_01_s14",
+    "stat_atk": "468",
+    "stat_def": "168",
+    "stat_hp": "1334",
+    "dmg_decrease_rate": "0.4366"
+  },
+  {
+    "id": "story_map_hard_01_s15",
+    "stat_atk": "477",
+    "stat_def": "170",
+    "stat_hp": "1365",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "story_map_hard_02_s01",
+    "stat_atk": "451",
+    "stat_def": "162",
+    "stat_hp": "1287",
+    "dmg_decrease_rate": "0.4366"
+  },
+  {
+    "id": "story_map_hard_02_s02",
+    "stat_atk": "460",
+    "stat_def": "164",
+    "stat_hp": "1316",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "story_map_hard_02_s03",
+    "stat_atk": "469",
+    "stat_def": "168",
+    "stat_hp": "1352",
+    "dmg_decrease_rate": "0.433"
+  },
+  {
+    "id": "story_map_hard_02_s04",
+    "stat_atk": "479",
+    "stat_def": "169",
+    "stat_hp": "1384",
+    "dmg_decrease_rate": "0.4321"
+  },
+  {
+    "id": "story_map_hard_02_s05",
+    "stat_atk": "488",
+    "stat_def": "172",
+    "stat_hp": "1421",
+    "dmg_decrease_rate": "0.4304"
+  },
+  {
+    "id": "story_map_hard_02_s06",
+    "stat_atk": "499",
+    "stat_def": "177",
+    "stat_hp": "1468",
+    "dmg_decrease_rate": "0.4277"
+  },
+  {
+    "id": "story_map_hard_02_s07",
+    "stat_atk": "468",
+    "stat_def": "168",
+    "stat_hp": "1334",
+    "dmg_decrease_rate": "0.4366"
+  },
+  {
+    "id": "story_map_hard_02_s08",
+    "stat_atk": "477",
+    "stat_def": "170",
+    "stat_hp": "1365",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "story_map_hard_02_s09",
+    "stat_atk": "486",
+    "stat_def": "174",
+    "stat_hp": "1403",
+    "dmg_decrease_rate": "0.433"
+  },
+  {
+    "id": "story_map_hard_02_s10",
+    "stat_atk": "497",
+    "stat_def": "176",
+    "stat_hp": "1436",
+    "dmg_decrease_rate": "0.4321"
+  },
+  {
+    "id": "story_map_hard_02_s11",
+    "stat_atk": "477",
+    "stat_def": "170",
+    "stat_hp": "1365",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "story_map_hard_02_s12",
+    "stat_atk": "486",
+    "stat_def": "174",
+    "stat_hp": "1403",
+    "dmg_decrease_rate": "0.433"
+  },
+  {
+    "id": "story_map_hard_02_s13",
+    "stat_atk": "497",
+    "stat_def": "176",
+    "stat_hp": "1436",
+    "dmg_decrease_rate": "0.4321"
+  },
+  {
+    "id": "story_map_hard_02_s14",
+    "stat_atk": "506",
+    "stat_def": "179",
+    "stat_hp": "1474",
+    "dmg_decrease_rate": "0.4304"
+  },
+  {
+    "id": "story_map_hard_02_s15",
+    "stat_atk": "518",
+    "stat_def": "183",
+    "stat_hp": "1522",
+    "dmg_decrease_rate": "0.4277"
+  },
+  {
+    "id": "story_map_hard_03_s01",
+    "stat_atk": "641",
+    "stat_def": "228",
+    "stat_hp": "1951",
+    "dmg_decrease_rate": "0.411"
+  },
+  {
+    "id": "story_map_hard_03_s02",
+    "stat_atk": "656",
+    "stat_def": "234",
+    "stat_hp": "2008",
+    "dmg_decrease_rate": "0.4078"
+  },
+  {
+    "id": "story_map_hard_03_s03",
+    "stat_atk": "669",
+    "stat_def": "237",
+    "stat_hp": "2054",
+    "dmg_decrease_rate": "0.4062"
+  },
+  {
+    "id": "story_map_hard_03_s04",
+    "stat_atk": "696",
+    "stat_def": "245",
+    "stat_hp": "2161",
+    "dmg_decrease_rate": "0.4023"
+  },
+  {
+    "id": "story_map_hard_03_s05",
+    "stat_atk": "711",
+    "stat_def": "252",
+    "stat_hp": "2217",
+    "dmg_decrease_rate": "0.3993"
+  },
+  {
+    "id": "story_map_hard_03_s06",
+    "stat_atk": "725",
+    "stat_def": "255",
+    "stat_hp": "2269",
+    "dmg_decrease_rate": "0.3978"
+  },
+  {
+    "id": "story_map_hard_03_s07",
+    "stat_atk": "718",
+    "stat_def": "253",
+    "stat_hp": "2228",
+    "dmg_decrease_rate": "0.4023"
+  },
+  {
+    "id": "story_map_hard_03_s08",
+    "stat_atk": "733",
+    "stat_def": "260",
+    "stat_hp": "2286",
+    "dmg_decrease_rate": "0.3993"
+  },
+  {
+    "id": "story_map_hard_03_s09",
+    "stat_atk": "748",
+    "stat_def": "263",
+    "stat_hp": "2340",
+    "dmg_decrease_rate": "0.3978"
+  },
+  {
+    "id": "story_map_hard_03_s10",
+    "stat_atk": "763",
+    "stat_def": "268",
+    "stat_hp": "2398",
+    "dmg_decrease_rate": "0.3955"
+  },
+  {
+    "id": "story_map_hard_03_s11",
+    "stat_atk": "786",
+    "stat_def": "275",
+    "stat_hp": "2473",
+    "dmg_decrease_rate": "0.3926"
+  },
+  {
+    "id": "story_map_hard_03_s12",
+    "stat_atk": "763",
+    "stat_def": "268",
+    "stat_hp": "2398",
+    "dmg_decrease_rate": "0.3955"
+  },
+  {
+    "id": "story_map_hard_03_s13",
+    "stat_atk": "786",
+    "stat_def": "275",
+    "stat_hp": "2473",
+    "dmg_decrease_rate": "0.3926"
+  },
+  {
+    "id": "story_map_hard_03_s14",
+    "stat_atk": "786",
+    "stat_def": "275",
+    "stat_hp": "2473",
+    "dmg_decrease_rate": "0.3926"
+  },
+  {
+    "id": "story_map_hard_03_s15",
+    "stat_atk": "838",
+    "stat_def": "291",
+    "stat_hp": "2696",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "story_map_hard_04_s01",
+    "stat_atk": "930",
+    "stat_def": "323",
+    "stat_hp": "3002",
+    "dmg_decrease_rate": "0.3833"
+  },
+  {
+    "id": "story_map_hard_04_s02",
+    "stat_atk": "948",
+    "stat_def": "329",
+    "stat_hp": "3073",
+    "dmg_decrease_rate": "0.3812"
+  },
+  {
+    "id": "story_map_hard_04_s03",
+    "stat_atk": "966",
+    "stat_def": "332",
+    "stat_hp": "3134",
+    "dmg_decrease_rate": "0.3798"
+  },
+  {
+    "id": "story_map_hard_04_s04",
+    "stat_atk": "1001",
+    "stat_def": "343",
+    "stat_hp": "3270",
+    "dmg_decrease_rate": "0.3757"
+  },
+  {
+    "id": "story_map_hard_04_s05",
+    "stat_atk": "1019",
+    "stat_def": "349",
+    "stat_hp": "3343",
+    "dmg_decrease_rate": "0.3737"
+  },
+  {
+    "id": "story_map_hard_04_s06",
+    "stat_atk": "1039",
+    "stat_def": "354",
+    "stat_hp": "3407",
+    "dmg_decrease_rate": "0.3717"
+  },
+  {
+    "id": "story_map_hard_04_s07",
+    "stat_atk": "1028",
+    "stat_def": "353",
+    "stat_hp": "3361",
+    "dmg_decrease_rate": "0.3757"
+  },
+  {
+    "id": "story_map_hard_04_s08",
+    "stat_atk": "1047",
+    "stat_def": "358",
+    "stat_hp": "3435",
+    "dmg_decrease_rate": "0.3737"
+  },
+  {
+    "id": "story_map_hard_04_s09",
+    "stat_atk": "1067",
+    "stat_def": "364",
+    "stat_hp": "3501",
+    "dmg_decrease_rate": "0.3717"
+  },
+  {
+    "id": "story_map_hard_04_s10",
+    "stat_atk": "1088",
+    "stat_def": "369",
+    "stat_hp": "3579",
+    "dmg_decrease_rate": "0.3698"
+  },
+  {
+    "id": "story_map_hard_04_s11",
+    "stat_atk": "1067",
+    "stat_def": "364",
+    "stat_hp": "3501",
+    "dmg_decrease_rate": "0.3717"
+  },
+  {
+    "id": "story_map_hard_04_s12",
+    "stat_atk": "1088",
+    "stat_def": "369",
+    "stat_hp": "3579",
+    "dmg_decrease_rate": "0.3698"
+  },
+  {
+    "id": "story_map_hard_04_s13",
+    "stat_atk": "1112",
+    "stat_def": "375",
+    "stat_hp": "3676",
+    "dmg_decrease_rate": "0.3678"
+  },
+  {
+    "id": "story_map_hard_04_s14",
+    "stat_atk": "1112",
+    "stat_def": "375",
+    "stat_hp": "3676",
+    "dmg_decrease_rate": "0.3678"
+  },
+  {
+    "id": "story_map_hard_04_s15",
+    "stat_atk": "1178",
+    "stat_def": "396",
+    "stat_hp": "3947",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "story_map_hard_05_s01",
+    "stat_atk": "1291",
+    "stat_def": "432",
+    "stat_hp": "4340",
+    "dmg_decrease_rate": "0.3596"
+  },
+  {
+    "id": "story_map_hard_05_s02",
+    "stat_atk": "1313",
+    "stat_def": "438",
+    "stat_hp": "4425",
+    "dmg_decrease_rate": "0.3578"
+  },
+  {
+    "id": "story_map_hard_05_s03",
+    "stat_atk": "1335",
+    "stat_def": "442",
+    "stat_hp": "4501",
+    "dmg_decrease_rate": "0.3566"
+  },
+  {
+    "id": "story_map_hard_05_s04",
+    "stat_atk": "1373",
+    "stat_def": "452",
+    "stat_hp": "4665",
+    "dmg_decrease_rate": "0.3536"
+  },
+  {
+    "id": "story_map_hard_05_s05",
+    "stat_atk": "1396",
+    "stat_def": "458",
+    "stat_hp": "4749",
+    "dmg_decrease_rate": "0.3518"
+  },
+  {
+    "id": "story_map_hard_05_s06",
+    "stat_atk": "1418",
+    "stat_def": "462",
+    "stat_hp": "4830",
+    "dmg_decrease_rate": "0.3506"
+  },
+  {
+    "id": "story_map_hard_05_s07",
+    "stat_atk": "1408",
+    "stat_def": "463",
+    "stat_hp": "4781",
+    "dmg_decrease_rate": "0.3536"
+  },
+  {
+    "id": "story_map_hard_05_s08",
+    "stat_atk": "1430",
+    "stat_def": "469",
+    "stat_hp": "4867",
+    "dmg_decrease_rate": "0.3518"
+  },
+  {
+    "id": "story_map_hard_05_s09",
+    "stat_atk": "1453",
+    "stat_def": "473",
+    "stat_hp": "4950",
+    "dmg_decrease_rate": "0.3506"
+  },
+  {
+    "id": "story_map_hard_05_s10",
+    "stat_atk": "1474",
+    "stat_def": "480",
+    "stat_hp": "5041",
+    "dmg_decrease_rate": "0.3489"
+  },
+  {
+    "id": "story_map_hard_05_s11",
+    "stat_atk": "1453",
+    "stat_def": "473",
+    "stat_hp": "4950",
+    "dmg_decrease_rate": "0.3506"
+  },
+  {
+    "id": "story_map_hard_05_s12",
+    "stat_atk": "1474",
+    "stat_def": "480",
+    "stat_hp": "5041",
+    "dmg_decrease_rate": "0.3489"
+  },
+  {
+    "id": "story_map_hard_05_s13",
+    "stat_atk": "1496",
+    "stat_def": "486",
+    "stat_hp": "5122",
+    "dmg_decrease_rate": "0.3472"
+  },
+  {
+    "id": "story_map_hard_05_s14",
+    "stat_atk": "1496",
+    "stat_def": "486",
+    "stat_hp": "5122",
+    "dmg_decrease_rate": "0.3472"
+  },
+  {
+    "id": "story_map_hard_05_s15",
+    "stat_atk": "1521",
+    "stat_def": "492",
+    "stat_hp": "5215",
+    "dmg_decrease_rate": "0.3454"
+  },
+  {
+    "id": "story_map_05_04",
+    "stat_atk": "820",
+    "stat_def": "278",
+    "stat_hp": "2697",
+    "dmg_decrease_rate": "0.3698"
+  },
+  {
+    "id": "story_map_05_05",
+    "stat_atk": "1310",
+    "stat_def": "442",
+    "stat_hp": "4332",
+    "dmg_decrease_rate": "0.3678"
+  },
+  {
+    "id": "story_map_03_07",
+    "stat_atk": "563",
+    "stat_def": "199",
+    "stat_hp": "1654",
+    "dmg_decrease_rate": "0.4277"
+  },
+  {
+    "id": "story_map_02_04",
+    "stat_atk": "172",
+    "stat_def": "67",
+    "stat_hp": "464",
+    "dmg_decrease_rate": "0.4596"
+  },
+  {
+    "id": "hyperspace_1_01",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_1_02",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_1_03",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_1_04",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_1_05",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_1_06",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_1_07",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_1_08",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_1_09",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_1_10",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_2_01",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_2_02",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_2_03",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_2_04",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_2_05",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_2_06",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_2_07",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_2_08",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_2_09",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "hyperspace_2_10",
+    "stat_atk": "315",
+    "stat_def": "112",
+    "stat_hp": "901",
+    "dmg_decrease_rate": "0.4357"
+  },
+  {
+    "id": "disaster_penalty_s01_01",
+    "stat_atk": "326",
+    "stat_def": "117",
+    "stat_hp": "989",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "disaster_penalty_s01_02",
+    "stat_atk": "453",
+    "stat_def": "158",
+    "stat_hp": "1459",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "disaster_penalty_s01_03",
+    "stat_atk": "655",
+    "stat_def": "220",
+    "stat_hp": "2194",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "disaster_penalty_s01_04",
+    "stat_atk": "864",
+    "stat_def": "279",
+    "stat_hp": "2962",
+    "dmg_decrease_rate": "0.3454"
+  },
+  {
+    "id": "disaster_rank_s01_01",
+    "stat_atk": "420",
+    "stat_def": "151",
+    "stat_hp": "1277",
+    "dmg_decrease_rate": "0.4126"
+  },
+  {
+    "id": "disaster_rank_s01_02",
+    "stat_atk": "636",
+    "stat_def": "221",
+    "stat_hp": "2048",
+    "dmg_decrease_rate": "0.3854"
+  },
+  {
+    "id": "disaster_rank_s01_03",
+    "stat_atk": "904",
+    "stat_def": "304",
+    "stat_hp": "3030",
+    "dmg_decrease_rate": "0.3609"
+  },
+  {
+    "id": "disaster_rank_s01_04",
+    "stat_atk": "1178",
+    "stat_def": "381",
+    "stat_hp": "4037",
+    "dmg_decrease_rate": "0.3454"
+  },
+  {
+    "id": "stat_1",
+    "stat_atk": "116",
+    "stat_def": "47",
+    "stat_hp": "270",
+    "dmg_decrease_rate": "0.5035"
+  },
+  {
+    "id": "stat_2",
+    "stat_atk": "121",
+    "stat_def": "49",
+    "stat_hp": "285",
+    "dmg_decrease_rate": "0.5011"
+  },
+  {
+    "id": "stat_3",
+    "stat_atk": "125",
+    "stat_def": "50",
+    "stat_hp": "296",
+    "dmg_decrease_rate": "0.5"
+  },
+  {
+    "id": "stat_4",
+    "stat_atk": "130",
+    "stat_def": "52",
+    "stat_hp": "311",
+    "dmg_decrease_rate": "0.4977"
+  },
+  {
+    "id": "stat_5",
+    "stat_atk": "134",
+    "stat_def": "53",
+    "stat_hp": "323",
+    "dmg_decrease_rate": "0.4966"
+  },
+  {
+    "id": "stat_6",
+    "stat_atk": "140",
+    "stat_def": "54",
+    "stat_hp": "337",
+    "dmg_decrease_rate": "0.4955"
+  },
+  {
+    "id": "stat_7",
+    "stat_atk": "143",
+    "stat_def": "55",
+    "stat_hp": "349",
+    "dmg_decrease_rate": "0.4944"
+  },
+  {
+    "id": "stat_8",
+    "stat_atk": "148",
+    "stat_def": "58",
+    "stat_hp": "364",
+    "dmg_decrease_rate": "0.4911"
+  },
+  {
+    "id": "stat_9",
+    "stat_atk": "152",
+    "stat_def": "58",
+    "stat_hp": "375",
+    "dmg_decrease_rate": "0.4911"
+  },
+  {
+    "id": "stat_10",
+    "stat_atk": "178",
+    "stat_def": "68",
+    "stat_hp": "465",
+    "dmg_decrease_rate": "0.4804"
+  },
+  {
+    "id": "stat_11",
+    "stat_atk": "182",
+    "stat_def": "70",
+    "stat_hp": "478",
+    "dmg_decrease_rate": "0.4784"
+  },
+  {
+    "id": "stat_12",
+    "stat_atk": "188",
+    "stat_def": "71",
+    "stat_hp": "495",
+    "dmg_decrease_rate": "0.4774"
+  },
+  {
+    "id": "stat_13",
+    "stat_atk": "194",
+    "stat_def": "72",
+    "stat_hp": "509",
+    "dmg_decrease_rate": "0.4763"
+  },
+  {
+    "id": "stat_14",
+    "stat_atk": "200",
+    "stat_def": "74",
+    "stat_hp": "524",
+    "dmg_decrease_rate": "0.4743"
+  },
+  {
+    "id": "stat_15",
+    "stat_atk": "207",
+    "stat_def": "75",
+    "stat_hp": "538",
+    "dmg_decrease_rate": "0.4733"
+  },
+  {
+    "id": "stat_16",
+    "stat_atk": "212",
+    "stat_def": "76",
+    "stat_hp": "553",
+    "dmg_decrease_rate": "0.4723"
+  },
+  {
+    "id": "stat_17",
+    "stat_atk": "218",
+    "stat_def": "78",
+    "stat_hp": "567",
+    "dmg_decrease_rate": "0.4704"
+  },
+  {
+    "id": "stat_18",
+    "stat_atk": "225",
+    "stat_def": "79",
+    "stat_hp": "582",
+    "dmg_decrease_rate": "0.4694"
+  },
+  {
+    "id": "stat_19",
+    "stat_atk": "231",
+    "stat_def": "80",
+    "stat_hp": "596",
+    "dmg_decrease_rate": "0.4684"
+  },
+  {
+    "id": "stat_20",
+    "stat_atk": "255",
+    "stat_def": "89",
+    "stat_hp": "679",
+    "dmg_decrease_rate": "0.4599"
+  },
+  {
+    "id": "stat_21",
+    "stat_atk": "260",
+    "stat_def": "90",
+    "stat_hp": "690",
+    "dmg_decrease_rate": "0.459"
+  },
+  {
+    "id": "stat_22",
+    "stat_atk": "268",
+    "stat_def": "92",
+    "stat_hp": "708",
+    "dmg_decrease_rate": "0.4571"
+  },
+  {
+    "id": "stat_23",
+    "stat_atk": "275",
+    "stat_def": "93",
+    "stat_hp": "719",
+    "dmg_decrease_rate": "0.4562"
+  },
+  {
+    "id": "stat_24",
+    "stat_atk": "281",
+    "stat_def": "94",
+    "stat_hp": "733",
+    "dmg_decrease_rate": "0.4553"
+  },
+  {
+    "id": "stat_25",
+    "stat_atk": "287",
+    "stat_def": "95",
+    "stat_hp": "745",
+    "dmg_decrease_rate": "0.4544"
+  },
+  {
+    "id": "stat_26",
+    "stat_atk": "294",
+    "stat_def": "97",
+    "stat_hp": "761",
+    "dmg_decrease_rate": "0.4526"
+  },
+  {
+    "id": "stat_27",
+    "stat_atk": "302",
+    "stat_def": "99",
+    "stat_hp": "774",
+    "dmg_decrease_rate": "0.4509"
+  },
+  {
+    "id": "stat_28",
+    "stat_atk": "312",
+    "stat_def": "100",
+    "stat_hp": "794",
+    "dmg_decrease_rate": "0.45"
+  },
+  {
+    "id": "stat_29",
+    "stat_atk": "318",
+    "stat_def": "102",
+    "stat_hp": "808",
+    "dmg_decrease_rate": "0.4483"
+  },
+  {
+    "id": "stat_30",
+    "stat_atk": "385",
+    "stat_def": "122",
+    "stat_hp": "1005",
+    "dmg_decrease_rate": "0.4318"
+  },
+  {
+    "id": "stat_31",
+    "stat_atk": "397",
+    "stat_def": "125",
+    "stat_hp": "1032",
+    "dmg_decrease_rate": "0.4294"
+  },
+  {
+    "id": "stat_32",
+    "stat_atk": "408",
+    "stat_def": "129",
+    "stat_hp": "1058",
+    "dmg_decrease_rate": "0.4263"
+  },
+  {
+    "id": "stat_33",
+    "stat_atk": "420",
+    "stat_def": "131",
+    "stat_hp": "1082",
+    "dmg_decrease_rate": "0.4248"
+  },
+  {
+    "id": "stat_34",
+    "stat_atk": "432",
+    "stat_def": "134",
+    "stat_hp": "1111",
+    "dmg_decrease_rate": "0.4226"
+  },
+  {
+    "id": "stat_35",
+    "stat_atk": "446",
+    "stat_def": "136",
+    "stat_hp": "1137",
+    "dmg_decrease_rate": "0.4211"
+  },
+  {
+    "id": "stat_36",
+    "stat_atk": "457",
+    "stat_def": "139",
+    "stat_hp": "1164",
+    "dmg_decrease_rate": "0.4189"
+  },
+  {
+    "id": "stat_37",
+    "stat_atk": "470",
+    "stat_def": "142",
+    "stat_hp": "1189",
+    "dmg_decrease_rate": "0.4167"
+  },
+  {
+    "id": "stat_38",
+    "stat_atk": "481",
+    "stat_def": "146",
+    "stat_hp": "1217",
+    "dmg_decrease_rate": "0.4139"
+  },
+  {
+    "id": "stat_39",
+    "stat_atk": "497",
+    "stat_def": "148",
+    "stat_hp": "1245",
+    "dmg_decrease_rate": "0.4125"
+  },
+  {
+    "id": "stat_40",
+    "stat_atk": "538",
+    "stat_def": "161",
+    "stat_hp": "1359",
+    "dmg_decrease_rate": "0.4037"
+  },
+  {
+    "id": "stat_41",
+    "stat_atk": "556",
+    "stat_def": "165",
+    "stat_hp": "1396",
+    "dmg_decrease_rate": "0.4011"
+  },
+  {
+    "id": "stat_42",
+    "stat_atk": "571",
+    "stat_def": "168",
+    "stat_hp": "1436",
+    "dmg_decrease_rate": "0.3991"
+  },
+  {
+    "id": "stat_43",
+    "stat_atk": "589",
+    "stat_def": "170",
+    "stat_hp": "1476",
+    "dmg_decrease_rate": "0.3979"
+  },
+  {
+    "id": "stat_44",
+    "stat_atk": "604",
+    "stat_def": "174",
+    "stat_hp": "1517",
+    "dmg_decrease_rate": "0.3954"
+  },
+  {
+    "id": "stat_45",
+    "stat_atk": "620",
+    "stat_def": "176",
+    "stat_hp": "1554",
+    "dmg_decrease_rate": "0.3941"
+  },
+  {
+    "id": "stat_46",
+    "stat_atk": "638",
+    "stat_def": "180",
+    "stat_hp": "1600",
+    "dmg_decrease_rate": "0.3917"
+  },
+  {
+    "id": "stat_47",
+    "stat_atk": "655",
+    "stat_def": "183",
+    "stat_hp": "1639",
+    "dmg_decrease_rate": "0.3899"
+  },
+  {
+    "id": "stat_48",
+    "stat_atk": "670",
+    "stat_def": "185",
+    "stat_hp": "1682",
+    "dmg_decrease_rate": "0.3887"
+  },
+  {
+    "id": "stat_49",
+    "stat_atk": "688",
+    "stat_def": "188",
+    "stat_hp": "1725",
+    "dmg_decrease_rate": "0.3869"
+  },
+  {
+    "id": "stat_50",
+    "stat_atk": "732",
+    "stat_def": "200",
+    "stat_hp": "1851",
+    "dmg_decrease_rate": "0.38"
+  },
+  {
+    "id": "stat_51",
+    "stat_atk": "744",
+    "stat_def": "201",
+    "stat_hp": "1877",
+    "dmg_decrease_rate": "0.3794"
+  },
+  {
+    "id": "stat_52",
+    "stat_atk": "759",
+    "stat_def": "204",
+    "stat_hp": "1908",
+    "dmg_decrease_rate": "0.3778"
+  },
+  {
+    "id": "stat_53",
+    "stat_atk": "771",
+    "stat_def": "205",
+    "stat_hp": "1934",
+    "dmg_decrease_rate": "0.3772"
+  },
+  {
+    "id": "stat_54",
+    "stat_atk": "784",
+    "stat_def": "207",
+    "stat_hp": "1964",
+    "dmg_decrease_rate": "0.3761"
+  },
+  {
+    "id": "stat_55",
+    "stat_atk": "795",
+    "stat_def": "209",
+    "stat_hp": "1991",
+    "dmg_decrease_rate": "0.375"
+  },
+  {
+    "id": "stat_56",
+    "stat_atk": "812",
+    "stat_def": "211",
+    "stat_hp": "2022",
+    "dmg_decrease_rate": "0.374"
+  },
+  {
+    "id": "stat_57",
+    "stat_atk": "823",
+    "stat_def": "212",
+    "stat_hp": "2050",
+    "dmg_decrease_rate": "0.3734"
+  },
+  {
+    "id": "stat_58",
+    "stat_atk": "838",
+    "stat_def": "215",
+    "stat_hp": "2081",
+    "dmg_decrease_rate": "0.3718"
+  },
+  {
+    "id": "stat_59",
+    "stat_atk": "851",
+    "stat_def": "216",
+    "stat_hp": "2109",
+    "dmg_decrease_rate": "0.3713"
+  },
+  {
+    "id": "stat_60",
+    "stat_atk": "866",
+    "stat_def": "219",
+    "stat_hp": "2141",
+    "dmg_decrease_rate": "0.3697"
+  },
+  {
+    "id": "stat_61",
+    "stat_atk": "880",
+    "stat_def": "221",
+    "stat_hp": "2170",
+    "dmg_decrease_rate": "0.3687"
+  },
+  {
+    "id": "stat_62",
+    "stat_atk": "894",
+    "stat_def": "223",
+    "stat_hp": "2199",
+    "dmg_decrease_rate": "0.3677"
+  },
+  {
+    "id": "stat_63",
+    "stat_atk": "908",
+    "stat_def": "225",
+    "stat_hp": "2228",
+    "dmg_decrease_rate": "0.3667"
+  },
+  {
+    "id": "stat_64",
+    "stat_atk": "922",
+    "stat_def": "227",
+    "stat_hp": "2257",
+    "dmg_decrease_rate": "0.3657"
+  },
+  {
+    "id": "stat_65",
+    "stat_atk": "936",
+    "stat_def": "229",
+    "stat_hp": "2286",
+    "dmg_decrease_rate": "0.3647"
+  },
+  {
+    "id": "stat_66",
+    "stat_atk": "950",
+    "stat_def": "231",
+    "stat_hp": "2315",
+    "dmg_decrease_rate": "0.3637"
+  },
+  {
+    "id": "stat_67",
+    "stat_atk": "964",
+    "stat_def": "233",
+    "stat_hp": "2344",
+    "dmg_decrease_rate": "0.3627"
+  },
+  {
+    "id": "stat_68",
+    "stat_atk": "978",
+    "stat_def": "235",
+    "stat_hp": "2373",
+    "dmg_decrease_rate": "0.3617"
+  },
+  {
+    "id": "stat_69",
+    "stat_atk": "992",
+    "stat_def": "237",
+    "stat_hp": "2402",
+    "dmg_decrease_rate": "0.3607"
+  },
+  {
+    "id": "stat_70",
+    "stat_atk": "1006",
+    "stat_def": "239",
+    "stat_hp": "2431",
+    "dmg_decrease_rate": "0.3597"
+  },
+  {
+    "id": "stat_71",
+    "stat_atk": "1020",
+    "stat_def": "241",
+    "stat_hp": "2460",
+    "dmg_decrease_rate": "0.3588"
+  },
+  {
+    "id": "stat_72",
+    "stat_atk": "1034",
+    "stat_def": "243",
+    "stat_hp": "2489",
+    "dmg_decrease_rate": "0.3578"
+  },
+  {
+    "id": "stat_73",
+    "stat_atk": "1048",
+    "stat_def": "245",
+    "stat_hp": "2518",
+    "dmg_decrease_rate": "0.3569"
+  },
+  {
+    "id": "stat_74",
+    "stat_atk": "1062",
+    "stat_def": "247",
+    "stat_hp": "2547",
+    "dmg_decrease_rate": "0.3559"
+  },
+  {
+    "id": "stat_75",
+    "stat_atk": "1076",
+    "stat_def": "249",
+    "stat_hp": "2576",
+    "dmg_decrease_rate": "0.355"
+  },
+  {
+    "id": "stat_76",
+    "stat_atk": "1090",
+    "stat_def": "251",
+    "stat_hp": "2605",
+    "dmg_decrease_rate": "0.3541"
+  },
+  {
+    "id": "stat_77",
+    "stat_atk": "1104",
+    "stat_def": "253",
+    "stat_hp": "2634",
+    "dmg_decrease_rate": "0.3532"
+  },
+  {
+    "id": "stat_78",
+    "stat_atk": "1118",
+    "stat_def": "255",
+    "stat_hp": "2663",
+    "dmg_decrease_rate": "0.3523"
+  },
+  {
+    "id": "stat_79",
+    "stat_atk": "1132",
+    "stat_def": "257",
+    "stat_hp": "2692",
+    "dmg_decrease_rate": "0.3513"
+  },
+  {
+    "id": "stat_80",
+    "stat_atk": "1146",
+    "stat_def": "259",
+    "stat_hp": "2721",
+    "dmg_decrease_rate": "0.3504"
+  },
+  {
+    "id": "stat_81",
+    "stat_atk": "1160",
+    "stat_def": "261",
+    "stat_hp": "2750",
+    "dmg_decrease_rate": "0.3496"
+  },
+  {
+    "id": "stat_82",
+    "stat_atk": "1174",
+    "stat_def": "263",
+    "stat_hp": "2779",
+    "dmg_decrease_rate": "0.3487"
+  },
+  {
+    "id": "stat_83",
+    "stat_atk": "1188",
+    "stat_def": "265",
+    "stat_hp": "2808",
+    "dmg_decrease_rate": "0.3478"
+  },
+  {
+    "id": "stat_84",
+    "stat_atk": "1202",
+    "stat_def": "267",
+    "stat_hp": "2837",
+    "dmg_decrease_rate": "0.3469"
+  },
+  {
+    "id": "stat_85",
+    "stat_atk": "1216",
+    "stat_def": "269",
+    "stat_hp": "2866",
+    "dmg_decrease_rate": "0.346"
+  },
+  {
+    "id": "stat_86",
+    "stat_atk": "1230",
+    "stat_def": "271",
+    "stat_hp": "2895",
+    "dmg_decrease_rate": "0.3452"
+  },
+  {
+    "id": "stat_87",
+    "stat_atk": "1244",
+    "stat_def": "273",
+    "stat_hp": "2924",
+    "dmg_decrease_rate": "0.3443"
+  },
+  {
+    "id": "stat_88",
+    "stat_atk": "1258",
+    "stat_def": "275",
+    "stat_hp": "2953",
+    "dmg_decrease_rate": "0.3435"
+  },
+  {
+    "id": "stat_89",
+    "stat_atk": "1272",
+    "stat_def": "277",
+    "stat_hp": "2982",
+    "dmg_decrease_rate": "0.3426"
+  },
+  {
+    "id": "stat_90",
+    "stat_atk": "1286",
+    "stat_def": "279",
+    "stat_hp": "3011",
+    "dmg_decrease_rate": "0.3418"
+  },
+  {
+    "id": "stat_91",
+    "stat_atk": "1300",
+    "stat_def": "281",
+    "stat_hp": "3040",
+    "dmg_decrease_rate": "0.341"
+  },
+  {
+    "id": "stat_92",
+    "stat_atk": "1314",
+    "stat_def": "283",
+    "stat_hp": "3069",
+    "dmg_decrease_rate": "0.3401"
+  },
+  {
+    "id": "stat_93",
+    "stat_atk": "1328",
+    "stat_def": "285",
+    "stat_hp": "3098",
+    "dmg_decrease_rate": "0.3393"
+  },
+  {
+    "id": "stat_94",
+    "stat_atk": "1342",
+    "stat_def": "287",
+    "stat_hp": "3127",
+    "dmg_decrease_rate": "0.3385"
+  },
+  {
+    "id": "stat_95",
+    "stat_atk": "1356",
+    "stat_def": "289",
+    "stat_hp": "3156",
+    "dmg_decrease_rate": "0.3377"
+  },
+  {
+    "id": "stat_96",
+    "stat_atk": "1370",
+    "stat_def": "291",
+    "stat_hp": "3185",
+    "dmg_decrease_rate": "0.3369"
+  },
+  {
+    "id": "stat_97",
+    "stat_atk": "1384",
+    "stat_def": "293",
+    "stat_hp": "3214",
+    "dmg_decrease_rate": "0.3361"
+  },
+  {
+    "id": "stat_98",
+    "stat_atk": "1398",
+    "stat_def": "295",
+    "stat_hp": "3243",
+    "dmg_decrease_rate": "0.3353"
+  },
+  {
+    "id": "stat_99",
+    "stat_atk": "1412",
+    "stat_def": "297",
+    "stat_hp": "3272",
+    "dmg_decrease_rate": "0.3345"
+  },
+  {
+    "id": "stat_100",
+    "stat_atk": "1426",
+    "stat_def": "299",
+    "stat_hp": "3301",
+    "dmg_decrease_rate": "0.3337"
+  },
+  {
+    "id": "stat_101",
+    "stat_atk": "1440",
+    "stat_def": "301",
+    "stat_hp": "3330",
+    "dmg_decrease_rate": "0.3329"
+  },
+  {
+    "id": "stat_102",
+    "stat_atk": "1454",
+    "stat_def": "303",
+    "stat_hp": "3359",
+    "dmg_decrease_rate": "0.3322"
+  },
+  {
+    "id": "stat_103",
+    "stat_atk": "1468",
+    "stat_def": "305",
+    "stat_hp": "3388",
+    "dmg_decrease_rate": "0.3314"
+  },
+  {
+    "id": "stat_104",
+    "stat_atk": "1482",
+    "stat_def": "307",
+    "stat_hp": "3417",
+    "dmg_decrease_rate": "0.3306"
+  },
+  {
+    "id": "stat_105",
+    "stat_atk": "1496",
+    "stat_def": "309",
+    "stat_hp": "3446",
+    "dmg_decrease_rate": "0.3299"
+  },
+  {
+    "id": "stat_106",
+    "stat_atk": "1510",
+    "stat_def": "311",
+    "stat_hp": "3475",
+    "dmg_decrease_rate": "0.3291"
+  },
+  {
+    "id": "stat_107",
+    "stat_atk": "1524",
+    "stat_def": "313",
+    "stat_hp": "3504",
+    "dmg_decrease_rate": "0.3284"
+  },
+  {
+    "id": "stat_108",
+    "stat_atk": "1538",
+    "stat_def": "315",
+    "stat_hp": "3533",
+    "dmg_decrease_rate": "0.3276"
+  },
+  {
+    "id": "stat_109",
+    "stat_atk": "1552",
+    "stat_def": "317",
+    "stat_hp": "3562",
+    "dmg_decrease_rate": "0.3269"
+  },
+  {
+    "id": "stat_110",
+    "stat_atk": "1566",
+    "stat_def": "319",
+    "stat_hp": "3591",
+    "dmg_decrease_rate": "0.3262"
+  },
+  {
+    "id": "stat_111",
+    "stat_atk": "1580",
+    "stat_def": "321",
+    "stat_hp": "3620",
+    "dmg_decrease_rate": "0.3254"
+  },
+  {
+    "id": "stat_112",
+    "stat_atk": "1594",
+    "stat_def": "323",
+    "stat_hp": "3649",
+    "dmg_decrease_rate": "0.3247"
+  },
+  {
+    "id": "stat_113",
+    "stat_atk": "1608",
+    "stat_def": "325",
+    "stat_hp": "3678",
+    "dmg_decrease_rate": "0.324"
+  },
+  {
+    "id": "stat_114",
+    "stat_atk": "1622",
+    "stat_def": "327",
+    "stat_hp": "3707",
+    "dmg_decrease_rate": "0.3233"
+  },
+  {
+    "id": "stat_115",
+    "stat_atk": "1636",
+    "stat_def": "329",
+    "stat_hp": "3736",
+    "dmg_decrease_rate": "0.3226"
+  },
+  {
+    "id": "stat_116",
+    "stat_atk": "1650",
+    "stat_def": "331",
+    "stat_hp": "3765",
+    "dmg_decrease_rate": "0.3219"
+  },
+  {
+    "id": "stat_117",
+    "stat_atk": "1664",
+    "stat_def": "333",
+    "stat_hp": "3794",
+    "dmg_decrease_rate": "0.3212"
+  },
+  {
+    "id": "stat_118",
+    "stat_atk": "1678",
+    "stat_def": "335",
+    "stat_hp": "3823",
+    "dmg_decrease_rate": "0.3205"
+  },
+  {
+    "id": "stat_119",
+    "stat_atk": "1692",
+    "stat_def": "337",
+    "stat_hp": "3852",
+    "dmg_decrease_rate": "0.3198"
+  },
+  {
+    "id": "stat_120",
+    "stat_atk": "1706",
+    "stat_def": "339",
+    "stat_hp": "3881",
+    "dmg_decrease_rate": "0.3191"
+  },
+  {
+    "id": "stat_121",
+    "stat_atk": "1720",
+    "stat_def": "341",
+    "stat_hp": "3910",
+    "dmg_decrease_rate": "0.3184"
+  },
+  {
+    "id": "stat_122",
+    "stat_atk": "1734",
+    "stat_def": "343",
+    "stat_hp": "3939",
+    "dmg_decrease_rate": "0.3177"
+  },
+  {
+    "id": "stat_123",
+    "stat_atk": "1748",
+    "stat_def": "345",
+    "stat_hp": "3968",
+    "dmg_decrease_rate": "0.3171"
+  },
+  {
+    "id": "stat_124",
+    "stat_atk": "1762",
+    "stat_def": "347",
+    "stat_hp": "3997",
+    "dmg_decrease_rate": "0.3164"
+  },
+  {
+    "id": "stat_125",
+    "stat_atk": "1776",
+    "stat_def": "349",
+    "stat_hp": "4026",
+    "dmg_decrease_rate": "0.3157"
+  },
+  {
+    "id": "stat_126",
+    "stat_atk": "1790",
+    "stat_def": "351",
+    "stat_hp": "4055",
+    "dmg_decrease_rate": "0.3151"
+  },
+  {
+    "id": "stat_127",
+    "stat_atk": "1804",
+    "stat_def": "353",
+    "stat_hp": "4084",
+    "dmg_decrease_rate": "0.3144"
+  },
+  {
+    "id": "stat_128",
+    "stat_atk": "1818",
+    "stat_def": "355",
+    "stat_hp": "4113",
+    "dmg_decrease_rate": "0.3137"
+  },
+  {
+    "id": "stat_129",
+    "stat_atk": "1832",
+    "stat_def": "357",
+    "stat_hp": "4142",
+    "dmg_decrease_rate": "0.3131"
+  },
+  {
+    "id": "stat_130",
+    "stat_atk": "1846",
+    "stat_def": "359",
+    "stat_hp": "4171",
+    "dmg_decrease_rate": "0.3124"
+  }
+]

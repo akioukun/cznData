@@ -1,0 +1,42 @@
+[
+  {
+    "id": "df_slow_card_use",
+    "cs_link_cs_id": "cs00_0028"
+  },
+  {
+    "id": "df_seal",
+    "cs_link_cs_id": "cs00_0032"
+  },
+  {
+    "id": "df_blocked_card_use",
+    "cs_link_cs_id": "cs00_0052"
+  },
+  {
+    "id": "df_quriosity_0",
+    "cs_link_cs_id": "cs00_0173"
+  },
+  {
+    "id": "df_quriosity_2",
+    "cs_link_cs_id": "cs00_0175"
+  },
+  {
+    "id": "df_quriosity_3",
+    "cs_link_cs_id": "cs00_0176"
+  },
+  {
+    "id": "df_freeze_one_turn",
+    "cs_link_cs_id": "cs00_0191"
+  },
+  {
+    "id": "df_poison",
+    "cs_link_cs_id": "cs00_0192"
+  },
+  {
+    "id": "df_delusion",
+    "cs_link_cs_id": "cs00_0029"
+  },
+  {
+    "id": "df_despair",
+    "cs_link_cs_id": "cs01_0657"
+  }
+]

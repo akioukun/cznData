@@ -1,0 +1,42 @@
+[
+  {
+    "id": "daily_01",
+    "point_count": "20",
+    "reward_1_link_item_id": "3900013",
+    "item_1_count": "300",
+    "reward_2_link_item_id": "2000004",
+    "item_2_count": "10"
+  },
+  {
+    "id": "daily_02",
+    "point_count": "40",
+    "reward_1_link_item_id": "3900013",
+    "item_1_count": "300",
+    "reward_2_link_item_id": "2000004",
+    "item_2_count": "10"
+  },
+  {
+    "id": "daily_03",
+    "point_count": "60",
+    "reward_1_link_item_id": "3900013",
+    "item_1_count": "300",
+    "reward_2_link_item_id": "2000004",
+    "item_2_count": "10"
+  },
+  {
+    "id": "daily_04",
+    "point_count": "80",
+    "reward_1_link_item_id": "3900013",
+    "item_1_count": "300",
+    "reward_2_link_item_id": "2000004",
+    "item_2_count": "10"
+  },
+  {
+    "id": "daily_05",
+    "point_count": "100",
+    "reward_1_link_item_id": "3900013",
+    "item_1_count": "300",
+    "reward_2_link_item_id": "2000004",
+    "item_2_count": "20"
+  }
+]

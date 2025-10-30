@@ -1,0 +1,16 @@
+[
+  {
+    "id": "CS_COLLAPSE_000",
+    "link_cs_id": "cs_collapse_000",
+    "title": "tooltip@title@CS_COLLAPSE_000",
+    "desc": "tooltip@desc@CS_COLLAPSE_000",
+    "desc_outgame": "none",
+    "desc_battle": "tooltip@desc_battle@CS_COLLAPSE_000",
+    "desc_battle_monster": "none",
+    "box_tooltip_priority": "600",
+    "color_control_type": "none",
+    "color_control_link_condition_id": "none",
+    "tooltipbox_tooltip_active_kr": "붕괴",
+    "box_tooltip_icon": "none"
+  }
+]

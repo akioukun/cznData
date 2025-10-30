@@ -1,0 +1,942 @@
+[
+  {
+    "id": "unlock_story_node_01_01_1",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_01_1",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_01_1",
+    "unlock_condition_popup_desc": "unlock_condition_state@unlock_condition_popup_desc@unlock_story_node_01_01_1",
+    "unlock_condition_ui_desc": "unlock_condition_state@unlock_condition_ui_desc@unlock_story_node_01_01_1"
+  },
+  {
+    "id": "unlock_story_node_01_01_10",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_01_10",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_01_10",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_01_11",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_01_11",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_01_11",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_01_12",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_01_12",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_01_12",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_01_13",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_01_13",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_01_13",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_01_2",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_01_2",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_01_2",
+    "unlock_condition_popup_desc": "unlock_condition_state@unlock_condition_popup_desc@unlock_story_node_01_01_2",
+    "unlock_condition_ui_desc": "unlock_condition_state@unlock_condition_ui_desc@unlock_story_node_01_01_2"
+  },
+  {
+    "id": "unlock_story_node_01_01_3",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_01_3",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_01_3",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_01_4",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_01_4",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_01_4",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_01_5",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_01_5",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_01_5",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_01_6",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_01_6",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_01_6",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_01_7",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_01_7",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_01_7",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_01_8",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_01_8",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_01_8",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_02_1",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_02_1",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_02_1",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_02_10",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_02_10",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_02_10",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_02_11",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_02_11",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_02_11",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_02_12",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_02_12",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_02_12",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_02_2",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_02_2",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_02_2",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_02_3",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_02_3",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_02_3",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_02_4",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_02_4",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_02_4",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_02_6",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_02_6",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_02_6",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_02_7",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_02_7",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_02_7",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_02_8",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_02_8",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_02_8",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_02_9",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_02_9",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_02_9",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_03_1",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_03_1",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_03_1",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_03_11",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_03_11",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_03_11",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_03_12",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_03_12",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_03_12",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_03_2",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_03_2",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_03_2",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_03_3",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_03_3",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_03_3",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_03_4",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_03_4",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_03_4",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_03_5",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_03_5",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_03_5",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_03_6",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_03_6",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_03_6",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_03_7",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_03_7",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_03_7",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_03_8",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_03_8",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_03_8",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_03_9",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_03_9",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_03_9",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_04_1",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_04_1",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_04_1",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_04_10",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_04_10",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_04_10",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_04_2",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_04_2",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_04_2",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_04_3",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_04_3",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_04_3",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_04_5",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_04_5",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_04_5",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_04_6",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_04_6",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_04_6",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_04_7",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_04_7",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_04_7",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_04_8",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_04_8",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_04_8",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_05_1",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_05_1",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_05_1",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_05_10",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_05_10",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_05_10",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_05_11",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_05_11",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_05_11",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_05_2",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_05_2",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_05_2",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_05_4",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_05_4",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_05_4",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_05_5",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_05_5",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_05_5",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_05_6",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_05_6",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_05_6",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_05_7",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_05_7",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_05_7",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_05_8",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_05_8",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_05_8",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_05_9",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_05_9",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_05_9",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_06_1",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_06_1",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_06_1",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_06_2",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_06_2",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_06_2",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_06_3",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_06_3",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_06_3",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_06_4",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_06_4",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_06_4",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_06_5",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_06_5",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_06_5",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_06_6",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_06_6",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_06_6",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_06_7",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_06_7",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_06_7",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_06_8",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_06_8",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_06_8",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_06_9",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_06_9",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_06_9",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_06_10",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_06_10",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_06_10",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_06_11",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_06_11",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_06_11",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_06_12",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_06_12",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_06_12",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_06_13",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_06_13",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_06_13",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_06_14",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_06_14",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_06_14",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_06_15",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_06_15",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_06_15",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_07_1",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_07_1",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_07_1",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_07_2",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_07_2",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_07_2",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_07_3",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_07_3",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_07_3",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_07_4",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_07_4",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_07_4",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_07_5",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_07_5",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_07_5",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_07_6",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_07_6",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_07_6",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_07_7",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_07_7",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_07_7",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_07_8",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_07_8",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_07_8",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_07_9",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_07_9",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_07_9",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_07_10",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_07_10",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_07_10",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_07_11",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_07_11",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_07_11",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_07_12",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_07_12",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_07_12",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_07_13",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_07_13",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_07_13",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_08_1",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_08_1",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_08_1",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_08_2",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_08_2",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_08_2",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_08_3",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_08_3",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_08_3",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_08_4",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_08_4",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_08_4",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_08_5",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_08_5",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_08_5",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_08_6",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_08_6",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_08_6",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_08_7",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_08_7",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_08_7",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_08_8",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_08_8",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_08_8",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_08_9",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_08_9",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_08_9",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_08_10",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_08_10",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_08_10",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_08_11",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_08_11",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_08_11",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_08_12",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_08_12",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_08_12",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_08_13",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_08_13",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_08_13",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  },
+  {
+    "id": "unlock_story_node_01_08_14",
+    "condition_type": "STORY_CLEAR",
+    "condition_multiple_link": "story_node_01_08_14",
+    "condition_detail_multiple_link": "none",
+    "condition_value": "none",
+    "link_shortcut_id": "story_node_01_08_14",
+    "unlock_condition_popup_desc": "AUTO_DISPLAY",
+    "unlock_condition_ui_desc": "AUTO_DISPLAY"
+  }
+]

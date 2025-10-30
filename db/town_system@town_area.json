@@ -1,0 +1,54 @@
+[
+  {
+    "id": "area_admin",
+    "name": "town_area@name@area_admin",
+    "desc": "town_area@desc@area_admin",
+    "show_time": "200",
+    "offset_x": "0",
+    "offset_y": "0",
+    "line_direction": "right",
+    "line_width": "300",
+    "line_height": "150",
+    "link_town_place_id": "[place_admin_1,place_admin_2,place_admin_3,place_admin_4]",
+    "filepath": "area_admin"
+  },
+  {
+    "id": "area_resort",
+    "name": "town_area@name@area_resort",
+    "desc": "town_area@desc@area_resort",
+    "show_time": "200",
+    "offset_x": "0",
+    "offset_y": "0",
+    "line_direction": "left",
+    "line_width": "250",
+    "line_height": "130",
+    "link_town_place_id": "[place_resort_1,place_resort_2,place_resort_3,place_resort_4]",
+    "filepath": "area_resort"
+  },
+  {
+    "id": "area_commercial",
+    "name": "town_area@name@area_commercial",
+    "desc": "town_area@desc@area_commercial",
+    "show_time": "200",
+    "offset_x": "0",
+    "offset_y": "0",
+    "line_direction": "left",
+    "line_width": "250",
+    "line_height": "170",
+    "link_town_place_id": "[place_commercial_1,place_commercial_2,place_commercial_3,place_commercial_4]",
+    "filepath": "area_commercial"
+  },
+  {
+    "id": "area_academy",
+    "name": "town_area@name@area_academy",
+    "desc": "town_area@desc@area_academy",
+    "show_time": "200",
+    "offset_x": "0",
+    "offset_y": "16",
+    "line_direction": "right",
+    "line_width": "250",
+    "line_height": "180",
+    "link_town_place_id": "[place_academy_1,place_academy_2,place_academy_3,place_academy_4]",
+    "filepath": "area_academy"
+  }
+]

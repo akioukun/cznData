@@ -1,0 +1,98 @@
+[
+  {
+    "id": "story_chapter_1_01",
+    "type": "main_story",
+    "order": "1",
+    "part": "1",
+    "number": "1",
+    "name": "story_map_chapter@name@m0101",
+    "desc": "story_map_chapter@desc@m0101",
+    "open_link_unlock_condition_state_id": "[]",
+    "link_story_map_node_key": "story_node_01_01",
+    "link_story_map_collect_star_reward_key": "story_chapter_1_01"
+  },
+  {
+    "id": "story_chapter_1_02",
+    "type": "main_story",
+    "order": "2",
+    "part": "1",
+    "number": "2",
+    "name": "story_map_chapter@name@m0102",
+    "desc": "story_map_chapter@desc@m0102",
+    "open_link_unlock_condition_state_id": "[account_title_01,unlock_story_node_01_01_8]",
+    "link_story_map_node_key": "story_node_01_02",
+    "link_story_map_collect_star_reward_key": "story_chapter_1_02"
+  },
+  {
+    "id": "story_chapter_1_03",
+    "type": "main_story",
+    "order": "3",
+    "part": "1",
+    "number": "3",
+    "name": "story_map_chapter@name@m0103",
+    "desc": "story_map_chapter@desc@m0103",
+    "open_link_unlock_condition_state_id": "[account_title_02,unlock_story_node_01_02_6]",
+    "link_story_map_node_key": "story_node_01_03",
+    "link_story_map_collect_star_reward_key": "story_chapter_1_03"
+  },
+  {
+    "id": "story_chapter_1_04",
+    "type": "main_story",
+    "order": "4",
+    "part": "1",
+    "number": "4",
+    "name": "story_map_chapter@name@m0104",
+    "desc": "story_map_chapter@desc@m0104",
+    "open_link_unlock_condition_state_id": "[account_title_03,unlock_story_node_01_03_7]",
+    "link_story_map_node_key": "story_node_01_04",
+    "link_story_map_collect_star_reward_key": "story_chapter_1_04"
+  },
+  {
+    "id": "story_chapter_1_05",
+    "type": "main_story",
+    "order": "5",
+    "part": "1",
+    "number": "5",
+    "name": "story_map_chapter@name@m0105",
+    "desc": "story_map_chapter@desc@m0105",
+    "open_link_unlock_condition_state_id": "[account_title_04,unlock_story_node_01_04_5]",
+    "link_story_map_node_key": "story_node_01_05",
+    "link_story_map_collect_star_reward_key": "story_chapter_1_05"
+  },
+  {
+    "id": "disaster_s01_01",
+    "type": "disaster",
+    "order": "6",
+    "part": "1",
+    "number": "1",
+    "name": "story_map_chapter@name@m0106",
+    "desc": "story_map_chapter@desc@m0106",
+    "open_link_unlock_condition_state_id": "[]",
+    "link_story_map_node_key": "story_node_01_06",
+    "link_story_map_collect_star_reward_key": "disaster_s01_01"
+  },
+  {
+    "id": "disaster_s01_02",
+    "type": "disaster",
+    "order": "7",
+    "part": "1",
+    "number": "2",
+    "name": "story_map_chapter@name@m0107",
+    "desc": "story_map_chapter@desc@m0107",
+    "open_link_unlock_condition_state_id": "[unlock_story_node_01_06_9]",
+    "link_story_map_node_key": "story_node_01_07",
+    "link_story_map_collect_star_reward_key": "disaster_s01_02"
+  },
+  {
+    "id": "disaster_s01_03",
+    "type": "disaster",
+    "order": "8",
+    "part": "1",
+    "number": "3",
+    "name": "story_map_chapter@name@m0108",
+    "desc": "story_map_chapter@desc@m0108",
+    "open_link_unlock_condition_state_id": "[unlock_story_node_01_07_7]",
+    "link_story_map_node_key": "story_node_01_08",
+    "link_story_map_collect_star_reward_key": "disaster_s01_03"
+  }
+]

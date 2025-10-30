@@ -1,0 +1,38 @@
+[
+  {
+    "id": "3",
+    "value_desc_text": "savedata_point_text_define@value_desc_text@ref@verylow"
+  },
+  {
+    "id": "4",
+    "value_desc_text": "savedata_point_text_define@value_desc_text@ref@verylow"
+  },
+  {
+    "id": "5",
+    "value_desc_text": "savedata_point_text_define@value_desc_text@ref@low"
+  },
+  {
+    "id": "6",
+    "value_desc_text": "savedata_point_text_define@value_desc_text@ref@low"
+  },
+  {
+    "id": "7",
+    "value_desc_text": "savedata_point_text_define@value_desc_text@ref@average"
+  },
+  {
+    "id": "8",
+    "value_desc_text": "savedata_point_text_define@value_desc_text@ref@average"
+  },
+  {
+    "id": "9",
+    "value_desc_text": "savedata_point_text_define@value_desc_text@ref@high"
+  },
+  {
+    "id": "10",
+    "value_desc_text": "savedata_point_text_define@value_desc_text@ref@high"
+  },
+  {
+    "id": "11",
+    "value_desc_text": "savedata_point_text_define@value_desc_text@ref@veryhigh"
+  }
+]

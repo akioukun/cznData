@@ -1,0 +1,488 @@
+[
+  {
+    "id": "tt_outgame_pg_001",
+    "visible": "YES",
+    "group": "help_outgame_001",
+    "file_path": "tutorial/page_img_account",
+    "title": "tt_outgame@title@ref@account_01",
+    "in_game_desc": "tt_outgame@desc@001",
+    "out_game_desc": "tt_outgame@desc@001"
+  },
+  {
+    "id": "tt_outgame_pg_002",
+    "visible": "NO",
+    "group": "help_outgame_002",
+    "file_path": "tutorial/page_img_account_background",
+    "title": "tt_outgame@title@ref@account_02",
+    "in_game_desc": "tt_outgame@desc@002",
+    "out_game_desc": "tt_outgame@desc@002"
+  },
+  {
+    "id": "tt_outgame_pg_003",
+    "visible": "NO",
+    "group": "help_outgame_003",
+    "file_path": "tutorial/page_img_account_medal",
+    "title": "tt_outgame@title@ref@account_03",
+    "in_game_desc": "tt_outgame@desc@003",
+    "out_game_desc": "tt_outgame@desc@003"
+  },
+  {
+    "id": "tt_outgame_pg_004",
+    "visible": "YES",
+    "group": "help_outgame_004",
+    "file_path": "tutorial/page_img_town",
+    "title": "tt_outgame@title@ref@town_01",
+    "in_game_desc": "tt_outgame@desc@004",
+    "out_game_desc": "tt_outgame@desc@004"
+  },
+  {
+    "id": "tt_outgame_pg_005",
+    "visible": "YES",
+    "group": "help_outgame_005",
+    "file_path": "tutorial/page_img_town_indicator",
+    "title": "tt_outgame@title@ref@town_02",
+    "in_game_desc": "tt_outgame@desc@005",
+    "out_game_desc": "tt_outgame@desc@005"
+  },
+  {
+    "id": "tt_outgame_pg_006",
+    "visible": "YES",
+    "group": "help_outgame_006",
+    "file_path": "tutorial/page_img_town_policy",
+    "title": "tt_outgame@title@ref@town_03",
+    "in_game_desc": "tt_outgame@desc@006",
+    "out_game_desc": "tt_outgame@desc@006"
+  },
+  {
+    "id": "tt_outgame_pg_007",
+    "visible": "YES",
+    "group": "help_outgame_007",
+    "file_path": "tutorial/page_img_town_medical",
+    "title": "tt_outgame@title@ref@town_04",
+    "in_game_desc": "tt_outgame@desc@007",
+    "out_game_desc": "tt_outgame@desc@007"
+  },
+  {
+    "id": "tt_outgame_pg_008",
+    "visible": "YES",
+    "group": "help_outgame_008",
+    "file_path": "tutorial/page_img_town_mental_clinic",
+    "title": "tt_outgame@title@ref@town_05",
+    "in_game_desc": "tt_outgame@desc@008",
+    "out_game_desc": "tt_outgame@desc@008"
+  },
+  {
+    "id": "tt_outgame_pg_009",
+    "visible": "YES",
+    "group": "help_outgame_009",
+    "file_path": "tutorial/page_img_town_mental_clinic_archive_detail",
+    "title": "tt_outgame@title@ref@town_06",
+    "in_game_desc": "tt_outgame@desc@009",
+    "out_game_desc": "tt_outgame@desc@009"
+  },
+  {
+    "id": "tt_outgame_pg_010",
+    "visible": "YES",
+    "group": "help_outgame_010",
+    "file_path": "tutorial/page_img_town_research",
+    "title": "tt_outgame@title@ref@town_07",
+    "in_game_desc": "tt_outgame@desc@010",
+    "out_game_desc": "tt_outgame@desc@010"
+  },
+  {
+    "id": "tt_outgame_pg_011",
+    "visible": "NO",
+    "group": "help_outgame_011",
+    "file_path": "tutorial/page_img_dummy",
+    "title": "tt_outgame@title@ref@town_08",
+    "in_game_desc": "tt_outgame@desc@011",
+    "out_game_desc": "tt_outgame@desc@011"
+  },
+  {
+    "id": "tt_outgame_pg_012",
+    "visible": "YES",
+    "group": "help_outgame_012",
+    "file_path": "tutorial/page_img_town_visit",
+    "title": "tt_outgame@title@ref@town_09",
+    "in_game_desc": "tt_outgame@desc@012",
+    "out_game_desc": "tt_outgame@desc@012"
+  },
+  {
+    "id": "tt_outgame_pg_013",
+    "visible": "YES",
+    "group": "help_outgame_013",
+    "file_path": "tutorial/page_img_town_visit_archive_detail",
+    "title": "tt_outgame@title@ref@town_10",
+    "in_game_desc": "tt_outgame@desc@013",
+    "out_game_desc": "tt_outgame@desc@013"
+  },
+  {
+    "id": "tt_outgame_pg_014",
+    "visible": "YES",
+    "group": "help_outgame_014",
+    "file_path": "tutorial/page_img_town_cafe",
+    "title": "tt_outgame@title@ref@town_11",
+    "in_game_desc": "tt_outgame@desc@014",
+    "out_game_desc": "tt_outgame@desc@014"
+  },
+  {
+    "id": "tt_outgame_pg_015",
+    "visible": "YES",
+    "group": "help_outgame_015",
+    "file_path": "tutorial/page_img_town_restaurant",
+    "title": "tt_outgame@title@ref@town_12",
+    "in_game_desc": "tt_outgame@desc@015",
+    "out_game_desc": "tt_outgame@desc@015"
+  },
+  {
+    "id": "tt_outgame_pg_016",
+    "visible": "YES",
+    "group": "help_outgame_016",
+    "file_path": "tutorial/page_img_chaos_manifestation",
+    "title": "tt_outgame@title@ref@embody_chaos_01",
+    "in_game_desc": "tt_outgame@desc@016",
+    "out_game_desc": "tt_outgame@desc@016"
+  },
+  {
+    "id": "tt_outgame_pg_017",
+    "visible": "YES",
+    "group": "help_outgame_017",
+    "file_path": "tutorial/page_img_chaos_level",
+    "title": "tt_outgame@title@ref@embody_chaos_02",
+    "in_game_desc": "tt_outgame@desc@017",
+    "out_game_desc": "tt_outgame@desc@017"
+  },
+  {
+    "id": "tt_outgame_pg_018",
+    "visible": "YES",
+    "group": "help_outgame_018",
+    "file_path": "tutorial/page_img_zero",
+    "title": "tt_outgame@title@ref@codex_01",
+    "in_game_desc": "tt_outgame@desc@018",
+    "out_game_desc": "tt_outgame@desc@018"
+  },
+  {
+    "id": "tt_outgame_pg_019",
+    "visible": "YES",
+    "group": "help_outgame_019",
+    "file_path": "tutorial/page_img_zero_codex",
+    "title": "tt_outgame@title@ref@codex_02",
+    "in_game_desc": "tt_outgame@desc@019",
+    "out_game_desc": "tt_outgame@desc@019"
+  },
+  {
+    "id": "tt_outgame_pg_020",
+    "visible": "YES",
+    "group": "help_outgame_020",
+    "file_path": "tutorial/page_img_zero_codex_synthesis",
+    "title": "tt_outgame@title@ref@codex_03",
+    "in_game_desc": "tt_outgame@desc@020",
+    "out_game_desc": "tt_outgame@desc@020"
+  },
+  {
+    "id": "tt_outgame_pg_021",
+    "visible": "YES",
+    "group": "help_outgame_021",
+    "file_path": "tutorial/page_img_zero_skill",
+    "title": "tt_outgame@title@ref@codex_04",
+    "in_game_desc": "tt_outgame@desc@021",
+    "out_game_desc": "tt_outgame@desc@021"
+  },
+  {
+    "id": "tt_outgame_pg_022",
+    "visible": "YES",
+    "group": "help_outgame_022",
+    "file_path": "tutorial/page_img_zero_codex_gauge",
+    "title": "tt_outgame@title@ref@codex_05",
+    "in_game_desc": "tt_outgame@desc@022",
+    "out_game_desc": "tt_outgame@desc@022"
+  },
+  {
+    "id": "tt_outgame_pg_023",
+    "visible": "YES",
+    "group": "help_outgame_023",
+    "file_path": "tutorial/page_img_simulation",
+    "title": "tt_outgame@title@ref@simulation_01",
+    "in_game_desc": "tt_outgame@desc@023",
+    "out_game_desc": "tt_outgame@desc@023"
+  },
+  {
+    "id": "tt_outgame_pg_024",
+    "visible": "YES",
+    "group": "help_outgame_024",
+    "file_path": "tutorial/page_img_simulation_boss",
+    "title": "tt_outgame@title@ref@simulation_02",
+    "in_game_desc": "tt_outgame@desc@024",
+    "out_game_desc": "tt_outgame@desc@024"
+  },
+  {
+    "id": "tt_outgame_pg_025",
+    "visible": "YES",
+    "group": "help_outgame_025",
+    "file_path": "tutorial/page_img_simulation_hyperspace",
+    "title": "tt_outgame@title@ref@simulation_03",
+    "in_game_desc": "tt_outgame@desc@025",
+    "out_game_desc": "tt_outgame@desc@025"
+  },
+  {
+    "id": "tt_outgame_pg_026",
+    "visible": "YES",
+    "group": "help_outgame_026",
+    "file_path": "tutorial/page_img_material",
+    "title": "tt_outgame@title@ref@item_01",
+    "in_game_desc": "tt_outgame@desc@026",
+    "out_game_desc": "tt_outgame@desc@026"
+  },
+  {
+    "id": "tt_outgame_pg_027",
+    "visible": "YES",
+    "group": "help_outgame_027",
+    "file_path": "tutorial/page_img_piece_craft",
+    "title": "tt_outgame@title@ref@item_02",
+    "in_game_desc": "tt_outgame@desc@027",
+    "out_game_desc": "tt_outgame@desc@027"
+  },
+  {
+    "id": "tt_outgame_pg_028",
+    "visible": "YES",
+    "group": "help_outgame_028",
+    "file_path": "tutorial/page_img_piece_disassemble",
+    "title": "tt_outgame@title@ref@item_03",
+    "in_game_desc": "tt_outgame@desc@028",
+    "out_game_desc": "tt_outgame@desc@028"
+  },
+  {
+    "id": "tt_outgame_pg_029",
+    "visible": "YES",
+    "group": "help_outgame_029",
+    "file_path": "tutorial/page_img_combatant",
+    "title": "tt_outgame@title@ref@combatant_01",
+    "in_game_desc": "tt_outgame@desc@029",
+    "out_game_desc": "tt_outgame@desc@029"
+  },
+  {
+    "id": "tt_outgame_pg_030",
+    "visible": "YES",
+    "group": "help_outgame_030",
+    "file_path": "tutorial/page_img_combatant_promotion",
+    "title": "tt_outgame@title@ref@combatant_02",
+    "in_game_desc": "tt_outgame@desc@030",
+    "out_game_desc": "tt_outgame@desc@030"
+  },
+  {
+    "id": "tt_outgame_pg_031",
+    "visible": "YES",
+    "group": "help_outgame_031",
+    "file_path": "tutorial/page_img_combatant_class",
+    "title": "tt_outgame@title@ref@combatant_03",
+    "in_game_desc": "tt_outgame@desc@031",
+    "out_game_desc": "tt_outgame@desc@031"
+  },
+  {
+    "id": "tt_outgame_pg_032",
+    "visible": "YES",
+    "group": "help_outgame_032",
+    "file_path": "tutorial/page_img_combatant_reliability",
+    "title": "tt_outgame@title@ref@combatant_04",
+    "in_game_desc": "tt_outgame@desc@032",
+    "out_game_desc": "tt_outgame@desc@032"
+  },
+  {
+    "id": "tt_outgame_pg_033",
+    "visible": "YES",
+    "group": "help_outgame_033",
+    "file_path": "tutorial/page_img_battle_character_card",
+    "title": "tt_outgame@title@ref@combatant_05",
+    "in_game_desc": "tt_outgame@desc@033",
+    "out_game_desc": "tt_outgame@desc@033"
+  },
+  {
+    "id": "tt_outgame_pg_034",
+    "visible": "YES",
+    "group": "help_outgame_034",
+    "file_path": "tutorial/page_img_battle_character_card_restoration_animation",
+    "title": "tt_outgame@title@ref@combatant_06",
+    "in_game_desc": "tt_outgame@desc@034",
+    "out_game_desc": "tt_outgame@desc@034"
+  },
+  {
+    "id": "tt_outgame_pg_035",
+    "visible": "YES",
+    "group": "help_outgame_035",
+    "file_path": "tutorial/page_img_combatant_potential_node",
+    "title": "tt_outgame@title@ref@combatant_07",
+    "in_game_desc": "tt_outgame@desc@035",
+    "out_game_desc": "tt_outgame@desc@035"
+  },
+  {
+    "id": "tt_outgame_pg_036",
+    "visible": "YES",
+    "group": "help_outgame_036",
+    "file_path": "tutorial/page_img_combatant_piece",
+    "title": "tt_outgame@title@ref@combatant_08",
+    "in_game_desc": "tt_outgame@desc@036",
+    "out_game_desc": "tt_outgame@desc@036"
+  },
+  {
+    "id": "tt_outgame_pg_037",
+    "visible": "YES",
+    "group": "help_outgame_037",
+    "file_path": "tutorial/page_img_combatant_savedata",
+    "title": "tt_outgame@title@ref@savedata_01",
+    "in_game_desc": "tt_outgame@desc@037",
+    "out_game_desc": "tt_outgame@desc@037"
+  },
+  {
+    "id": "tt_outgame_pg_038",
+    "visible": "YES",
+    "group": "help_outgame_038",
+    "file_path": "tutorial/page_img_combatant_savedata_deco",
+    "title": "tt_outgame@title@ref@savedata_02",
+    "in_game_desc": "tt_outgame@desc@038",
+    "out_game_desc": "tt_outgame@desc@038"
+  },
+  {
+    "id": "tt_outgame_pg_039",
+    "visible": "YES",
+    "group": "help_outgame_039",
+    "file_path": "tutorial/page_img_combatant_savedata_disassemble",
+    "title": "tt_outgame@title@ref@savedata_03",
+    "in_game_desc": "tt_outgame@desc@039",
+    "out_game_desc": "tt_outgame@desc@039"
+  },
+  {
+    "id": "tt_outgame_pg_040",
+    "visible": "YES",
+    "group": "help_outgame_040",
+    "file_path": "tutorial/page_img_supporter",
+    "title": "tt_outgame@title@ref@partner_01",
+    "in_game_desc": "tt_outgame@desc@040",
+    "out_game_desc": "tt_outgame@desc@040"
+  },
+  {
+    "id": "tt_outgame_pg_041",
+    "visible": "YES",
+    "group": "help_outgame_041",
+    "file_path": "tutorial/page_img_supporter_passive",
+    "title": "tt_outgame@title@ref@partner_02",
+    "in_game_desc": "tt_outgame@desc@041",
+    "out_game_desc": "tt_outgame@desc@041"
+  },
+  {
+    "id": "tt_outgame_pg_042",
+    "visible": "YES",
+    "group": "help_outgame_042",
+    "file_path": "tutorial/page_img_supporter_levelup",
+    "title": "tt_outgame@title@ref@partner_03",
+    "in_game_desc": "tt_outgame@desc@042",
+    "out_game_desc": "tt_outgame@desc@042"
+  },
+  {
+    "id": "tt_outgame_pg_043",
+    "visible": "YES",
+    "group": "help_outgame_043",
+    "file_path": "tutorial/page_img_supporter_disassemble",
+    "title": "tt_outgame@title@ref@partner_04",
+    "in_game_desc": "tt_outgame@desc@043",
+    "out_game_desc": "tt_outgame@desc@043"
+  },
+  {
+    "id": "tt_outgame_pg_044",
+    "visible": "YES",
+    "group": "help_outgame_044",
+    "file_path": "tutorial/page_img_mission",
+    "title": "tt_outgame@title@ref@mission_01",
+    "in_game_desc": "tt_outgame@desc@044",
+    "out_game_desc": "tt_outgame@desc@044"
+  },
+  {
+    "id": "tt_outgame_pg_045",
+    "visible": "YES",
+    "group": "help_outgame_045",
+    "file_path": "tutorial/page_img_mission_key_quest",
+    "title": "tt_outgame@title@ref@mission_02",
+    "in_game_desc": "tt_outgame@desc@045",
+    "out_game_desc": "tt_outgame@desc@045"
+  },
+  {
+    "id": "tt_outgame_pg_046",
+    "visible": "YES",
+    "group": "help_outgame_046",
+    "file_path": "tutorial/page_img_chaos_mission",
+    "title": "tt_outgame@title@ref@mission_03",
+    "in_game_desc": "tt_outgame@desc@046",
+    "out_game_desc": "tt_outgame@desc@046"
+  },
+  {
+    "id": "tt_outgame_pg_047",
+    "visible": "NO",
+    "group": "help_outgame_047",
+    "file_path": "tutorial/page_img_friend",
+    "title": "tt_outgame@title@ref@friend",
+    "in_game_desc": "tt_outgame@desc@047",
+    "out_game_desc": "tt_outgame@desc@047"
+  },
+  {
+    "id": "tt_outgame_pg_048",
+    "visible": "YES",
+    "group": "help_outgame_048",
+    "file_path": "tutorial/page_img_traupma_code",
+    "title": "tt_outgame@title@ref@trauma_code",
+    "in_game_desc": "tt_outgame@desc@048",
+    "out_game_desc": "tt_outgame@desc@048"
+  },
+  {
+    "id": "tt_outgame_pg_049",
+    "visible": "YES",
+    "group": "help_outgame_049",
+    "file_path": "tutorial/page_img_home_background_setting",
+    "title": "tt_outgame@title@ref@lobby_mode",
+    "in_game_desc": "tt_outgame@desc@049",
+    "out_game_desc": "tt_outgame@desc@049"
+  },
+  {
+    "id": "tt_outgame_pg_050",
+    "visible": "NO",
+    "group": "help_outgame_050",
+    "file_path": "tutorial/page_img_battle_monster_ego",
+    "title": "tt_outgame@title@ref@ego_info",
+    "in_game_desc": "tt_outgame@desc@050",
+    "out_game_desc": "tt_outgame@desc@050"
+  },
+  {
+    "id": "tt_outgame_pg_051",
+    "visible": "YES",
+    "group": "help_outgame_051",
+    "file_path": "tutorial/page_img_deep_trauma_mod",
+    "title": "tt_outgame@title@ref@dtmode",
+    "in_game_desc": "tt_outgame@desc@051",
+    "out_game_desc": "tt_outgame@desc@051"
+  },
+  {
+    "id": "tt_outgame_pg_052",
+    "visible": "YES",
+    "group": "help_outgame_052",
+    "file_path": "tutorial/page_img_battle_collapse_link_crush_penalty",
+    "title": "tt_outgame@title@ref@battle_collapse_link_crush_penalty",
+    "in_game_desc": "tt_outgame@desc@052",
+    "out_game_desc": "tt_outgame@desc@052"
+  },
+  {
+    "id": "tt_outgame_pg_053",
+    "visible": "YES",
+    "group": "help_outgame_053",
+    "file_path": "tutorial/page_img_town_policy_project",
+    "title": "tt_outgame@title@ref@town_13",
+    "in_game_desc": "tt_outgame@desc@053",
+    "out_game_desc": "tt_outgame@desc@053"
+  },
+  {
+    "id": "tt_outgame_pg_054",
+    "visible": "YES",
+    "group": "help_outgame_054",
+    "file_path": "tutorial/page_img_char_level_reward",
+    "title": "tt_outgame@title@ref@combatant_09",
+    "in_game_desc": "tt_outgame@desc@054",
+    "out_game_desc": "tt_outgame@desc@054"
+  }
+]

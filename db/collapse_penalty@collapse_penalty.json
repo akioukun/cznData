@@ -1,0 +1,37 @@
+[
+  {
+    "id": "col_penalty_001",
+    "name": "tooltip@title@cs_col_p_001",
+    "desc": "collapse_penalty@desc@col_penalty_001",
+    "link_skill_eff_id": "col_penalty_001_0",
+    "motion_type": "collapse_idle"
+  },
+  {
+    "id": "col_penalty_002",
+    "name": "tooltip@title@cs_col_p_002",
+    "desc": "collapse_penalty@desc@col_penalty_002",
+    "link_skill_eff_id": "col_penalty_002_0",
+    "motion_type": "collapse_idle"
+  },
+  {
+    "id": "col_penalty_003",
+    "name": "tooltip@title@cs_col_p_003",
+    "desc": "collapse_penalty@desc@col_penalty_003",
+    "link_skill_eff_id": "col_penalty_003_0",
+    "motion_type": "attack"
+  },
+  {
+    "id": "col_penalty_004",
+    "name": "tooltip@title@cs_col_p_004",
+    "desc": "collapse_penalty@desc@col_penalty_004",
+    "link_skill_eff_id": "col_penalty_004_0",
+    "motion_type": "collapse_idle"
+  },
+  {
+    "id": "col_penalty_005",
+    "name": "tooltip@title@cs_col_p_005",
+    "desc": "collapse_penalty@desc@col_penalty_005",
+    "link_skill_eff_id": "col_penalty_005_0",
+    "motion_type": "collapse_idle"
+  }
+]

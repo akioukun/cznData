@@ -1,0 +1,9 @@
+[
+  {
+    "id": "uk_sty_s01",
+    "pack_type": "PACK_PLANET",
+    "name": "encounter_pack@name@uk_sty_s01",
+    "planet_tag": "earth",
+    "link_faction_id": "none"
+  }
+]

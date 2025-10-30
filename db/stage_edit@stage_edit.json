@@ -1,0 +1,11 @@
+[
+  {
+    "id": "stage_edit_0000",
+    "route_edit": "ROUTE_EDIT_EACH_ROUTE",
+    "area": "AREA_1",
+    "replace_spot_type": "SPOT_TYPE_SAFETY_MERCHANT",
+    "replace_multiple_link": "[]",
+    "replace_floor": "4",
+    "random_range_left_side": "1"
+  }
+]

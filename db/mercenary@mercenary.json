@@ -1,0 +1,102 @@
+[
+  {
+    "id": "2300007",
+    "tool_name": "",
+    "mercenary_type": "ACTIVE",
+    "coord_dx": "0",
+    "coord": "none",
+    "link_model_define_id": "2300007",
+    "link_monster_pattern_id": "pt_mercenary_2300007",
+    "model": "none"
+  },
+  {
+    "id": "2100110_active",
+    "tool_name": "",
+    "mercenary_type": "ACTIVE",
+    "coord_dx": "0",
+    "coord": "none",
+    "link_model_define_id": "2100110",
+    "link_monster_pattern_id": "pt_mercenary_2100110_stance1",
+    "model": "none"
+  },
+  {
+    "id": "2100110_passive",
+    "tool_name": "앨리스 광기",
+    "mercenary_type": "PASSIVE",
+    "coord_dx": "-650",
+    "coord": "npc01",
+    "link_model_define_id": "2100110",
+    "link_monster_pattern_id": "pt_mercenary_2100110_stance1",
+    "model": "none"
+  },
+  {
+    "id": "2104104_passive",
+    "tool_name": "백인대장",
+    "mercenary_type": "PASSIVE",
+    "coord_dx": "-650",
+    "coord": "npc01",
+    "link_model_define_id": "2104104",
+    "link_monster_pattern_id": "pt_mercenary_2104104",
+    "model": "none"
+  },
+  {
+    "id": "2302106_passive",
+    "tool_name": "다크스타 b",
+    "mercenary_type": "PASSIVE",
+    "coord_dx": "-650",
+    "coord": "npc01",
+    "link_model_define_id": "2302106",
+    "link_monster_pattern_id": "pt_mercenary_2302106",
+    "model": "none"
+  },
+  {
+    "id": "3000052_passive",
+    "tool_name": "견습수녀",
+    "mercenary_type": "PASSIVE",
+    "coord_dx": "-650",
+    "coord": "npc01",
+    "link_model_define_id": "3000052",
+    "link_monster_pattern_id": "pt_mercenary_3000052",
+    "model": "none"
+  },
+  {
+    "id": "3000298_passive",
+    "tool_name": "테라시온 보안요원",
+    "mercenary_type": "PASSIVE",
+    "coord_dx": "-650",
+    "coord": "npc01",
+    "link_model_define_id": "3000298",
+    "link_monster_pattern_id": "pt_mercenary_3000298",
+    "model": "none"
+  },
+  {
+    "id": "30039_passive",
+    "tool_name": "루이스",
+    "mercenary_type": "PASSIVE_COMBATANT",
+    "coord_dx": "-650",
+    "coord": "npc01",
+    "link_model_define_id": "none",
+    "link_monster_pattern_id": "none",
+    "model": "30039"
+  },
+  {
+    "id": "30036_passive",
+    "tool_name": "루셰",
+    "mercenary_type": "PASSIVE_COMBATANT",
+    "coord_dx": "-640",
+    "coord": "npc01",
+    "link_model_define_id": "none",
+    "link_monster_pattern_id": "none",
+    "model": "30036"
+  },
+  {
+    "id": "3000296_passive",
+    "tool_name": "연구원 캐럴",
+    "mercenary_type": "PASSIVE",
+    "coord_dx": "-650",
+    "coord": "npc01",
+    "link_model_define_id": "3000296",
+    "link_monster_pattern_id": "pt_mercenary_3000296",
+    "model": "none"
+  }
+]

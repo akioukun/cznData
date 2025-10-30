@@ -1,0 +1,770 @@
+[
+  {
+    "id": "tsp_script_0_0001_1",
+    "char_face_portrait": "face_character_1050_smile",
+    "text": "tutorial_script@tsp_battle_action_mark_1",
+    "script_location": "LOCATION_TARGET_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "보이스 입력 필요"
+  },
+  {
+    "id": "tsp_script_0_0001_2",
+    "char_face_portrait": "face_character_1050_angry",
+    "text": "tutorial_script@tsp_battle_action_mark_2",
+    "script_location": "LOCATION_TARGET_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0001_3",
+    "char_face_portrait": "face_character_1039",
+    "text": "tutorial_script@tsp_battle_action_mark_6",
+    "script_location": "LOCATION_TARGET_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0001_4",
+    "char_face_portrait": "face_character_1039",
+    "text": "tutorial_script@tsp_battle_action_mark_3",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "YES",
+    "fmod_event": "보이스 입력 필요"
+  },
+  {
+    "id": "tsp_script_0_0001_5",
+    "char_face_portrait": "face_character_1039",
+    "text": "tutorial_script@tsp_battle_action_mark_4",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0001_6",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_action_mark_5",
+    "script_location": "LOCATION_RIGHT_TOP",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0002_1",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_ap_empty_1",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0002_2",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_ap_empty_2",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "YES",
+    "fmod_event": "보이스 입력 필요"
+  },
+  {
+    "id": "tsp_script_0_0002_3",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_ap_empty_3",
+    "script_location": "LOCATION_RIGHT_BOTTOM",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0003_1",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_card_expand_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0003_2",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_card_expand_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0003_3",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_card_expand_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0004_1",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_card_synergy_1",
+    "script_location": "LOCATION_TARGET_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0005_1",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_card_synergy_answer_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0006_1",
+    "char_face_portrait": "face_character_collapse_1050",
+    "text": "tutorial_script@tsp_battle_card_synergy_continue_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0006_2",
+    "char_face_portrait": "face_character_1009_angry",
+    "text": "tutorial_script@tsp_battle_card_synergy_continue_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0006_3",
+    "char_face_portrait": "face_character_1039_angry",
+    "text": "tutorial_script@tsp_battle_card_synergy_continue_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "보이스 입력 필요"
+  },
+  {
+    "id": "tsp_script_0_0007_1",
+    "char_face_portrait": "face_character_1009_angry",
+    "text": "tutorial_script@tsp_battle_card_synergy_start_1",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0007_2",
+    "char_face_portrait": "face_character_1039_angry",
+    "text": "tutorial_script@tsp_battle_card_synergy_start_2",
+    "script_location": "LOCATION_TARGET_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0008_1",
+    "char_face_portrait": "face_character_1050",
+    "text": "tutorial_script@tsp_battle_card_use_1",
+    "script_location": "LOCATION_TARGET_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0008_2",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_card_use_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0010_1",
+    "char_face_portrait": "face_character_1050_angry",
+    "text": "tutorial_script@tsp_battle_chaos_tuto_elite_start_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0010_2",
+    "char_face_portrait": "face_character_1039",
+    "text": "tutorial_script@tsp_battle_chaos_tuto_elite_start_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0010_3",
+    "char_face_portrait": "face_character_1050",
+    "text": "tutorial_script@tsp_battle_chaos_tuto_elite_start_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0011_1",
+    "char_face_portrait": "face_character_collapse_1039",
+    "text": "tutorial_script@tsp_prologue_luscus_turn2_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0011_2",
+    "char_face_portrait": "face_character_1056_angry",
+    "text": "tutorial_script@tsp_prologue_luscus_turn2_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0011_3",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_collapse_2",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0011_4",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_collapse_1",
+    "script_location": "LOCATION_TARGET_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0012_1",
+    "char_face_portrait": "face_character_1039_angry",
+    "text": "tutorial_script@tsp_battle_collapse_recover_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0012_2",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_collapse_recover_2",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0012_3",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_collapse_recover_3",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0013_1",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_ego_break_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0014_1",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_ego_field_2",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0014_2",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_ego_field_3",
+    "script_location": "LOCATION_TARGET_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0016_1",
+    "char_face_portrait": "face_character_1050_angry",
+    "text": "tutorial_script@tsp_battle_first_enter_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0017_1",
+    "char_face_portrait": "face_character_1050_smile",
+    "text": "tutorial_script@tsp_battle_hirameki_1",
+    "script_location": "LOCATION_TARGET_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0017_2",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_hirameki_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0018_1",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_hirameki_get_1",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0018_2",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_system_card_use",
+    "script_location": "LOCATION_RIGHT_TOP",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0019_1",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_not_dead_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0023_1",
+    "char_face_portrait": "face_character_1039",
+    "text": "tutorial_script@tsp_battle_reward_equip_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0023_2",
+    "char_face_portrait": "face_character_1009",
+    "text": "tutorial_script@tsp_battle_reward_equip_2",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0023_3",
+    "char_face_portrait": "face_character_1039",
+    "text": "tutorial_script@tsp_battle_reward_equip_3",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0024_1",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_battle_shield_get_1",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0024_2",
+    "char_face_portrait": "face_character_1056_angry",
+    "text": "tutorial_script@tsp_battle_shield_get_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0026_1",
+    "char_face_portrait": "face_character_1050_angry",
+    "text": "tutorial_script@tsp_battle_turn_2_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0028_1",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_ego_skill_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0029_1",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_encounter_1",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0029_2",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_encounter_2",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0029_3",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_encounter_3",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0029_4",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_encounter_4",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0029_5",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_encounter_5",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0030_1",
+    "char_face_portrait": "face_character_1039",
+    "text": "tutorial_script@tsp_encounter_attack_1",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0030_2",
+    "char_face_portrait": "face_character_1009",
+    "text": "tutorial_script@tsp_encounter_attack_2",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0030_3",
+    "char_face_portrait": "face_character_1039",
+    "text": "tutorial_script@tsp_encounter_attack_3",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0031_1",
+    "char_face_portrait": "face_character_1056",
+    "text": "tutorial_script@tsp_end_turn_block_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0032_1",
+    "char_face_portrait": "face_character_1050",
+    "text": "tutorial_script@tsp_end_turn_block_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0033_1",
+    "char_face_portrait": "face_character_1039",
+    "text": "tutorial_script@tsp_end_turn_block_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0034_1",
+    "char_face_portrait": "face_character_1009",
+    "text": "tutorial_script@tsp_end_turn_block_4",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0038_1",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_outgame_battle_supporter_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0039_1",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_outgame_battle_supporter_2",
+    "script_location": "LOCATION_TARGET_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0041_1",
+    "char_face_portrait": "face_character_1039",
+    "text": "tutorial_script@tsp_prologue_luscus_start_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0042_1",
+    "char_face_portrait": "face_character_30017",
+    "text": "tutorial_script@tsp_prologue_luscus_turn1_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0042_2",
+    "char_face_portrait": "face_character_1056_panic",
+    "text": "tutorial_script@tsp_prologue_luscus_turn1_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0042_3",
+    "char_face_portrait": "face_character_1039",
+    "text": "tutorial_script@tsp_prologue_luscus_turn1_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0044_1",
+    "char_face_portrait": "face_character_1056_angry",
+    "text": "tutorial_script@tsp_prologue_luscus_turn3_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0044_2",
+    "char_face_portrait": "face_character_1056_angry",
+    "text": "tutorial_script@tsp_prologue_luscus_turn3_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0045_1",
+    "char_face_portrait": "face_character_1041_01",
+    "text": "tutorial_script@tsp_quest_m1_0111_01_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0045_2",
+    "char_face_portrait": "face_character_1056",
+    "text": "tutorial_script@tsp_quest_m1_0111_01_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0046_1",
+    "char_face_portrait": "face_character_1056_angry",
+    "text": "tutorial_script@tsp_quest_s1_001_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "보이스 입력 필요"
+  },
+  {
+    "id": "tsp_script_0_0046_2",
+    "char_face_portrait": "face_character_1050_angry",
+    "text": "tutorial_script@tsp_quest_s1_001_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "보이스 입력 필요"
+  },
+  {
+    "id": "tsp_script_0_0047_1",
+    "char_face_portrait": "face_character_1056",
+    "text": "tutorial_script@tsp_quest_s1_002_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0047_2",
+    "char_face_portrait": "face_character_1056_smile",
+    "text": "tutorial_script@tsp_quest_s1_002_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "보이스 입력 필요"
+  },
+  {
+    "id": "tsp_script_0_0049_1",
+    "char_face_portrait": "face_character_1009",
+    "text": "tutorial_script@tsp_rest_spot_no_give_up",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0050_1",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_spot_select_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "보이스 입력 필요"
+  },
+  {
+    "id": "tsp_script_0_0050_2",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_spot_select_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0051_1",
+    "char_face_portrait": "face_character_1039",
+    "text": "tutorial_script@tsp_spot_type_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0055_1",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_stage2_battle_card_expand_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0056_1",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_stage2_battle_card_expand_select_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0057_1",
+    "char_face_portrait": "face_character_1041_01_sad",
+    "text": "tutorial_script@tsp_stage2_rest_spot_exit_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0057_2",
+    "char_face_portrait": "face_character_1041_01",
+    "text": "tutorial_script@tsp_stage2_rest_spot_exit_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0057_3",
+    "char_face_portrait": "face_character_1041_01_special3",
+    "text": "tutorial_script@tsp_stage2_rest_spot_exit_3",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0058_1",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_stage2_unknown1_choice_1",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0058_2",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_stage2_unknown1_choice_2",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "NO",
+    "fmod_event": "보이스 입력 필요"
+  },
+  {
+    "id": "tsp_script_0_0058_3",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_stage2_unknown1_choice_3",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "NO",
+    "fmod_event": "보이스 입력 필요"
+  },
+  {
+    "id": "tsp_script_0_0058_4",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_stage2_unknown1_choice_4",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0059_1",
+    "char_face_portrait": "face_character_-1",
+    "text": "tutorial_script@tsp_story_main_010103_00_rest_spot_1",
+    "script_location": "LOCATION_TARGET",
+    "touch_ui": "NO",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0060_1",
+    "char_face_portrait": "face_character_collapse_1009",
+    "text": "tutorial_script@tsp_transfer_spot_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0060_2",
+    "char_face_portrait": "face_character_1050",
+    "text": "tutorial_script@tsp_transfer_spot_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0060_3",
+    "char_face_portrait": "face_character_1039",
+    "text": "tutorial_script@tsp_transfer_spot_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0061_1",
+    "char_face_portrait": "face_character_1039",
+    "text": "tutorial_script@tsp_transfer_spot_activated_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0061_2",
+    "char_face_portrait": "face_character_1039",
+    "text": "tutorial_script@tsp_transfer_spot_activated_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0062_1",
+    "char_face_portrait": "face_character_30039",
+    "text": "tutorial_script@tsp_transfer_spot_enter_1",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0062_2",
+    "char_face_portrait": "face_character_1050",
+    "text": "tutorial_script@tsp_transfer_spot_enter_2",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0062_3",
+    "char_face_portrait": "face_character_30039",
+    "text": "tutorial_script@tsp_transfer_spot_enter_3",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  },
+  {
+    "id": "tsp_script_0_0062_4",
+    "char_face_portrait": "face_character_1050",
+    "text": "tutorial_script@tsp_transfer_spot_enter_4",
+    "script_location": "LOCATION_LEFT_TOP",
+    "touch_ui": "YES",
+    "fmod_event": "none"
+  }
+]

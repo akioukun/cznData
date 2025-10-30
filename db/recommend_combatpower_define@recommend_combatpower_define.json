@@ -1,0 +1,722 @@
+[
+  {
+    "id": "1",
+    "combatpower": "251"
+  },
+  {
+    "id": "2",
+    "combatpower": "259"
+  },
+  {
+    "id": "3",
+    "combatpower": "267"
+  },
+  {
+    "id": "4",
+    "combatpower": "275"
+  },
+  {
+    "id": "5",
+    "combatpower": "282"
+  },
+  {
+    "id": "6",
+    "combatpower": "290"
+  },
+  {
+    "id": "7",
+    "combatpower": "298"
+  },
+  {
+    "id": "8",
+    "combatpower": "306"
+  },
+  {
+    "id": "9",
+    "combatpower": "314"
+  },
+  {
+    "id": "10",
+    "combatpower": "322"
+  },
+  {
+    "id": "11",
+    "combatpower": "330"
+  },
+  {
+    "id": "12",
+    "combatpower": "338"
+  },
+  {
+    "id": "13",
+    "combatpower": "345"
+  },
+  {
+    "id": "14",
+    "combatpower": "353"
+  },
+  {
+    "id": "15",
+    "combatpower": "361"
+  },
+  {
+    "id": "16",
+    "combatpower": "369"
+  },
+  {
+    "id": "17",
+    "combatpower": "377"
+  },
+  {
+    "id": "18",
+    "combatpower": "384"
+  },
+  {
+    "id": "19",
+    "combatpower": "392"
+  },
+  {
+    "id": "20",
+    "combatpower": "400"
+  },
+  {
+    "id": "21",
+    "combatpower": "408"
+  },
+  {
+    "id": "22",
+    "combatpower": "415"
+  },
+  {
+    "id": "23",
+    "combatpower": "423"
+  },
+  {
+    "id": "24",
+    "combatpower": "431"
+  },
+  {
+    "id": "25",
+    "combatpower": "439"
+  },
+  {
+    "id": "26",
+    "combatpower": "446"
+  },
+  {
+    "id": "27",
+    "combatpower": "454"
+  },
+  {
+    "id": "28",
+    "combatpower": "462"
+  },
+  {
+    "id": "29",
+    "combatpower": "470"
+  },
+  {
+    "id": "30",
+    "combatpower": "477"
+  },
+  {
+    "id": "31",
+    "combatpower": "485"
+  },
+  {
+    "id": "32",
+    "combatpower": "490"
+  },
+  {
+    "id": "33",
+    "combatpower": "496"
+  },
+  {
+    "id": "34",
+    "combatpower": "501"
+  },
+  {
+    "id": "35",
+    "combatpower": "506"
+  },
+  {
+    "id": "36",
+    "combatpower": "511"
+  },
+  {
+    "id": "37",
+    "combatpower": "517"
+  },
+  {
+    "id": "38",
+    "combatpower": "522"
+  },
+  {
+    "id": "39",
+    "combatpower": "527"
+  },
+  {
+    "id": "40",
+    "combatpower": "532"
+  },
+  {
+    "id": "41",
+    "combatpower": "538"
+  },
+  {
+    "id": "42",
+    "combatpower": "543"
+  },
+  {
+    "id": "43",
+    "combatpower": "548"
+  },
+  {
+    "id": "44",
+    "combatpower": "553"
+  },
+  {
+    "id": "45",
+    "combatpower": "559"
+  },
+  {
+    "id": "46",
+    "combatpower": "564"
+  },
+  {
+    "id": "47",
+    "combatpower": "569"
+  },
+  {
+    "id": "48",
+    "combatpower": "575"
+  },
+  {
+    "id": "49",
+    "combatpower": "580"
+  },
+  {
+    "id": "50",
+    "combatpower": "585"
+  },
+  {
+    "id": "51",
+    "combatpower": "590"
+  },
+  {
+    "id": "52",
+    "combatpower": "596"
+  },
+  {
+    "id": "53",
+    "combatpower": "601"
+  },
+  {
+    "id": "54",
+    "combatpower": "606"
+  },
+  {
+    "id": "55",
+    "combatpower": "611"
+  },
+  {
+    "id": "56",
+    "combatpower": "617"
+  },
+  {
+    "id": "57",
+    "combatpower": "622"
+  },
+  {
+    "id": "58",
+    "combatpower": "627"
+  },
+  {
+    "id": "59",
+    "combatpower": "632"
+  },
+  {
+    "id": "60",
+    "combatpower": "638"
+  },
+  {
+    "id": "61",
+    "combatpower": "643"
+  },
+  {
+    "id": "62",
+    "combatpower": "648"
+  },
+  {
+    "id": "63",
+    "combatpower": "653"
+  },
+  {
+    "id": "64",
+    "combatpower": "658"
+  },
+  {
+    "id": "65",
+    "combatpower": "663"
+  },
+  {
+    "id": "66",
+    "combatpower": "668"
+  },
+  {
+    "id": "67",
+    "combatpower": "672"
+  },
+  {
+    "id": "68",
+    "combatpower": "677"
+  },
+  {
+    "id": "69",
+    "combatpower": "682"
+  },
+  {
+    "id": "70",
+    "combatpower": "687"
+  },
+  {
+    "id": "71",
+    "combatpower": "692"
+  },
+  {
+    "id": "72",
+    "combatpower": "697"
+  },
+  {
+    "id": "73",
+    "combatpower": "702"
+  },
+  {
+    "id": "74",
+    "combatpower": "707"
+  },
+  {
+    "id": "75",
+    "combatpower": "712"
+  },
+  {
+    "id": "76",
+    "combatpower": "717"
+  },
+  {
+    "id": "77",
+    "combatpower": "721"
+  },
+  {
+    "id": "78",
+    "combatpower": "726"
+  },
+  {
+    "id": "79",
+    "combatpower": "731"
+  },
+  {
+    "id": "80",
+    "combatpower": "736"
+  },
+  {
+    "id": "81",
+    "combatpower": "741"
+  },
+  {
+    "id": "82",
+    "combatpower": "746"
+  },
+  {
+    "id": "83",
+    "combatpower": "751"
+  },
+  {
+    "id": "84",
+    "combatpower": "756"
+  },
+  {
+    "id": "85",
+    "combatpower": "761"
+  },
+  {
+    "id": "86",
+    "combatpower": "766"
+  },
+  {
+    "id": "87",
+    "combatpower": "770"
+  },
+  {
+    "id": "88",
+    "combatpower": "775"
+  },
+  {
+    "id": "89",
+    "combatpower": "780"
+  },
+  {
+    "id": "90",
+    "combatpower": "785"
+  },
+  {
+    "id": "91",
+    "combatpower": "790"
+  },
+  {
+    "id": "92",
+    "combatpower": "795"
+  },
+  {
+    "id": "93",
+    "combatpower": "801"
+  },
+  {
+    "id": "94",
+    "combatpower": "806"
+  },
+  {
+    "id": "95",
+    "combatpower": "811"
+  },
+  {
+    "id": "96",
+    "combatpower": "817"
+  },
+  {
+    "id": "97",
+    "combatpower": "822"
+  },
+  {
+    "id": "98",
+    "combatpower": "827"
+  },
+  {
+    "id": "99",
+    "combatpower": "832"
+  },
+  {
+    "id": "100",
+    "combatpower": "838"
+  },
+  {
+    "id": "101",
+    "combatpower": "843"
+  },
+  {
+    "id": "102",
+    "combatpower": "848"
+  },
+  {
+    "id": "103",
+    "combatpower": "854"
+  },
+  {
+    "id": "104",
+    "combatpower": "859"
+  },
+  {
+    "id": "105",
+    "combatpower": "864"
+  },
+  {
+    "id": "106",
+    "combatpower": "870"
+  },
+  {
+    "id": "107",
+    "combatpower": "875"
+  },
+  {
+    "id": "108",
+    "combatpower": "880"
+  },
+  {
+    "id": "109",
+    "combatpower": "885"
+  },
+  {
+    "id": "110",
+    "combatpower": "891"
+  },
+  {
+    "id": "111",
+    "combatpower": "896"
+  },
+  {
+    "id": "112",
+    "combatpower": "901"
+  },
+  {
+    "id": "113",
+    "combatpower": "907"
+  },
+  {
+    "id": "114",
+    "combatpower": "912"
+  },
+  {
+    "id": "115",
+    "combatpower": "917"
+  },
+  {
+    "id": "116",
+    "combatpower": "923"
+  },
+  {
+    "id": "117",
+    "combatpower": "928"
+  },
+  {
+    "id": "118",
+    "combatpower": "933"
+  },
+  {
+    "id": "119",
+    "combatpower": "938"
+  },
+  {
+    "id": "120",
+    "combatpower": "944"
+  },
+  {
+    "id": "121",
+    "combatpower": "949"
+  },
+  {
+    "id": "122",
+    "combatpower": "955"
+  },
+  {
+    "id": "123",
+    "combatpower": "960"
+  },
+  {
+    "id": "124",
+    "combatpower": "966"
+  },
+  {
+    "id": "125",
+    "combatpower": "972"
+  },
+  {
+    "id": "126",
+    "combatpower": "978"
+  },
+  {
+    "id": "127",
+    "combatpower": "983"
+  },
+  {
+    "id": "128",
+    "combatpower": "989"
+  },
+  {
+    "id": "129",
+    "combatpower": "995"
+  },
+  {
+    "id": "130",
+    "combatpower": "1000"
+  },
+  {
+    "id": "131",
+    "combatpower": "1006"
+  },
+  {
+    "id": "132",
+    "combatpower": "1012"
+  },
+  {
+    "id": "133",
+    "combatpower": "1017"
+  },
+  {
+    "id": "134",
+    "combatpower": "1023"
+  },
+  {
+    "id": "135",
+    "combatpower": "1029"
+  },
+  {
+    "id": "136",
+    "combatpower": "1035"
+  },
+  {
+    "id": "137",
+    "combatpower": "1040"
+  },
+  {
+    "id": "138",
+    "combatpower": "1046"
+  },
+  {
+    "id": "139",
+    "combatpower": "1052"
+  },
+  {
+    "id": "140",
+    "combatpower": "1057"
+  },
+  {
+    "id": "141",
+    "combatpower": "1063"
+  },
+  {
+    "id": "142",
+    "combatpower": "1069"
+  },
+  {
+    "id": "143",
+    "combatpower": "1074"
+  },
+  {
+    "id": "144",
+    "combatpower": "1080"
+  },
+  {
+    "id": "145",
+    "combatpower": "1086"
+  },
+  {
+    "id": "146",
+    "combatpower": "1092"
+  },
+  {
+    "id": "147",
+    "combatpower": "1097"
+  },
+  {
+    "id": "148",
+    "combatpower": "1103"
+  },
+  {
+    "id": "149",
+    "combatpower": "1109"
+  },
+  {
+    "id": "150",
+    "combatpower": "1114"
+  },
+  {
+    "id": "151",
+    "combatpower": "1120"
+  },
+  {
+    "id": "152",
+    "combatpower": "1164"
+  },
+  {
+    "id": "153",
+    "combatpower": "1208"
+  },
+  {
+    "id": "154",
+    "combatpower": "1252"
+  },
+  {
+    "id": "155",
+    "combatpower": "1296"
+  },
+  {
+    "id": "156",
+    "combatpower": "1340"
+  },
+  {
+    "id": "157",
+    "combatpower": "1384"
+  },
+  {
+    "id": "158",
+    "combatpower": "1428"
+  },
+  {
+    "id": "159",
+    "combatpower": "1472"
+  },
+  {
+    "id": "160",
+    "combatpower": "1516"
+  },
+  {
+    "id": "161",
+    "combatpower": "1560"
+  },
+  {
+    "id": "162",
+    "combatpower": "1604"
+  },
+  {
+    "id": "163",
+    "combatpower": "1648"
+  },
+  {
+    "id": "164",
+    "combatpower": "1692"
+  },
+  {
+    "id": "165",
+    "combatpower": "1736"
+  },
+  {
+    "id": "166",
+    "combatpower": "1780"
+  },
+  {
+    "id": "167",
+    "combatpower": "1823"
+  },
+  {
+    "id": "168",
+    "combatpower": "1867"
+  },
+  {
+    "id": "169",
+    "combatpower": "1911"
+  },
+  {
+    "id": "170",
+    "combatpower": "1955"
+  },
+  {
+    "id": "171",
+    "combatpower": "1999"
+  },
+  {
+    "id": "172",
+    "combatpower": "2043"
+  },
+  {
+    "id": "173",
+    "combatpower": "2087"
+  },
+  {
+    "id": "174",
+    "combatpower": "2131"
+  },
+  {
+    "id": "175",
+    "combatpower": "2175"
+  },
+  {
+    "id": "176",
+    "combatpower": "2219"
+  },
+  {
+    "id": "177",
+    "combatpower": "2263"
+  },
+  {
+    "id": "178",
+    "combatpower": "2307"
+  },
+  {
+    "id": "179",
+    "combatpower": "2351"
+  },
+  {
+    "id": "180",
+    "combatpower": "2395"
+  }
+]

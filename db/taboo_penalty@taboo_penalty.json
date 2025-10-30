@@ -1,0 +1,51 @@
+[
+  {
+    "id": "s01_penalty_001",
+    "group": "disaster_s01",
+    "ratio": "100",
+    "penalty_link_card_id": "card_ta_pn_00001",
+    "reward_link_card_id": "card_ta_00001"
+  },
+  {
+    "id": "s01_penalty_002",
+    "group": "disaster_s01",
+    "ratio": "100",
+    "penalty_link_card_id": "card_ta_pn_00002",
+    "reward_link_card_id": "card_ta_00002"
+  },
+  {
+    "id": "s01_penalty_003",
+    "group": "disaster_s01",
+    "ratio": "100",
+    "penalty_link_card_id": "card_ta_pn_00003",
+    "reward_link_card_id": "card_ta_00003"
+  },
+  {
+    "id": "s01_penalty_004",
+    "group": "disaster_s01",
+    "ratio": "100",
+    "penalty_link_card_id": "card_ta_pn_00004",
+    "reward_link_card_id": "card_ta_00004"
+  },
+  {
+    "id": "s01_penalty_005",
+    "group": "disaster_s01",
+    "ratio": "100",
+    "penalty_link_card_id": "card_ta_pn_00005",
+    "reward_link_card_id": "card_ta_00005"
+  },
+  {
+    "id": "s01_penalty_006",
+    "group": "disaster_s01",
+    "ratio": "100",
+    "penalty_link_card_id": "card_ta_pn_00006",
+    "reward_link_card_id": "card_ta_00006"
+  },
+  {
+    "id": "s01_penalty_007",
+    "group": "disaster_s01",
+    "ratio": "100",
+    "penalty_link_card_id": "card_ta_pn_00007",
+    "reward_link_card_id": "card_ta_00007"
+  }
+]

@@ -1,0 +1,583 @@
+[
+  {
+    "id": "package_cash_0001_01",
+    "group": "package_cash_0001",
+    "link_item_id": "2000010",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_cash_0001_02",
+    "group": "package_cash_0001",
+    "link_item_id": "2000004",
+    "count": "100",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_cash_0002_01",
+    "group": "package_cash_0002",
+    "link_item_id": "2000003",
+    "count": "300",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_cash_0002_02",
+    "group": "package_cash_0002",
+    "link_item_id": "2000004",
+    "count": "150",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_cash_0002_03",
+    "group": "package_cash_0002",
+    "link_item_id": "2000016",
+    "count": "2",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_cash_0003_01",
+    "group": "package_cash_0003",
+    "link_item_id": "2000010",
+    "count": "5",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_cash_0004_01",
+    "group": "package_cash_0004",
+    "link_item_id": "2000010",
+    "count": "10",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_cash_0005_01",
+    "group": "package_cash_0005",
+    "link_item_id": "2000010",
+    "count": "10",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_cash_0005_02",
+    "group": "package_cash_0005",
+    "link_item_id": "2000016",
+    "count": "10",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_cash_0006_01",
+    "group": "package_cash_0006",
+    "link_item_id": "2000003",
+    "count": "3280",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_cash_0006_02",
+    "group": "package_cash_0006",
+    "link_item_id": "2000010",
+    "count": "15",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_cash_0007_01",
+    "group": "package_cash_0007",
+    "link_item_id": "2000003",
+    "count": "6480",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_cash_0007_02",
+    "group": "package_cash_0007",
+    "link_item_id": "2000010",
+    "count": "30",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_crystal_0001_01",
+    "group": "package_crystal_0001",
+    "link_item_id": "2000016",
+    "count": "10",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_crystal_0002_01",
+    "group": "package_crystal_0002",
+    "link_item_id": "2100001",
+    "count": "40",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_crystal_0002_02",
+    "group": "package_crystal_0002",
+    "link_item_id": "3100003",
+    "count": "60",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_crystal_0002_03",
+    "group": "package_crystal_0002",
+    "link_item_id": "2000001",
+    "count": "150000",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_crystal_0003_01",
+    "group": "package_crystal_0003",
+    "link_item_id": "2100002",
+    "count": "40",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_crystal_0003_02",
+    "group": "package_crystal_0003",
+    "link_item_id": "3100023",
+    "count": "45",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_crystal_0003_03",
+    "group": "package_crystal_0003",
+    "link_item_id": "2000001",
+    "count": "150000",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_crystal_0004_01",
+    "group": "package_crystal_0004",
+    "link_item_id": "2000014",
+    "count": "2",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_crystal_0004_02",
+    "group": "package_crystal_0004",
+    "link_item_id": "2000001",
+    "count": "60000",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_crystal_0005_01",
+    "group": "package_crystal_0005",
+    "link_item_id": "3100002",
+    "count": "40",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_crystal_0005_02",
+    "group": "package_crystal_0005",
+    "link_item_id": "3100022",
+    "count": "30",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "package_crystal_0005_03",
+    "group": "package_crystal_0005",
+    "link_item_id": "2000001",
+    "count": "120000",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_tgs_coupon_reward_01_01",
+    "group": "box_tgs_coupon_reward_01",
+    "link_item_id": "2000004",
+    "count": "160",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_tgs_coupon_reward_01_02",
+    "group": "box_tgs_coupon_reward_01",
+    "link_item_id": "2000014",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_tgs_coupon_reward_01_03",
+    "group": "box_tgs_coupon_reward_01",
+    "link_item_id": "3100002",
+    "count": "10",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_tgs_coupon_reward_01_04",
+    "group": "box_tgs_coupon_reward_01",
+    "link_item_id": "3100022",
+    "count": "10",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_tgs_coupon_reward_01_05",
+    "group": "box_tgs_coupon_reward_01",
+    "link_item_id": "2000001",
+    "count": "100000",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_select_01_01",
+    "group": "box_select_01",
+    "link_item_id": "3120001",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_select_01_02",
+    "group": "box_select_01",
+    "link_item_id": "3120002",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_select_01_03",
+    "group": "box_select_01",
+    "link_item_id": "3120003",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_select_02_01",
+    "group": "box_select_02",
+    "link_item_id": "3120001",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_select_02_02",
+    "group": "box_select_02",
+    "link_item_id": "3120002",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_package_01_01",
+    "group": "box_package_01",
+    "link_item_id": "3120001",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_package_01_02",
+    "group": "box_package_01",
+    "link_item_id": "3120002",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_package_01_03",
+    "group": "box_package_01",
+    "link_item_id": "3120003",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_package_01_04",
+    "group": "box_package_01",
+    "link_item_id": "3120011",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_package_01_05",
+    "group": "box_package_01",
+    "link_item_id": "3120012",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_package_01_06",
+    "group": "box_package_01",
+    "link_item_id": "3120013",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_package_02_01",
+    "group": "box_package_02",
+    "link_item_id": "3120001",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_package_02_02",
+    "group": "box_package_02",
+    "link_item_id": "3120002",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_package_03_01",
+    "group": "box_package_03",
+    "link_item_id": "3120001",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_package_03_02",
+    "group": "box_package_03",
+    "link_item_id": "3120002",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_package_03_03",
+    "group": "box_package_03",
+    "link_item_id": "4500003",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_package_03_04",
+    "group": "box_package_03",
+    "link_item_id": "4500004",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "shop_character_01_01",
+    "group": "shop_character_01",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20001"
+  },
+  {
+    "id": "shop_character_02_01",
+    "group": "shop_character_02",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20002"
+  },
+  {
+    "id": "shop_character_03_01",
+    "group": "shop_character_03",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20004"
+  },
+  {
+    "id": "shop_character_04_01",
+    "group": "shop_character_04",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20006"
+  },
+  {
+    "id": "shop_character_05_01",
+    "group": "shop_character_05",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20008"
+  },
+  {
+    "id": "shop_character_06_01",
+    "group": "shop_character_06",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20021"
+  },
+  {
+    "id": "shop_character_07_01",
+    "group": "shop_character_07",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20005"
+  },
+  {
+    "id": "shop_character_08_01",
+    "group": "shop_character_08",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20009"
+  },
+  {
+    "id": "shop_character_09_01",
+    "group": "shop_character_09",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20014"
+  },
+  {
+    "id": "shop_character_10_01",
+    "group": "shop_character_10",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20023"
+  },
+  {
+    "id": "shop_character_11_01",
+    "group": "shop_character_11",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20028"
+  },
+  {
+    "id": "shop_character_12_01",
+    "group": "shop_character_12",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20030"
+  },
+  {
+    "id": "shop_character_13_01",
+    "group": "shop_character_13",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20037"
+  },
+  {
+    "id": "shop_character_14_01",
+    "group": "shop_character_14",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20038"
+  },
+  {
+    "id": "shop_character_15_01",
+    "group": "shop_character_15",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20003"
+  },
+  {
+    "id": "shop_character_16_01",
+    "group": "shop_character_16",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20007"
+  },
+  {
+    "id": "shop_character_17_01",
+    "group": "shop_character_17",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20032"
+  },
+  {
+    "id": "shop_character_18_01",
+    "group": "shop_character_18",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20027"
+  },
+  {
+    "id": "shop_character_19_01",
+    "group": "shop_character_19",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20025"
+  },
+  {
+    "id": "shop_character_20_01",
+    "group": "shop_character_20",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20024"
+  },
+  {
+    "id": "shop_character_21_01",
+    "group": "shop_character_21",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "20034"
+  },
+  {
+    "id": "shop_character_22_01",
+    "group": "shop_character_22",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "30054"
+  },
+  {
+    "id": "shop_character_23_01",
+    "group": "shop_character_23",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "30051"
+  },
+  {
+    "id": "shop_character_24_01",
+    "group": "shop_character_24",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "30052"
+  },
+  {
+    "id": "shop_character_25_01",
+    "group": "shop_character_25",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "30045"
+  },
+  {
+    "id": "box_first_registration_01_01",
+    "group": "box_first_registration_01",
+    "link_item_id": "2000014",
+    "count": "2",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_first_registration_01_02",
+    "group": "box_first_registration_01",
+    "link_item_id": "2000001",
+    "count": "50000",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_sns_subscription_01_01",
+    "group": "box_sns_subscription_01",
+    "link_item_id": "2000016",
+    "count": "3",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_sns_subscription_01_02",
+    "group": "box_sns_subscription_01",
+    "link_item_id": "2000001",
+    "count": "100000",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_pre_registration_01_01",
+    "group": "box_pre_registration_01",
+    "link_item_id": "3100002",
+    "count": "10",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_pre_registration_01_02",
+    "group": "box_pre_registration_01",
+    "link_item_id": "2000016",
+    "count": "20",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_pre_registration_02_01",
+    "group": "box_pre_registration_02",
+    "link_item_id": "-1",
+    "count": "-1",
+    "reward_link_char_base_id": "1017"
+  },
+  {
+    "id": "box_weekend_reward_01_01",
+    "group": "box_weekend_reward_01",
+    "link_item_id": "2000004",
+    "count": "60",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_weekend_reward_01_02",
+    "group": "box_weekend_reward_01",
+    "link_item_id": "2000014",
+    "count": "1",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_weekend_reward_01_03",
+    "group": "box_weekend_reward_01",
+    "link_item_id": "3100002",
+    "count": "20",
+    "reward_link_char_base_id": "-1"
+  },
+  {
+    "id": "box_weekend_reward_01_04",
+    "group": "box_weekend_reward_01",
+    "link_item_id": "3100022",
+    "count": "10",
+    "reward_link_char_base_id": "-1"
+  }
+]

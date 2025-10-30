@@ -1,0 +1,26 @@
+[
+  {
+    "id": "event_daily_1",
+    "content_desc": "event_daily_check_define@content_desc@event_daily_1",
+    "event_check_type": "DAILY_CHECK",
+    "key": "daily_check_1"
+  },
+  {
+    "id": "disaster_daily_1",
+    "content_desc": "event_daily_check_define@content_desc@disaster_daily_1",
+    "event_check_type": "DISASTER_PREVIEW",
+    "key": "disaster_s01"
+  },
+  {
+    "id": "event_daily_2",
+    "content_desc": "event_daily_check_define@content_desc@event_daily_2",
+    "event_check_type": "DAILY_CHECK",
+    "key": "daily_check_2"
+  },
+  {
+    "id": "event_daily_3",
+    "content_desc": "event_daily_check_define@content_desc@event_daily_3",
+    "event_check_type": "DAILY_CHECK",
+    "key": "daily_check_3"
+  }
+]

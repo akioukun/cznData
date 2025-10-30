@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1007021_02_pt1",
+    "link_monster_pattern_card_key": "1007021_02_pt1",
+    "command_set_name": "1007021",
+    "start_link_monster_card_id": "1007021_02_pt1_00",
+    "passive0_link_monster_card_id": "none",
+    "passive1_link_monster_card_id": "none",
+    "pattern_type": "PATTERN_TYPE_COMMON",
+    "skin": "default",
+    "effect_color": "none",
+    "motion": "none",
+    "skill_noti_flag": "YES"
+  },
+  {
+    "id": "1007021_02_pt2",
+    "link_monster_pattern_card_key": "1007021_02_pt2",
+    "command_set_name": "1007021_stance1",
+    "start_link_monster_card_id": "1007021_02_pt2_00",
+    "passive0_link_monster_card_id": "1007021_02_pt2_10",
+    "passive1_link_monster_card_id": "none",
+    "pattern_type": "PATTERN_TYPE_COMMON",
+    "skin": "default",
+    "effect_color": "none",
+    "motion": "none",
+    "skill_noti_flag": "YES"
+  },
+  {
+    "id": "1007021_02_pt3",
+    "link_monster_pattern_card_key": "1007021_02_pt3",
+    "command_set_name": "1007021_stance1",
+    "start_link_monster_card_id": "none",
+    "passive0_link_monster_card_id": "none",
+    "passive1_link_monster_card_id": "none",
+    "pattern_type": "PATTERN_TYPE_COMMON",
+    "skin": "default",
+    "effect_color": "none",
+    "motion": "none",
+    "skill_noti_flag": "YES"
+  },
+  {
+    "id": "3000332_01_pt1",
+    "link_monster_pattern_card_key": "3000332_01_pt1",
+    "command_set_name": "3000332",
+    "start_link_monster_card_id": "3000332_01_pt1_00",
+    "passive0_link_monster_card_id": "none",
+    "passive1_link_monster_card_id": "none",
+    "pattern_type": "PATTERN_TYPE_COMMON",
+    "skin": "default",
+    "effect_color": "none",
+    "motion": "none",
+    "skill_noti_flag": "YES"
+  },
+  {
+    "id": "3000332_01_pt2",
+    "link_monster_pattern_card_key": "3000332_01_pt2",
+    "command_set_name": "3000332_stance1",
+    "start_link_monster_card_id": "3000332_01_pt2_00",
+    "passive0_link_monster_card_id": "3000332_01_pt2_01",
+    "passive1_link_monster_card_id": "none",
+    "pattern_type": "PATTERN_TYPE_COMMON",
+    "skin": "default",
+    "effect_color": "none",
+    "motion": "none",
+    "skill_noti_flag": "YES"
+  },
+  {
+    "id": "3000332_01_pt3",
+    "link_monster_pattern_card_key": "3000332_01_pt3",
+    "command_set_name": "3000332_stance1",
+    "start_link_monster_card_id": "none",
+    "passive0_link_monster_card_id": "none",
+    "passive1_link_monster_card_id": "none",
+    "pattern_type": "PATTERN_TYPE_COMMON",
+    "skin": "default",
+    "effect_color": "none",
+    "motion": "none",
+    "skill_noti_flag": "YES"
+  }
+]

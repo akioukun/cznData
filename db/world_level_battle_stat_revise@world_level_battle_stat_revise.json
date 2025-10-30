@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "normal_atk": "1",
+    "normal_def": "1",
+    "normal_hp": "1",
+    "elite_atk": "0.7",
+    "elite_def": "0.7",
+    "elite_hp": "0.7",
+    "boss_atk": "1",
+    "boss_def": "1",
+    "boss_hp": "1"
+  },
+  {
+    "id": "2",
+    "normal_atk": "1",
+    "normal_def": "1",
+    "normal_hp": "1",
+    "elite_atk": "0.7",
+    "elite_def": "0.7",
+    "elite_hp": "0.7",
+    "boss_atk": "1",
+    "boss_def": "1",
+    "boss_hp": "1"
+  },
+  {
+    "id": "3",
+    "normal_atk": "1",
+    "normal_def": "1",
+    "normal_hp": "1",
+    "elite_atk": "0.7",
+    "elite_def": "0.7",
+    "elite_hp": "0.7",
+    "boss_atk": "1",
+    "boss_def": "1",
+    "boss_hp": "1"
+  },
+  {
+    "id": "4",
+    "normal_atk": "1",
+    "normal_def": "1",
+    "normal_hp": "1",
+    "elite_atk": "0.7",
+    "elite_def": "0.7",
+    "elite_hp": "0.7",
+    "boss_atk": "1",
+    "boss_def": "1",
+    "boss_hp": "1"
+  },
+  {
+    "id": "5",
+    "normal_atk": "1",
+    "normal_def": "1",
+    "normal_hp": "1",
+    "elite_atk": "0.7",
+    "elite_def": "0.7",
+    "elite_hp": "0.7",
+    "boss_atk": "1",
+    "boss_def": "1",
+    "boss_hp": "1"
+  },
+  {
+    "id": "6",
+    "normal_atk": "1",
+    "normal_def": "1",
+    "normal_hp": "1",
+    "elite_atk": "0.7",
+    "elite_def": "0.7",
+    "elite_hp": "0.7",
+    "boss_atk": "1",
+    "boss_def": "1",
+    "boss_hp": "1"
+  },
+  {
+    "id": "7",
+    "normal_atk": "1",
+    "normal_def": "1",
+    "normal_hp": "1",
+    "elite_atk": "0.7",
+    "elite_def": "0.7",
+    "elite_hp": "0.7",
+    "boss_atk": "1",
+    "boss_def": "1",
+    "boss_hp": "1"
+  },
+  {
+    "id": "8",
+    "normal_atk": "1",
+    "normal_def": "1",
+    "normal_hp": "1",
+    "elite_atk": "0.7",
+    "elite_def": "0.7",
+    "elite_hp": "0.7",
+    "boss_atk": "1",
+    "boss_def": "1",
+    "boss_hp": "1"
+  },
+  {
+    "id": "9",
+    "normal_atk": "1",
+    "normal_def": "1",
+    "normal_hp": "1",
+    "elite_atk": "0.7",
+    "elite_def": "0.7",
+    "elite_hp": "0.7",
+    "boss_atk": "1",
+    "boss_def": "1",
+    "boss_hp": "1"
+  },
+  {
+    "id": "10",
+    "normal_atk": "1",
+    "normal_def": "1",
+    "normal_hp": "1",
+    "elite_atk": "0.7",
+    "elite_def": "0.7",
+    "elite_hp": "0.7",
+    "boss_atk": "1",
+    "boss_def": "1",
+    "boss_hp": "1"
+  }
+]

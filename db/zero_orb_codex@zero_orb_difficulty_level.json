@@ -1,0 +1,730 @@
+[
+  {
+    "id": "zero_orb_codex_level_40",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "codex_level": "40",
+    "link_tier_monster_stat_id": "40",
+    "save_data_max_point": "7"
+  },
+  {
+    "id": "zero_orb_codex_level_41",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "codex_level": "41",
+    "link_tier_monster_stat_id": "41",
+    "save_data_max_point": "7"
+  },
+  {
+    "id": "zero_orb_codex_level_42",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "codex_level": "42",
+    "link_tier_monster_stat_id": "42",
+    "save_data_max_point": "7"
+  },
+  {
+    "id": "zero_orb_codex_level_43",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "codex_level": "43",
+    "link_tier_monster_stat_id": "43",
+    "save_data_max_point": "7"
+  },
+  {
+    "id": "zero_orb_codex_level_44",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "codex_level": "44",
+    "link_tier_monster_stat_id": "44",
+    "save_data_max_point": "7"
+  },
+  {
+    "id": "zero_orb_codex_level_45",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "codex_level": "45",
+    "link_tier_monster_stat_id": "45",
+    "save_data_max_point": "7"
+  },
+  {
+    "id": "zero_orb_codex_level_46",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "codex_level": "46",
+    "link_tier_monster_stat_id": "46",
+    "save_data_max_point": "7"
+  },
+  {
+    "id": "zero_orb_codex_level_47",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "codex_level": "47",
+    "link_tier_monster_stat_id": "47",
+    "save_data_max_point": "7"
+  },
+  {
+    "id": "zero_orb_codex_level_48",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "codex_level": "48",
+    "link_tier_monster_stat_id": "48",
+    "save_data_max_point": "7"
+  },
+  {
+    "id": "zero_orb_codex_level_49",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "codex_level": "49",
+    "link_tier_monster_stat_id": "49",
+    "save_data_max_point": "7"
+  },
+  {
+    "id": "zero_orb_codex_level_50",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "codex_level": "50",
+    "link_tier_monster_stat_id": "50",
+    "save_data_max_point": "7"
+  },
+  {
+    "id": "zero_orb_codex_level_51",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "codex_level": "51",
+    "link_tier_monster_stat_id": "51",
+    "save_data_max_point": "8"
+  },
+  {
+    "id": "zero_orb_codex_level_52",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "codex_level": "52",
+    "link_tier_monster_stat_id": "52",
+    "save_data_max_point": "8"
+  },
+  {
+    "id": "zero_orb_codex_level_53",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "codex_level": "53",
+    "link_tier_monster_stat_id": "53",
+    "save_data_max_point": "8"
+  },
+  {
+    "id": "zero_orb_codex_level_54",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "codex_level": "54",
+    "link_tier_monster_stat_id": "54",
+    "save_data_max_point": "8"
+  },
+  {
+    "id": "zero_orb_codex_level_55",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "codex_level": "55",
+    "link_tier_monster_stat_id": "55",
+    "save_data_max_point": "8"
+  },
+  {
+    "id": "zero_orb_codex_level_56",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "codex_level": "56",
+    "link_tier_monster_stat_id": "56",
+    "save_data_max_point": "8"
+  },
+  {
+    "id": "zero_orb_codex_level_57",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "codex_level": "57",
+    "link_tier_monster_stat_id": "57",
+    "save_data_max_point": "8"
+  },
+  {
+    "id": "zero_orb_codex_level_58",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "codex_level": "58",
+    "link_tier_monster_stat_id": "58",
+    "save_data_max_point": "8"
+  },
+  {
+    "id": "zero_orb_codex_level_59",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "codex_level": "59",
+    "link_tier_monster_stat_id": "59",
+    "save_data_max_point": "8"
+  },
+  {
+    "id": "zero_orb_codex_level_60",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "codex_level": "60",
+    "link_tier_monster_stat_id": "60",
+    "save_data_max_point": "8"
+  },
+  {
+    "id": "zero_orb_codex_level_61",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_7",
+    "codex_level": "61",
+    "link_tier_monster_stat_id": "61",
+    "save_data_max_point": "9"
+  },
+  {
+    "id": "zero_orb_codex_level_62",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_7",
+    "codex_level": "62",
+    "link_tier_monster_stat_id": "62",
+    "save_data_max_point": "9"
+  },
+  {
+    "id": "zero_orb_codex_level_63",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_7",
+    "codex_level": "63",
+    "link_tier_monster_stat_id": "63",
+    "save_data_max_point": "9"
+  },
+  {
+    "id": "zero_orb_codex_level_64",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_7",
+    "codex_level": "64",
+    "link_tier_monster_stat_id": "64",
+    "save_data_max_point": "9"
+  },
+  {
+    "id": "zero_orb_codex_level_65",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_7",
+    "codex_level": "65",
+    "link_tier_monster_stat_id": "65",
+    "save_data_max_point": "9"
+  },
+  {
+    "id": "zero_orb_codex_level_66",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_8",
+    "codex_level": "66",
+    "link_tier_monster_stat_id": "66",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_67",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_8",
+    "codex_level": "67",
+    "link_tier_monster_stat_id": "67",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_68",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_8",
+    "codex_level": "68",
+    "link_tier_monster_stat_id": "68",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_69",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_8",
+    "codex_level": "69",
+    "link_tier_monster_stat_id": "69",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_70",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_8",
+    "codex_level": "70",
+    "link_tier_monster_stat_id": "70",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_71",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_9",
+    "codex_level": "71",
+    "link_tier_monster_stat_id": "71",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_72",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_9",
+    "codex_level": "72",
+    "link_tier_monster_stat_id": "72",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_73",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_9",
+    "codex_level": "73",
+    "link_tier_monster_stat_id": "73",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_74",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_9",
+    "codex_level": "74",
+    "link_tier_monster_stat_id": "74",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_75",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_9",
+    "codex_level": "75",
+    "link_tier_monster_stat_id": "75",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_76",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "76",
+    "link_tier_monster_stat_id": "76",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_77",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "77",
+    "link_tier_monster_stat_id": "77",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_78",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "78",
+    "link_tier_monster_stat_id": "78",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_79",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "79",
+    "link_tier_monster_stat_id": "79",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_80",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "80",
+    "link_tier_monster_stat_id": "80",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_81",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "81",
+    "link_tier_monster_stat_id": "81",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_82",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "82",
+    "link_tier_monster_stat_id": "82",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_83",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "83",
+    "link_tier_monster_stat_id": "83",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_84",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "84",
+    "link_tier_monster_stat_id": "84",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_85",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "85",
+    "link_tier_monster_stat_id": "85",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_86",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "86",
+    "link_tier_monster_stat_id": "86",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_87",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "87",
+    "link_tier_monster_stat_id": "87",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_88",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "88",
+    "link_tier_monster_stat_id": "88",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_89",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "89",
+    "link_tier_monster_stat_id": "89",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_90",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "90",
+    "link_tier_monster_stat_id": "90",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_91",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "91",
+    "link_tier_monster_stat_id": "91",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_92",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "92",
+    "link_tier_monster_stat_id": "92",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_93",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "93",
+    "link_tier_monster_stat_id": "93",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_94",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "94",
+    "link_tier_monster_stat_id": "94",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_95",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "95",
+    "link_tier_monster_stat_id": "95",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_96",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "96",
+    "link_tier_monster_stat_id": "96",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_97",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "97",
+    "link_tier_monster_stat_id": "97",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_98",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "98",
+    "link_tier_monster_stat_id": "98",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_99",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "99",
+    "link_tier_monster_stat_id": "99",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_100",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "100",
+    "link_tier_monster_stat_id": "100",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_101",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "101",
+    "link_tier_monster_stat_id": "101",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_102",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "102",
+    "link_tier_monster_stat_id": "102",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_103",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "103",
+    "link_tier_monster_stat_id": "103",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_104",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "104",
+    "link_tier_monster_stat_id": "104",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_105",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "105",
+    "link_tier_monster_stat_id": "105",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_106",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "106",
+    "link_tier_monster_stat_id": "106",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_107",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "107",
+    "link_tier_monster_stat_id": "107",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_108",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "108",
+    "link_tier_monster_stat_id": "108",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_109",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "109",
+    "link_tier_monster_stat_id": "109",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_110",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "110",
+    "link_tier_monster_stat_id": "110",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_111",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "111",
+    "link_tier_monster_stat_id": "111",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_112",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "112",
+    "link_tier_monster_stat_id": "112",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_113",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "113",
+    "link_tier_monster_stat_id": "113",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_114",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "114",
+    "link_tier_monster_stat_id": "114",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_115",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "115",
+    "link_tier_monster_stat_id": "115",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_116",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "116",
+    "link_tier_monster_stat_id": "116",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_117",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "117",
+    "link_tier_monster_stat_id": "117",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_118",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "118",
+    "link_tier_monster_stat_id": "118",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_119",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "119",
+    "link_tier_monster_stat_id": "119",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_120",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "120",
+    "link_tier_monster_stat_id": "120",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_121",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "121",
+    "link_tier_monster_stat_id": "121",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_122",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "122",
+    "link_tier_monster_stat_id": "122",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_123",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "123",
+    "link_tier_monster_stat_id": "123",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_124",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "124",
+    "link_tier_monster_stat_id": "124",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_125",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "125",
+    "link_tier_monster_stat_id": "125",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_126",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "126",
+    "link_tier_monster_stat_id": "126",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_127",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "127",
+    "link_tier_monster_stat_id": "127",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_128",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "128",
+    "link_tier_monster_stat_id": "128",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_129",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "129",
+    "link_tier_monster_stat_id": "129",
+    "save_data_max_point": "10"
+  },
+  {
+    "id": "zero_orb_codex_level_130",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "codex_level": "130",
+    "link_tier_monster_stat_id": "130",
+    "save_data_max_point": "10"
+  }
+]

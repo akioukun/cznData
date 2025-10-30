@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ea_dis_s01",
+    "name": "extra_area@name@ea_dis_s01",
+    "group": "disaster_s01",
+    "ratio": "100",
+    "link_encounter_id": "uk_400_s01_18a",
+    "link_spot_event_id": "aether_gate",
+    "enterence_min_x_value": "1",
+    "enterence_max_x_value": "17",
+    "link_map_fixed_id": "[ex_area_dis_s01_0,ex_area_dis_s01_1]",
+    "use_custom_faction": "FALSE",
+    "link_faction_id": "[]",
+    "faction_ratio": "[]",
+    "use_custom_encounter_pack": "TRUE",
+    "link_encounter_pack_id": "[uk_e01_s01]",
+    "use_custom_battle_tag": "FALSE",
+    "battle_tag": "[]",
+    "link_floor_set_group": "set_quest1",
+    "use_custom_battle_bg": "TRUE",
+    "link_battle_bg_id": "disater_1_extra",
+    "use_custom_planet": "TRUE",
+    "link_planet_id": "90001"
+  }
+]

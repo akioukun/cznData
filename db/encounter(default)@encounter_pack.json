@@ -1,0 +1,51 @@
+[
+  {
+    "id": "uk_000_s01",
+    "pack_type": "PACK_FACTION",
+    "name": "encounter_pack@name@uk_000_s01",
+    "planet_tag": "none",
+    "link_faction_id": "common"
+  },
+  {
+    "id": "uk_evt_s01",
+    "pack_type": "PACK_FACTION",
+    "name": "encounter_pack@name@uk_evt_s01",
+    "planet_tag": "none",
+    "link_faction_id": "common"
+  },
+  {
+    "id": "uk_sys_s00",
+    "pack_type": "PACK_FACTION",
+    "name": "encounter_pack@name@uk_sys_s00",
+    "planet_tag": "none",
+    "link_faction_id": "common"
+  },
+  {
+    "id": "uk_sys_s01",
+    "pack_type": "PACK_FACTION",
+    "name": "encounter_pack@name@uk_sys_s01",
+    "planet_tag": "none",
+    "link_faction_id": "secred"
+  },
+  {
+    "id": "uk_sys_s02",
+    "pack_type": "PACK_FACTION",
+    "name": "encounter_pack@name@uk_sys_s02",
+    "planet_tag": "none",
+    "link_faction_id": "circen"
+  },
+  {
+    "id": "uk_sys_s03",
+    "pack_type": "PACK_FACTION",
+    "name": "encounter_pack@name@uk_sys_s03",
+    "planet_tag": "none",
+    "link_faction_id": "diallos"
+  },
+  {
+    "id": "uk_sys_s04",
+    "pack_type": "PACK_FACTION",
+    "name": "encounter_pack@name@uk_sys_s04",
+    "planet_tag": "none",
+    "link_faction_id": "nihilum"
+  }
+]

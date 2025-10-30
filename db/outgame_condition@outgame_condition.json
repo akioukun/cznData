@@ -1,0 +1,32 @@
+[
+  {
+    "id": "complete_first_counseling",
+    "condition_desc": "none",
+    "condition_type": "COMPLETE_FIRST_COUNSELING",
+    "count": "1",
+    "opt_1": "[]",
+    "opt_1_multiple_link": "[]",
+    "opt_2": "[]",
+    "opt_2_multiple_link": "[]",
+    "opt_3": "[]",
+    "opt_3_multiple_link": "[]",
+    "opt_4": "[]",
+    "opt_4_multiple_link": "[]",
+    "link_accumulate_condition_id": "none"
+  },
+  {
+    "id": "any_simulation_clear_1",
+    "condition_desc": "none",
+    "condition_type": "CLEAR_SIMULATION__CATEGORY",
+    "count": "1",
+    "opt_1": "[ALL]",
+    "opt_1_multiple_link": "[]",
+    "opt_2": "[]",
+    "opt_2_multiple_link": "[]",
+    "opt_3": "[]",
+    "opt_3_multiple_link": "[]",
+    "opt_4": "[]",
+    "opt_4_multiple_link": "[]",
+    "link_accumulate_condition_id": "none"
+  }
+]

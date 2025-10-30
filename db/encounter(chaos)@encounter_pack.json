@@ -1,0 +1,44 @@
+[
+  {
+    "id": "uk_801_s01",
+    "pack_type": "PACK_PLANET",
+    "name": "encounter_pack@name@uk_801_s01",
+    "planet_tag": "spaitz",
+    "link_faction_id": "none"
+  },
+  {
+    "id": "uk_802_s02",
+    "pack_type": "PACK_PLANET",
+    "name": "encounter_pack@name@uk_802_s02",
+    "planet_tag": "earth",
+    "link_faction_id": "none"
+  },
+  {
+    "id": "uk_803_s01",
+    "pack_type": "PACK_PLANET",
+    "name": "encounter_pack@name@uk_803_s01",
+    "planet_tag": "earth",
+    "link_faction_id": "none"
+  },
+  {
+    "id": "uk_804_s01",
+    "pack_type": "PACK_PLANET",
+    "name": "encounter_pack@name@uk_804_s01",
+    "planet_tag": "earth",
+    "link_faction_id": "none"
+  },
+  {
+    "id": "uk_805_s01",
+    "pack_type": "PACK_PLANET",
+    "name": "encounter_pack@name@uk_805_s01",
+    "planet_tag": "earth",
+    "link_faction_id": "none"
+  },
+  {
+    "id": "uk_807_s01",
+    "pack_type": "PACK_PLANET",
+    "name": "encounter_pack@name@uk_807_s01",
+    "planet_tag": "earth",
+    "link_faction_id": "none"
+  }
+]

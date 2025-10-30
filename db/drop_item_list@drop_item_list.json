@@ -1,0 +1,4050 @@
+[
+  {
+    "id": "1",
+    "group": "none_tag",
+    "link_item_id": "-1",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "2",
+    "group": "zero_skill",
+    "link_item_id": "2000015",
+    "reward_tier": "-1",
+    "box_link_item_id": "3900005",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "3",
+    "group": "chaos_orb",
+    "link_item_id": "3000005",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "4",
+    "group": "common_gold",
+    "link_item_id": "2000001",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "5",
+    "group": "common_combatant_exp",
+    "link_item_id": "3100001",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "6",
+    "group": "rare_combatant_exp",
+    "link_item_id": "3100002",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "7",
+    "group": "legend_combatant_exp",
+    "link_item_id": "3100003",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "8",
+    "group": "common_partner_exp",
+    "link_item_id": "3100021",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "9",
+    "group": "rare_partner_exp",
+    "link_item_id": "3100022",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "10",
+    "group": "legend_partner_exp",
+    "link_item_id": "3100023",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "11",
+    "group": "legend_boss_ego",
+    "link_item_id": "3110001",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "12",
+    "group": "legend_boss_ego_b",
+    "link_item_id": "3110002",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "13",
+    "group": "legend_boss_ego_b",
+    "link_item_id": "3110003",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "14",
+    "group": "legend_boss_ego",
+    "link_item_id": "3110004",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "15",
+    "group": "common_ego",
+    "link_item_id": "3120001",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "16",
+    "group": "rare_ego",
+    "link_item_id": "3120002",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "17",
+    "group": "legend_ego",
+    "link_item_id": "3120003",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "18",
+    "group": "common_ego",
+    "link_item_id": "3120011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "19",
+    "group": "rare_ego",
+    "link_item_id": "3120012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "20",
+    "group": "legend_ego",
+    "link_item_id": "3120013",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "21",
+    "group": "common_ego",
+    "link_item_id": "3120021",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "22",
+    "group": "rare_ego",
+    "link_item_id": "3120022",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "23",
+    "group": "legend_ego",
+    "link_item_id": "3120023",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "24",
+    "group": "common_ego",
+    "link_item_id": "3120031",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "25",
+    "group": "rare_ego",
+    "link_item_id": "3120032",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "26",
+    "group": "legend_ego",
+    "link_item_id": "3120033",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "27",
+    "group": "common_combatant_ascend",
+    "link_item_id": "3130001",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "28",
+    "group": "rare_combatant_ascend",
+    "link_item_id": "3130002",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "29",
+    "group": "legend_combatant_ascend",
+    "link_item_id": "3130003",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "30",
+    "group": "common_combatant_ascend",
+    "link_item_id": "3130011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "31",
+    "group": "rare_combatant_ascend",
+    "link_item_id": "3130012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "32",
+    "group": "legend_combatant_ascend",
+    "link_item_id": "3130013",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "33",
+    "group": "common_combatant_ascend",
+    "link_item_id": "3130021",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "34",
+    "group": "rare_combatant_ascend",
+    "link_item_id": "3130022",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "35",
+    "group": "legend_combatant_ascend",
+    "link_item_id": "3130023",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "36",
+    "group": "common_combatant_ascend",
+    "link_item_id": "3130031",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "37",
+    "group": "rare_combatant_ascend",
+    "link_item_id": "3130032",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "38",
+    "group": "legend_combatant_ascend",
+    "link_item_id": "3130033",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "39",
+    "group": "common_combatant_ascend",
+    "link_item_id": "3130041",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "40",
+    "group": "rare_combatant_ascend",
+    "link_item_id": "3130042",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "41",
+    "group": "legend_combatant_ascend",
+    "link_item_id": "3130043",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "42",
+    "group": "common_combatant_ascend",
+    "link_item_id": "3130051",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "43",
+    "group": "rare_combatant_ascend",
+    "link_item_id": "3130052",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "44",
+    "group": "legend_combatant_ascend",
+    "link_item_id": "3130053",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "45",
+    "group": "common_partner_ascend",
+    "link_item_id": "3140001",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "46",
+    "group": "rare_partner_ascend",
+    "link_item_id": "3140002",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "47",
+    "group": "legend_partner_ascend",
+    "link_item_id": "3140003",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "48",
+    "group": "common_partner_ascend",
+    "link_item_id": "3140011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "49",
+    "group": "rare_partner_ascend",
+    "link_item_id": "3140012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "50",
+    "group": "legend_partner_ascend",
+    "link_item_id": "3140013",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "51",
+    "group": "common_partner_ascend",
+    "link_item_id": "3140021",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "52",
+    "group": "rare_partner_ascend",
+    "link_item_id": "3140022",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "53",
+    "group": "legend_partner_ascend",
+    "link_item_id": "3140023",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "54",
+    "group": "common_partner_ascend",
+    "link_item_id": "3140031",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "55",
+    "group": "rare_partner_ascend",
+    "link_item_id": "3140032",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "56",
+    "group": "legend_partner_ascend",
+    "link_item_id": "3140033",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "57",
+    "group": "common_partner_ascend",
+    "link_item_id": "3140041",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "58",
+    "group": "rare_partner_ascend",
+    "link_item_id": "3140042",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "59",
+    "group": "legend_partner_ascend",
+    "link_item_id": "3140043",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "60",
+    "group": "common_partner_ascend",
+    "link_item_id": "3140051",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "61",
+    "group": "rare_partner_ascend",
+    "link_item_id": "3140052",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "62",
+    "group": "legend_partner_ascend",
+    "link_item_id": "3140053",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "63",
+    "group": "common_piece_exp",
+    "link_item_id": "3200001",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "64",
+    "group": "rare_piece_exp",
+    "link_item_id": "3200002",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "65",
+    "group": "common_ego",
+    "link_item_id": "3120051",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "66",
+    "group": "rare_ego",
+    "link_item_id": "3120052",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "67",
+    "group": "legend_ego",
+    "link_item_id": "3120053",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "68",
+    "group": "common_piece_exp_codex",
+    "link_item_id": "3200001",
+    "reward_tier": "-1",
+    "box_link_item_id": "3900003",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "69",
+    "group": "rare_piece_exp_codex",
+    "link_item_id": "3200002",
+    "reward_tier": "-1",
+    "box_link_item_id": "3900005",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "70",
+    "group": "common_gold_codex",
+    "link_item_id": "2000001",
+    "reward_tier": "-1",
+    "box_link_item_id": "3910009",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "71",
+    "group": "codex_crystal",
+    "link_item_id": "2000004",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "72",
+    "group": "common_piece_s1",
+    "link_item_id": "1111006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "73",
+    "group": "common_piece_s1",
+    "link_item_id": "1121006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "74",
+    "group": "common_piece_s1",
+    "link_item_id": "1131006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "75",
+    "group": "common_piece_s1",
+    "link_item_id": "1141006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "76",
+    "group": "common_piece_s1",
+    "link_item_id": "1151006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "77",
+    "group": "common_piece_s1",
+    "link_item_id": "1161006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "78",
+    "group": "uncommon_piece_s1",
+    "link_item_id": "1112006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "79",
+    "group": "uncommon_piece_s1",
+    "link_item_id": "1122006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "80",
+    "group": "uncommon_piece_s1",
+    "link_item_id": "1132006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "81",
+    "group": "uncommon_piece_s1",
+    "link_item_id": "1142006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "82",
+    "group": "uncommon_piece_s1",
+    "link_item_id": "1152006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "83",
+    "group": "uncommon_piece_s1",
+    "link_item_id": "1162006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "84",
+    "group": "rare_piece_s1",
+    "link_item_id": "1113006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "85",
+    "group": "rare_piece_s1",
+    "link_item_id": "1123006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "86",
+    "group": "rare_piece_s1",
+    "link_item_id": "1133006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "87",
+    "group": "rare_piece_s1",
+    "link_item_id": "1143006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "88",
+    "group": "rare_piece_s1",
+    "link_item_id": "1153006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "89",
+    "group": "rare_piece_s1",
+    "link_item_id": "1163006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "90",
+    "group": "legend_piece_s1",
+    "link_item_id": "1114006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "91",
+    "group": "legend_piece_s1",
+    "link_item_id": "1124006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "92",
+    "group": "legend_piece_s1",
+    "link_item_id": "1134006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "93",
+    "group": "legend_piece_s1",
+    "link_item_id": "1144006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "94",
+    "group": "legend_piece_s1",
+    "link_item_id": "1154006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "95",
+    "group": "legend_piece_s1",
+    "link_item_id": "1164006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "96",
+    "group": "common_piece_s2",
+    "link_item_id": "1111007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "97",
+    "group": "common_piece_s2",
+    "link_item_id": "1121007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "98",
+    "group": "common_piece_s2",
+    "link_item_id": "1131007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "99",
+    "group": "common_piece_s2",
+    "link_item_id": "1141007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "100",
+    "group": "common_piece_s2",
+    "link_item_id": "1151007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "101",
+    "group": "common_piece_s2",
+    "link_item_id": "1161007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "102",
+    "group": "uncommon_piece_s2",
+    "link_item_id": "1112007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "103",
+    "group": "uncommon_piece_s2",
+    "link_item_id": "1122007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "104",
+    "group": "uncommon_piece_s2",
+    "link_item_id": "1132007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "105",
+    "group": "uncommon_piece_s2",
+    "link_item_id": "1142007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "106",
+    "group": "uncommon_piece_s2",
+    "link_item_id": "1152007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "107",
+    "group": "uncommon_piece_s2",
+    "link_item_id": "1162007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "108",
+    "group": "rare_piece_s2",
+    "link_item_id": "1113007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "109",
+    "group": "rare_piece_s2",
+    "link_item_id": "1123007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "110",
+    "group": "rare_piece_s2",
+    "link_item_id": "1133007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "111",
+    "group": "rare_piece_s2",
+    "link_item_id": "1143007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "112",
+    "group": "rare_piece_s2",
+    "link_item_id": "1153007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "113",
+    "group": "rare_piece_s2",
+    "link_item_id": "1163007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "114",
+    "group": "legend_piece_s2",
+    "link_item_id": "1114007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "115",
+    "group": "legend_piece_s2",
+    "link_item_id": "1124007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "116",
+    "group": "legend_piece_s2",
+    "link_item_id": "1134007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "117",
+    "group": "legend_piece_s2",
+    "link_item_id": "1144007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "118",
+    "group": "legend_piece_s2",
+    "link_item_id": "1154007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "119",
+    "group": "legend_piece_s2",
+    "link_item_id": "1164007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "120",
+    "group": "common_piece_s1",
+    "link_item_id": "1111008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "121",
+    "group": "common_piece_s1",
+    "link_item_id": "1121008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "122",
+    "group": "common_piece_s1",
+    "link_item_id": "1131008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "123",
+    "group": "common_piece_s1",
+    "link_item_id": "1141008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "124",
+    "group": "common_piece_s1",
+    "link_item_id": "1151008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "125",
+    "group": "common_piece_s1",
+    "link_item_id": "1161008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "126",
+    "group": "uncommon_piece_s1",
+    "link_item_id": "1112008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "127",
+    "group": "uncommon_piece_s1",
+    "link_item_id": "1122008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "128",
+    "group": "uncommon_piece_s1",
+    "link_item_id": "1132008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "129",
+    "group": "uncommon_piece_s1",
+    "link_item_id": "1142008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "130",
+    "group": "uncommon_piece_s1",
+    "link_item_id": "1152008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "131",
+    "group": "uncommon_piece_s1",
+    "link_item_id": "1162008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "132",
+    "group": "rare_piece_s1",
+    "link_item_id": "1113008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "133",
+    "group": "rare_piece_s1",
+    "link_item_id": "1123008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "134",
+    "group": "rare_piece_s1",
+    "link_item_id": "1133008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "135",
+    "group": "rare_piece_s1",
+    "link_item_id": "1143008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "136",
+    "group": "rare_piece_s1",
+    "link_item_id": "1153008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "137",
+    "group": "rare_piece_s1",
+    "link_item_id": "1163008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "138",
+    "group": "legend_piece_s1",
+    "link_item_id": "1114008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "139",
+    "group": "legend_piece_s1",
+    "link_item_id": "1124008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "140",
+    "group": "legend_piece_s1",
+    "link_item_id": "1134008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "141",
+    "group": "legend_piece_s1",
+    "link_item_id": "1144008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "142",
+    "group": "legend_piece_s1",
+    "link_item_id": "1154008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "143",
+    "group": "legend_piece_s1",
+    "link_item_id": "1164008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "144",
+    "group": "common_piece_s4",
+    "link_item_id": "1111009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "145",
+    "group": "common_piece_s4",
+    "link_item_id": "1121009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "146",
+    "group": "common_piece_s4",
+    "link_item_id": "1131009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "147",
+    "group": "common_piece_s4",
+    "link_item_id": "1141009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "148",
+    "group": "common_piece_s4",
+    "link_item_id": "1151009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "149",
+    "group": "common_piece_s4",
+    "link_item_id": "1161009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "150",
+    "group": "uncommon_piece_s4",
+    "link_item_id": "1112009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "151",
+    "group": "uncommon_piece_s4",
+    "link_item_id": "1122009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "152",
+    "group": "uncommon_piece_s4",
+    "link_item_id": "1132009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "153",
+    "group": "uncommon_piece_s4",
+    "link_item_id": "1142009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "154",
+    "group": "uncommon_piece_s4",
+    "link_item_id": "1152009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "155",
+    "group": "uncommon_piece_s4",
+    "link_item_id": "1162009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "156",
+    "group": "rare_piece_s4",
+    "link_item_id": "1113009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "157",
+    "group": "rare_piece_s4",
+    "link_item_id": "1123009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "158",
+    "group": "rare_piece_s4",
+    "link_item_id": "1133009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "159",
+    "group": "rare_piece_s4",
+    "link_item_id": "1143009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "160",
+    "group": "rare_piece_s4",
+    "link_item_id": "1153009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "161",
+    "group": "rare_piece_s4",
+    "link_item_id": "1163009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "162",
+    "group": "legend_piece_s4",
+    "link_item_id": "1114009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "163",
+    "group": "legend_piece_s4",
+    "link_item_id": "1124009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "164",
+    "group": "legend_piece_s4",
+    "link_item_id": "1134009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "165",
+    "group": "legend_piece_s4",
+    "link_item_id": "1144009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "166",
+    "group": "legend_piece_s4",
+    "link_item_id": "1154009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "167",
+    "group": "legend_piece_s4",
+    "link_item_id": "1164009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "168",
+    "group": "common_piece_s5",
+    "link_item_id": "1111010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "169",
+    "group": "common_piece_s5",
+    "link_item_id": "1121010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "170",
+    "group": "common_piece_s5",
+    "link_item_id": "1131010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "171",
+    "group": "common_piece_s5",
+    "link_item_id": "1141010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "172",
+    "group": "common_piece_s5",
+    "link_item_id": "1151010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "173",
+    "group": "common_piece_s5",
+    "link_item_id": "1161010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "174",
+    "group": "uncommon_piece_s5",
+    "link_item_id": "1112010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "175",
+    "group": "uncommon_piece_s5",
+    "link_item_id": "1122010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "176",
+    "group": "uncommon_piece_s5",
+    "link_item_id": "1132010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "177",
+    "group": "uncommon_piece_s5",
+    "link_item_id": "1142010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "178",
+    "group": "uncommon_piece_s5",
+    "link_item_id": "1152010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "179",
+    "group": "uncommon_piece_s5",
+    "link_item_id": "1162010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "180",
+    "group": "rare_piece_s5",
+    "link_item_id": "1113010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "181",
+    "group": "rare_piece_s5",
+    "link_item_id": "1123010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "182",
+    "group": "rare_piece_s5",
+    "link_item_id": "1133010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "183",
+    "group": "rare_piece_s5",
+    "link_item_id": "1143010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "184",
+    "group": "rare_piece_s5",
+    "link_item_id": "1153010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "185",
+    "group": "rare_piece_s5",
+    "link_item_id": "1163010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "186",
+    "group": "legend_piece_s5",
+    "link_item_id": "1114010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "187",
+    "group": "legend_piece_s5",
+    "link_item_id": "1124010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "188",
+    "group": "legend_piece_s5",
+    "link_item_id": "1134010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "189",
+    "group": "legend_piece_s5",
+    "link_item_id": "1144010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "190",
+    "group": "legend_piece_s5",
+    "link_item_id": "1154010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "191",
+    "group": "legend_piece_s5",
+    "link_item_id": "1164010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "192",
+    "group": "common_piece_s6",
+    "link_item_id": "1111011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "193",
+    "group": "common_piece_s6",
+    "link_item_id": "1121011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "194",
+    "group": "common_piece_s6",
+    "link_item_id": "1131011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "195",
+    "group": "common_piece_s6",
+    "link_item_id": "1141011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "196",
+    "group": "common_piece_s6",
+    "link_item_id": "1151011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "197",
+    "group": "common_piece_s6",
+    "link_item_id": "1161011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "198",
+    "group": "uncommon_piece_s6",
+    "link_item_id": "1112011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "199",
+    "group": "uncommon_piece_s6",
+    "link_item_id": "1122011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "200",
+    "group": "uncommon_piece_s6",
+    "link_item_id": "1132011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "201",
+    "group": "uncommon_piece_s6",
+    "link_item_id": "1142011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "202",
+    "group": "uncommon_piece_s6",
+    "link_item_id": "1152011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "203",
+    "group": "uncommon_piece_s6",
+    "link_item_id": "1162011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "204",
+    "group": "rare_piece_s6",
+    "link_item_id": "1113011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "205",
+    "group": "rare_piece_s6",
+    "link_item_id": "1123011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "206",
+    "group": "rare_piece_s6",
+    "link_item_id": "1133011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "207",
+    "group": "rare_piece_s6",
+    "link_item_id": "1143011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "208",
+    "group": "rare_piece_s6",
+    "link_item_id": "1153011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "209",
+    "group": "rare_piece_s6",
+    "link_item_id": "1163011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "210",
+    "group": "legend_piece_s6",
+    "link_item_id": "1114011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "211",
+    "group": "legend_piece_s6",
+    "link_item_id": "1124011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "212",
+    "group": "legend_piece_s6",
+    "link_item_id": "1134011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "213",
+    "group": "legend_piece_s6",
+    "link_item_id": "1144011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "214",
+    "group": "legend_piece_s6",
+    "link_item_id": "1154011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "215",
+    "group": "legend_piece_s6",
+    "link_item_id": "1164011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "216",
+    "group": "common_piece_s2",
+    "link_item_id": "1111020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "217",
+    "group": "common_piece_s2",
+    "link_item_id": "1121020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "218",
+    "group": "common_piece_s2",
+    "link_item_id": "1131020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "219",
+    "group": "common_piece_s2",
+    "link_item_id": "1141020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "220",
+    "group": "common_piece_s2",
+    "link_item_id": "1151020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "221",
+    "group": "common_piece_s2",
+    "link_item_id": "1161020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "222",
+    "group": "uncommon_piece_s2",
+    "link_item_id": "1112020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "223",
+    "group": "uncommon_piece_s2",
+    "link_item_id": "1122020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "224",
+    "group": "uncommon_piece_s2",
+    "link_item_id": "1132020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "225",
+    "group": "uncommon_piece_s2",
+    "link_item_id": "1142020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "226",
+    "group": "uncommon_piece_s2",
+    "link_item_id": "1152020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "227",
+    "group": "uncommon_piece_s2",
+    "link_item_id": "1162020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "228",
+    "group": "rare_piece_s2",
+    "link_item_id": "1113020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "229",
+    "group": "rare_piece_s2",
+    "link_item_id": "1123020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "230",
+    "group": "rare_piece_s2",
+    "link_item_id": "1133020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "231",
+    "group": "rare_piece_s2",
+    "link_item_id": "1143020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "232",
+    "group": "rare_piece_s2",
+    "link_item_id": "1153020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "233",
+    "group": "rare_piece_s2",
+    "link_item_id": "1163020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "234",
+    "group": "legend_piece_s2",
+    "link_item_id": "1114020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "235",
+    "group": "legend_piece_s2",
+    "link_item_id": "1124020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "236",
+    "group": "legend_piece_s2",
+    "link_item_id": "1134020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "237",
+    "group": "legend_piece_s2",
+    "link_item_id": "1144020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "238",
+    "group": "legend_piece_s2",
+    "link_item_id": "1154020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "239",
+    "group": "legend_piece_s2",
+    "link_item_id": "1164020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "240",
+    "group": "common_piece_s5",
+    "link_item_id": "1111012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "241",
+    "group": "common_piece_s5",
+    "link_item_id": "1121012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "242",
+    "group": "common_piece_s5",
+    "link_item_id": "1131012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "243",
+    "group": "common_piece_s5",
+    "link_item_id": "1141012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "244",
+    "group": "common_piece_s5",
+    "link_item_id": "1151012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "245",
+    "group": "common_piece_s5",
+    "link_item_id": "1161012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "246",
+    "group": "uncommon_piece_s5",
+    "link_item_id": "1112012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "247",
+    "group": "uncommon_piece_s5",
+    "link_item_id": "1122012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "248",
+    "group": "uncommon_piece_s5",
+    "link_item_id": "1132012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "249",
+    "group": "uncommon_piece_s5",
+    "link_item_id": "1142012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "250",
+    "group": "uncommon_piece_s5",
+    "link_item_id": "1152012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "251",
+    "group": "uncommon_piece_s5",
+    "link_item_id": "1162012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "252",
+    "group": "rare_piece_s5",
+    "link_item_id": "1113012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "253",
+    "group": "rare_piece_s5",
+    "link_item_id": "1123012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "254",
+    "group": "rare_piece_s5",
+    "link_item_id": "1133012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "255",
+    "group": "rare_piece_s5",
+    "link_item_id": "1143012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "256",
+    "group": "rare_piece_s5",
+    "link_item_id": "1153012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "257",
+    "group": "rare_piece_s5",
+    "link_item_id": "1163012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "258",
+    "group": "legend_piece_s5",
+    "link_item_id": "1114012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "259",
+    "group": "legend_piece_s5",
+    "link_item_id": "1124012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "260",
+    "group": "legend_piece_s5",
+    "link_item_id": "1134012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "261",
+    "group": "legend_piece_s5",
+    "link_item_id": "1144012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "262",
+    "group": "legend_piece_s5",
+    "link_item_id": "1154012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "263",
+    "group": "legend_piece_s5",
+    "link_item_id": "1164012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "264",
+    "group": "common_piece_s3",
+    "link_item_id": "1111015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "265",
+    "group": "common_piece_s3",
+    "link_item_id": "1121015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "266",
+    "group": "common_piece_s3",
+    "link_item_id": "1131015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "267",
+    "group": "common_piece_s3",
+    "link_item_id": "1141015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "268",
+    "group": "common_piece_s3",
+    "link_item_id": "1151015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "269",
+    "group": "common_piece_s3",
+    "link_item_id": "1161015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "270",
+    "group": "uncommon_piece_s3",
+    "link_item_id": "1112015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "271",
+    "group": "uncommon_piece_s3",
+    "link_item_id": "1122015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "272",
+    "group": "uncommon_piece_s3",
+    "link_item_id": "1132015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "273",
+    "group": "uncommon_piece_s3",
+    "link_item_id": "1142015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "274",
+    "group": "uncommon_piece_s3",
+    "link_item_id": "1152015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "275",
+    "group": "uncommon_piece_s3",
+    "link_item_id": "1162015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "276",
+    "group": "rare_piece_s3",
+    "link_item_id": "1113015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "277",
+    "group": "rare_piece_s3",
+    "link_item_id": "1123015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "278",
+    "group": "rare_piece_s3",
+    "link_item_id": "1133015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "279",
+    "group": "rare_piece_s3",
+    "link_item_id": "1143015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "280",
+    "group": "rare_piece_s3",
+    "link_item_id": "1153015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "281",
+    "group": "rare_piece_s3",
+    "link_item_id": "1163015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "282",
+    "group": "legend_piece_s3",
+    "link_item_id": "1114015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "283",
+    "group": "legend_piece_s3",
+    "link_item_id": "1124015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "284",
+    "group": "legend_piece_s3",
+    "link_item_id": "1134015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "285",
+    "group": "legend_piece_s3",
+    "link_item_id": "1144015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "286",
+    "group": "legend_piece_s3",
+    "link_item_id": "1154015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "287",
+    "group": "legend_piece_s3",
+    "link_item_id": "1164015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "288",
+    "group": "common_piece_s4",
+    "link_item_id": "1111016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "289",
+    "group": "common_piece_s4",
+    "link_item_id": "1121016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "290",
+    "group": "common_piece_s4",
+    "link_item_id": "1131016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "291",
+    "group": "common_piece_s4",
+    "link_item_id": "1141016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "292",
+    "group": "common_piece_s4",
+    "link_item_id": "1151016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "293",
+    "group": "common_piece_s4",
+    "link_item_id": "1161016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "294",
+    "group": "uncommon_piece_s4",
+    "link_item_id": "1112016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "295",
+    "group": "uncommon_piece_s4",
+    "link_item_id": "1122016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "296",
+    "group": "uncommon_piece_s4",
+    "link_item_id": "1132016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "297",
+    "group": "uncommon_piece_s4",
+    "link_item_id": "1142016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "298",
+    "group": "uncommon_piece_s4",
+    "link_item_id": "1152016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "299",
+    "group": "uncommon_piece_s4",
+    "link_item_id": "1162016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "300",
+    "group": "rare_piece_s4",
+    "link_item_id": "1113016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "301",
+    "group": "rare_piece_s4",
+    "link_item_id": "1123016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "302",
+    "group": "rare_piece_s4",
+    "link_item_id": "1133016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "303",
+    "group": "rare_piece_s4",
+    "link_item_id": "1143016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "304",
+    "group": "rare_piece_s4",
+    "link_item_id": "1153016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "305",
+    "group": "rare_piece_s4",
+    "link_item_id": "1163016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "306",
+    "group": "legend_piece_s4",
+    "link_item_id": "1114016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "307",
+    "group": "legend_piece_s4",
+    "link_item_id": "1124016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "308",
+    "group": "legend_piece_s4",
+    "link_item_id": "1134016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "309",
+    "group": "legend_piece_s4",
+    "link_item_id": "1144016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "310",
+    "group": "legend_piece_s4",
+    "link_item_id": "1154016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "311",
+    "group": "legend_piece_s4",
+    "link_item_id": "1164016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "312",
+    "group": "common_piece_s6",
+    "link_item_id": "1111018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "313",
+    "group": "common_piece_s6",
+    "link_item_id": "1121018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "314",
+    "group": "common_piece_s6",
+    "link_item_id": "1131018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "315",
+    "group": "common_piece_s6",
+    "link_item_id": "1141018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "316",
+    "group": "common_piece_s6",
+    "link_item_id": "1151018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "317",
+    "group": "common_piece_s6",
+    "link_item_id": "1161018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "318",
+    "group": "uncommon_piece_s6",
+    "link_item_id": "1112018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "319",
+    "group": "uncommon_piece_s6",
+    "link_item_id": "1122018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "320",
+    "group": "uncommon_piece_s6",
+    "link_item_id": "1132018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "321",
+    "group": "uncommon_piece_s6",
+    "link_item_id": "1142018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "322",
+    "group": "uncommon_piece_s6",
+    "link_item_id": "1152018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "323",
+    "group": "uncommon_piece_s6",
+    "link_item_id": "1162018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "324",
+    "group": "rare_piece_s6",
+    "link_item_id": "1113018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "325",
+    "group": "rare_piece_s6",
+    "link_item_id": "1123018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "326",
+    "group": "rare_piece_s6",
+    "link_item_id": "1133018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "327",
+    "group": "rare_piece_s6",
+    "link_item_id": "1143018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "328",
+    "group": "rare_piece_s6",
+    "link_item_id": "1153018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "329",
+    "group": "rare_piece_s6",
+    "link_item_id": "1163018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "330",
+    "group": "legend_piece_s6",
+    "link_item_id": "1114018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "331",
+    "group": "legend_piece_s6",
+    "link_item_id": "1124018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "332",
+    "group": "legend_piece_s6",
+    "link_item_id": "1134018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "333",
+    "group": "legend_piece_s6",
+    "link_item_id": "1144018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "334",
+    "group": "legend_piece_s6",
+    "link_item_id": "1154018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "335",
+    "group": "legend_piece_s6",
+    "link_item_id": "1164018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "336",
+    "group": "common_piece_s3",
+    "link_item_id": "1111019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "337",
+    "group": "common_piece_s3",
+    "link_item_id": "1121019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "338",
+    "group": "common_piece_s3",
+    "link_item_id": "1131019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "339",
+    "group": "common_piece_s3",
+    "link_item_id": "1141019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "340",
+    "group": "common_piece_s3",
+    "link_item_id": "1151019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "341",
+    "group": "common_piece_s3",
+    "link_item_id": "1161019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "342",
+    "group": "uncommon_piece_s3",
+    "link_item_id": "1112019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "343",
+    "group": "uncommon_piece_s3",
+    "link_item_id": "1122019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "344",
+    "group": "uncommon_piece_s3",
+    "link_item_id": "1132019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "345",
+    "group": "uncommon_piece_s3",
+    "link_item_id": "1142019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "346",
+    "group": "uncommon_piece_s3",
+    "link_item_id": "1152019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "347",
+    "group": "uncommon_piece_s3",
+    "link_item_id": "1162019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "348",
+    "group": "rare_piece_s3",
+    "link_item_id": "1113019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "349",
+    "group": "rare_piece_s3",
+    "link_item_id": "1123019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "350",
+    "group": "rare_piece_s3",
+    "link_item_id": "1133019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "351",
+    "group": "rare_piece_s3",
+    "link_item_id": "1143019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "352",
+    "group": "rare_piece_s3",
+    "link_item_id": "1153019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "353",
+    "group": "rare_piece_s3",
+    "link_item_id": "1163019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "354",
+    "group": "legend_piece_s3",
+    "link_item_id": "1114019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "355",
+    "group": "legend_piece_s3",
+    "link_item_id": "1124019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "356",
+    "group": "legend_piece_s3",
+    "link_item_id": "1134019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "357",
+    "group": "legend_piece_s3",
+    "link_item_id": "1144019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "358",
+    "group": "legend_piece_s3",
+    "link_item_id": "1154019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "359",
+    "group": "legend_piece_s3",
+    "link_item_id": "1164019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "360",
+    "group": "common_piece_week",
+    "link_item_id": "1141006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "361",
+    "group": "common_piece_week",
+    "link_item_id": "1151006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "362",
+    "group": "common_piece_week",
+    "link_item_id": "1161006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "363",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1142006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "364",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1152006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "365",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1162006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "366",
+    "group": "rare_piece_week",
+    "link_item_id": "1143006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "367",
+    "group": "rare_piece_week",
+    "link_item_id": "1153006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "368",
+    "group": "rare_piece_week",
+    "link_item_id": "1163006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "369",
+    "group": "legend_piece_week",
+    "link_item_id": "1144006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "370",
+    "group": "legend_piece_week",
+    "link_item_id": "1154006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "371",
+    "group": "legend_piece_week",
+    "link_item_id": "1164006",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "372",
+    "group": "common_piece_week",
+    "link_item_id": "1141007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "373",
+    "group": "common_piece_week",
+    "link_item_id": "1151007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "374",
+    "group": "common_piece_week",
+    "link_item_id": "1161007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "375",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1142007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "376",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1152007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "377",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1162007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "378",
+    "group": "rare_piece_week",
+    "link_item_id": "1143007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "379",
+    "group": "rare_piece_week",
+    "link_item_id": "1153007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "380",
+    "group": "rare_piece_week",
+    "link_item_id": "1163007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "381",
+    "group": "legend_piece_week",
+    "link_item_id": "1144007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "382",
+    "group": "legend_piece_week",
+    "link_item_id": "1154007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "383",
+    "group": "legend_piece_week",
+    "link_item_id": "1164007",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "384",
+    "group": "common_piece_week",
+    "link_item_id": "1141008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "385",
+    "group": "common_piece_week",
+    "link_item_id": "1151008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "386",
+    "group": "common_piece_week",
+    "link_item_id": "1161008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "387",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1142008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "388",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1152008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "389",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1162008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "390",
+    "group": "rare_piece_week",
+    "link_item_id": "1143008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "391",
+    "group": "rare_piece_week",
+    "link_item_id": "1153008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "392",
+    "group": "rare_piece_week",
+    "link_item_id": "1163008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "393",
+    "group": "legend_piece_week",
+    "link_item_id": "1144008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "394",
+    "group": "legend_piece_week",
+    "link_item_id": "1154008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "395",
+    "group": "legend_piece_week",
+    "link_item_id": "1164008",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "396",
+    "group": "common_piece_week",
+    "link_item_id": "1141009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "397",
+    "group": "common_piece_week",
+    "link_item_id": "1151009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "398",
+    "group": "common_piece_week",
+    "link_item_id": "1161009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "399",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1142009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "400",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1152009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "401",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1162009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "402",
+    "group": "rare_piece_week",
+    "link_item_id": "1143009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "403",
+    "group": "rare_piece_week",
+    "link_item_id": "1153009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "404",
+    "group": "rare_piece_week",
+    "link_item_id": "1163009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "405",
+    "group": "legend_piece_week",
+    "link_item_id": "1144009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "406",
+    "group": "legend_piece_week",
+    "link_item_id": "1154009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "407",
+    "group": "legend_piece_week",
+    "link_item_id": "1164009",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "408",
+    "group": "common_piece_week",
+    "link_item_id": "1141010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "409",
+    "group": "common_piece_week",
+    "link_item_id": "1151010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "410",
+    "group": "common_piece_week",
+    "link_item_id": "1161010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "411",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1142010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "412",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1152010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "413",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1162010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "414",
+    "group": "rare_piece_week",
+    "link_item_id": "1143010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "415",
+    "group": "rare_piece_week",
+    "link_item_id": "1153010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "416",
+    "group": "rare_piece_week",
+    "link_item_id": "1163010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "417",
+    "group": "legend_piece_week",
+    "link_item_id": "1144010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "418",
+    "group": "legend_piece_week",
+    "link_item_id": "1154010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "419",
+    "group": "legend_piece_week",
+    "link_item_id": "1164010",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "420",
+    "group": "common_piece_week",
+    "link_item_id": "1141011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "421",
+    "group": "common_piece_week",
+    "link_item_id": "1151011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "422",
+    "group": "common_piece_week",
+    "link_item_id": "1161011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "423",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1142011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "424",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1152011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "425",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1162011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "426",
+    "group": "rare_piece_week",
+    "link_item_id": "1143011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "427",
+    "group": "rare_piece_week",
+    "link_item_id": "1153011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "428",
+    "group": "rare_piece_week",
+    "link_item_id": "1163011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "429",
+    "group": "legend_piece_week",
+    "link_item_id": "1144011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "430",
+    "group": "legend_piece_week",
+    "link_item_id": "1154011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "431",
+    "group": "legend_piece_week",
+    "link_item_id": "1164011",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "432",
+    "group": "common_piece_week",
+    "link_item_id": "1141020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "433",
+    "group": "common_piece_week",
+    "link_item_id": "1151020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "434",
+    "group": "common_piece_week",
+    "link_item_id": "1161020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "435",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1142020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "436",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1152020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "437",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1162020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "438",
+    "group": "rare_piece_week",
+    "link_item_id": "1143020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "439",
+    "group": "rare_piece_week",
+    "link_item_id": "1153020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "440",
+    "group": "rare_piece_week",
+    "link_item_id": "1163020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "441",
+    "group": "legend_piece_week",
+    "link_item_id": "1144020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "442",
+    "group": "legend_piece_week",
+    "link_item_id": "1154020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "443",
+    "group": "legend_piece_week",
+    "link_item_id": "1164020",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "444",
+    "group": "common_piece_week",
+    "link_item_id": "1141012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "445",
+    "group": "common_piece_week",
+    "link_item_id": "1151012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "446",
+    "group": "common_piece_week",
+    "link_item_id": "1161012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "447",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1142012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "448",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1152012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "449",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1162012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "450",
+    "group": "rare_piece_week",
+    "link_item_id": "1143012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "451",
+    "group": "rare_piece_week",
+    "link_item_id": "1153012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "452",
+    "group": "rare_piece_week",
+    "link_item_id": "1163012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "453",
+    "group": "legend_piece_week",
+    "link_item_id": "1144012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "454",
+    "group": "legend_piece_week",
+    "link_item_id": "1154012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "455",
+    "group": "legend_piece_week",
+    "link_item_id": "1164012",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "456",
+    "group": "common_piece_week",
+    "link_item_id": "1141015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "457",
+    "group": "common_piece_week",
+    "link_item_id": "1151015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "458",
+    "group": "common_piece_week",
+    "link_item_id": "1161015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "459",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1142015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "460",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1152015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "461",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1162015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "462",
+    "group": "rare_piece_week",
+    "link_item_id": "1143015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "463",
+    "group": "rare_piece_week",
+    "link_item_id": "1153015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "464",
+    "group": "rare_piece_week",
+    "link_item_id": "1163015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "465",
+    "group": "legend_piece_week",
+    "link_item_id": "1144015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "466",
+    "group": "legend_piece_week",
+    "link_item_id": "1154015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "467",
+    "group": "legend_piece_week",
+    "link_item_id": "1164015",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "468",
+    "group": "common_piece_week",
+    "link_item_id": "1141016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "469",
+    "group": "common_piece_week",
+    "link_item_id": "1151016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "470",
+    "group": "common_piece_week",
+    "link_item_id": "1161016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "471",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1142016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "472",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1152016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "473",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1162016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "474",
+    "group": "rare_piece_week",
+    "link_item_id": "1143016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "475",
+    "group": "rare_piece_week",
+    "link_item_id": "1153016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "476",
+    "group": "rare_piece_week",
+    "link_item_id": "1163016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "477",
+    "group": "legend_piece_week",
+    "link_item_id": "1144016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "478",
+    "group": "legend_piece_week",
+    "link_item_id": "1154016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "479",
+    "group": "legend_piece_week",
+    "link_item_id": "1164016",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "480",
+    "group": "common_piece_week",
+    "link_item_id": "1141018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "481",
+    "group": "common_piece_week",
+    "link_item_id": "1151018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "482",
+    "group": "common_piece_week",
+    "link_item_id": "1161018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "483",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1142018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "484",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1152018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "485",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1162018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "486",
+    "group": "rare_piece_week",
+    "link_item_id": "1143018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "487",
+    "group": "rare_piece_week",
+    "link_item_id": "1153018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "488",
+    "group": "rare_piece_week",
+    "link_item_id": "1163018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "489",
+    "group": "legend_piece_week",
+    "link_item_id": "1144018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "490",
+    "group": "legend_piece_week",
+    "link_item_id": "1154018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "491",
+    "group": "legend_piece_week",
+    "link_item_id": "1164018",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "492",
+    "group": "common_piece_week",
+    "link_item_id": "1141019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "493",
+    "group": "common_piece_week",
+    "link_item_id": "1151019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "494",
+    "group": "common_piece_week",
+    "link_item_id": "1161019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "495",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1142019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "496",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1152019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "497",
+    "group": "uncommon_piece_week",
+    "link_item_id": "1162019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "498",
+    "group": "rare_piece_week",
+    "link_item_id": "1143019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "499",
+    "group": "rare_piece_week",
+    "link_item_id": "1153019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "500",
+    "group": "rare_piece_week",
+    "link_item_id": "1163019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "501",
+    "group": "legend_piece_week",
+    "link_item_id": "1144019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "502",
+    "group": "legend_piece_week",
+    "link_item_id": "1154019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "503",
+    "group": "legend_piece_week",
+    "link_item_id": "1164019",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  },
+  {
+    "id": "504",
+    "group": "legend_piece_making_material",
+    "link_item_id": "3210001",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "505",
+    "group": "disaster_material",
+    "link_item_id": "3920001",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "YES"
+  },
+  {
+    "id": "506",
+    "group": "account_exp",
+    "link_item_id": "3900013",
+    "reward_tier": "-1",
+    "box_link_item_id": "-1",
+    "stack_inventory": "NO"
+  }
+]

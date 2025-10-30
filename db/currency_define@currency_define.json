@@ -1,0 +1,236 @@
+[
+  {
+    "id": "ingame_currency",
+    "type": "INGAME_CURRENCY",
+    "multiple_link": "none",
+    "name": "currency_define@name@ingame_currency",
+    "desc": "currency_define@desc@ingame_currency",
+    "model_icon": "currency_luvens",
+    "kind_tag": "none"
+  },
+  {
+    "id": "basic_currency",
+    "type": "ITEM",
+    "multiple_link": "2000001",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "currency_unit",
+    "kind_tag": "none"
+  },
+  {
+    "id": "cash_currency",
+    "type": "ITEM",
+    "multiple_link": "2000003",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "currency_paid_crystal",
+    "kind_tag": "none"
+  },
+  {
+    "id": "paid_currency",
+    "type": "ITEM",
+    "multiple_link": "2000004",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "currency_crystal",
+    "kind_tag": "none"
+  },
+  {
+    "id": "rewind_currency",
+    "type": "NONE",
+    "multiple_link": "-1",
+    "name": "currency_define@name@rewind_currency",
+    "desc": "currency_define@desc@rewind_currency",
+    "model_icon": "icon_item_care_turn",
+    "kind_tag": "none"
+  },
+  {
+    "id": "stamina_currency",
+    "type": "ITEM",
+    "multiple_link": "2000002",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "none",
+    "kind_tag": "none"
+  },
+  {
+    "id": "zero_system_skill_point",
+    "type": "ITEM",
+    "multiple_link": "2000005",
+    "name": "currency_define@name@zero_system_skill_point",
+    "desc": "currency_define@desc@zero_system_skill_point",
+    "model_icon": "none",
+    "kind_tag": "none"
+  },
+  {
+    "id": "account_skill_point",
+    "type": "ITEM",
+    "multiple_link": "2000007",
+    "name": "currency_define@name@account_skill_point",
+    "desc": "currency_define@desc@account_skill_point",
+    "model_icon": "none",
+    "kind_tag": "skill_point"
+  },
+  {
+    "id": "account_skill_point_cash",
+    "type": "ITEM",
+    "multiple_link": "2000008",
+    "name": "currency_define@name@account_skill_point_cash",
+    "desc": "currency_define@desc@account_skill_point_cash",
+    "model_icon": "none",
+    "kind_tag": "skill_point"
+  },
+  {
+    "id": "town_visit_ticket",
+    "type": "ITEM",
+    "multiple_link": "2000006",
+    "name": "currency_define@name@town_visit_ticket",
+    "desc": "currency_define@desc@town_visit_ticket",
+    "model_icon": "currency_town_visit",
+    "kind_tag": "none"
+  },
+  {
+    "id": "card_animation_currency",
+    "type": "ITEM",
+    "multiple_link": "2000013",
+    "name": "currency_define@name@card_animation_currency",
+    "desc": "currency_define@desc@card_animation_currency",
+    "model_icon": "icon_item_care_battle",
+    "kind_tag": "none"
+  },
+  {
+    "id": "currency_gacha_tiket",
+    "type": "ITEM",
+    "multiple_link": "2000010",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "currency_gacha_tiket",
+    "kind_tag": "none"
+  },
+  {
+    "id": "currency_gacha_dup_1",
+    "type": "ITEM",
+    "multiple_link": "2000011",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "currency_gacha_duplicate-goods_1",
+    "kind_tag": "none"
+  },
+  {
+    "id": "currency_gacha_dup_2",
+    "type": "ITEM",
+    "multiple_link": "2000012",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "currency_gacha_duplicate-goods_2",
+    "kind_tag": "none"
+  },
+  {
+    "id": "currency_aether_recharge",
+    "type": "ITEM",
+    "multiple_link": "2000014",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "currency_aether_recharge",
+    "kind_tag": "none"
+  },
+  {
+    "id": "currency_gacha_combatant",
+    "type": "ITEM",
+    "multiple_link": "2000016",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "currency_gacha_tiket_combatant",
+    "kind_tag": "none"
+  },
+  {
+    "id": "currency_gacha_supporter",
+    "type": "ITEM",
+    "multiple_link": "2000017",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "currency_gacha_tiket_supporter",
+    "kind_tag": "none"
+  },
+  {
+    "id": "currency_reaserch",
+    "type": "ITEM",
+    "multiple_link": "2000018",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "icon_item_town_upgrade_5",
+    "kind_tag": "none"
+  },
+  {
+    "id": "currency_trauma_code",
+    "type": "ITEM",
+    "multiple_link": "2000022",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "currency_trauma_code_key",
+    "kind_tag": "none"
+  },
+  {
+    "id": "currency_zero_skill",
+    "type": "ITEM",
+    "multiple_link": "2000021",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "icon_item_semiconductor",
+    "kind_tag": "none"
+  },
+  {
+    "id": "currency_cash_paid",
+    "type": "ITEM",
+    "multiple_link": "2000003",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "currency_crystal",
+    "kind_tag": "crystal"
+  },
+  {
+    "id": "currency_cash_free",
+    "type": "ITEM",
+    "multiple_link": "2000004",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "currency_crystal",
+    "kind_tag": "crystal"
+  },
+  {
+    "id": "currency_gacha_pickup_paid",
+    "type": "ITEM",
+    "multiple_link": "2000029",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "currency_gacha_ticket_rateup_supporter",
+    "kind_tag": "gacha_pickup"
+  },
+  {
+    "id": "currency_gacha_pickup_free",
+    "type": "ITEM",
+    "multiple_link": "2000010",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "currency_gacha_ticket_rateup_supporter",
+    "kind_tag": "gacha_pickup"
+  },
+  {
+    "id": "currency_gacha_general_paid",
+    "type": "ITEM",
+    "multiple_link": "2000030",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "currency_gacha_ticket_rateup_combatant",
+    "kind_tag": "gacha_general"
+  },
+  {
+    "id": "currency_gacha_general_free",
+    "type": "ITEM",
+    "multiple_link": "2000016",
+    "name": "none",
+    "desc": "none",
+    "model_icon": "currency_gacha_ticket_rateup_combatant",
+    "kind_tag": "gacha_general"
+  }
+]

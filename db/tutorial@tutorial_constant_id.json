@@ -1,0 +1,626 @@
+[
+  {
+    "id": "const_force_story_cond",
+    "scheme": "UNLOCK_CONDITION",
+    "dbres_multiple_link": "unlock_story_node_01_01_1",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_first_story_id",
+    "scheme": "STORY_MAP_NODE",
+    "dbres_multiple_link": "story_node_01_01_1",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_awaken_battle_turn",
+    "scheme": "BATTLE",
+    "dbres_multiple_link": "story_00006",
+    "value_num": "3",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_awaken_battle",
+    "scheme": "BATTLE",
+    "dbres_multiple_link": "story_00042",
+    "value_num": "3",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_awaken_battle_tuto",
+    "scheme": "TUTORIAL_SCENE_POOL",
+    "dbres_multiple_link": "tsp_0_0003",
+    "value_num": "1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_awaken_char",
+    "scheme": "CHAR_BASE",
+    "dbres_multiple_link": "1041",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_awaken_char_card",
+    "scheme": "CARD",
+    "dbres_multiple_link": "c_1041_eps",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_main_battle_001",
+    "scheme": "BATTLE",
+    "dbres_multiple_link": "story_00000",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_main_battle_002",
+    "scheme": "BATTLE",
+    "dbres_multiple_link": "story_00001",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_main_battle_003",
+    "scheme": "BATTLE",
+    "dbres_multiple_link": "story_00002",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_main_battle_004",
+    "scheme": "BATTLE",
+    "dbres_multiple_link": "story_00003",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_main_battle_005",
+    "scheme": "BATTLE",
+    "dbres_multiple_link": "story_00004",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_main_battle_006",
+    "scheme": "BATTLE",
+    "dbres_multiple_link": "story_00005",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_main_battle_007",
+    "scheme": "BATTLE",
+    "dbres_multiple_link": "story_00006",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_main_battle_008",
+    "scheme": "BATTLE",
+    "dbres_multiple_link": "story_00007",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_card_cat_play_as_order",
+    "scheme": "CARD",
+    "dbres_multiple_link": "card_qu_00003",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_prologue_kailon_enter",
+    "scheme": "TUTORIAL_SCENE_POOL",
+    "dbres_multiple_link": "none",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_rest_spot_no_give_up",
+    "scheme": "TUTORIAL_SCENE_POOL",
+    "dbres_multiple_link": "tsp_0_0049",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_story_rest_spot_enter",
+    "scheme": "TUTORIAL_SCENE_POOL",
+    "dbres_multiple_link": "tsp_0_0048",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_story_rest_spot_stage",
+    "scheme": "STAGE_COMPONENT",
+    "dbres_multiple_link": "10",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_tuto_equip_id",
+    "scheme": "TUTORIAL_SCENE_POOL",
+    "dbres_multiple_link": "tsp_0_0023",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_tuto_equip_encounter_id",
+    "scheme": "ENCOUNTER",
+    "dbres_multiple_link": "uk_807_s01_01a",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_block_char_detail_id",
+    "scheme": "TUTORIAL_OUTGAME",
+    "dbres_multiple_link": "out_tuto_chaos_guide",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_block_item_popup_tuto",
+    "scheme": "TUTORIAL_SCENE_POOL",
+    "dbres_multiple_link": "tsp_1_0007",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_chaos_mission",
+    "scheme": "STORY_MAP_CHAOS",
+    "dbres_multiple_link": "story_map_chaos_mission_00",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_chaos_chapter",
+    "scheme": "STORY_MAP_CHAPTER",
+    "dbres_multiple_link": "story_chapter_1_01",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_chaos_mission_char_1",
+    "scheme": "CHAR_BASE",
+    "dbres_multiple_link": "1056",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_chaos_mission_char_2",
+    "scheme": "CHAR_BASE",
+    "dbres_multiple_link": "1050",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_chaos_mission_char_3",
+    "scheme": "CHAR_BASE",
+    "dbres_multiple_link": "1039",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_chaos_mission_partner",
+    "scheme": "CHAR_BASE",
+    "dbres_multiple_link": "20012",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_chaos_stage_char_1",
+    "scheme": "CHAR_BASE",
+    "dbres_multiple_link": "1050",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_chaos_stage_char_2",
+    "scheme": "CHAR_BASE",
+    "dbres_multiple_link": "1009",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_chaos_stage_char_3",
+    "scheme": "CHAR_BASE",
+    "dbres_multiple_link": "1039",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_chaos_tutorial_id",
+    "scheme": "TUTORIAL_OUTGAME",
+    "dbres_multiple_link": "out_tuto_chaos_guide",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_chaos_tutorial_node_id",
+    "scheme": "STORY_MAP_NODE",
+    "dbres_multiple_link": "story_node_01_01_4",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_chaos_stage_comp",
+    "scheme": "STAGE_COMPONENT",
+    "dbres_multiple_link": "10",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_codex_id",
+    "scheme": "TUTORIAL_OUTGAME",
+    "dbres_multiple_link": "out_tuto_enter_codex",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_collapse_encounter",
+    "scheme": "ENCOUNTER",
+    "dbres_multiple_link": "uk_sty_s01_01-1",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_collapse_tutorial_id",
+    "scheme": "TUTORIAL_SCENE_POOL",
+    "dbres_multiple_link": "none",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_combatant_char_id",
+    "scheme": "CHAR_BASE",
+    "dbres_multiple_link": "1009",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_combatant_id",
+    "scheme": "TUTORIAL_OUTGAME",
+    "dbres_multiple_link": "out_tuto_enter_combatant",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_combatant_team_id",
+    "scheme": "TUTORIAL_OUTGAME",
+    "dbres_multiple_link": "out_tuto_enter_team_combatant",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_gacha_get_char_base_id",
+    "scheme": "CHAR_BASE",
+    "dbres_multiple_link": "1009",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_gacha_tuto_gacha_list",
+    "scheme": "GACHA_LIST",
+    "dbres_multiple_link": "gacha_general",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_gacha_tutorial_id",
+    "scheme": "TUTORIAL_OUTGAME",
+    "dbres_multiple_link": "out_tuto_lobby_to_gacha",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_link_crush_popup_ban",
+    "scheme": "BATTLE",
+    "dbres_multiple_link": "story_00007",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_link_crush_popup_ban_2",
+    "scheme": "BATTLE",
+    "dbres_multiple_link": "story_00044",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_piece_char_id",
+    "scheme": "CHAR_BASE",
+    "dbres_multiple_link": "1039",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_piece_id",
+    "scheme": "TUTORIAL_OUTGAME",
+    "dbres_multiple_link": "out_tuto_piece",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_piece_item_id",
+    "scheme": "ITEM",
+    "dbres_multiple_link": "1113008",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_simul_boss_unlock_id",
+    "scheme": "UNLOCK",
+    "dbres_multiple_link": "unlock_simulation_boss",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_simul_growth_id",
+    "scheme": "TUTORIAL_SCENE_POOL",
+    "dbres_multiple_link": "tsp_1_0008",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_spot_info_block",
+    "scheme": "TUTORIAL_SCENE_POOL",
+    "dbres_multiple_link": "tsp_0_0050",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_stress_battle_id",
+    "scheme": "BATTLE",
+    "dbres_multiple_link": "story_00000",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_stress_battle_turn",
+    "scheme": "none",
+    "dbres_multiple_link": "none",
+    "value_num": "1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_stress_encounter",
+    "scheme": "ENCOUNTER",
+    "dbres_multiple_link": "uk_sty_s01_01-1",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_stress_tutorial_id",
+    "scheme": "TUTORIAL_SCENE_POOL",
+    "dbres_multiple_link": "none",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_supporter_char_id",
+    "scheme": "CHAR_BASE",
+    "dbres_multiple_link": "20015",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_supporter_id",
+    "scheme": "TUTORIAL_OUTGAME",
+    "dbres_multiple_link": "out_tuto_enter_supporter",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_team_manage_char_1",
+    "scheme": "CHAR_BASE",
+    "dbres_multiple_link": "1056",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_team_manage_char_2",
+    "scheme": "CHAR_BASE",
+    "dbres_multiple_link": "1050",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_team_manage_char_3",
+    "scheme": "CHAR_BASE",
+    "dbres_multiple_link": "1039",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_team_manage_combatant",
+    "scheme": "CHAR_BASE",
+    "dbres_multiple_link": "1009",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_town_id",
+    "scheme": "TUTORIAL_OUTGAME",
+    "dbres_multiple_link": "out_tuto_enter_town_policy",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_tuto_mon_stat",
+    "scheme": "TIER_MONSTER_STAT",
+    "dbres_multiple_link": "9999",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_account_skill_tuto",
+    "scheme": "TUTORIAL_SCENE_POOL",
+    "dbres_multiple_link": "none",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_stage_1_spark_card",
+    "scheme": "CARD",
+    "dbres_multiple_link": "c_1050_uni1",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_char_level_up_tuto",
+    "scheme": "TUTORIAL_OUTGAME",
+    "dbres_multiple_link": "out_tuto_not_enough_level",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_hide_lobby_cond",
+    "scheme": "UNLOCK_CONDITION",
+    "dbres_multiple_link": "unlock_story_node_01_01_6",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_story_battle_mode_tuto",
+    "scheme": "TUTORIAL_OUTGAME",
+    "dbres_multiple_link": "out_tuto_lobby_2_embody_chaos",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_story_battle_speech",
+    "scheme": "none",
+    "dbres_multiple_link": "none",
+    "value_num": "-1",
+    "valus_str": "ui_tutorial_lobby_speech_balloon",
+    "value_arr": "[]"
+  },
+  {
+    "id": "tuto_encounter_4_s2_dice",
+    "scheme": "ENCOUNTER_OPTION",
+    "dbres_multiple_link": "uk_807_s01_01a_s2",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[10,10]"
+  },
+  {
+    "id": "const_encounter_dice_1",
+    "scheme": "ENCOUNTER_OPTION",
+    "dbres_multiple_link": "uk_807_s01_01a_s2",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[10,10]"
+  },
+  {
+    "id": "const_encounter_attack_tsp",
+    "scheme": "TUTORIAL_SCENE_POOL",
+    "dbres_multiple_link": "tsp_0_0063",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_encounter_attack_battle",
+    "scheme": "BATTLE",
+    "dbres_multiple_link": "story_00045",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_encounter_tutorial_id",
+    "scheme": "TUTORIAL_SCENE_POOL",
+    "dbres_multiple_link": "tsp_0_0030",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_mission_focus_tuto",
+    "scheme": "TUTORIAL_OUTGAME",
+    "dbres_multiple_link": "out_tuto_lobby_to_battle_1_4",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  },
+  {
+    "id": "const_mission_focus_num",
+    "scheme": "CHAPTER_ACHIEVEMENT",
+    "dbres_multiple_link": "chapter_01_05",
+    "value_num": "-1",
+    "valus_str": "none",
+    "value_arr": "[]"
+  }
+]

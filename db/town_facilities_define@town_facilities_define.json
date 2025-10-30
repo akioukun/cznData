@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "facilities_type": "CAFE",
+    "name": "town_facilities_define@name@1",
+    "resource": "cafe",
+    "link_town_area_id": "none",
+    "offset_x": "333",
+    "offset_y": "333",
+    "open": "yes"
+  },
+  {
+    "id": "2",
+    "facilities_type": "RESTAURANT",
+    "name": "town_facilities_define@name@2",
+    "resource": "restaurant",
+    "link_town_area_id": "none",
+    "offset_x": "333",
+    "offset_y": "333",
+    "open": "yes"
+  },
+  {
+    "id": "3",
+    "facilities_type": "NONE",
+    "name": "town_facilities_define@name@3",
+    "resource": "none",
+    "link_town_area_id": "none",
+    "offset_x": "333",
+    "offset_y": "333",
+    "open": "no"
+  }
+]

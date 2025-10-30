@@ -1,0 +1,10 @@
+[
+  {
+    "id": "week_reward",
+    "link_chaos_week_reward_list_key": "week_reward",
+    "link_unlock_id": "unlock_chaos",
+    "content_filter_1_link_ingame_content_config_id": "content_chaos_embody_chaos",
+    "content_filter_2_link_ingame_content_config_id": "content_chaos_zero",
+    "content_filter_3_link_ingame_content_config_id": "content_disaster_chaos"
+  }
+]

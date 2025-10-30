@@ -1,0 +1,18 @@
+[
+  {
+    "id": "disaster_s01_rank_01",
+    "link_cs_id": "[cs02_0497,cs02_0498,cs02_0499]",
+    "cs_desc_1": "rank_buff_eff@cs_desc@cs02_0497",
+    "cs_desc_2": "rank_buff_eff@cs_desc@cs02_0498",
+    "cs_desc_3": "rank_buff_eff@cs_desc@cs02_0499",
+    "cs_desc_4": "none"
+  },
+  {
+    "id": "disaster_s01_rank_02",
+    "link_cs_id": "[cs02_0500,cs02_0501,cs02_0502]",
+    "cs_desc_1": "rank_buff_eff@cs_desc@cs02_0500",
+    "cs_desc_2": "rank_buff_eff@cs_desc@cs02_0501",
+    "cs_desc_3": "rank_buff_eff@cs_desc@cs02_0502",
+    "cs_desc_4": "none"
+  }
+]

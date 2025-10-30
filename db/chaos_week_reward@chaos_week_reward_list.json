@@ -1,0 +1,626 @@
+[
+  {
+    "id": "week_reward_001",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_1",
+    "link_drop_item_list_group": "account_exp",
+    "item_count_min": "1200",
+    "item_count_max": "1200"
+  },
+  {
+    "id": "week_reward_002",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_1",
+    "link_drop_item_list_group": "rare_combatant_exp",
+    "item_count_min": "10",
+    "item_count_max": "10"
+  },
+  {
+    "id": "week_reward_003",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_1",
+    "link_drop_item_list_group": "rare_partner_exp",
+    "item_count_min": "8",
+    "item_count_max": "8"
+  },
+  {
+    "id": "week_reward_004",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_1",
+    "link_drop_item_list_group": "common_gold",
+    "item_count_min": "4000",
+    "item_count_max": "4000"
+  },
+  {
+    "id": "week_reward_005",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_2",
+    "link_drop_item_list_group": "account_exp",
+    "item_count_min": "1200",
+    "item_count_max": "1200"
+  },
+  {
+    "id": "week_reward_006",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_2",
+    "link_drop_item_list_group": "rare_combatant_exp",
+    "item_count_min": "20",
+    "item_count_max": "20"
+  },
+  {
+    "id": "week_reward_007",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_2",
+    "link_drop_item_list_group": "rare_partner_exp",
+    "item_count_min": "16",
+    "item_count_max": "16"
+  },
+  {
+    "id": "week_reward_008",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_2",
+    "link_drop_item_list_group": "common_gold",
+    "item_count_min": "6000",
+    "item_count_max": "6000"
+  },
+  {
+    "id": "week_reward_009",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_3",
+    "link_drop_item_list_group": "account_exp",
+    "item_count_min": "1200",
+    "item_count_max": "1200"
+  },
+  {
+    "id": "week_reward_010",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_3",
+    "link_drop_item_list_group": "legend_combatant_exp",
+    "item_count_min": "7",
+    "item_count_max": "7"
+  },
+  {
+    "id": "week_reward_011",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_3",
+    "link_drop_item_list_group": "legend_partner_exp",
+    "item_count_min": "5",
+    "item_count_max": "5"
+  },
+  {
+    "id": "week_reward_012",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_3",
+    "link_drop_item_list_group": "common_gold",
+    "item_count_min": "8000",
+    "item_count_max": "8000"
+  },
+  {
+    "id": "week_reward_013",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_4",
+    "link_drop_item_list_group": "account_exp",
+    "item_count_min": "1200",
+    "item_count_max": "1200"
+  },
+  {
+    "id": "week_reward_014",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_4",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_015",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_4",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_016",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_4",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_017",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_4",
+    "link_drop_item_list_group": "uncommon_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_018",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_4",
+    "link_drop_item_list_group": "uncommon_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_019",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_4",
+    "link_drop_item_list_group": "common_piece_exp",
+    "item_count_min": "16",
+    "item_count_max": "16"
+  },
+  {
+    "id": "week_reward_020",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_4",
+    "link_drop_item_list_group": "rare_piece_exp_codex",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_021",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_4",
+    "link_drop_item_list_group": "common_gold",
+    "item_count_min": "16000",
+    "item_count_max": "16000"
+  },
+  {
+    "id": "week_reward_022",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "link_drop_item_list_group": "account_exp",
+    "item_count_min": "1200",
+    "item_count_max": "1200"
+  },
+  {
+    "id": "week_reward_023",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "link_drop_item_list_group": "legend_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_024",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_025",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_026",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_027",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "link_drop_item_list_group": "common_piece_exp",
+    "item_count_min": "32",
+    "item_count_max": "32"
+  },
+  {
+    "id": "week_reward_028",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "link_drop_item_list_group": "rare_piece_exp_codex",
+    "item_count_min": "2",
+    "item_count_max": "2"
+  },
+  {
+    "id": "week_reward_029",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "link_drop_item_list_group": "common_gold",
+    "item_count_min": "24000",
+    "item_count_max": "24000"
+  },
+  {
+    "id": "week_reward_030",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "link_drop_item_list_group": "account_exp",
+    "item_count_min": "1200",
+    "item_count_max": "1200"
+  },
+  {
+    "id": "week_reward_031",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "link_drop_item_list_group": "legend_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_032",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_033",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_034",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_035",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_036",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "link_drop_item_list_group": "common_piece_exp",
+    "item_count_min": "40",
+    "item_count_max": "40"
+  },
+  {
+    "id": "week_reward_037",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "link_drop_item_list_group": "rare_piece_exp_codex",
+    "item_count_min": "2",
+    "item_count_max": "2"
+  },
+  {
+    "id": "week_reward_038",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_6",
+    "link_drop_item_list_group": "common_gold",
+    "item_count_min": "25600",
+    "item_count_max": "25600"
+  },
+  {
+    "id": "week_reward_039",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_7",
+    "link_drop_item_list_group": "account_exp",
+    "item_count_min": "1200",
+    "item_count_max": "1200"
+  },
+  {
+    "id": "week_reward_040",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_7",
+    "link_drop_item_list_group": "legend_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_041",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_7",
+    "link_drop_item_list_group": "legend_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_042",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_7",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_043",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_7",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_044",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_7",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_045",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_7",
+    "link_drop_item_list_group": "common_piece_exp",
+    "item_count_min": "48",
+    "item_count_max": "48"
+  },
+  {
+    "id": "week_reward_046",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_7",
+    "link_drop_item_list_group": "rare_piece_exp_codex",
+    "item_count_min": "3",
+    "item_count_max": "3"
+  },
+  {
+    "id": "week_reward_047",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_7",
+    "link_drop_item_list_group": "common_gold",
+    "item_count_min": "27200",
+    "item_count_max": "27200"
+  },
+  {
+    "id": "week_reward_048",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_8",
+    "link_drop_item_list_group": "account_exp",
+    "item_count_min": "1200",
+    "item_count_max": "1200"
+  },
+  {
+    "id": "week_reward_049",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_8",
+    "link_drop_item_list_group": "legend_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_050",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_8",
+    "link_drop_item_list_group": "legend_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_051",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_8",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_052",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_8",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_053",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_8",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_054",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_8",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_055",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_8",
+    "link_drop_item_list_group": "common_piece_exp",
+    "item_count_min": "56",
+    "item_count_max": "56"
+  },
+  {
+    "id": "week_reward_056",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_8",
+    "link_drop_item_list_group": "rare_piece_exp_codex",
+    "item_count_min": "3",
+    "item_count_max": "3"
+  },
+  {
+    "id": "week_reward_057",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_8",
+    "link_drop_item_list_group": "common_gold",
+    "item_count_min": "28800",
+    "item_count_max": "28800"
+  },
+  {
+    "id": "week_reward_058",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_9",
+    "link_drop_item_list_group": "account_exp",
+    "item_count_min": "1200",
+    "item_count_max": "1200"
+  },
+  {
+    "id": "week_reward_059",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_9",
+    "link_drop_item_list_group": "legend_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_060",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_9",
+    "link_drop_item_list_group": "legend_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_061",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_9",
+    "link_drop_item_list_group": "legend_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_062",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_9",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_063",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_9",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_064",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_9",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_065",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_9",
+    "link_drop_item_list_group": "common_piece_exp",
+    "item_count_min": "62",
+    "item_count_max": "62"
+  },
+  {
+    "id": "week_reward_066",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_9",
+    "link_drop_item_list_group": "rare_piece_exp_codex",
+    "item_count_min": "3",
+    "item_count_max": "3"
+  },
+  {
+    "id": "week_reward_067",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_9",
+    "link_drop_item_list_group": "common_gold",
+    "item_count_min": "30400",
+    "item_count_max": "30400"
+  },
+  {
+    "id": "week_reward_068",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_drop_item_list_group": "account_exp",
+    "item_count_min": "1200",
+    "item_count_max": "1200"
+  },
+  {
+    "id": "week_reward_069",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_drop_item_list_group": "legend_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_070",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_drop_item_list_group": "legend_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_071",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_drop_item_list_group": "legend_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_072",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_073",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_074",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_075",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_drop_item_list_group": "rare_piece_week",
+    "item_count_min": "1",
+    "item_count_max": "1"
+  },
+  {
+    "id": "week_reward_076",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_drop_item_list_group": "common_piece_exp",
+    "item_count_min": "68",
+    "item_count_max": "68"
+  },
+  {
+    "id": "week_reward_077",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_drop_item_list_group": "rare_piece_exp_codex",
+    "item_count_min": "3",
+    "item_count_max": "3"
+  },
+  {
+    "id": "week_reward_078",
+    "no_use": "NO",
+    "difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_drop_item_list_group": "common_gold",
+    "item_count_min": "32000",
+    "item_count_max": "32000"
+  }
+]

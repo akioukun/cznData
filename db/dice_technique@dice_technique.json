@@ -1,0 +1,32 @@
+[
+  {
+    "id": "speech",
+    "name": "dice_technique@name@speech",
+    "interaction_icon": "icon_event_interaction_speech",
+    "description": "dice_technique@desc@speech"
+  },
+  {
+    "id": "trickery",
+    "name": "dice_technique@name@trickery",
+    "interaction_icon": "icon_event_interaction_trickery",
+    "description": "dice_technique@desc@trickery"
+  },
+  {
+    "id": "foresight",
+    "name": "dice_technique@name@foresight",
+    "interaction_icon": "icon_event_interaction_foresight",
+    "description": "dice_technique@desc@foresight"
+  },
+  {
+    "id": "analysis",
+    "name": "dice_technique@name@analysis",
+    "interaction_icon": "icon_event_interaction_analysis",
+    "description": "dice_technique@desc@analysis"
+  },
+  {
+    "id": "dexterity",
+    "name": "dice_technique@name@dexterity",
+    "interaction_icon": "icon_event_interaction_dexterity",
+    "description": "dice_technique@desc@dexterity"
+  }
+]

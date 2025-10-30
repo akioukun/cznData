@@ -1,0 +1,35 @@
+[
+  {
+    "id": "1",
+    "title": "daily_check_popup@title@1",
+    "desc": "daily_check_popup@desc@1",
+    "link_event_id": "event_1",
+    "resource_background_video": "video\event\event_daily_check_3",
+    "resource_background_loop_frame": "71",
+    "resource_sound_effect": "story/se_wind1",
+    "offset_x": "-110",
+    "offset_y": "0"
+  },
+  {
+    "id": "2",
+    "title": "daily_check_popup@title@1",
+    "desc": "daily_check_popup@desc@1",
+    "link_event_id": "event_12",
+    "resource_background_video": "video\event\event_daily_check_2",
+    "resource_background_loop_frame": "80",
+    "resource_sound_effect": "ui/event/ui_event_daily_check_01",
+    "offset_x": "-110",
+    "offset_y": "0"
+  },
+  {
+    "id": "3",
+    "title": "daily_check_popup@title@1",
+    "desc": "daily_check_popup@desc@1",
+    "link_event_id": "event_13",
+    "resource_background_video": "video\event\event_daily_check_2",
+    "resource_background_loop_frame": "80",
+    "resource_sound_effect": "ui/event/ui_event_daily_check_01",
+    "offset_x": "-110",
+    "offset_y": "0"
+  }
+]

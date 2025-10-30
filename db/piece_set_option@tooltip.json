@@ -1,0 +1,72 @@
+[
+  {
+    "id": "T_CS07_0047",
+    "link_cs_id": "cs07_0047",
+    "title": "tooltip@title@T_CS07_0047",
+    "desc": "none",
+    "desc_outgame": "none",
+    "desc_battle": "tooltip@desc_battle@T_CS07_0047",
+    "desc_battle_monster": "none",
+    "box_tooltip_priority": "500",
+    "color_control_type": "none",
+    "color_control_link_condition_id": "none",
+    "tooltipbox_tooltip_active_kr": "세스의 스카라베 4세트",
+    "box_tooltip_icon": "none"
+  },
+  {
+    "id": "T_CS07_0053",
+    "link_cs_id": "cs07_0053",
+    "title": "tooltip@title@T_CS07_0053",
+    "desc": "none",
+    "desc_outgame": "none",
+    "desc_battle": "tooltip@desc_battle@T_CS07_0053",
+    "desc_battle_monster": "none",
+    "box_tooltip_priority": "500",
+    "color_control_type": "none",
+    "color_control_link_condition_id": "none",
+    "tooltipbox_tooltip_active_kr": "비토르의 심장 6세트",
+    "box_tooltip_icon": "none"
+  },
+  {
+    "id": "T_CS07_0056",
+    "link_cs_id": "cs07_0056",
+    "title": "tooltip@title@T_CS07_0056",
+    "desc": "none",
+    "desc_outgame": "none",
+    "desc_battle": "tooltip@desc_battle@T_CS07_0056",
+    "desc_battle_monster": "none",
+    "box_tooltip_priority": "500",
+    "color_control_type": "none",
+    "color_control_link_condition_id": "none",
+    "tooltipbox_tooltip_active_kr": "세크레드의 순환 4세트",
+    "box_tooltip_icon": "none"
+  },
+  {
+    "id": "T_CS07_0059",
+    "link_cs_id": "cs07_0059",
+    "title": "tooltip@title@T_CS07_0059",
+    "desc": "none",
+    "desc_outgame": "none",
+    "desc_battle": "tooltip@desc_battle@T_CS07_0059",
+    "desc_battle_monster": "none",
+    "box_tooltip_priority": "500",
+    "color_control_type": "none",
+    "color_control_link_condition_id": "none",
+    "tooltipbox_tooltip_active_kr": "니힐럼의 탐욕 4세트",
+    "box_tooltip_icon": "none"
+  },
+  {
+    "id": "T_CS07_0065",
+    "link_cs_id": "cs07_0065",
+    "title": "tooltip@title@T_CS07_0065",
+    "desc": "none",
+    "desc_outgame": "none",
+    "desc_battle": "tooltip@desc_battle@T_CS07_0065",
+    "desc_battle_monster": "none",
+    "box_tooltip_priority": "500",
+    "color_control_type": "none",
+    "color_control_link_condition_id": "none",
+    "tooltipbox_tooltip_active_kr": "저주받은 시체 4세트",
+    "box_tooltip_icon": "none"
+  }
+]

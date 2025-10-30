@@ -1,0 +1,90 @@
+[
+  {
+    "id": "start_only",
+    "use_card_start_1": "YES",
+    "use_card_start_2": "YES",
+    "use_card_start_3": "YES",
+    "use_card_start_4": "YES",
+    "use_card_spark_1": "NO",
+    "use_card_spark_2": "NO",
+    "use_card_spark_3": "NO",
+    "use_card_spark_4": "NO"
+  },
+  {
+    "id": "spark_all",
+    "use_card_start_1": "YES",
+    "use_card_start_2": "YES",
+    "use_card_start_3": "YES",
+    "use_card_start_4": "YES",
+    "use_card_spark_1": "YES",
+    "use_card_spark_2": "YES",
+    "use_card_spark_3": "YES",
+    "use_card_spark_4": "YES"
+  },
+  {
+    "id": "card_deck_preset_1111_1100",
+    "use_card_start_1": "YES",
+    "use_card_start_2": "YES",
+    "use_card_start_3": "YES",
+    "use_card_start_4": "YES",
+    "use_card_spark_1": "YES",
+    "use_card_spark_2": "YES",
+    "use_card_spark_3": "NO",
+    "use_card_spark_4": "NO"
+  },
+  {
+    "id": "card_deck_preset_1111_0100",
+    "use_card_start_1": "YES",
+    "use_card_start_2": "YES",
+    "use_card_start_3": "YES",
+    "use_card_start_4": "YES",
+    "use_card_spark_1": "NO",
+    "use_card_spark_2": "YES",
+    "use_card_spark_3": "NO",
+    "use_card_spark_4": "NO"
+  },
+  {
+    "id": "card_deck_preset_1111_0111",
+    "use_card_start_1": "YES",
+    "use_card_start_2": "YES",
+    "use_card_start_3": "YES",
+    "use_card_start_4": "YES",
+    "use_card_spark_1": "NO",
+    "use_card_spark_2": "YES",
+    "use_card_spark_3": "YES",
+    "use_card_spark_4": "YES"
+  },
+  {
+    "id": "card_deck_preset_1111_1101",
+    "use_card_start_1": "YES",
+    "use_card_start_2": "YES",
+    "use_card_start_3": "YES",
+    "use_card_start_4": "YES",
+    "use_card_spark_1": "YES",
+    "use_card_spark_2": "YES",
+    "use_card_spark_3": "NO",
+    "use_card_spark_4": "YES"
+  },
+  {
+    "id": "card_deck_preset_1111_1011",
+    "use_card_start_1": "YES",
+    "use_card_start_2": "YES",
+    "use_card_start_3": "YES",
+    "use_card_start_4": "YES",
+    "use_card_spark_1": "YES",
+    "use_card_spark_2": "NO",
+    "use_card_spark_3": "YES",
+    "use_card_spark_4": "YES"
+  },
+  {
+    "id": "card_deck_preset_1111_1111",
+    "use_card_start_1": "YES",
+    "use_card_start_2": "YES",
+    "use_card_start_3": "YES",
+    "use_card_start_4": "YES",
+    "use_card_spark_1": "YES",
+    "use_card_spark_2": "YES",
+    "use_card_spark_3": "YES",
+    "use_card_spark_4": "YES"
+  }
+]

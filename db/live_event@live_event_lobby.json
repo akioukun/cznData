@@ -1,0 +1,506 @@
+[
+  {
+    "id": "live_event_lobby_1004_1",
+    "order": "1",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_LOBBY_ENTER",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1004_1",
+    "voice_event": "character/1004/voice/story_moment_01"
+  },
+  {
+    "id": "live_event_lobby_1004_2",
+    "order": "2",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1004_2",
+    "voice_event": "character/1004/voice/story_moment_03"
+  },
+  {
+    "id": "live_event_lobby_1004_3",
+    "order": "3",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1004_3",
+    "voice_event": "character/1004/voice/story_moment_04"
+  },
+  {
+    "id": "live_event_lobby_1004_4",
+    "order": "4",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_REPEAT",
+    "voice_text": "none",
+    "voice_event": "character/1004/voice/emotion_02"
+  },
+  {
+    "id": "live_event_lobby_1005_1",
+    "order": "1",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_LOBBY_ENTER",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1005_1",
+    "voice_event": "character/1005/voice/story_moment_01"
+  },
+  {
+    "id": "live_event_lobby_1005_2",
+    "order": "2",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1005_2",
+    "voice_event": "character/1005/voice/story_moment_06"
+  },
+  {
+    "id": "live_event_lobby_1005_3",
+    "order": "3",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1005_3",
+    "voice_event": "character/1005/voice/story_moment_07"
+  },
+  {
+    "id": "live_event_lobby_1005_4",
+    "order": "4",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_REPEAT",
+    "voice_text": "none",
+    "voice_event": "character/1005/voice/emotion_02"
+  },
+  {
+    "id": "live_event_lobby_1008_1",
+    "order": "1",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_LOBBY_ENTER",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1008_1",
+    "voice_event": "character/1008/voice/story_moment_01"
+  },
+  {
+    "id": "live_event_lobby_1008_2",
+    "order": "2",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1008_2",
+    "voice_event": "character/1008/voice/story_moment_02"
+  },
+  {
+    "id": "live_event_lobby_1008_3",
+    "order": "3",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1008_3",
+    "voice_event": "character/1008/voice/story_moment_03"
+  },
+  {
+    "id": "live_event_lobby_1008_4",
+    "order": "4",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_REPEAT",
+    "voice_text": "none",
+    "voice_event": "character/1008/voice/emotion_02"
+  },
+  {
+    "id": "live_event_lobby_1009_1",
+    "order": "1",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_LOBBY_ENTER",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1009_1",
+    "voice_event": "character/1009/voice/story_moment_01"
+  },
+  {
+    "id": "live_event_lobby_1009_2",
+    "order": "2",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1009_2",
+    "voice_event": "character/1009/voice/story_moment_03"
+  },
+  {
+    "id": "live_event_lobby_1009_3",
+    "order": "3",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1009_3",
+    "voice_event": "character/1009/voice/story_moment_04"
+  },
+  {
+    "id": "live_event_lobby_1009_4",
+    "order": "4",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_REPEAT",
+    "voice_text": "none",
+    "voice_event": "character/1009/voice/emotion_07"
+  },
+  {
+    "id": "live_event_lobby_1010_1",
+    "order": "1",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_LOBBY_ENTER",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1010_1",
+    "voice_event": "character/1010/voice/story_moment_01"
+  },
+  {
+    "id": "live_event_lobby_1010_2",
+    "order": "2",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1010_2",
+    "voice_event": "character/1010/voice/story_moment_03"
+  },
+  {
+    "id": "live_event_lobby_1010_3",
+    "order": "3",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1010_3",
+    "voice_event": "character/1010/voice/story_moment_04"
+  },
+  {
+    "id": "live_event_lobby_1010_4",
+    "order": "4",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_REPEAT",
+    "voice_text": "none",
+    "voice_event": "character/1010/voice/emotion_02"
+  },
+  {
+    "id": "live_event_lobby_1018_1",
+    "order": "1",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_LOBBY_ENTER",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1018_1",
+    "voice_event": "character/1018/voice/story_moment_01"
+  },
+  {
+    "id": "live_event_lobby_1018_2",
+    "order": "2",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1018_2",
+    "voice_event": "character/1018/voice/story_moment_02"
+  },
+  {
+    "id": "live_event_lobby_1018_3",
+    "order": "3",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1018_3",
+    "voice_event": "character/1018/voice/story_moment_03"
+  },
+  {
+    "id": "live_event_lobby_1018_4",
+    "order": "4",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_REPEAT",
+    "voice_text": "none",
+    "voice_event": "character/1018/voice/emotion_02"
+  },
+  {
+    "id": "live_event_lobby_1021_1",
+    "order": "1",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_LOBBY_ENTER",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1021_1",
+    "voice_event": "character/1021/voice/story_moment_01"
+  },
+  {
+    "id": "live_event_lobby_1021_2",
+    "order": "2",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1021_2",
+    "voice_event": "character/1021/voice/story_moment_02"
+  },
+  {
+    "id": "live_event_lobby_1021_3",
+    "order": "3",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1021_3",
+    "voice_event": "character/1021/voice/story_moment_03"
+  },
+  {
+    "id": "live_event_lobby_1021_4",
+    "order": "4",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_REPEAT",
+    "voice_text": "none",
+    "voice_event": "character/1021/voice/emotion_01"
+  },
+  {
+    "id": "live_event_lobby_1024_1",
+    "order": "1",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_LOBBY_ENTER",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1024_1",
+    "voice_event": "character/1024/voice/story_moment_01"
+  },
+  {
+    "id": "live_event_lobby_1024_2",
+    "order": "2",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1024_2",
+    "voice_event": "character/1024/voice/story_moment_02"
+  },
+  {
+    "id": "live_event_lobby_1024_3",
+    "order": "3",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1024_3",
+    "voice_event": "character/1024/voice/story_moment_03"
+  },
+  {
+    "id": "live_event_lobby_1024_4",
+    "order": "4",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_REPEAT",
+    "voice_text": "none",
+    "voice_event": "character/1024/voice/emotion_04"
+  },
+  {
+    "id": "live_event_lobby_1027_1",
+    "order": "1",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_LOBBY_ENTER",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1027_1",
+    "voice_event": "character/1027/voice/story_moment_01"
+  },
+  {
+    "id": "live_event_lobby_1027_2",
+    "order": "2",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1027_2",
+    "voice_event": "character/1027/voice/story_moment_02"
+  },
+  {
+    "id": "live_event_lobby_1027_3",
+    "order": "3",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1027_3",
+    "voice_event": "character/1027/voice/story_moment_03"
+  },
+  {
+    "id": "live_event_lobby_1027_4",
+    "order": "4",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_REPEAT",
+    "voice_text": "none",
+    "voice_event": "character/1027/voice/emotion_01"
+  },
+  {
+    "id": "live_event_lobby_1028_1",
+    "order": "1",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_LOBBY_ENTER",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1028_1",
+    "voice_event": "character/1028/voice/story_moment_01"
+  },
+  {
+    "id": "live_event_lobby_1028_2",
+    "order": "2",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1028_2",
+    "voice_event": "character/1028/voice/story_moment_02"
+  },
+  {
+    "id": "live_event_lobby_1028_3",
+    "order": "3",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1028_3",
+    "voice_event": "character/1028/voice/story_moment_03"
+  },
+  {
+    "id": "live_event_lobby_1028_4",
+    "order": "4",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_REPEAT",
+    "voice_text": "none",
+    "voice_event": "character/1028/voice/emotion_02"
+  },
+  {
+    "id": "live_event_lobby_1033_1",
+    "order": "1",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_LOBBY_ENTER",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1033_1",
+    "voice_event": "character/1033/voice/story_moment_04"
+  },
+  {
+    "id": "live_event_lobby_1033_2",
+    "order": "2",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1033_2",
+    "voice_event": "character/1033/voice/story_moment_05"
+  },
+  {
+    "id": "live_event_lobby_1033_3",
+    "order": "3",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1033_3",
+    "voice_event": "character/1033/voice/story_moment_06"
+  },
+  {
+    "id": "live_event_lobby_1033_4",
+    "order": "4",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_REPEAT",
+    "voice_text": "none",
+    "voice_event": "character/1033/voice/emotion_04"
+  },
+  {
+    "id": "live_event_lobby_1039_1",
+    "order": "1",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_LOBBY_ENTER",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1039_1",
+    "voice_event": "character/1039/voice/story_moment_01"
+  },
+  {
+    "id": "live_event_lobby_1039_2",
+    "order": "2",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1039_2",
+    "voice_event": "character/1039/voice/story_moment_02"
+  },
+  {
+    "id": "live_event_lobby_1039_3",
+    "order": "3",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1039_3",
+    "voice_event": "character/1039/voice/story_moment_03"
+  },
+  {
+    "id": "live_event_lobby_1039_4",
+    "order": "4",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_REPEAT",
+    "voice_text": "none",
+    "voice_event": "character/1039/voice/emotion_02"
+  },
+  {
+    "id": "live_event_lobby_1040_1",
+    "order": "1",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_LOBBY_ENTER",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1040_1",
+    "voice_event": "character/1040/voice/story_moment_05"
+  },
+  {
+    "id": "live_event_lobby_1040_2",
+    "order": "2",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1040_2",
+    "voice_event": "character/1040/voice/story_moment_06"
+  },
+  {
+    "id": "live_event_lobby_1040_3",
+    "order": "3",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1040_3",
+    "voice_event": "character/1040/voice/story_moment_07"
+  },
+  {
+    "id": "live_event_lobby_1040_4",
+    "order": "4",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_REPEAT",
+    "voice_text": "none",
+    "voice_event": "character/1040/voice/emotion_05"
+  },
+  {
+    "id": "live_event_lobby_1041_1",
+    "order": "1",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_LOBBY_ENTER",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1041_1",
+    "voice_event": "character/1041/voice/story_moment_01"
+  },
+  {
+    "id": "live_event_lobby_1041_2",
+    "order": "2",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1041_2",
+    "voice_event": "character/1041/voice/story_moment_02"
+  },
+  {
+    "id": "live_event_lobby_1041_3",
+    "order": "3",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1041_3",
+    "voice_event": "character/1041/voice/story_moment_03"
+  },
+  {
+    "id": "live_event_lobby_1041_4",
+    "order": "4",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_REPEAT",
+    "voice_text": "none",
+    "voice_event": "character/1041/voice/emotion_07"
+  },
+  {
+    "id": "live_event_lobby_1043_1",
+    "order": "1",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_LOBBY_ENTER",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1043_1",
+    "voice_event": "character/1043/voice/story_moment_01"
+  },
+  {
+    "id": "live_event_lobby_1043_2",
+    "order": "2",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1043_2",
+    "voice_event": "character/1043/voice/story_moment_06"
+  },
+  {
+    "id": "live_event_lobby_1043_3",
+    "order": "3",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1043_3",
+    "voice_event": "character/1043/voice/story_moment_07"
+  },
+  {
+    "id": "live_event_lobby_1043_4",
+    "order": "4",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_REPEAT",
+    "voice_text": "none",
+    "voice_event": "character/1043/voice/emotion_03"
+  },
+  {
+    "id": "live_event_lobby_1049_1",
+    "order": "1",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_LOBBY_ENTER",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1049_1",
+    "voice_event": "character/1049/voice/story_moment_01"
+  },
+  {
+    "id": "live_event_lobby_1049_2",
+    "order": "2",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1049_2",
+    "voice_event": "character/1049/voice/story_moment_02"
+  },
+  {
+    "id": "live_event_lobby_1049_3",
+    "order": "3",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1049_3",
+    "voice_event": "character/1049/voice/story_moment_03"
+  },
+  {
+    "id": "live_event_lobby_1049_4",
+    "order": "4",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_REPEAT",
+    "voice_text": "none",
+    "voice_event": "character/1049/voice/emotion_03"
+  },
+  {
+    "id": "live_event_lobby_1062_1",
+    "order": "1",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_LOBBY_ENTER",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1062_1",
+    "voice_event": "character/1062/voice/story_moment_01"
+  },
+  {
+    "id": "live_event_lobby_1062_2",
+    "order": "2",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1062_2",
+    "voice_event": "character/1062/voice/story_moment_02"
+  },
+  {
+    "id": "live_event_lobby_1062_3",
+    "order": "3",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1062_3",
+    "voice_event": "character/1062/voice/story_moment_03"
+  },
+  {
+    "id": "live_event_lobby_1062_4",
+    "order": "4",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_REPEAT",
+    "voice_text": "none",
+    "voice_event": "character/1062/voice/emotion_02"
+  },
+  {
+    "id": "live_event_lobby_1064_1",
+    "order": "1",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_LOBBY_ENTER",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1064_1",
+    "voice_event": "character/1064/voice/story_moment_01"
+  },
+  {
+    "id": "live_event_lobby_1064_2",
+    "order": "2",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1064_2",
+    "voice_event": "character/1064/voice/story_moment_03"
+  },
+  {
+    "id": "live_event_lobby_1064_3",
+    "order": "3",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_UNIQUE",
+    "voice_text": "live_event_lobby@voice_text@live_event_lobby_1064_3",
+    "voice_event": "character/1064/voice/story_moment_04"
+  },
+  {
+    "id": "live_event_lobby_1064_4",
+    "order": "4",
+    "live_event_voice_type": "LIVE_EVENT_VOICE_REPEAT",
+    "voice_text": "none",
+    "voice_event": "character/1064/voice/emotion_02"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "trc_1062_1",
+    "normal_link_story_map_chapter_id": "trc_1062_chp",
+    "hard_link_story_map_chapter_id": "none",
+    "story_link_story_map_chapter_id": "trc_1062_chp",
+    "battle_normal_link_story_map_chapter_id": "none",
+    "battle_hard_link_story_map_chapter_id": "none",
+    "type": "trauma_code",
+    "order": "99",
+    "part": "99",
+    "number": "1",
+    "name": "녹슨 닻에 일렁이는 빛무리",
+    "desc": "trc_1062_1@name@1"
+  },
+  {
+    "id": "trc_1062_2",
+    "normal_link_story_map_chapter_id": "trc_1062_evn",
+    "hard_link_story_map_chapter_id": "none",
+    "story_link_story_map_chapter_id": "trc_1062_evn",
+    "battle_normal_link_story_map_chapter_id": "none",
+    "battle_hard_link_story_map_chapter_id": "none",
+    "type": "trauma_code",
+    "order": "99",
+    "part": "99",
+    "number": "1",
+    "name": "이벤트 시뮬레이션 전투",
+    "desc": "trc_1062_2@name@1"
+  },
+  {
+    "id": "trc_1041_1",
+    "normal_link_story_map_chapter_id": "trc_1041_chp",
+    "hard_link_story_map_chapter_id": "none",
+    "story_link_story_map_chapter_id": "trc_1041_chp",
+    "battle_normal_link_story_map_chapter_id": "none",
+    "battle_hard_link_story_map_chapter_id": "none",
+    "type": "trauma_code",
+    "order": "99",
+    "part": "99",
+    "number": "1",
+    "name": "아침을 기다리는 장미",
+    "desc": "trc_1041_1@name@1"
+  },
+  {
+    "id": "trc_temp_1",
+    "normal_link_story_map_chapter_id": "trc_temp_data1",
+    "hard_link_story_map_chapter_id": "none",
+    "story_link_story_map_chapter_id": "trc_temp_data1",
+    "battle_normal_link_story_map_chapter_id": "none",
+    "battle_hard_link_story_map_chapter_id": "none",
+    "type": "trauma_code",
+    "order": "99",
+    "part": "99",
+    "number": "1",
+    "name": "트라우마 코드 - 임시 데이터1",
+    "desc": "trc_temp_1@name@1"
+  },
+  {
+    "id": "trc_temp_2",
+    "normal_link_story_map_chapter_id": "trc_temp_data2",
+    "hard_link_story_map_chapter_id": "none",
+    "story_link_story_map_chapter_id": "trc_temp_data2",
+    "battle_normal_link_story_map_chapter_id": "none",
+    "battle_hard_link_story_map_chapter_id": "none",
+    "type": "trauma_code",
+    "order": "99",
+    "part": "99",
+    "number": "1",
+    "name": "트라우마 코드 - 임시 데이터2",
+    "desc": "trc_temp_2@name@1"
+  }
+]

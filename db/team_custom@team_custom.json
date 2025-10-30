@@ -1,0 +1,65 @@
+[
+  {
+    "id": "team_story_node_01_00_01",
+    "slot_1_link_combatant_custom_id": "story_node_01_00_01_1050",
+    "slot_2_link_combatant_custom_id": "story_node_01_00_01_1056",
+    "slot_3_link_combatant_custom_id": "story_node_01_00_01_1039",
+    "link_card_deck_group": "none"
+  },
+  {
+    "id": "team_story_node_01_00_02",
+    "slot_1_link_combatant_custom_id": "story_node_01_00_01_1050",
+    "slot_2_link_combatant_custom_id": "story_node_01_00_01_1056",
+    "slot_3_link_combatant_custom_id": "story_node_01_00_01_1039",
+    "link_card_deck_group": "none"
+  },
+  {
+    "id": "team_story_node_01_00_02_1",
+    "slot_1_link_combatant_custom_id": "story_node_01_00_01_1050",
+    "slot_2_link_combatant_custom_id": "none",
+    "slot_3_link_combatant_custom_id": "story_node_01_02_01_7_1041",
+    "link_card_deck_group": "none"
+  },
+  {
+    "id": "team_story_node_01_01_02",
+    "slot_1_link_combatant_custom_id": "story_node_01_01_02_1050",
+    "slot_2_link_combatant_custom_id": "story_node_01_01_02_1039",
+    "slot_3_link_combatant_custom_id": "story_node_01_01_02_1009",
+    "link_card_deck_group": "none"
+  },
+  {
+    "id": "team_story_node_01_02_01_6",
+    "slot_1_link_combatant_custom_id": "story_node_01_02_01_6_1004",
+    "slot_2_link_combatant_custom_id": "story_node_01_02_01_6_1021",
+    "slot_3_link_combatant_custom_id": "none",
+    "link_card_deck_group": "none"
+  },
+  {
+    "id": "team_story_node_01_02_01_7",
+    "slot_1_link_combatant_custom_id": "story_node_01_02_01_7_1040",
+    "slot_2_link_combatant_custom_id": "story_node_01_02_01_7_1041",
+    "slot_3_link_combatant_custom_id": "story_node_01_02_01_7_1039",
+    "link_card_deck_group": "none"
+  },
+  {
+    "id": "trc_1062_1",
+    "slot_1_link_combatant_custom_id": "trc_1062_6",
+    "slot_2_link_combatant_custom_id": "trc_1056_1",
+    "slot_3_link_combatant_custom_id": "trc_1039_1",
+    "link_card_deck_group": "none"
+  },
+  {
+    "id": "main_1012_ux",
+    "slot_1_link_combatant_custom_id": "main_1012_ux",
+    "slot_2_link_combatant_custom_id": "none",
+    "slot_3_link_combatant_custom_id": "none",
+    "link_card_deck_group": "none"
+  },
+  {
+    "id": "team_story_1056_1050_1041",
+    "slot_1_link_combatant_custom_id": "story_vanilla_1056",
+    "slot_2_link_combatant_custom_id": "story_vanilla_1050",
+    "slot_3_link_combatant_custom_id": "story_vanilla_1041",
+    "link_card_deck_group": "none"
+  }
+]

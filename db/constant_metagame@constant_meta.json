@@ -1,0 +1,1494 @@
+[
+  {
+    "id": "bat_reward_currency",
+    "value": "ingame_currency"
+  },
+  {
+    "id": "battle_base_energy",
+    "value": "3"
+  },
+  {
+    "id": "battle_base_draw_count",
+    "value": "5"
+  },
+  {
+    "id": "battle_base_hand_max_count",
+    "value": "10"
+  },
+  {
+    "id": "bat_multiple_expose_duration",
+    "value": "5"
+  },
+  {
+    "id": "bat_toast_expose_duration",
+    "value": "1000"
+  },
+  {
+    "id": "team_manage_name_count_limit",
+    "value": "4"
+  },
+  {
+    "id": "inventory_removal_max_count",
+    "value": "100"
+  },
+  {
+    "id": "mail_close_to_expired",
+    "value": "720"
+  },
+  {
+    "id": "care_turn_hp",
+    "value": "0"
+  },
+  {
+    "id": "care_battle_hp",
+    "value": "0"
+  },
+  {
+    "id": "dispatch_refresh_time",
+    "value": "4"
+  },
+  {
+    "id": "cash_shop_maill_id",
+    "value": "cash_shop"
+  },
+  {
+    "id": "cash_shop_mail_id",
+    "value": "cash_shop"
+  },
+  {
+    "id": "ethereal_rate",
+    "value": "1.2"
+  },
+  {
+    "id": "first_quest",
+    "value": "chap_1_1"
+  },
+  {
+    "id": "max_chapter",
+    "value": "2"
+  },
+  {
+    "id": "up_px_for_ready_to_use_card",
+    "value": "15"
+  },
+  {
+    "id": "nontargetcard_cancle_height",
+    "value": "150"
+  },
+  {
+    "id": "card_wait_cancel_area_height",
+    "value": "120"
+  },
+  {
+    "id": "safety_rest_credit_cost",
+    "value": "20"
+  },
+  {
+    "id": "safety_training_credit_cost",
+    "value": "50"
+  },
+  {
+    "id": "character_big_increases",
+    "value": "30"
+  },
+  {
+    "id": "safety_rest_eff",
+    "value": "safety_ability_rest"
+  },
+  {
+    "id": "safety_spot_ability_repair_id",
+    "value": "safety_ability_repair"
+  },
+  {
+    "id": "safety_training_eff",
+    "value": "safety_ability_training"
+  },
+  {
+    "id": "player_viability_ge",
+    "value": "80"
+  },
+  {
+    "id": "player_injury_lt",
+    "value": "30"
+  },
+  {
+    "id": "monster_viability_ge",
+    "value": "80"
+  },
+  {
+    "id": "monster_injury_lt",
+    "value": "30"
+  },
+  {
+    "id": "zero_system_codex_grade_min",
+    "value": "1"
+  },
+  {
+    "id": "zero_system_codex_grade_max",
+    "value": "15"
+  },
+  {
+    "id": "faction_interest_min",
+    "value": "0"
+  },
+  {
+    "id": "faction_interest_max",
+    "value": "10"
+  },
+  {
+    "id": "zero_system_codex_score_max",
+    "value": "10000"
+  },
+  {
+    "id": "zero_system_sector_2_open",
+    "value": "7"
+  },
+  {
+    "id": "zero_system_sector_3_open",
+    "value": "14"
+  },
+  {
+    "id": "safety_spot_use_count",
+    "value": "1"
+  },
+  {
+    "id": "rewind_currency_default_count",
+    "value": "20"
+  },
+  {
+    "id": "reward_moncard_revise_count",
+    "value": "5"
+  },
+  {
+    "id": "equip_fail_reward_currency",
+    "value": "80"
+  },
+  {
+    "id": "ego_field_damage_cap",
+    "value": "10"
+  },
+  {
+    "id": "influence_value_max",
+    "value": "70"
+  },
+  {
+    "id": "influence_value_min",
+    "value": "-70"
+  },
+  {
+    "id": "story_text_speed",
+    "value": "40"
+  },
+  {
+    "id": "story_narration_text_speed",
+    "value": "5"
+  },
+  {
+    "id": "story_ff_rate",
+    "value": "3"
+  },
+  {
+    "id": "story_narration_ff_rate",
+    "value": "5"
+  },
+  {
+    "id": "story_narration_ff_time_min",
+    "value": "120"
+  },
+  {
+    "id": "story_skip_1_block_time",
+    "value": "100"
+  },
+  {
+    "id": "story_skip_2_block_time",
+    "value": "100"
+  },
+  {
+    "id": "story_start_text_len",
+    "value": "20"
+  },
+  {
+    "id": "story_start_text_pct",
+    "value": "10"
+  },
+  {
+    "id": "story_non_talker_scale_pct",
+    "value": "95"
+  },
+  {
+    "id": "spark_cost_cs_id",
+    "value": "cs00_0027"
+  },
+  {
+    "id": "equipment_price_common",
+    "value": "10"
+  },
+  {
+    "id": "equipment_price_uncommon",
+    "value": "20"
+  },
+  {
+    "id": "equipment_price_rare",
+    "value": "30"
+  },
+  {
+    "id": "equipment_price_legend",
+    "value": "60"
+  },
+  {
+    "id": "equipment_price_unique",
+    "value": "80"
+  },
+  {
+    "id": "equipment_upgrade_common",
+    "value": "50"
+  },
+  {
+    "id": "equipment_upgrade_uncommon",
+    "value": "55"
+  },
+  {
+    "id": "equipment_upgrade_rare",
+    "value": "55"
+  },
+  {
+    "id": "equipment_upgrade_legend",
+    "value": "55"
+  },
+  {
+    "id": "equipment_upgrade_unique",
+    "value": "60"
+  },
+  {
+    "id": "quest_renewal_count",
+    "value": "3"
+  },
+  {
+    "id": "equipment_upgrade_max_count",
+    "value": "1"
+  },
+  {
+    "id": "quest_enter_add_fuel",
+    "value": "8"
+  },
+  {
+    "id": "stage_enter_add_exp",
+    "value": "3"
+  },
+  {
+    "id": "zero_enter_add_fuel",
+    "value": "1"
+  },
+  {
+    "id": "zero_enter_add_exp",
+    "value": "1"
+  },
+  {
+    "id": "manufacture_max_count",
+    "value": "99"
+  },
+  {
+    "id": "webp_path_gacha_sr",
+    "value": "gacha/czn_gacha_sr"
+  },
+  {
+    "id": "webp_path_gacha_ssr",
+    "value": "gacha/czn_gacha_ssr"
+  },
+  {
+    "id": "webp_path_gacha_ssr_no_glitch",
+    "value": "gacha/czn_gacha_ssr_no_glitch"
+  },
+  {
+    "id": "break_stress_decrease",
+    "value": "[1,2]"
+  },
+  {
+    "id": "bat_cube_reward_revise_pct",
+    "value": "-30"
+  },
+  {
+    "id": "talent_inescapable_task_card",
+    "value": "none"
+  },
+  {
+    "id": "reinforce_target_link_card_id",
+    "value": "[c_1024_cre1,c_1024_cre2,c_1024_cre3,c_1033_cre1]"
+  },
+  {
+    "id": "mental_after_collapse_restore",
+    "value": "10"
+  },
+  {
+    "id": "disaster_step",
+    "value": "10"
+  },
+  {
+    "id": "disaster_degrade",
+    "value": "2"
+  },
+  {
+    "id": "disaster_enter_add_fuel",
+    "value": "2"
+  },
+  {
+    "id": "disaster_enter_add_exp",
+    "value": "1.3"
+  },
+  {
+    "id": "encounter_spair_pack",
+    "value": "[uk_000_s01]"
+  },
+  {
+    "id": "piece_atk_default_value",
+    "value": "20"
+  },
+  {
+    "id": "piece_def_default_value",
+    "value": "20"
+  },
+  {
+    "id": "piece_hp_default_value",
+    "value": "20"
+  },
+  {
+    "id": "collapse_cost_cs_id",
+    "value": "cs00_0031"
+  },
+  {
+    "id": "reinforce_material_1",
+    "value": "3200001"
+  },
+  {
+    "id": "reinforce_material_2",
+    "value": "3200002"
+  },
+  {
+    "id": "reinforce_material_1_exp",
+    "value": "100"
+  },
+  {
+    "id": "reinforce_material_2_exp",
+    "value": "1000"
+  },
+  {
+    "id": "reinforce_material_1_cost",
+    "value": "500"
+  },
+  {
+    "id": "reinforce_material_2_cost",
+    "value": "5000"
+  },
+  {
+    "id": "default_acr_pct_value",
+    "value": "100"
+  },
+  {
+    "id": "equ_stat_rarity_common_rate",
+    "value": "0.7"
+  },
+  {
+    "id": "equ_stat_rarity_uncommon_rate",
+    "value": "0.8"
+  },
+  {
+    "id": "equ_stat_rarity_rare_rate",
+    "value": "0.9"
+  },
+  {
+    "id": "equ_stat_rarity_legend_rate",
+    "value": "1"
+  },
+  {
+    "id": "equ_stat_rarity_unique_rate",
+    "value": "1.1"
+  },
+  {
+    "id": "equip_stat_atk_upgrade_1_rate",
+    "value": "1"
+  },
+  {
+    "id": "equip_stat_def_upgrade_1_rate",
+    "value": "1"
+  },
+  {
+    "id": "equip_stat_hp_upgrade_1_rate",
+    "value": "1"
+  },
+  {
+    "id": "piece_max_count",
+    "value": "500"
+  },
+  {
+    "id": "piece_disassemble_common",
+    "value": "1"
+  },
+  {
+    "id": "piece_disassemble_uncommon",
+    "value": "2"
+  },
+  {
+    "id": "piece_disassemble_rare",
+    "value": "5"
+  },
+  {
+    "id": "piece_disassemble_legend",
+    "value": "10"
+  },
+  {
+    "id": "piece_disassemble_unique",
+    "value": "10"
+  },
+  {
+    "id": "piece_disassemble",
+    "value": "3210001"
+  },
+  {
+    "id": "supporter_rank_max",
+    "value": "50"
+  },
+  {
+    "id": "stage_growth_status_min_pct",
+    "value": "0.8"
+  },
+  {
+    "id": "stage_growth_status_max_pct",
+    "value": "1.2"
+  },
+  {
+    "id": "friend_like_point_once",
+    "value": "10"
+  },
+  {
+    "id": "friend_like_max_point",
+    "value": "100"
+  },
+  {
+    "id": "medal_board_default",
+    "value": "board_001"
+  },
+  {
+    "id": "profile_illust_default",
+    "value": "profile_001"
+  },
+  {
+    "id": "battle_start_tp_increase",
+    "value": "2"
+  },
+  {
+    "id": "gift_friendship_exp_common",
+    "value": "30"
+  },
+  {
+    "id": "gift_friendship_exp_rare",
+    "value": "60"
+  },
+  {
+    "id": "gift_friendship_exp_legend",
+    "value": "120"
+  },
+  {
+    "id": "gift_exp_favorite_bonus",
+    "value": "20"
+  },
+  {
+    "id": "npc_nono_link_char_base_id",
+    "value": "1071"
+  },
+  {
+    "id": "codex_gauge_score_revise_rate",
+    "value": "1"
+  },
+  {
+    "id": "codex_gauge_step_max",
+    "value": "10"
+  },
+  {
+    "id": "autoclear_exp_decrease_pct",
+    "value": "50"
+  },
+  {
+    "id": "autoclear_enter_exp",
+    "value": "1"
+  },
+  {
+    "id": "default_hp_gauge_pct",
+    "value": "75"
+  },
+  {
+    "id": "hp_gauge_min_pct",
+    "value": "50"
+  },
+  {
+    "id": "gigant_attack_step_1",
+    "value": "1"
+  },
+  {
+    "id": "gigant_attack_step_2",
+    "value": "2"
+  },
+  {
+    "id": "gigant_attack_step_3",
+    "value": "3"
+  },
+  {
+    "id": "combatant_level_max_value",
+    "value": "9"
+  },
+  {
+    "id": "nonbattle_auto_select_delay",
+    "value": "500"
+  },
+  {
+    "id": "auto_main_phase_delay",
+    "value": "0.125"
+  },
+  {
+    "id": "auto_use_card_delay",
+    "value": "0.25"
+  },
+  {
+    "id": "autobat_target_priority_cs",
+    "value": "[cs00_0055,cs00_0056,cs02_0220]"
+  },
+  {
+    "id": "tutorial_focus_in_sec",
+    "value": "0.2"
+  },
+  {
+    "id": "tutorial_focus_continue_sec",
+    "value": "0.1"
+  },
+  {
+    "id": "tuto_mini_talk_start_delay_sec",
+    "value": "0.05"
+  },
+  {
+    "id": "tuto_mini_talk_fade_in_sec",
+    "value": "0.2"
+  },
+  {
+    "id": "gacha_char_dup_r",
+    "value": "2000012"
+  },
+  {
+    "id": "gacha_char_dup_sr",
+    "value": "2000011"
+  },
+  {
+    "id": "gacha_char_dup_ssr",
+    "value": "2000011"
+  },
+  {
+    "id": "gacha_card_dup_sr",
+    "value": "2000024"
+  },
+  {
+    "id": "gacha_card_dup_ssr",
+    "value": "2000024"
+  },
+  {
+    "id": "gacha_char_dup_r_count",
+    "value": "20"
+  },
+  {
+    "id": "gacha_char_dup_sr_count",
+    "value": "4"
+  },
+  {
+    "id": "gacha_char_dup_ssr_count",
+    "value": "20"
+  },
+  {
+    "id": "gacha_card_dup_sr_count",
+    "value": "8"
+  },
+  {
+    "id": "gacha_card_dup_ssr_count",
+    "value": "40"
+  },
+  {
+    "id": "gacha_char_dup_max_r_count",
+    "value": "30"
+  },
+  {
+    "id": "gacha_char_dup_max_sr_count",
+    "value": "10"
+  },
+  {
+    "id": "gacha_char_dup_max_ssr_count",
+    "value": "50"
+  },
+  {
+    "id": "gacha_card_dup_max_sr_count",
+    "value": "20"
+  },
+  {
+    "id": "gacha_card_dup_max_ssr_count",
+    "value": "100"
+  },
+  {
+    "id": "gacha_skip_1_block_time",
+    "value": "100"
+  },
+  {
+    "id": "public_card_factor_ssr",
+    "value": "5210001"
+  },
+  {
+    "id": "public_card_factor_sr",
+    "value": "5210000"
+  },
+  {
+    "id": "card_animation_cost",
+    "value": "1"
+  },
+  {
+    "id": "auto_speed_rate_revise_rate",
+    "value": "50"
+  },
+  {
+    "id": "lead_b_idle_time",
+    "value": "500"
+  },
+  {
+    "id": "supporter_script_duration",
+    "value": "2200"
+  },
+  {
+    "id": "voice_text_speed_min",
+    "value": "60"
+  },
+  {
+    "id": "tutorial_skip_timeout_sec",
+    "value": "32"
+  },
+  {
+    "id": "tutorial_skip_minimun_show_sec",
+    "value": "0.5"
+  },
+  {
+    "id": "lipsync_custom_frame_pct",
+    "value": "20"
+  },
+  {
+    "id": "voice_text_clear_wait_time",
+    "value": "1000"
+  },
+  {
+    "id": "keyword_monster_rank_s_rate",
+    "value": "100"
+  },
+  {
+    "id": "keyword_monster_rank_a_rate",
+    "value": "100"
+  },
+  {
+    "id": "keyword_monster_rank_b_rate",
+    "value": "100"
+  },
+  {
+    "id": "keyword_monster_rank_c_rate",
+    "value": "100"
+  },
+  {
+    "id": "keyword_monster_rank_d_rate",
+    "value": "100"
+  },
+  {
+    "id": "psychosis_probability",
+    "value": "30"
+  },
+  {
+    "id": "collapse_gauge_max",
+    "value": "50"
+  },
+  {
+    "id": "collapse_gauge_card_use_amount",
+    "value": "5"
+  },
+  {
+    "id": "lead_pct",
+    "value": "50"
+  },
+  {
+    "id": "ego_expand_max_count",
+    "value": "2"
+  },
+  {
+    "id": "zero_system_skilltree_max",
+    "value": "115"
+  },
+  {
+    "id": "zero_system_skilltree_token",
+    "value": "2000015"
+  },
+  {
+    "id": "piece_making_rarity",
+    "value": "[RARITY_LEGEND]"
+  },
+  {
+    "id": "combatant_exp_common_value",
+    "value": "100"
+  },
+  {
+    "id": "combatant_exp_rare_value",
+    "value": "500"
+  },
+  {
+    "id": "combatant_exp_legend_value",
+    "value": "2000"
+  },
+  {
+    "id": "supporter_exp_common_value",
+    "value": "100"
+  },
+  {
+    "id": "supporter_exp_rare_value",
+    "value": "500"
+  },
+  {
+    "id": "supporter_exp_legend_value",
+    "value": "2000"
+  },
+  {
+    "id": "char_exp_basic_currency_cost",
+    "value": "1.5"
+  },
+  {
+    "id": "combatant_exp_common_item",
+    "value": "3100001"
+  },
+  {
+    "id": "combatant_exp_rare_item",
+    "value": "3100002"
+  },
+  {
+    "id": "combatant_exp_legend_item",
+    "value": "3100003"
+  },
+  {
+    "id": "supporter_exp_common_item",
+    "value": "3100021"
+  },
+  {
+    "id": "supporter_exp_rare_item",
+    "value": "3100022"
+  },
+  {
+    "id": "supporter_exp_legend_item",
+    "value": "3100023"
+  },
+  {
+    "id": "savedata_disassemble_token",
+    "value": "2000001"
+  },
+  {
+    "id": "savedata_disassemble_count",
+    "value": "50"
+  },
+  {
+    "id": "savedata_slot_default",
+    "value": "300"
+  },
+  {
+    "id": "have_credit_enter_stage",
+    "value": "100"
+  },
+  {
+    "id": "mentalclinic_character_id",
+    "value": "30037"
+  },
+  {
+    "id": "nickname_max_length",
+    "value": "12"
+  },
+  {
+    "id": "self_introduction_max_length",
+    "value": "30"
+  },
+  {
+    "id": "dmg_attr_electric_pct",
+    "value": "300"
+  },
+  {
+    "id": "r_spark_start_card_public",
+    "value": "25"
+  },
+  {
+    "id": "r_spark_start_card_unique",
+    "value": "75"
+  },
+  {
+    "id": "r_spark_unique_card_public",
+    "value": "35"
+  },
+  {
+    "id": "r_spark_unique_card_unique",
+    "value": "65"
+  },
+  {
+    "id": "savedata_disappear_value",
+    "value": "0.4"
+  },
+  {
+    "id": "toast_message_time",
+    "value": "1"
+  },
+  {
+    "id": "gacha_pre_ssr_no_glitch_pct",
+    "value": "20"
+  },
+  {
+    "id": "sada_default_score_revise",
+    "value": "-4200"
+  },
+  {
+    "id": "policy_default_theme",
+    "value": "[policy_theme_education,policy_theme_environment,policy_theme_society,policy_theme_economy,policy_theme_admin]"
+  },
+  {
+    "id": "policy_default_group",
+    "value": "[policy_theme_education,policy_theme_environment,policy_theme_society,policy_theme_economy,policy_theme_admin]"
+  },
+  {
+    "id": "combatant_limit_break_level",
+    "value": "6"
+  },
+  {
+    "id": "supporter_limit_break_level",
+    "value": "4"
+  },
+  {
+    "id": "collapse_skill_sound_pct",
+    "value": "50"
+  },
+  {
+    "id": "savedata_disappear_limit_min",
+    "value": "0.4"
+  },
+  {
+    "id": "savedata_disappear_limit_max",
+    "value": "0.9"
+  },
+  {
+    "id": "nihilum_meta_card_id_1",
+    "value": "none"
+  },
+  {
+    "id": "nihilum_meta_card_id_2",
+    "value": "none"
+  },
+  {
+    "id": "nihilum_meta_card_id_3",
+    "value": "none"
+  },
+  {
+    "id": "nihilum_meta_card_id_4",
+    "value": "none"
+  },
+  {
+    "id": "nihilum_meta_stack_1",
+    "value": "[0,9]"
+  },
+  {
+    "id": "nihilum_meta_stack_2",
+    "value": "[10,19]"
+  },
+  {
+    "id": "nihilum_meta_stack_3",
+    "value": "[20,29]"
+  },
+  {
+    "id": "nihilum_meta_stack_4",
+    "value": "[30,99]"
+  },
+  {
+    "id": "maximum_account_level",
+    "value": "60"
+  },
+  {
+    "id": "account_exp_item_id",
+    "value": "3900013"
+  },
+  {
+    "id": "event_video_fhd_width",
+    "value": "1580"
+  },
+  {
+    "id": "event_video_fhd_height",
+    "value": "720"
+  },
+  {
+    "id": "event_video_sd_width",
+    "value": "790"
+  },
+  {
+    "id": "event_video_sd_height",
+    "value": "360"
+  },
+  {
+    "id": "invader_meta_use_currency_1",
+    "value": "100"
+  },
+  {
+    "id": "invader_meta_use_currency_2",
+    "value": "200"
+  },
+  {
+    "id": "invader_meta_default_ratio",
+    "value": "20"
+  },
+  {
+    "id": "invader_meta_additional_ratio",
+    "value": "10"
+  },
+  {
+    "id": "achievement_category_order",
+    "value": "[collection,outgame,ingame,battle]"
+  },
+  {
+    "id": "keyword_monster_spot_event_id",
+    "value": "keyword_monster"
+  },
+  {
+    "id": "encounter_replace_reward",
+    "value": "[get_crd_80,get_crd_100,get_crd_120,get_crd_150]"
+  },
+  {
+    "id": "lobby_mode_default_filepath",
+    "value": "face/portrait/1041_01"
+  },
+  {
+    "id": "lobby_mode_character_init",
+    "value": "[1039,1050]"
+  },
+  {
+    "id": "lobby_mode_live_event_init",
+    "value": "1041"
+  },
+  {
+    "id": "supporter_max_count",
+    "value": "1000"
+  },
+  {
+    "id": "hp_linkcrash_stress_amount",
+    "value": "10"
+  },
+  {
+    "id": "gacha_type_general_display",
+    "value": "[1024,1041,1033]"
+  },
+  {
+    "id": "gacha_type_general_s_display",
+    "value": "[20030,30052,30051]"
+  },
+  {
+    "id": "quest_danger_level_gap",
+    "value": "2"
+  },
+  {
+    "id": "crash_default_partner_img",
+    "value": "face/character/face_character_popup_emotion_30009"
+  },
+  {
+    "id": "crash_default_partner_name",
+    "value": "ui_popup_link_crash_default_partner_name"
+  },
+  {
+    "id": "crash_default_partner_speech",
+    "value": "ui_popup_link_crash_default_partner_speech"
+  },
+  {
+    "id": "lobby_small_talk_wait_time",
+    "value": "20000"
+  },
+  {
+    "id": "collapse_hp_restore_pct",
+    "value": "50"
+  },
+  {
+    "id": "stress_cure_revise_a",
+    "value": "11"
+  },
+  {
+    "id": "stress_cure_revise_b",
+    "value": "100"
+  },
+  {
+    "id": "stress_cure_revise_c",
+    "value": "0"
+  },
+  {
+    "id": "stress_cure_revise_d",
+    "value": "-10"
+  },
+  {
+    "id": "stress_cure_revise_e",
+    "value": "6"
+  },
+  {
+    "id": "tp_gen_turn_start",
+    "value": "50"
+  },
+  {
+    "id": "tp_gen_ap_use",
+    "value": "10"
+  },
+  {
+    "id": "tp_gen_monster_kill",
+    "value": "20"
+  },
+  {
+    "id": "tp_gen_col_restore",
+    "value": "50"
+  },
+  {
+    "id": "eat_in_reward",
+    "value": "2000002"
+  },
+  {
+    "id": "eat_in_reward_count",
+    "value": "80"
+  },
+  {
+    "id": "take_out_reward",
+    "value": "2000028"
+  },
+  {
+    "id": "take_out_reward_count",
+    "value": "1"
+  },
+  {
+    "id": "tp_max_value",
+    "value": "700"
+  },
+  {
+    "id": "season_pass_purchase_warning",
+    "value": "72"
+  },
+  {
+    "id": "tp_init_value",
+    "value": "200"
+  },
+  {
+    "id": "tp_simulation_gen_turn_start",
+    "value": "50"
+  },
+  {
+    "id": "tp_simulation_gen_ap_use",
+    "value": "10"
+  },
+  {
+    "id": "tp_simulation_gen_monster_kill",
+    "value": "20"
+  },
+  {
+    "id": "tp_simulation_gen_col_restore",
+    "value": "50"
+  },
+  {
+    "id": "tp_simulation_max_value",
+    "value": "700"
+  },
+  {
+    "id": "tp_simulation_init_value",
+    "value": "200"
+  },
+  {
+    "id": "savedata_generate_mode",
+    "value": "0"
+  },
+  {
+    "id": "display_item_exp",
+    "value": "3900013"
+  },
+  {
+    "id": "obtain_psychosis_max",
+    "value": "100"
+  },
+  {
+    "id": "obtain_psychosis_by_stress",
+    "value": "0.2"
+  },
+  {
+    "id": "obtain_psychosis_by_collapse",
+    "value": "25"
+  },
+  {
+    "id": "obtain_psychosis_by_crash",
+    "value": "100"
+  },
+  {
+    "id": "obtain_psychosis_day_limit",
+    "value": "100"
+  },
+  {
+    "id": "battle_unique_keyword_ratio",
+    "value": "5"
+  },
+  {
+    "id": "battle_common_keyword_ratio",
+    "value": "5"
+  },
+  {
+    "id": "unique_keyword_rank_s_ratio",
+    "value": "5"
+  },
+  {
+    "id": "unique_keyword_rank_a_ratio",
+    "value": "4"
+  },
+  {
+    "id": "unique_keyword_rank_b_ratio",
+    "value": "3"
+  },
+  {
+    "id": "unique_keyword_rank_c_ratio",
+    "value": "2"
+  },
+  {
+    "id": "unique_keyword_rank_d_ratio",
+    "value": "1"
+  },
+  {
+    "id": "zero_skill_reset_item_count",
+    "value": "5"
+  },
+  {
+    "id": "trauma_code_unlock_item",
+    "value": "2000022"
+  },
+  {
+    "id": "exploration_max_level",
+    "value": "30"
+  },
+  {
+    "id": "charging_power_revise_a",
+    "value": "0.8"
+  },
+  {
+    "id": "charging_power_revise_b",
+    "value": "-0.005"
+  },
+  {
+    "id": "account_title_level_1",
+    "value": "account_title_level_1_txt"
+  },
+  {
+    "id": "account_title_level_10",
+    "value": "account_title_level_10_txt"
+  },
+  {
+    "id": "account_title_level_20",
+    "value": "account_title_level_20_txt"
+  },
+  {
+    "id": "account_title_level_30",
+    "value": "account_title_level_30_txt"
+  },
+  {
+    "id": "account_title_level_40",
+    "value": "account_title_level_40_txt"
+  },
+  {
+    "id": "account_title_level_50",
+    "value": "account_title_level_50_txt"
+  },
+  {
+    "id": "account_title_level_60",
+    "value": "account_title_level_60_txt"
+  },
+  {
+    "id": "char_psychosis_id",
+    "value": "1056"
+  },
+  {
+    "id": "enc_rl_filt_rw_ratio_ar_1",
+    "value": "[0,0,80,20,0]"
+  },
+  {
+    "id": "enc_rl_filt_rw_ratio_ar_2",
+    "value": "[0,0,70,30,0]"
+  },
+  {
+    "id": "enc_rl_filt_rw_ratio_ar_3",
+    "value": "[0,0,60,40,0]"
+  },
+  {
+    "id": "enc_rl_filt_rw_ratio_ar_4",
+    "value": "[0,0,50,50,0]"
+  },
+  {
+    "id": "default_savedata_score",
+    "value": "15000"
+  },
+  {
+    "id": "enter_team_level_warning",
+    "value": "5"
+  },
+  {
+    "id": "reinforce_sub_option_add_level",
+    "value": "1"
+  },
+  {
+    "id": "starting_member_content",
+    "value": "[content_growth,content_promotion_combatant,content_promotion_supporter,content_ego]"
+  },
+  {
+    "id": "starting_member",
+    "value": "[1039,1009,1050]"
+  },
+  {
+    "id": "dtr_cnt_add_hund_multiply_pct",
+    "value": "20"
+  },
+  {
+    "id": "bat_col_use_need_count",
+    "value": "5"
+  },
+  {
+    "id": "collapse_card_step_need_count",
+    "value": "1"
+  },
+  {
+    "id": "safety_spot_voice_interval",
+    "value": "5000"
+  },
+  {
+    "id": "popup_low_level_warning",
+    "value": "0"
+  },
+  {
+    "id": "fate_penalty",
+    "value": "f_p_001"
+  },
+  {
+    "id": "zero_orb_basic_item",
+    "value": "3000005"
+  },
+  {
+    "id": "team_preset_slot_count",
+    "value": "6"
+  },
+  {
+    "id": "auto_egoskill_must_use_ep",
+    "value": "6"
+  },
+  {
+    "id": "autobat_nontargetcard_distime",
+    "value": "400"
+  },
+  {
+    "id": "autobat_targetcard_distime",
+    "value": "400"
+  },
+  {
+    "id": "aether_max_count",
+    "value": "999"
+  },
+  {
+    "id": "take_out_reward_max_count",
+    "value": "4"
+  },
+  {
+    "id": "encounter_rarity_common_ratio",
+    "value": "85"
+  },
+  {
+    "id": "encounter_rarity_rare_ratio",
+    "value": "15"
+  },
+  {
+    "id": "collapse_card_initial_dtmode",
+    "value": "6"
+  },
+  {
+    "id": "collapse_card_step_dtmode",
+    "value": "2"
+  },
+  {
+    "id": "collapse_stress_heal_target",
+    "value": "2"
+  },
+  {
+    "id": "collapse_stress_heal_other",
+    "value": "10"
+  },
+  {
+    "id": "collapse_additional_penalty",
+    "value": "20"
+  },
+  {
+    "id": "collapse_immediate_recovery",
+    "value": "10"
+  },
+  {
+    "id": "deck_card_cost_ave_safe_min",
+    "value": "0.7"
+  },
+  {
+    "id": "deck_card_cost_ave_safe_max",
+    "value": "1.3"
+  },
+  {
+    "id": "chaos_week_reward_item",
+    "value": "2000027"
+  },
+  {
+    "id": "chaos_week_reward_item_count",
+    "value": "1"
+  },
+  {
+    "id": "savedata_score_dtmode_pct",
+    "value": "5"
+  },
+  {
+    "id": "happiness_bonus_condition",
+    "value": "80"
+  },
+  {
+    "id": "partner_disassemble_max_count",
+    "value": "100"
+  },
+  {
+    "id": "savedata_disassemble_max_count",
+    "value": "100"
+  },
+  {
+    "id": "piece_disassemble_max_count",
+    "value": "100"
+  },
+  {
+    "id": "tuto_popup_reward_item_id",
+    "value": "2000004"
+  },
+  {
+    "id": "tuto_popup_reward_item_count",
+    "value": "2"
+  },
+  {
+    "id": "deep_trauma_break_in",
+    "value": "bi_0001"
+  },
+  {
+    "id": "cs_pain",
+    "value": "cs00_0004"
+  },
+  {
+    "id": "recommmend_level_max",
+    "value": "60"
+  },
+  {
+    "id": "encounter_1st_spot_id",
+    "value": "uk_sys_s00_01"
+  },
+  {
+    "id": "encounter_2nd_spot_id",
+    "value": "uk_sys_s00_02"
+  },
+  {
+    "id": "live_event_lobby_initial",
+    "value": "uk_sys_s00_02"
+  },
+  {
+    "id": "autobat_low_hp_target_pct",
+    "value": "100"
+  },
+  {
+    "id": "col_cleanse_stress_decrease",
+    "value": "50"
+  },
+  {
+    "id": "col_skill_decrease_stress",
+    "value": "10"
+  },
+  {
+    "id": "collapse_skill_penalty_pct",
+    "value": "0"
+  },
+  {
+    "id": "r_spark_pick_fail_id",
+    "value": "pick_fail_default_r_spark"
+  },
+  {
+    "id": "spark_rare_card_pick_ratio",
+    "value": "[80,60,1]"
+  },
+  {
+    "id": "spark_legend_card_pick_ratio",
+    "value": "[17,25,1]"
+  },
+  {
+    "id": "spark_unique_card_pick_ratio",
+    "value": "[3,15,1]"
+  },
+  {
+    "id": "boss_drop_link_battle_id",
+    "value": "[base_00176,base_00171,base_00172,base_00241]"
+  },
+  {
+    "id": "top_stressed_target_pct",
+    "value": "50"
+  },
+  {
+    "id": "memory_erasure_cost_item",
+    "value": "2000001"
+  },
+  {
+    "id": "memory_erasure_cost_count",
+    "value": "10000"
+  },
+  {
+    "id": "crashdata_count_max",
+    "value": "10"
+  },
+  {
+    "id": "name_max_length",
+    "value": "12"
+  },
+  {
+    "id": "introduction_max_length",
+    "value": "30"
+  },
+  {
+    "id": "tt_end_popup_condition",
+    "value": "none"
+  },
+  {
+    "id": "tt_end_popup_survey_link",
+    "value": "https://forms.cloud.microsoft/r/74A6MQY1Ji"
+  },
+  {
+    "id": "sound_bgm_ducking",
+    "value": "6"
+  },
+  {
+    "id": "shield_destruct_dmg_pct",
+    "value": "120"
+  },
+  {
+    "id": "profile_background_init",
+    "value": "200001"
+  },
+  {
+    "id": "savedata_point_dtmode_add",
+    "value": "1"
+  },
+  {
+    "id": "in_app_review_activate",
+    "value": "1"
+  },
+  {
+    "id": "chaos_reward_currency_item",
+    "value": "60"
+  },
+  {
+    "id": "chaos_reward_currency_cost",
+    "value": "2000002"
+  },
+  {
+    "id": "dmg_attr_leech_shield_cap",
+    "value": "20"
+  }
+]

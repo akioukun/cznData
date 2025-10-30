@@ -1,0 +1,186 @@
+[
+  {
+    "id": "judger",
+    "link_faction_id": "diallos",
+    "drop_tag": "diallos",
+    "model_normal_battle_spot_icon": "map_spot_judger_normal",
+    "model_elite_battle_spot_icon": "map_spot_judger_elite",
+    "model_boss_battle_spot_icon": "map_spot_judger_boss"
+  },
+  {
+    "id": "ectoplasm",
+    "link_faction_id": "nihilum",
+    "drop_tag": "nihilum",
+    "model_normal_battle_spot_icon": "map_spot_ectoplasm_normal",
+    "model_elite_battle_spot_icon": "map_spot_ectoplasm_elite",
+    "model_boss_battle_spot_icon": "map_spot_ectoplasm_boss"
+  },
+  {
+    "id": "phantom",
+    "link_faction_id": "nihilum",
+    "drop_tag": "nihilum",
+    "model_normal_battle_spot_icon": "map_spot_phantom_normal",
+    "model_elite_battle_spot_icon": "map_spot_phantom_elite",
+    "model_boss_battle_spot_icon": "map_spot_phantom_boss"
+  },
+  {
+    "id": "punisher",
+    "link_faction_id": "diallos",
+    "drop_tag": "diallos",
+    "model_normal_battle_spot_icon": "map_spot_punisher_normal",
+    "model_elite_battle_spot_icon": "map_spot_punisher_elite",
+    "model_boss_battle_spot_icon": "map_spot_punisher_boss"
+  },
+  {
+    "id": "variant",
+    "link_faction_id": "variant",
+    "drop_tag": "variant",
+    "model_normal_battle_spot_icon": "map_spot_variant_normal",
+    "model_elite_battle_spot_icon": "map_spot_variant_elite",
+    "model_boss_battle_spot_icon": "map_spot_variant_boss"
+  },
+  {
+    "id": "invader",
+    "link_faction_id": "invader",
+    "drop_tag": "invader",
+    "model_normal_battle_spot_icon": "map_spot_invader_normal",
+    "model_elite_battle_spot_icon": "map_spot_invader_elite",
+    "model_boss_battle_spot_icon": "map_spot_invader_boss"
+  },
+  {
+    "id": "corrupter",
+    "link_faction_id": "akcalion",
+    "drop_tag": "akcalion",
+    "model_normal_battle_spot_icon": "map_spot_corrupter_normal",
+    "model_elite_battle_spot_icon": "map_spot_corrupter_elite",
+    "model_boss_battle_spot_icon": "map_spot_corrupter_boss"
+  },
+  {
+    "id": "ripper",
+    "link_faction_id": "akcalion",
+    "drop_tag": "akcalion",
+    "model_normal_battle_spot_icon": "map_spot_ripper_normal",
+    "model_elite_battle_spot_icon": "map_spot_ripper_elite",
+    "model_boss_battle_spot_icon": "map_spot_ripper_boss"
+  },
+  {
+    "id": "kidnapper",
+    "link_faction_id": "chaos_religion",
+    "drop_tag": "chaoscult",
+    "model_normal_battle_spot_icon": "map_spot_kidnapper_normal",
+    "model_elite_battle_spot_icon": "map_spot_kidnapper_elite",
+    "model_boss_battle_spot_icon": "map_spot_kidnapper_boss"
+  },
+  {
+    "id": "decadencer",
+    "link_faction_id": "chaos_religion",
+    "drop_tag": "chaoscult",
+    "model_normal_battle_spot_icon": "map_spot_decadencer_normal",
+    "model_elite_battle_spot_icon": "map_spot_decadencer_elite",
+    "model_boss_battle_spot_icon": "map_spot_decadencer_boss"
+  },
+  {
+    "id": "creature",
+    "link_faction_id": "secred",
+    "drop_tag": "secred",
+    "model_normal_battle_spot_icon": "map_spot_creature_normal",
+    "model_elite_battle_spot_icon": "map_spot_creature_elite",
+    "model_boss_battle_spot_icon": "map_spot_creature_boss"
+  },
+  {
+    "id": "destructure",
+    "link_faction_id": "secred",
+    "drop_tag": "secred",
+    "model_normal_battle_spot_icon": "map_spot_destructure_normal",
+    "model_elite_battle_spot_icon": "map_spot_destructure_elite",
+    "model_boss_battle_spot_icon": "map_spot_destructure_boss"
+  },
+  {
+    "id": "peltion",
+    "link_faction_id": "peltion",
+    "drop_tag": "peltion",
+    "model_normal_battle_spot_icon": "map_spot_peltion_normal",
+    "model_elite_battle_spot_icon": "map_spot_peltion_elite",
+    "model_boss_battle_spot_icon": "map_spot_peltion_boss"
+  },
+  {
+    "id": "eating_human",
+    "link_faction_id": "variant",
+    "drop_tag": "variant",
+    "model_normal_battle_spot_icon": "map_spot_eating_human",
+    "model_elite_battle_spot_icon": "map_spot_eating_human",
+    "model_boss_battle_spot_icon": "map_spot_eating_human"
+  },
+  {
+    "id": "dark_star",
+    "link_faction_id": "dark_star",
+    "drop_tag": "secred",
+    "model_normal_battle_spot_icon": "map_spot_dark_star_normal",
+    "model_elite_battle_spot_icon": "map_spot_dark_star_elite",
+    "model_boss_battle_spot_icon": "map_spot_dark_star_boss"
+  },
+  {
+    "id": "vile_grip",
+    "link_faction_id": "vile_grip",
+    "drop_tag": "diallos",
+    "model_normal_battle_spot_icon": "map_spot_vile_grip_normal",
+    "model_elite_battle_spot_icon": "map_spot_vile_grip_elite",
+    "model_boss_battle_spot_icon": "map_spot_vile_grip_boss"
+  },
+  {
+    "id": "common_earth",
+    "link_faction_id": "common_earth",
+    "drop_tag": "chaoscult",
+    "model_normal_battle_spot_icon": "map_spot_common_earth_normal",
+    "model_elite_battle_spot_icon": "map_spot_common_earth_elite",
+    "model_boss_battle_spot_icon": "map_spot_common_earth_boss"
+  },
+  {
+    "id": "common_spaitz",
+    "link_faction_id": "common_spaitz",
+    "drop_tag": "diallos",
+    "model_normal_battle_spot_icon": "map_spot_common_spaitz_normal",
+    "model_elite_battle_spot_icon": "map_spot_common_spaitz_elite",
+    "model_boss_battle_spot_icon": "map_spot_common_spaitz_boss"
+  },
+  {
+    "id": "common_delta",
+    "link_faction_id": "common_delta",
+    "drop_tag": "akcalion",
+    "model_normal_battle_spot_icon": "map_spot_common_delta_normal",
+    "model_elite_battle_spot_icon": "map_spot_common_delta_elite",
+    "model_boss_battle_spot_icon": "map_spot_common_delta_boss"
+  },
+  {
+    "id": "common_laino",
+    "link_faction_id": "common_laino",
+    "drop_tag": "secred",
+    "model_normal_battle_spot_icon": "map_spot_common_laino_normal",
+    "model_elite_battle_spot_icon": "map_spot_common_laino_elite",
+    "model_boss_battle_spot_icon": "map_spot_common_laino_boss"
+  },
+  {
+    "id": "blackmarket",
+    "link_faction_id": "blackmarket",
+    "drop_tag": "diallos",
+    "model_normal_battle_spot_icon": "map_spot_blackmarket_normal",
+    "model_elite_battle_spot_icon": "map_spot_blackmarket_elite",
+    "model_boss_battle_spot_icon": "map_spot_blackmarket_boss"
+  },
+  {
+    "id": "critias",
+    "link_faction_id": "critias",
+    "drop_tag": "diallos",
+    "model_normal_battle_spot_icon": "map_spot_critias_normal",
+    "model_elite_battle_spot_icon": "map_spot_critias_elite",
+    "model_boss_battle_spot_icon": "map_spot_critias_boss"
+  },
+  {
+    "id": "holy_warcross",
+    "link_faction_id": "holy_warcross",
+    "drop_tag": "holywarcross",
+    "model_normal_battle_spot_icon": "map_spot_holy_warcross_normal",
+    "model_elite_battle_spot_icon": "map_spot_holy_warcross_elite",
+    "model_boss_battle_spot_icon": "map_spot_holy_warcross_boss"
+  }
+]

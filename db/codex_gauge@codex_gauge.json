@@ -1,0 +1,100 @@
+[
+  {
+    "id": "main_reward_1",
+    "reward_type": "main",
+    "reward_score": "150",
+    "reward_link_item_id": "2000015",
+    "reward_item_count": "60"
+  },
+  {
+    "id": "main_reward_2",
+    "reward_type": "main",
+    "reward_score": "300",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "2"
+  },
+  {
+    "id": "main_reward_3",
+    "reward_type": "main",
+    "reward_score": "450",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "70"
+  },
+  {
+    "id": "main_reward_4",
+    "reward_type": "main",
+    "reward_score": "600",
+    "reward_link_item_id": "2000015",
+    "reward_item_count": "60"
+  },
+  {
+    "id": "main_reward_5",
+    "reward_type": "main",
+    "reward_score": "750",
+    "reward_link_item_id": "2000021",
+    "reward_item_count": "5"
+  },
+  {
+    "id": "main_reward_6",
+    "reward_type": "main",
+    "reward_score": "900",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "70"
+  },
+  {
+    "id": "main_reward_7",
+    "reward_type": "main",
+    "reward_score": "1050",
+    "reward_link_item_id": "2000015",
+    "reward_item_count": "60"
+  },
+  {
+    "id": "main_reward_8",
+    "reward_type": "main",
+    "reward_score": "1200",
+    "reward_link_item_id": "2000023",
+    "reward_item_count": "3"
+  },
+  {
+    "id": "main_reward_9",
+    "reward_type": "main",
+    "reward_score": "1350",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "70"
+  },
+  {
+    "id": "main_reward_10",
+    "reward_type": "main",
+    "reward_score": "1500",
+    "reward_link_item_id": "2000015",
+    "reward_item_count": "70"
+  },
+  {
+    "id": "main_reward_11",
+    "reward_type": "main",
+    "reward_score": "1650",
+    "reward_link_item_id": "2000021",
+    "reward_item_count": "10"
+  },
+  {
+    "id": "main_reward_12",
+    "reward_type": "main",
+    "reward_score": "1800",
+    "reward_link_item_id": "2000004",
+    "reward_item_count": "70"
+  },
+  {
+    "id": "main_reward_13",
+    "reward_type": "main",
+    "reward_score": "2000",
+    "reward_link_item_id": "2000016",
+    "reward_item_count": "1"
+  },
+  {
+    "id": "bonus_reward",
+    "reward_type": "bonus",
+    "reward_score": "500",
+    "reward_link_item_id": "2000015",
+    "reward_item_count": "10"
+  }
+]

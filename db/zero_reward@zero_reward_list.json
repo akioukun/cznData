@@ -1,0 +1,14 @@
+[
+  {
+    "id": "zero_orb_1",
+    "no_use": "NO",
+    "content_desc": "zero_reward_list@content_desc@zero_orb_1",
+    "link_zero_reward_key": "zero_orb"
+  },
+  {
+    "id": "zero_orb_2",
+    "no_use": "NO",
+    "content_desc": "zero_reward_list@content_desc@zero_orb_2",
+    "link_zero_reward_key": "zero_orb2"
+  }
+]

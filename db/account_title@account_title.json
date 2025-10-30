@@ -1,0 +1,37 @@
+[
+  {
+    "id": "account_title_01",
+    "account_title_name": "account_title_level_10_txt",
+    "account_title_desc": "account_title_desc_account_title_01",
+    "link_unlock_condition_state_id": "account_title_01",
+    "account_title_icon": "img/icon_account_title_01"
+  },
+  {
+    "id": "account_title_02",
+    "account_title_name": "account_title_level_20_txt",
+    "account_title_desc": "account_title_desc_account_title_02",
+    "link_unlock_condition_state_id": "account_title_02",
+    "account_title_icon": "img/icon_account_title_02"
+  },
+  {
+    "id": "account_title_03",
+    "account_title_name": "account_title_level_30_txt",
+    "account_title_desc": "account_title_desc_account_title_03",
+    "link_unlock_condition_state_id": "account_title_03",
+    "account_title_icon": "img/icon_account_title_03"
+  },
+  {
+    "id": "account_title_04",
+    "account_title_name": "account_title_level_40_txt",
+    "account_title_desc": "account_title_desc_account_title_04",
+    "link_unlock_condition_state_id": "account_title_04",
+    "account_title_icon": "img/icon_account_title_04"
+  },
+  {
+    "id": "account_title_05",
+    "account_title_name": "account_title_level_50_txt",
+    "account_title_desc": "account_title_desc_account_title_05",
+    "link_unlock_condition_state_id": "account_title_05",
+    "account_title_icon": "img/icon_account_title_05"
+  }
+]

@@ -1,0 +1,346 @@
+[
+  {
+    "id": "earth_0",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "0",
+    "stat_def_pct": "0",
+    "stat_hp_pct": "0"
+  },
+  {
+    "id": "earth_1",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "14.2857142857143",
+    "stat_def_pct": "14.2857142857143",
+    "stat_hp_pct": "12.5"
+  },
+  {
+    "id": "earth_2",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "28.5714285714286",
+    "stat_def_pct": "28.5714285714286",
+    "stat_hp_pct": "21.25"
+  },
+  {
+    "id": "earth_3",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "42.8571428571429",
+    "stat_def_pct": "42.8571428571429",
+    "stat_hp_pct": "33.375"
+  },
+  {
+    "id": "earth_4",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "57.1428571428571",
+    "stat_def_pct": "57.1428571428571",
+    "stat_hp_pct": "41"
+  },
+  {
+    "id": "earth_5",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "71.4285714285714",
+    "stat_def_pct": "71.4285714285714",
+    "stat_hp_pct": "52.75"
+  },
+  {
+    "id": "earth_6",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "85.7142857142857",
+    "stat_def_pct": "85.7142857142857",
+    "stat_hp_pct": "57.5"
+  },
+  {
+    "id": "earth_7",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "100",
+    "stat_def_pct": "100",
+    "stat_hp_pct": "68.75"
+  },
+  {
+    "id": "earth_8",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "100",
+    "stat_def_pct": "100",
+    "stat_hp_pct": "68.75"
+  },
+  {
+    "id": "spitz_0",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "0",
+    "stat_def_pct": "0",
+    "stat_hp_pct": "0"
+  },
+  {
+    "id": "spitz_1",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "6.463482",
+    "stat_def_pct": "6.463482",
+    "stat_hp_pct": "6.60629886609753"
+  },
+  {
+    "id": "spitz_2",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "21.24577",
+    "stat_def_pct": "18.49019",
+    "stat_hp_pct": "18.649140254878"
+  },
+  {
+    "id": "spitz_3",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "26.76037",
+    "stat_def_pct": "23.87945",
+    "stat_hp_pct": "24.04562975"
+  },
+  {
+    "id": "spitz_4",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "60.8537",
+    "stat_def_pct": "44.896",
+    "stat_hp_pct": "53.6251004878049"
+  },
+  {
+    "id": "spitz_5",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "69.09663",
+    "stat_def_pct": "52.32117",
+    "stat_hp_pct": "61.497591704878"
+  },
+  {
+    "id": "spitz_6",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "98.92755",
+    "stat_def_pct": "66.93221",
+    "stat_hp_pct": "76.9888577731707"
+  },
+  {
+    "id": "spitz_7",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "108.2826",
+    "stat_def_pct": "74.78261",
+    "stat_hp_pct": "85.312196504878"
+  },
+  {
+    "id": "spitz_8",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "121.3347",
+    "stat_def_pct": "85.73538",
+    "stat_hp_pct": "96.9248041121951"
+  },
+  {
+    "id": "0",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "0",
+    "stat_def_pct": "0",
+    "stat_hp_pct": "0"
+  },
+  {
+    "id": "1",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "6.48950133736751",
+    "stat_def_pct": "6.48950133736751",
+    "stat_hp_pct": "6.48950133736751"
+  },
+  {
+    "id": "2",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "10.264586954082",
+    "stat_def_pct": "10.264586954082",
+    "stat_hp_pct": "10.264586954082"
+  },
+  {
+    "id": "3",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "15.2980344430346",
+    "stat_def_pct": "15.2980344430346",
+    "stat_hp_pct": "15.2980344430346"
+  },
+  {
+    "id": "4",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "27.7730258148881",
+    "stat_def_pct": "27.7730258148881",
+    "stat_hp_pct": "27.7730258148881"
+  },
+  {
+    "id": "5",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "34.3413624594909",
+    "stat_def_pct": "34.3413624594909",
+    "stat_hp_pct": "34.3413624594909"
+  },
+  {
+    "id": "6",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "39.267614942943",
+    "stat_def_pct": "39.267614942943",
+    "stat_hp_pct": "39.267614942943"
+  },
+  {
+    "id": "7",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "45.8359515875458",
+    "stat_def_pct": "45.8359515875458",
+    "stat_hp_pct": "45.8359515875458"
+  },
+  {
+    "id": "8",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "55",
+    "stat_def_pct": "55",
+    "stat_hp_pct": "55"
+  },
+  {
+    "id": "test_0",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "0",
+    "stat_def_pct": "0",
+    "stat_hp_pct": "0"
+  },
+  {
+    "id": "test_1",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "6.489501",
+    "stat_def_pct": "6.489501",
+    "stat_hp_pct": "6.489501"
+  },
+  {
+    "id": "test_2",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "21.29105",
+    "stat_def_pct": "18.53443",
+    "stat_hp_pct": "18.53443"
+  },
+  {
+    "id": "test_3",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "26.82783",
+    "stat_def_pct": "23.94539",
+    "stat_hp_pct": "23.94539"
+  },
+  {
+    "id": "test_4",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "60.99402",
+    "stat_def_pct": "45.02238",
+    "stat_hp_pct": "53.55311"
+  },
+  {
+    "id": "test_5",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "69.27012",
+    "stat_def_pct": "52.47745",
+    "stat_hp_pct": "61.44671"
+  },
+  {
+    "id": "test_6",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "99.15269",
+    "stat_def_pct": "67.12114",
+    "stat_hp_pct": "76.9518"
+  },
+  {
+    "id": "test_7",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "108.5454",
+    "stat_def_pct": "75.00314",
+    "stat_hp_pct": "85.29744"
+  },
+  {
+    "id": "test_8",
+    "group": "",
+    "encounter_level_compare": "",
+    "stat_atk_pct": "121.65",
+    "stat_def_pct": "86",
+    "stat_hp_pct": "96.94118"
+  },
+  {
+    "id": "encounter_level_compare_1",
+    "group": "encounter_level_compare",
+    "encounter_level_compare": "-3",
+    "stat_atk_pct": "-45",
+    "stat_def_pct": "-45",
+    "stat_hp_pct": "-45"
+  },
+  {
+    "id": "encounter_level_compare_2",
+    "group": "encounter_level_compare",
+    "encounter_level_compare": "-2",
+    "stat_atk_pct": "-30",
+    "stat_def_pct": "-30",
+    "stat_hp_pct": "-30"
+  },
+  {
+    "id": "encounter_level_compare_3",
+    "group": "encounter_level_compare",
+    "encounter_level_compare": "-1",
+    "stat_atk_pct": "-15",
+    "stat_def_pct": "-15",
+    "stat_hp_pct": "-15"
+  },
+  {
+    "id": "encounter_level_compare_4",
+    "group": "encounter_level_compare",
+    "encounter_level_compare": "0",
+    "stat_atk_pct": "0",
+    "stat_def_pct": "0",
+    "stat_hp_pct": "0"
+  },
+  {
+    "id": "encounter_level_compare_5",
+    "group": "encounter_level_compare",
+    "encounter_level_compare": "1",
+    "stat_atk_pct": "15",
+    "stat_def_pct": "15",
+    "stat_hp_pct": "15"
+  },
+  {
+    "id": "encounter_level_compare_6",
+    "group": "encounter_level_compare",
+    "encounter_level_compare": "2",
+    "stat_atk_pct": "30",
+    "stat_def_pct": "30",
+    "stat_hp_pct": "30"
+  },
+  {
+    "id": "encounter_level_compare_7",
+    "group": "encounter_level_compare",
+    "encounter_level_compare": "3",
+    "stat_atk_pct": "45",
+    "stat_def_pct": "45",
+    "stat_hp_pct": "45"
+  }
+]

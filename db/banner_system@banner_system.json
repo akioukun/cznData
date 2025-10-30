@@ -1,0 +1,38 @@
+[
+  {
+    "id": "banner_01",
+    "content_desc": "banner_system@content_desc@banner_01",
+    "resource_banner_image_1": "banner/lobby/banner_lobby_01",
+    "resource_banner_image_2": "banner/lobby/banner_lobby_01_sub",
+    "resource_banner_image_3": "banner/lobby/banner_lobby_01_text",
+    "sort": "1",
+    "banner_type": "BANNER_EVENT",
+    "banner_multiple_link": "event_4",
+    "link_shortcut_id": "event_4",
+    "schedule_type": "SCHEDULE_DATE"
+  },
+  {
+    "id": "banner_02",
+    "content_desc": "banner_system@content_desc@banner_02",
+    "resource_banner_image_1": "banner/lobby/banner_lobby_02",
+    "resource_banner_image_2": "banner/lobby/banner_lobby_02_sub",
+    "resource_banner_image_3": "banner/lobby/banner_lobby_02_text",
+    "sort": "2",
+    "banner_type": "BANNER_GACHA",
+    "banner_multiple_link": "gacha_pickup_combatant_1062",
+    "link_shortcut_id": "gacha",
+    "schedule_type": "SCHEDULE_DATE"
+  },
+  {
+    "id": "banner_03",
+    "content_desc": "banner_system@content_desc@banner_03",
+    "resource_banner_image_1": "banner/lobby/banner_lobby_03",
+    "resource_banner_image_2": "banner/lobby/banner_lobby_03_sub",
+    "resource_banner_image_3": "banner/lobby/banner_lobby_03_text",
+    "sort": "3",
+    "banner_type": "BANNER_SHOP",
+    "banner_multiple_link": "subscription_1",
+    "link_shortcut_id": "shop_subscription",
+    "schedule_type": "SCHEDULE_DATE"
+  }
+]

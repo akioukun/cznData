@@ -1,0 +1,17 @@
+[
+  {
+    "id": "enc_toast_temp_001",
+    "link_encounter_pack_id": "uk_302_s02",
+    "opt_type": "TRIGGER",
+    "type_multiple_link": "trg_lepidola_battle",
+    "result_activate": "YES",
+    "value_opt": "NONE",
+    "result_value": "-1",
+    "toast_timing": "SPOT_END",
+    "repeat_opt": "NO",
+    "toast_dur": "2000",
+    "detail_yuna_text": "encounter_toast@detail_yuna_text@invader_lepidola_friend",
+    "icon_resource": "none",
+    "ui_resource": "none"
+  }
+]

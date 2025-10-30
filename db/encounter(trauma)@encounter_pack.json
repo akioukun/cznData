@@ -1,0 +1,16 @@
+[
+  {
+    "id": "uk_trc_s01",
+    "pack_type": "PACK_FACTION",
+    "name": "encounter_pack@name@uk_trc_s01",
+    "planet_tag": "none",
+    "link_faction_id": "common"
+  },
+  {
+    "id": "uk_trc_s03",
+    "pack_type": "PACK_FACTION",
+    "name": "encounter_pack@name@uk_trc_s03",
+    "planet_tag": "none",
+    "link_faction_id": "common"
+  }
+]

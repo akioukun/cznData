@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1",
+    "account_level": "10",
+    "char_level": "10",
+    "combatant_limit_break": "0",
+    "supporter_limit_break": "0",
+    "combatant_potential_level": "0",
+    "codex_grade": "1"
+  },
+  {
+    "id": "2",
+    "account_level": "20",
+    "char_level": "20",
+    "combatant_limit_break": "0",
+    "supporter_limit_break": "0",
+    "combatant_potential_level": "0",
+    "codex_grade": "2"
+  },
+  {
+    "id": "3",
+    "account_level": "30",
+    "char_level": "30",
+    "combatant_limit_break": "0",
+    "supporter_limit_break": "0",
+    "combatant_potential_level": "0",
+    "codex_grade": "3"
+  },
+  {
+    "id": "4",
+    "account_level": "40",
+    "char_level": "40",
+    "combatant_limit_break": "0",
+    "supporter_limit_break": "0",
+    "combatant_potential_level": "0",
+    "codex_grade": "4"
+  },
+  {
+    "id": "5",
+    "account_level": "50",
+    "char_level": "50",
+    "combatant_limit_break": "0",
+    "supporter_limit_break": "0",
+    "combatant_potential_level": "0",
+    "codex_grade": "5"
+  }
+]

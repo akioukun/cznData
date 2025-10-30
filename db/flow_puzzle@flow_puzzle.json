@@ -1,0 +1,14 @@
+[
+  {
+    "id": "testpuzzle_1",
+    "title": "flow_puzzle@title@testpuzzle_1",
+    "desc": "flow_puzzle@desc@testpuzzle_1",
+    "puzzle_level": "level_4_7_5"
+  },
+  {
+    "id": "diallos_error",
+    "title": "flow_puzzle@title@diallos_error",
+    "desc": "flow_puzzle@desc@diallos_error",
+    "puzzle_level": "level_4_6_5"
+  }
+]

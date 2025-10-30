@@ -1,0 +1,380 @@
+[
+  {
+    "id": "help_menu_outgame_001",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@account_01",
+    "link_tutorial_popup_page_group": "help_outgame_001",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_outgame_002",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@account_02",
+    "link_tutorial_popup_page_group": "help_outgame_002",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_outgame_003",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@account_03",
+    "link_tutorial_popup_page_group": "help_outgame_003",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_outgame_004",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@town_01",
+    "link_tutorial_popup_page_group": "help_outgame_004",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_02_8]"
+  },
+  {
+    "id": "help_menu_outgame_005",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@town_02",
+    "link_tutorial_popup_page_group": "help_outgame_005",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_02_8]"
+  },
+  {
+    "id": "help_menu_outgame_006",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@town_03",
+    "link_tutorial_popup_page_group": "help_outgame_006",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_02_8]"
+  },
+  {
+    "id": "help_menu_outgame_007",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@town_04",
+    "link_tutorial_popup_page_group": "help_outgame_007",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_02_8]"
+  },
+  {
+    "id": "help_menu_outgame_008",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@town_05",
+    "link_tutorial_popup_page_group": "help_outgame_008",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_02_8]"
+  },
+  {
+    "id": "help_menu_outgame_009",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@town_06",
+    "link_tutorial_popup_page_group": "help_outgame_009",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_02_8]"
+  },
+  {
+    "id": "help_menu_outgame_010",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@town_07",
+    "link_tutorial_popup_page_group": "help_outgame_010",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_02_8]"
+  },
+  {
+    "id": "help_menu_outgame_011",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@town_08",
+    "link_tutorial_popup_page_group": "help_outgame_011",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_02_8]"
+  },
+  {
+    "id": "help_menu_outgame_012",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@town_09",
+    "link_tutorial_popup_page_group": "help_outgame_012",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_02_8]"
+  },
+  {
+    "id": "help_menu_outgame_013",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@town_10",
+    "link_tutorial_popup_page_group": "help_outgame_013",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_02_8]"
+  },
+  {
+    "id": "help_menu_outgame_014",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@town_11",
+    "link_tutorial_popup_page_group": "help_outgame_014",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_015",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@town_12",
+    "link_tutorial_popup_page_group": "help_outgame_015",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_016",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@embody_chaos_01",
+    "link_tutorial_popup_page_group": "help_outgame_016",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_017",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@embody_chaos_02",
+    "link_tutorial_popup_page_group": "help_outgame_017",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_018",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@codex_01",
+    "link_tutorial_popup_page_group": "help_outgame_018",
+    "link_unlock_condition_state_id": "[account_level_40]"
+  },
+  {
+    "id": "help_menu_outgame_019",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@codex_02",
+    "link_tutorial_popup_page_group": "help_outgame_019",
+    "link_unlock_condition_state_id": "[account_level_40]"
+  },
+  {
+    "id": "help_menu_outgame_020",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@codex_03",
+    "link_tutorial_popup_page_group": "help_outgame_020",
+    "link_unlock_condition_state_id": "[account_level_40]"
+  },
+  {
+    "id": "help_menu_outgame_021",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@codex_04",
+    "link_tutorial_popup_page_group": "help_outgame_021",
+    "link_unlock_condition_state_id": "[account_level_40]"
+  },
+  {
+    "id": "help_menu_outgame_022",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@codex_05",
+    "link_tutorial_popup_page_group": "help_outgame_022",
+    "link_unlock_condition_state_id": "[account_level_40]"
+  },
+  {
+    "id": "help_menu_outgame_023",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@simulation_01",
+    "link_tutorial_popup_page_group": "help_outgame_023",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_8]"
+  },
+  {
+    "id": "help_menu_outgame_024",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@simulation_02",
+    "link_tutorial_popup_page_group": "help_outgame_024",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_03_7]"
+  },
+  {
+    "id": "help_menu_outgame_025",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@simulation_03",
+    "link_tutorial_popup_page_group": "help_outgame_025",
+    "link_unlock_condition_state_id": "[account_level_25]"
+  },
+  {
+    "id": "help_menu_outgame_026",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@item_01",
+    "link_tutorial_popup_page_group": "help_outgame_026",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_outgame_027",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@item_02",
+    "link_tutorial_popup_page_group": "help_outgame_027",
+    "link_unlock_condition_state_id": "[account_title_04]"
+  },
+  {
+    "id": "help_menu_outgame_028",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@item_03",
+    "link_tutorial_popup_page_group": "help_outgame_028",
+    "link_unlock_condition_state_id": "[account_title_04]"
+  },
+  {
+    "id": "help_menu_outgame_029",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@combatant_01",
+    "link_tutorial_popup_page_group": "help_outgame_029",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_030",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@combatant_02",
+    "link_tutorial_popup_page_group": "help_outgame_030",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_031",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@combatant_03",
+    "link_tutorial_popup_page_group": "help_outgame_031",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_032",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@combatant_04",
+    "link_tutorial_popup_page_group": "help_outgame_032",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_033",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@combatant_05",
+    "link_tutorial_popup_page_group": "help_outgame_033",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_034",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@combatant_06",
+    "link_tutorial_popup_page_group": "help_outgame_034",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_035",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@combatant_07",
+    "link_tutorial_popup_page_group": "help_outgame_035",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_outgame_036",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@combatant_08",
+    "link_tutorial_popup_page_group": "help_outgame_036",
+    "link_unlock_condition_state_id": "[account_title_03]"
+  },
+  {
+    "id": "help_menu_outgame_037",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@savedata_01",
+    "link_tutorial_popup_page_group": "help_outgame_037",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_038",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@savedata_02",
+    "link_tutorial_popup_page_group": "help_outgame_038",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_039",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@savedata_03",
+    "link_tutorial_popup_page_group": "help_outgame_039",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_040",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@partner_01",
+    "link_tutorial_popup_page_group": "help_outgame_040",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_041",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@partner_02",
+    "link_tutorial_popup_page_group": "help_outgame_041",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_042",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@partner_03",
+    "link_tutorial_popup_page_group": "help_outgame_042",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_043",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@partner_04",
+    "link_tutorial_popup_page_group": "help_outgame_043",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_044",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@mission_01",
+    "link_tutorial_popup_page_group": "help_outgame_044",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_045",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@mission_02",
+    "link_tutorial_popup_page_group": "help_outgame_045",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_6]"
+  },
+  {
+    "id": "help_menu_outgame_046",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@mission_03",
+    "link_tutorial_popup_page_group": "help_outgame_046",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_047",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@friend",
+    "link_tutorial_popup_page_group": "help_outgame_047",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_048",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@trauma_code",
+    "link_tutorial_popup_page_group": "help_outgame_048",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_02_12]"
+  },
+  {
+    "id": "help_menu_outgame_049",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@lobby_mode",
+    "link_tutorial_popup_page_group": "help_outgame_049",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_050",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@ego_info",
+    "link_tutorial_popup_page_group": "help_outgame_050",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_051",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@dtmode",
+    "link_tutorial_popup_page_group": "help_outgame_051",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_052",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@battle_collapse_link_crush_penalty",
+    "link_tutorial_popup_page_group": "help_outgame_052",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  },
+  {
+    "id": "help_menu_outgame_053",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@town_13",
+    "link_tutorial_popup_page_group": "help_outgame_053",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_02_8]"
+  },
+  {
+    "id": "help_menu_outgame_054",
+    "tab": "outgame",
+    "name": "tt_outgame@title@ref@combatant_09",
+    "link_tutorial_popup_page_group": "help_outgame_054",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_5]"
+  }
+]

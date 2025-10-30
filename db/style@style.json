@@ -1,0 +1,623 @@
+[
+  {
+    "id": "100001",
+    "style_type": "STYLE_BACKGROUND_SAVEDATA",
+    "ui_type": "BACKGROUND_SAVEDATA",
+    "order": "10",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/bg/style_bg_s_1",
+    "ui_filepath": "style/bg/style_bg_s_1"
+  },
+  {
+    "id": "100002",
+    "style_type": "STYLE_BACKGROUND_SAVEDATA",
+    "ui_type": "BACKGROUND_SAVEDATA",
+    "order": "20",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/bg/style_bg_s_2",
+    "ui_filepath": "style/bg/style_bg_s_2"
+  },
+  {
+    "id": "100003",
+    "style_type": "STYLE_BACKGROUND_SAVEDATA",
+    "ui_type": "BACKGROUND_SAVEDATA",
+    "order": "100",
+    "link_unlock_condition_state_id": "achievment_outgame_039",
+    "resource_filepath": "style/bg/style_bg_s_3",
+    "ui_filepath": "style/bg/style_bg_s_3"
+  },
+  {
+    "id": "100004",
+    "style_type": "STYLE_BACKGROUND_SAVEDATA",
+    "ui_type": "BACKGROUND_SAVEDATA",
+    "order": "110",
+    "link_unlock_condition_state_id": "achievment_outgame_040",
+    "resource_filepath": "style/bg/style_bg_s_4",
+    "ui_filepath": "style/bg/style_bg_s_4"
+  },
+  {
+    "id": "100005",
+    "style_type": "STYLE_BACKGROUND_SAVEDATA",
+    "ui_type": "BACKGROUND_SAVEDATA",
+    "order": "40",
+    "link_unlock_condition_state_id": "achievment_battle_010",
+    "resource_filepath": "style/bg/style_bg_s_5",
+    "ui_filepath": "style/bg/style_bg_s_5"
+  },
+  {
+    "id": "100006",
+    "style_type": "STYLE_BACKGROUND_SAVEDATA",
+    "ui_type": "BACKGROUND_SAVEDATA",
+    "order": "30",
+    "link_unlock_condition_state_id": "achievment_battle_007",
+    "resource_filepath": "style/bg/style_bg_s_6",
+    "ui_filepath": "style/bg/style_bg_s_6"
+  },
+  {
+    "id": "100007",
+    "style_type": "STYLE_BACKGROUND_SAVEDATA",
+    "ui_type": "BACKGROUND_SAVEDATA",
+    "order": "50",
+    "link_unlock_condition_state_id": "achievment_battle_008",
+    "resource_filepath": "style/bg/style_bg_s_7",
+    "ui_filepath": "style/bg/style_bg_s_7"
+  },
+  {
+    "id": "100008",
+    "style_type": "STYLE_BACKGROUND_SAVEDATA",
+    "ui_type": "BACKGROUND_SAVEDATA",
+    "order": "60",
+    "link_unlock_condition_state_id": "achievment_battle_009",
+    "resource_filepath": "style/bg/style_bg_s_8",
+    "ui_filepath": "style/bg/style_bg_s_8"
+  },
+  {
+    "id": "100009",
+    "style_type": "STYLE_BACKGROUND_SAVEDATA",
+    "ui_type": "BACKGROUND_SAVEDATA",
+    "order": "70",
+    "link_unlock_condition_state_id": "achievment_battle_011",
+    "resource_filepath": "style/bg/style_bg_s_9",
+    "ui_filepath": "style/bg/style_bg_s_9"
+  },
+  {
+    "id": "100010",
+    "style_type": "STYLE_BACKGROUND_SAVEDATA",
+    "ui_type": "BACKGROUND_SAVEDATA",
+    "order": "80",
+    "link_unlock_condition_state_id": "achievment_outgame_001",
+    "resource_filepath": "style/bg/style_bg_s_10",
+    "ui_filepath": "style/bg/style_bg_s_10"
+  },
+  {
+    "id": "100011",
+    "style_type": "STYLE_BACKGROUND_SAVEDATA",
+    "ui_type": "BACKGROUND_SAVEDATA",
+    "order": "90",
+    "link_unlock_condition_state_id": "achievment_outgame_003",
+    "resource_filepath": "style/bg/style_bg_s_11",
+    "ui_filepath": "style/bg/style_bg_s_11"
+  },
+  {
+    "id": "200001",
+    "style_type": "STYLE_BACKGROUND_PROFILE",
+    "ui_type": "BACKGROUND_PROFILE",
+    "order": "10",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/bg/style_bg_p_1001",
+    "ui_filepath": "style/bg/style_bg_pt_1001"
+  },
+  {
+    "id": "300001",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "1060",
+    "link_unlock_condition_state_id": "achievment_ingame_003",
+    "resource_filepath": "style/sticker/style_sticker_1_1",
+    "ui_filepath": "style/icon/icon_sticker_1_1"
+  },
+  {
+    "id": "300002",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "1070",
+    "link_unlock_condition_state_id": "achievment_ingame_006",
+    "resource_filepath": "style/sticker/style_sticker_1_2",
+    "ui_filepath": "style/icon/icon_sticker_1_2"
+  },
+  {
+    "id": "300003",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "1090",
+    "link_unlock_condition_state_id": "achievment_collection_044",
+    "resource_filepath": "style/sticker/style_sticker_1_3",
+    "ui_filepath": "style/icon/icon_sticker_1_3"
+  },
+  {
+    "id": "300004",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "1020",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/sticker/style_sticker_1_4",
+    "ui_filepath": "style/icon/icon_sticker_1_4"
+  },
+  {
+    "id": "300005",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "30",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/sticker/style_sticker_1_5",
+    "ui_filepath": "style/icon/icon_sticker_1_5"
+  },
+  {
+    "id": "300006",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "10",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/sticker/style_sticker_1_6",
+    "ui_filepath": "style/icon/icon_sticker_1_6"
+  },
+  {
+    "id": "300007",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/sticker/style_sticker_1_7",
+    "ui_filepath": "style/icon/icon_sticker_1_7"
+  },
+  {
+    "id": "300008",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "40",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/sticker/style_sticker_1_8",
+    "ui_filepath": "style/icon/icon_sticker_1_8"
+  },
+  {
+    "id": "300009",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "50",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/sticker/style_sticker_1_9",
+    "ui_filepath": "style/icon/icon_sticker_1_9"
+  },
+  {
+    "id": "300010",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "1030",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/sticker/style_sticker_1_10",
+    "ui_filepath": "style/icon/icon_sticker_1_10"
+  },
+  {
+    "id": "300011",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "1050",
+    "link_unlock_condition_state_id": "achievment_collection_007",
+    "resource_filepath": "style/sticker/style_sticker_1_11",
+    "ui_filepath": "style/icon/icon_sticker_1_11"
+  },
+  {
+    "id": "300012",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20150",
+    "link_unlock_condition_state_id": "achievment_collection_004",
+    "resource_filepath": "style/sticker/style_sticker_1_12",
+    "ui_filepath": "style/icon/icon_sticker_1_12"
+  },
+  {
+    "id": "300013",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20070",
+    "link_unlock_condition_state_id": "1018_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_13",
+    "ui_filepath": "style/icon/icon_sticker_1_13"
+  },
+  {
+    "id": "300014",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20090",
+    "link_unlock_condition_state_id": "1024_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_14",
+    "ui_filepath": "style/icon/icon_sticker_1_14"
+  },
+  {
+    "id": "300015",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20040",
+    "link_unlock_condition_state_id": "1009_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_15",
+    "ui_filepath": "style/icon/icon_sticker_1_15"
+  },
+  {
+    "id": "300016",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20180",
+    "link_unlock_condition_state_id": "1050_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_16",
+    "ui_filepath": "style/icon/icon_sticker_1_16"
+  },
+  {
+    "id": "300017",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20140",
+    "link_unlock_condition_state_id": "1040_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_17",
+    "ui_filepath": "style/icon/icon_sticker_1_17"
+  },
+  {
+    "id": "300018",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "110",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/sticker/style_sticker_1_18",
+    "ui_filepath": "style/icon/icon_sticker_1_18"
+  },
+  {
+    "id": "300019",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "140",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/sticker/style_sticker_1_19",
+    "ui_filepath": "style/icon/icon_sticker_1_19"
+  },
+  {
+    "id": "300020",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "130",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/sticker/style_sticker_1_20",
+    "ui_filepath": "style/icon/icon_sticker_1_20"
+  },
+  {
+    "id": "300021",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "100",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/sticker/style_sticker_1_21",
+    "ui_filepath": "style/icon/icon_sticker_1_21"
+  },
+  {
+    "id": "300022",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "150",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/sticker/style_sticker_1_22",
+    "ui_filepath": "style/icon/icon_sticker_1_22"
+  },
+  {
+    "id": "300023",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "120",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/sticker/style_sticker_1_23",
+    "ui_filepath": "style/icon/icon_sticker_1_23"
+  },
+  {
+    "id": "300024",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "1000",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/sticker/style_sticker_1_24",
+    "ui_filepath": "style/icon/icon_sticker_1_24"
+  },
+  {
+    "id": "300025",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "1040",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/sticker/style_sticker_1_25",
+    "ui_filepath": "style/icon/icon_sticker_1_25"
+  },
+  {
+    "id": "300026",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "1010",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/sticker/style_sticker_1_26",
+    "ui_filepath": "style/icon/icon_sticker_1_26"
+  },
+  {
+    "id": "300027",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "1080",
+    "link_unlock_condition_state_id": "achievment_collection_019",
+    "resource_filepath": "style/sticker/style_sticker_1_27",
+    "ui_filepath": "style/icon/icon_sticker_1_27"
+  },
+  {
+    "id": "300041",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20151",
+    "link_unlock_condition_state_id": "1041_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_41",
+    "ui_filepath": "style/icon/icon_sticker_1_41"
+  },
+  {
+    "id": "300042",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20190",
+    "link_unlock_condition_state_id": "1056_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_42",
+    "ui_filepath": "style/icon/icon_sticker_1_42"
+  },
+  {
+    "id": "300043",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20130",
+    "link_unlock_condition_state_id": "1039_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_43",
+    "ui_filepath": "style/icon/icon_sticker_1_43"
+  },
+  {
+    "id": "300044",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20120",
+    "link_unlock_condition_state_id": "1033_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_44",
+    "ui_filepath": "style/icon/icon_sticker_1_44"
+  },
+  {
+    "id": "300045",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20200",
+    "link_unlock_condition_state_id": "1062_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_45",
+    "ui_filepath": "style/icon/icon_sticker_1_45"
+  },
+  {
+    "id": "300046",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20100",
+    "link_unlock_condition_state_id": "1027_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_46",
+    "ui_filepath": "style/icon/icon_sticker_1_46"
+  },
+  {
+    "id": "300047",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20010",
+    "link_unlock_condition_state_id": "1004_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_47",
+    "ui_filepath": "style/icon/icon_sticker_1_47"
+  },
+  {
+    "id": "300048",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20210",
+    "link_unlock_condition_state_id": "1064_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_48",
+    "ui_filepath": "style/icon/icon_sticker_1_48"
+  },
+  {
+    "id": "300049",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20030",
+    "link_unlock_condition_state_id": "1008_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_49",
+    "ui_filepath": "style/icon/icon_sticker_1_49"
+  },
+  {
+    "id": "300052",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20110",
+    "link_unlock_condition_state_id": "1028_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_52",
+    "ui_filepath": "style/icon/icon_sticker_1_52"
+  },
+  {
+    "id": "300053",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20000",
+    "link_unlock_condition_state_id": "1003_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_53",
+    "ui_filepath": "style/icon/icon_sticker_1_53"
+  },
+  {
+    "id": "300054",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20080",
+    "link_unlock_condition_state_id": "1021_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_54",
+    "ui_filepath": "style/icon/icon_sticker_1_54"
+  },
+  {
+    "id": "300055",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20020",
+    "link_unlock_condition_state_id": "1005_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_55",
+    "ui_filepath": "style/icon/icon_sticker_1_55"
+  },
+  {
+    "id": "300056",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20170",
+    "link_unlock_condition_state_id": "1049_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_56",
+    "ui_filepath": "style/icon/icon_sticker_1_56"
+  },
+  {
+    "id": "300057",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20060",
+    "link_unlock_condition_state_id": "1017_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_57",
+    "ui_filepath": "style/icon/icon_sticker_1_57"
+  },
+  {
+    "id": "300060",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20050",
+    "link_unlock_condition_state_id": "1010_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_60",
+    "ui_filepath": "style/icon/icon_sticker_1_60"
+  },
+  {
+    "id": "300061",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "20160",
+    "link_unlock_condition_state_id": "1043_friendship_level_20",
+    "resource_filepath": "style/sticker/style_sticker_1_61",
+    "ui_filepath": "style/icon/icon_sticker_1_61"
+  },
+  {
+    "id": "300072",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "10010",
+    "link_unlock_condition_state_id": "achievment_outgame_014",
+    "resource_filepath": "style/sticker/style_sticker_1_72",
+    "ui_filepath": "style/icon/icon_sticker_1_72"
+  },
+  {
+    "id": "300073",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "10000",
+    "link_unlock_condition_state_id": "achievment_outgame_015",
+    "resource_filepath": "style/sticker/style_sticker_1_73",
+    "ui_filepath": "style/icon/icon_sticker_1_73"
+  },
+  {
+    "id": "300074",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "10020",
+    "link_unlock_condition_state_id": "achievment_outgame_016",
+    "resource_filepath": "style/sticker/style_sticker_1_74",
+    "ui_filepath": "style/icon/icon_sticker_1_74"
+  },
+  {
+    "id": "300075",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "10030",
+    "link_unlock_condition_state_id": "achievment_outgame_053",
+    "resource_filepath": "style/sticker/style_sticker_1_75",
+    "ui_filepath": "style/icon/icon_sticker_1_75"
+  },
+  {
+    "id": "300086",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "10040",
+    "link_unlock_condition_state_id": "achievment_outgame_041",
+    "resource_filepath": "style/sticker/style_sticker_1_86",
+    "ui_filepath": "style/icon/icon_sticker_1_86"
+  },
+  {
+    "id": "300090",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_1X1",
+    "order": "15000",
+    "link_unlock_condition_state_id": "trc_1062",
+    "resource_filepath": "style/sticker/style_sticker_1_90",
+    "ui_filepath": "style/icon/icon_sticker_1_90"
+  },
+  {
+    "id": "400001",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_2X1",
+    "order": "100040",
+    "link_unlock_condition_state_id": "achievment_collection_027",
+    "resource_filepath": "style/sticker/style_sticker_2_1",
+    "ui_filepath": "style/icon/icon_sticker_2_1"
+  },
+  {
+    "id": "400002",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_2X1",
+    "order": "100000",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/sticker/style_sticker_2_2",
+    "ui_filepath": "style/icon/icon_sticker_2_2"
+  },
+  {
+    "id": "400003",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_2X1",
+    "order": "100010",
+    "link_unlock_condition_state_id": "none",
+    "resource_filepath": "style/sticker/style_sticker_2_3",
+    "ui_filepath": "style/icon/icon_sticker_2_3"
+  },
+  {
+    "id": "400004",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_2X1",
+    "order": "100020",
+    "link_unlock_condition_state_id": "achievment_collection_001",
+    "resource_filepath": "style/sticker/style_sticker_2_4",
+    "ui_filepath": "style/icon/icon_sticker_2_4"
+  },
+  {
+    "id": "400005",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_2X1",
+    "order": "100030",
+    "link_unlock_condition_state_id": "achievment_collection_026",
+    "resource_filepath": "style/sticker/style_sticker_2_5",
+    "ui_filepath": "style/icon/icon_sticker_2_5"
+  },
+  {
+    "id": "400006",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_2X1",
+    "order": "100050",
+    "link_unlock_condition_state_id": "achievment_collection_008",
+    "resource_filepath": "style/sticker/style_sticker_2_6",
+    "ui_filepath": "style/icon/icon_sticker_2_6"
+  },
+  {
+    "id": "400007",
+    "style_type": "STYLE_STICKER",
+    "ui_type": "STICKER_2X1",
+    "order": "100060",
+    "link_unlock_condition_state_id": "achievment_collection_009",
+    "resource_filepath": "style/sticker/style_sticker_2_7",
+    "ui_filepath": "style/icon/icon_sticker_2_7"
+  }
+]

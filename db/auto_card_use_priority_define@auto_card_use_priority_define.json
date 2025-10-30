@@ -1,0 +1,14 @@
+[
+  {
+    "id": "card_ab_00005",
+    "index_type": "CARD",
+    "use_type": "USE_AP_REMAIN_ONLY",
+    "id_multiple_link": "card_ab_00005"
+  },
+  {
+    "id": "card_ab_00017",
+    "index_type": "CARD",
+    "use_type": "USE_AP_REMAIN_ONLY",
+    "id_multiple_link": "card_ab_00017"
+  }
+]

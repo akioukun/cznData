@@ -1,0 +1,331 @@
+[
+  {
+    "id": "help_tuto_only",
+    "tab": "stage",
+    "name": "help_menu@name@help_001",
+    "link_tutorial_popup_page_group": "tuto_only",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_001",
+    "tab": "stage",
+    "name": "help_menu@name@help_001",
+    "link_tutorial_popup_page_group": "help_001",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_002",
+    "tab": "stage",
+    "name": "help_menu@name@help_002",
+    "link_tutorial_popup_page_group": "help_002",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_4]"
+  },
+  {
+    "id": "help_menu_003",
+    "tab": "stage",
+    "name": "help_menu@name@help_003",
+    "link_tutorial_popup_page_group": "help_003",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_4]"
+  },
+  {
+    "id": "help_menu_004",
+    "tab": "stage",
+    "name": "help_menu@name@help_004",
+    "link_tutorial_popup_page_group": "help_004",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_4]"
+  },
+  {
+    "id": "help_menu_005",
+    "tab": "stage",
+    "name": "help_menu@name@help_005",
+    "link_tutorial_popup_page_group": "help_005",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_006",
+    "tab": "stage",
+    "name": "help_menu@name@help_006",
+    "link_tutorial_popup_page_group": "help_006",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_4]"
+  },
+  {
+    "id": "help_menu_007",
+    "tab": "stage",
+    "name": "help_menu@name@help_007",
+    "link_tutorial_popup_page_group": "help_007",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_008",
+    "tab": "stage",
+    "name": "help_menu@name@help_008",
+    "link_tutorial_popup_page_group": "help_008",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_009",
+    "tab": "stage",
+    "name": "help_menu@name@help_009",
+    "link_tutorial_popup_page_group": "help_009",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_010",
+    "tab": "stage",
+    "name": "help_menu@name@help_010",
+    "link_tutorial_popup_page_group": "help_010",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_4]"
+  },
+  {
+    "id": "help_menu_011",
+    "tab": "stage",
+    "name": "help_menu@name@help_011",
+    "link_tutorial_popup_page_group": "help_011",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_012",
+    "tab": "stage",
+    "name": "help_menu@name@help_012",
+    "link_tutorial_popup_page_group": "help_012",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_013",
+    "tab": "stage",
+    "name": "help_menu@name@help_013",
+    "link_tutorial_popup_page_group": "help_013",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_4]"
+  },
+  {
+    "id": "help_menu_014",
+    "tab": "stage",
+    "name": "help_menu@name@help_014",
+    "link_tutorial_popup_page_group": "help_014",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_015",
+    "tab": "stage",
+    "name": "help_menu@name@help_015",
+    "link_tutorial_popup_page_group": "help_015",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_2]"
+  },
+  {
+    "id": "help_menu_016",
+    "tab": "stage",
+    "name": "help_menu@name@help_016",
+    "link_tutorial_popup_page_group": "help_016",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_017",
+    "tab": "stage",
+    "name": "help_menu@name@help_017",
+    "link_tutorial_popup_page_group": "help_017",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_018",
+    "tab": "stage",
+    "name": "help_menu@name@help_018",
+    "link_tutorial_popup_page_group": "help_018",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_2]"
+  },
+  {
+    "id": "help_menu_019",
+    "tab": "stage",
+    "name": "help_menu@name@help_019",
+    "link_tutorial_popup_page_group": "help_019",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_020",
+    "tab": "stage",
+    "name": "help_menu@name@help_020",
+    "link_tutorial_popup_page_group": "help_020",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_021",
+    "tab": "stage",
+    "name": "help_menu@name@help_021",
+    "link_tutorial_popup_page_group": "help_021",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_022",
+    "tab": "stage",
+    "name": "help_menu@name@help_022",
+    "link_tutorial_popup_page_group": "help_022",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_023",
+    "tab": "stage",
+    "name": "help_menu@name@help_023",
+    "link_tutorial_popup_page_group": "help_023",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_024",
+    "tab": "stage",
+    "name": "help_menu@name@help_024",
+    "link_tutorial_popup_page_group": "help_024",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_025",
+    "tab": "stage",
+    "name": "help_menu@name@help_025",
+    "link_tutorial_popup_page_group": "help_025",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_026",
+    "tab": "stage",
+    "name": "help_menu@name@help_026",
+    "link_tutorial_popup_page_group": "help_026",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_4]"
+  },
+  {
+    "id": "help_menu_027",
+    "tab": "stage",
+    "name": "help_menu@name@help_027",
+    "link_tutorial_popup_page_group": "help_027",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_4]"
+  },
+  {
+    "id": "help_menu_028",
+    "tab": "stage",
+    "name": "help_menu@name@help_028",
+    "link_tutorial_popup_page_group": "help_028",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_4]"
+  },
+  {
+    "id": "help_menu_029",
+    "tab": "stage",
+    "name": "help_menu@name@help_029",
+    "link_tutorial_popup_page_group": "help_029",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_030",
+    "tab": "stage",
+    "name": "help_menu@name@help_030",
+    "link_tutorial_popup_page_group": "help_030",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_4]"
+  },
+  {
+    "id": "help_menu_031",
+    "tab": "stage",
+    "name": "help_menu@name@help_031",
+    "link_tutorial_popup_page_group": "help_031",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_1]"
+  },
+  {
+    "id": "help_menu_032",
+    "tab": "stage",
+    "name": "help_menu@name@help_032",
+    "link_tutorial_popup_page_group": "help_032",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_033",
+    "tab": "stage",
+    "name": "help_menu@name@help_033",
+    "link_tutorial_popup_page_group": "help_033",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_034",
+    "tab": "stage",
+    "name": "help_menu@name@help_034",
+    "link_tutorial_popup_page_group": "help_034",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_035",
+    "tab": "stage",
+    "name": "help_menu@name@help_035",
+    "link_tutorial_popup_page_group": "help_035",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_4]"
+  },
+  {
+    "id": "help_menu_036",
+    "tab": "stage",
+    "name": "help_menu@name@help_036",
+    "link_tutorial_popup_page_group": "help_036",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_4]"
+  },
+  {
+    "id": "help_menu_037",
+    "tab": "stage",
+    "name": "help_menu@name@help_037",
+    "link_tutorial_popup_page_group": "help_037",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_038",
+    "tab": "stage",
+    "name": "help_menu@name@help_038",
+    "link_tutorial_popup_page_group": "help_038",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_039",
+    "tab": "stage",
+    "name": "help_menu@name@help_039",
+    "link_tutorial_popup_page_group": "help_039",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_4]"
+  },
+  {
+    "id": "help_menu_040",
+    "tab": "stage",
+    "name": "help_menu@name@help_040",
+    "link_tutorial_popup_page_group": "help_040",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_4]"
+  },
+  {
+    "id": "help_menu_041",
+    "tab": "stage",
+    "name": "help_menu@name@help_041",
+    "link_tutorial_popup_page_group": "help_041",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "help_menu_042",
+    "tab": "stage",
+    "name": "help_menu@name@help_042",
+    "link_tutorial_popup_page_group": "help_042",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_4]"
+  },
+  {
+    "id": "help_menu_043",
+    "tab": "stage",
+    "name": "help_menu@name@help_043",
+    "link_tutorial_popup_page_group": "help_043",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_4]"
+  },
+  {
+    "id": "help_menu_044",
+    "tab": "stage",
+    "name": "help_menu@name@help_044",
+    "link_tutorial_popup_page_group": "help_044",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_4]"
+  },
+  {
+    "id": "help_menu_045",
+    "tab": "stage",
+    "name": "help_menu@name@help_045",
+    "link_tutorial_popup_page_group": "help_045",
+    "link_unlock_condition_state_id": "[unlock_story_node_01_01_4]"
+  },
+  {
+    "id": "help_menu_046",
+    "tab": "stage",
+    "name": "help_menu@name@help_046",
+    "link_tutorial_popup_page_group": "help_046",
+    "link_unlock_condition_state_id": "[]"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "1",
+    "type": "SPOT_TYPE_SAFETY",
+    "ratio": "100",
+    "bonus_target_type": "SAFETY_SPOT_ABILITY_REST",
+    "bonus_description": "safety_spot_define@desc@1",
+    "merchant_link_merchant_id": "mer_pub_safety"
+  }
+]

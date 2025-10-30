@@ -1,0 +1,1822 @@
+[
+  {
+    "id": "1010001",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010001",
+    "group": "earth_diallos_1"
+  },
+  {
+    "id": "1010002",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010002",
+    "group": "earth_diallos_1"
+  },
+  {
+    "id": "1010003",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010003",
+    "group": "earth_diallos_1"
+  },
+  {
+    "id": "1010004",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010004",
+    "group": "none"
+  },
+  {
+    "id": "1010005",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010005",
+    "group": "earth_nihilum_1"
+  },
+  {
+    "id": "1010006",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010006",
+    "group": "earth_nihilum_1"
+  },
+  {
+    "id": "1010007",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010007",
+    "group": "earth_nihilum_1"
+  },
+  {
+    "id": "1010008",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010008",
+    "group": "none"
+  },
+  {
+    "id": "1010009",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010009",
+    "group": "earth_secred_1"
+  },
+  {
+    "id": "1010010",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010010",
+    "group": "earth_secred_1"
+  },
+  {
+    "id": "1010011",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010011",
+    "group": "earth_secred_1"
+  },
+  {
+    "id": "1010012",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010012",
+    "group": "none"
+  },
+  {
+    "id": "1010013",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010013",
+    "group": "earth_invader_1"
+  },
+  {
+    "id": "1010014",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010014",
+    "group": "earth_invader_1"
+  },
+  {
+    "id": "1010015",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010015",
+    "group": "earth_invader_1"
+  },
+  {
+    "id": "1010016",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010016",
+    "group": "none"
+  },
+  {
+    "id": "1010017",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010017",
+    "group": "earth_chaos_religion_1"
+  },
+  {
+    "id": "1010018",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010018",
+    "group": "earth_chaos_religion_1"
+  },
+  {
+    "id": "1010019",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010019",
+    "group": "earth_chaos_religion_1"
+  },
+  {
+    "id": "1010020",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010020",
+    "group": "earth_chaos_religion_1"
+  },
+  {
+    "id": "1020001",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020001",
+    "group": "spaitz_diallos_1"
+  },
+  {
+    "id": "1020002",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020002",
+    "group": "spaitz_diallos_1"
+  },
+  {
+    "id": "1020003",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020003",
+    "group": "spaitz_diallos_1"
+  },
+  {
+    "id": "1020004",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020004",
+    "group": "none"
+  },
+  {
+    "id": "1020005",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020005",
+    "group": "spaitz_nihilum_1"
+  },
+  {
+    "id": "1020006",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020006",
+    "group": "spaitz_nihilum_1"
+  },
+  {
+    "id": "1020007",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020007",
+    "group": "spaitz_nihilum_1"
+  },
+  {
+    "id": "1020008",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020008",
+    "group": "none"
+  },
+  {
+    "id": "1020009",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020009",
+    "group": "spaitz_secred_1"
+  },
+  {
+    "id": "1020010",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020010",
+    "group": "spaitz_secred_1"
+  },
+  {
+    "id": "1020011",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020011",
+    "group": "spaitz_secred_1"
+  },
+  {
+    "id": "1020012",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020012",
+    "group": "none"
+  },
+  {
+    "id": "1020013",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020013",
+    "group": "spaitz_invader_1"
+  },
+  {
+    "id": "1020014",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020014",
+    "group": "spaitz_invader_1"
+  },
+  {
+    "id": "1020015",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020015",
+    "group": "spaitz_invader_1"
+  },
+  {
+    "id": "1020016",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020016",
+    "group": "none"
+  },
+  {
+    "id": "1020017",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020017",
+    "group": "spaitz_chaos_religion_1"
+  },
+  {
+    "id": "1020018",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020018",
+    "group": "spaitz_chaos_religion_1"
+  },
+  {
+    "id": "1020019",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020019",
+    "group": "spaitz_chaos_religion_1"
+  },
+  {
+    "id": "1020020",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020020",
+    "group": "spaitz_chaos_religion_1"
+  },
+  {
+    "id": "1030001",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030001",
+    "group": "laino_diallos_1"
+  },
+  {
+    "id": "1030002",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030002",
+    "group": "laino_diallos_1"
+  },
+  {
+    "id": "1030003",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030003",
+    "group": "laino_diallos_1"
+  },
+  {
+    "id": "1030004",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030004",
+    "group": "none"
+  },
+  {
+    "id": "1030005",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030005",
+    "group": "laino_nihilum_1"
+  },
+  {
+    "id": "1030006",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030006",
+    "group": "laino_nihilum_1"
+  },
+  {
+    "id": "1030007",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030007",
+    "group": "laino_nihilum_1"
+  },
+  {
+    "id": "1030008",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030008",
+    "group": "none"
+  },
+  {
+    "id": "1030009",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030009",
+    "group": "laino_secred_1"
+  },
+  {
+    "id": "1030010",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030010",
+    "group": "laino_secred_1"
+  },
+  {
+    "id": "1030011",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030011",
+    "group": "laino_secred_1"
+  },
+  {
+    "id": "1030012",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030012",
+    "group": "none"
+  },
+  {
+    "id": "1030013",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030013",
+    "group": "laino_invader_1"
+  },
+  {
+    "id": "1030014",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030014",
+    "group": "laino_invader_1"
+  },
+  {
+    "id": "1030015",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030015",
+    "group": "laino_invader_1"
+  },
+  {
+    "id": "1030016",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030016",
+    "group": "none"
+  },
+  {
+    "id": "1030017",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030017",
+    "group": "laino_chaos_religion_1"
+  },
+  {
+    "id": "1030018",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030018",
+    "group": "laino_chaos_religion_1"
+  },
+  {
+    "id": "1030019",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030019",
+    "group": "laino_chaos_religion_1"
+  },
+  {
+    "id": "1030020",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030020",
+    "group": "laino_chaos_religion_1"
+  },
+  {
+    "id": "1040001",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040001",
+    "group": "delta_diallos_1"
+  },
+  {
+    "id": "1040002",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040002",
+    "group": "delta_diallos_1"
+  },
+  {
+    "id": "1040003",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040003",
+    "group": "delta_diallos_1"
+  },
+  {
+    "id": "1040004",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040004",
+    "group": "none"
+  },
+  {
+    "id": "1040005",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040005",
+    "group": "delta_nihilum_1"
+  },
+  {
+    "id": "1040006",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040006",
+    "group": "delta_nihilum_1"
+  },
+  {
+    "id": "1040007",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040007",
+    "group": "delta_nihilum_1"
+  },
+  {
+    "id": "1040008",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040008",
+    "group": "none"
+  },
+  {
+    "id": "1040009",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040009",
+    "group": "delta_secred_1"
+  },
+  {
+    "id": "1040010",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040010",
+    "group": "delta_secred_1"
+  },
+  {
+    "id": "1040011",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040011",
+    "group": "delta_secred_1"
+  },
+  {
+    "id": "1040012",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040012",
+    "group": "none"
+  },
+  {
+    "id": "1040013",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040013",
+    "group": "delta_invader_1"
+  },
+  {
+    "id": "1040014",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040014",
+    "group": "delta_invader_1"
+  },
+  {
+    "id": "1040015",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040015",
+    "group": "delta_invader_1"
+  },
+  {
+    "id": "1040016",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040016",
+    "group": "none"
+  },
+  {
+    "id": "1040017",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040017",
+    "group": "delta_chaos_religion_1"
+  },
+  {
+    "id": "1040018",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040018",
+    "group": "delta_chaos_religion_1"
+  },
+  {
+    "id": "1040019",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040019",
+    "group": "delta_chaos_religion_1"
+  },
+  {
+    "id": "1040020",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040020",
+    "group": "delta_chaos_religion_1"
+  },
+  {
+    "id": "2010001",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010001",
+    "group": "earth_diallos_0"
+  },
+  {
+    "id": "2010002",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010002",
+    "group": "earth_diallos_0"
+  },
+  {
+    "id": "2010003",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010003",
+    "group": "earth_diallos_0"
+  },
+  {
+    "id": "2010004",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010004",
+    "group": "none"
+  },
+  {
+    "id": "2010005",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010005",
+    "group": "earth_nihilum_0"
+  },
+  {
+    "id": "2010006",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010006",
+    "group": "earth_nihilum_0"
+  },
+  {
+    "id": "2010007",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010007",
+    "group": "earth_nihilum_0"
+  },
+  {
+    "id": "2010008",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010008",
+    "group": "none"
+  },
+  {
+    "id": "2010009",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010009",
+    "group": "earth_secred_0"
+  },
+  {
+    "id": "2010010",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010010",
+    "group": "earth_secred_0"
+  },
+  {
+    "id": "2010011",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010011",
+    "group": "earth_secred_0"
+  },
+  {
+    "id": "2010012",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010012",
+    "group": "none"
+  },
+  {
+    "id": "2010013",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010013",
+    "group": "earth_invader_0"
+  },
+  {
+    "id": "2010014",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010014",
+    "group": "earth_invader_0"
+  },
+  {
+    "id": "2010015",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010015",
+    "group": "earth_invader_0"
+  },
+  {
+    "id": "2010016",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010016",
+    "group": "none"
+  },
+  {
+    "id": "2010017",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010017",
+    "group": "earth_chaos_religion_0"
+  },
+  {
+    "id": "2010018",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010018",
+    "group": "earth_chaos_religion_0"
+  },
+  {
+    "id": "2010019",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010019",
+    "group": "earth_chaos_religion_0"
+  },
+  {
+    "id": "2010020",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010020",
+    "group": "earth_chaos_religion_0"
+  },
+  {
+    "id": "2020001",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020001",
+    "group": "spaitz_diallos_0"
+  },
+  {
+    "id": "2020002",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020002",
+    "group": "spaitz_diallos_0"
+  },
+  {
+    "id": "2020003",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020003",
+    "group": "spaitz_diallos_0"
+  },
+  {
+    "id": "2020004",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020004",
+    "group": "none"
+  },
+  {
+    "id": "2020005",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020005",
+    "group": "spaitz_nihilum_0"
+  },
+  {
+    "id": "2020006",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020006",
+    "group": "spaitz_nihilum_0"
+  },
+  {
+    "id": "2020007",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020007",
+    "group": "spaitz_nihilum_0"
+  },
+  {
+    "id": "2020008",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020008",
+    "group": "none"
+  },
+  {
+    "id": "2020009",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020009",
+    "group": "spaitz_secred_0"
+  },
+  {
+    "id": "2020010",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020010",
+    "group": "spaitz_secred_0"
+  },
+  {
+    "id": "2020011",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020011",
+    "group": "spaitz_secred_0"
+  },
+  {
+    "id": "2020012",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020012",
+    "group": "none"
+  },
+  {
+    "id": "2020013",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020013",
+    "group": "spaitz_invader_0"
+  },
+  {
+    "id": "2020014",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020014",
+    "group": "spaitz_invader_0"
+  },
+  {
+    "id": "2020015",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020015",
+    "group": "spaitz_invader_0"
+  },
+  {
+    "id": "2020016",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020016",
+    "group": "none"
+  },
+  {
+    "id": "2020017",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020017",
+    "group": "spaitz_chaos_religion_0"
+  },
+  {
+    "id": "2020018",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020018",
+    "group": "spaitz_chaos_religion_0"
+  },
+  {
+    "id": "2020019",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020019",
+    "group": "spaitz_chaos_religion_0"
+  },
+  {
+    "id": "2020020",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020020",
+    "group": "spaitz_chaos_religion_0"
+  },
+  {
+    "id": "2030001",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030001",
+    "group": "laino_diallos_0"
+  },
+  {
+    "id": "2030002",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030002",
+    "group": "laino_diallos_0"
+  },
+  {
+    "id": "2030003",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030003",
+    "group": "laino_diallos_0"
+  },
+  {
+    "id": "2030004",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030004",
+    "group": "none"
+  },
+  {
+    "id": "2030005",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030005",
+    "group": "laino_nihilum_0"
+  },
+  {
+    "id": "2030006",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030006",
+    "group": "laino_nihilum_0"
+  },
+  {
+    "id": "2030007",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030007",
+    "group": "laino_nihilum_0"
+  },
+  {
+    "id": "2030008",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030008",
+    "group": "none"
+  },
+  {
+    "id": "2030009",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030009",
+    "group": "laino_secred_0"
+  },
+  {
+    "id": "2030010",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030010",
+    "group": "laino_secred_0"
+  },
+  {
+    "id": "2030011",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030011",
+    "group": "laino_secred_0"
+  },
+  {
+    "id": "2030012",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030012",
+    "group": "none"
+  },
+  {
+    "id": "2030013",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030013",
+    "group": "laino_invader_0"
+  },
+  {
+    "id": "2030014",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030014",
+    "group": "laino_invader_0"
+  },
+  {
+    "id": "2030015",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030015",
+    "group": "laino_invader_0"
+  },
+  {
+    "id": "2030016",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030016",
+    "group": "none"
+  },
+  {
+    "id": "2030017",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030017",
+    "group": "laino_chaos_religion_0"
+  },
+  {
+    "id": "2030018",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030018",
+    "group": "laino_chaos_religion_0"
+  },
+  {
+    "id": "2030019",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030019",
+    "group": "laino_chaos_religion_0"
+  },
+  {
+    "id": "2030020",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030020",
+    "group": "laino_chaos_religion_0"
+  },
+  {
+    "id": "2040001",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040001",
+    "group": "delta_diallos_0"
+  },
+  {
+    "id": "2040002",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040002",
+    "group": "delta_diallos_0"
+  },
+  {
+    "id": "2040003",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040003",
+    "group": "delta_diallos_0"
+  },
+  {
+    "id": "2040004",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040004",
+    "group": "none"
+  },
+  {
+    "id": "2040005",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040005",
+    "group": "delta_nihilum_0"
+  },
+  {
+    "id": "2040006",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040006",
+    "group": "delta_nihilum_0"
+  },
+  {
+    "id": "2040007",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040007",
+    "group": "delta_nihilum_0"
+  },
+  {
+    "id": "2040008",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040008",
+    "group": "none"
+  },
+  {
+    "id": "2040009",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040009",
+    "group": "delta_secred_0"
+  },
+  {
+    "id": "2040010",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040010",
+    "group": "delta_secred_0"
+  },
+  {
+    "id": "2040011",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040011",
+    "group": "delta_secred_0"
+  },
+  {
+    "id": "2040012",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040012",
+    "group": "none"
+  },
+  {
+    "id": "2040013",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040013",
+    "group": "delta_invader_0"
+  },
+  {
+    "id": "2040014",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040014",
+    "group": "delta_invader_0"
+  },
+  {
+    "id": "2040015",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040015",
+    "group": "delta_invader_0"
+  },
+  {
+    "id": "2040016",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040016",
+    "group": "none"
+  },
+  {
+    "id": "2040017",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040017",
+    "group": "delta_chaos_religion_0"
+  },
+  {
+    "id": "2040018",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040018",
+    "group": "delta_chaos_religion_0"
+  },
+  {
+    "id": "2040019",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040019",
+    "group": "delta_chaos_religion_0"
+  },
+  {
+    "id": "2040020",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040020",
+    "group": "delta_chaos_religion_0"
+  },
+  {
+    "id": "earth_nihilum_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010001",
+    "group": "none"
+  },
+  {
+    "id": "earth_nihilum_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010002",
+    "group": "none"
+  },
+  {
+    "id": "earth_nihilum_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010003",
+    "group": "none"
+  },
+  {
+    "id": "earth_nihilum_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010004",
+    "group": "none"
+  },
+  {
+    "id": "earth_nihilum_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010005",
+    "group": "none"
+  },
+  {
+    "id": "earth_diallos_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010006",
+    "group": "none"
+  },
+  {
+    "id": "earth_diallos_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010007",
+    "group": "none"
+  },
+  {
+    "id": "earth_diallos_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010008",
+    "group": "none"
+  },
+  {
+    "id": "earth_diallos_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010009",
+    "group": "none"
+  },
+  {
+    "id": "earth_diallos_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010010",
+    "group": "none"
+  },
+  {
+    "id": "earth_chaos_religion_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010011",
+    "group": "none"
+  },
+  {
+    "id": "earth_chaos_religion_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010012",
+    "group": "none"
+  },
+  {
+    "id": "earth_chaos_religion_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010013",
+    "group": "none"
+  },
+  {
+    "id": "earth_chaos_religion_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010014",
+    "group": "none"
+  },
+  {
+    "id": "earth_chaos_religion_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010015",
+    "group": "none"
+  },
+  {
+    "id": "earth_secred_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010016",
+    "group": "none"
+  },
+  {
+    "id": "earth_secred_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010017",
+    "group": "none"
+  },
+  {
+    "id": "earth_secred_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010018",
+    "group": "none"
+  },
+  {
+    "id": "earth_secred_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010019",
+    "group": "none"
+  },
+  {
+    "id": "earth_secred_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1010020",
+    "group": "none"
+  },
+  {
+    "id": "earth_invader_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020001",
+    "group": "none"
+  },
+  {
+    "id": "earth_invader_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020002",
+    "group": "none"
+  },
+  {
+    "id": "earth_invader_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020003",
+    "group": "none"
+  },
+  {
+    "id": "earth_invader_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020004",
+    "group": "none"
+  },
+  {
+    "id": "earth_invader_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020005",
+    "group": "none"
+  },
+  {
+    "id": "laino_nihilum_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020006",
+    "group": "none"
+  },
+  {
+    "id": "laino_nihilum_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020007",
+    "group": "none"
+  },
+  {
+    "id": "laino_nihilum_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020008",
+    "group": "none"
+  },
+  {
+    "id": "laino_nihilum_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020009",
+    "group": "none"
+  },
+  {
+    "id": "laino_nihilum_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020010",
+    "group": "none"
+  },
+  {
+    "id": "laino_diallos_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020011",
+    "group": "none"
+  },
+  {
+    "id": "laino_diallos_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020012",
+    "group": "none"
+  },
+  {
+    "id": "laino_diallos_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020013",
+    "group": "none"
+  },
+  {
+    "id": "laino_diallos_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020014",
+    "group": "none"
+  },
+  {
+    "id": "laino_diallos_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020015",
+    "group": "none"
+  },
+  {
+    "id": "laino_chaos_religion_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020016",
+    "group": "none"
+  },
+  {
+    "id": "laino_chaos_religion_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020017",
+    "group": "none"
+  },
+  {
+    "id": "laino_chaos_religion_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020018",
+    "group": "none"
+  },
+  {
+    "id": "laino_chaos_religion_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020019",
+    "group": "none"
+  },
+  {
+    "id": "laino_chaos_religion_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1020020",
+    "group": "none"
+  },
+  {
+    "id": "laino_secred_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030001",
+    "group": "none"
+  },
+  {
+    "id": "laino_secred_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030002",
+    "group": "none"
+  },
+  {
+    "id": "laino_secred_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030003",
+    "group": "none"
+  },
+  {
+    "id": "laino_secred_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030004",
+    "group": "none"
+  },
+  {
+    "id": "laino_secred_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030005",
+    "group": "none"
+  },
+  {
+    "id": "laino_invader_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030006",
+    "group": "none"
+  },
+  {
+    "id": "laino_invader_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030007",
+    "group": "none"
+  },
+  {
+    "id": "laino_invader_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030008",
+    "group": "none"
+  },
+  {
+    "id": "laino_invader_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030009",
+    "group": "none"
+  },
+  {
+    "id": "laino_invader_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030010",
+    "group": "none"
+  },
+  {
+    "id": "delta_nihilum_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030011",
+    "group": "none"
+  },
+  {
+    "id": "delta_nihilum_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030012",
+    "group": "none"
+  },
+  {
+    "id": "delta_nihilum_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030013",
+    "group": "none"
+  },
+  {
+    "id": "delta_nihilum_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030014",
+    "group": "none"
+  },
+  {
+    "id": "delta_nihilum_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030015",
+    "group": "none"
+  },
+  {
+    "id": "delta_diallos_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030016",
+    "group": "none"
+  },
+  {
+    "id": "delta_diallos_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030017",
+    "group": "none"
+  },
+  {
+    "id": "delta_diallos_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030018",
+    "group": "none"
+  },
+  {
+    "id": "delta_diallos_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030019",
+    "group": "none"
+  },
+  {
+    "id": "delta_diallos_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1030020",
+    "group": "none"
+  },
+  {
+    "id": "delta_chaos_religion_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040001",
+    "group": "none"
+  },
+  {
+    "id": "delta_chaos_religion_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040002",
+    "group": "none"
+  },
+  {
+    "id": "delta_chaos_religion_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040003",
+    "group": "none"
+  },
+  {
+    "id": "delta_chaos_religion_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040004",
+    "group": "none"
+  },
+  {
+    "id": "delta_chaos_religion_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040005",
+    "group": "none"
+  },
+  {
+    "id": "delta_secred_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040006",
+    "group": "none"
+  },
+  {
+    "id": "delta_secred_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040007",
+    "group": "none"
+  },
+  {
+    "id": "delta_secred_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040008",
+    "group": "none"
+  },
+  {
+    "id": "delta_secred_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040009",
+    "group": "none"
+  },
+  {
+    "id": "delta_secred_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040010",
+    "group": "none"
+  },
+  {
+    "id": "delta_invader_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040011",
+    "group": "none"
+  },
+  {
+    "id": "delta_invader_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040012",
+    "group": "none"
+  },
+  {
+    "id": "delta_invader_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040013",
+    "group": "none"
+  },
+  {
+    "id": "delta_invader_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040014",
+    "group": "none"
+  },
+  {
+    "id": "delta_invader_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040015",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_nihilum_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040016",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_nihilum_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040017",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_nihilum_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040018",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_nihilum_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040019",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_nihilum_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040020",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_diallos_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040021",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_diallos_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040022",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_diallos_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040023",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_diallos_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040024",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_diallos_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040025",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_chaos_religion_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040026",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_chaos_religion_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040027",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_chaos_religion_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040028",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_chaos_religion_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040029",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_chaos_religion_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040030",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_secred_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040031",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_secred_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040032",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_secred_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040033",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_secred_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040034",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_secred_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040035",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_invader_01",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040036",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_invader_02",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040037",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_invader_03",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040038",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_invader_04",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040039",
+    "group": "none"
+  },
+  {
+    "id": "spaitz_invader_05",
+    "no_use": "NO",
+    "stage_type": "STAGE_TYPE_NORMAL",
+    "link_stage_component_id": "1040040",
+    "group": "none"
+  }
+]

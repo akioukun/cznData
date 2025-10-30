@@ -1,0 +1,102 @@
+[
+  {
+    "id": "shop_subscription",
+    "is_outgame": "YES",
+    "category_ui_type": "SUBSCRIPTION",
+    "main_category_name": "shop_category@category_title@shop_subscription",
+    "icon": "NONE",
+    "resource_bg": "NONE",
+    "link_top_menu_id": "none",
+    "sort": "1"
+  },
+  {
+    "id": "shop_package_event",
+    "is_outgame": "YES",
+    "category_ui_type": "GRID_2",
+    "main_category_name": "shop_category@category_title@shop_package_event",
+    "icon": "NONE",
+    "resource_bg": "NONE",
+    "link_top_menu_id": "p_shop_crystal",
+    "sort": "2"
+  },
+  {
+    "id": "shop_package",
+    "is_outgame": "YES",
+    "category_ui_type": "GRID_2",
+    "main_category_name": "shop_category@category_title@shop_package",
+    "icon": "NONE",
+    "resource_bg": "NONE",
+    "link_top_menu_id": "p_shop_crystal",
+    "sort": "3"
+  },
+  {
+    "id": "shop_gacha_dup",
+    "is_outgame": "YES",
+    "category_ui_type": "GRID_4",
+    "main_category_name": "shop_category@category_title@shop_gacha_dup",
+    "icon": "NONE",
+    "resource_bg": "NONE",
+    "link_top_menu_id": "none",
+    "sort": "4"
+  },
+  {
+    "id": "shop_hyperspace",
+    "is_outgame": "YES",
+    "category_ui_type": "GRID_3",
+    "main_category_name": "shop_category@category_title@shop_hyperspace",
+    "icon": "NONE",
+    "resource_bg": "NONE",
+    "link_top_menu_id": "p_shop_hyperspace",
+    "sort": "5"
+  },
+  {
+    "id": "shop_exchange_product",
+    "is_outgame": "YES",
+    "category_ui_type": "GRID_5",
+    "main_category_name": "shop_category@category_title@shop_exchange_product",
+    "icon": "NONE",
+    "resource_bg": "NONE",
+    "link_top_menu_id": "none",
+    "sort": "6"
+  },
+  {
+    "id": "shop_crystal",
+    "is_outgame": "YES",
+    "category_ui_type": "GRID_3",
+    "main_category_name": "shop_category@category_title@shop_crystal",
+    "icon": "NONE",
+    "resource_bg": "NONE",
+    "link_top_menu_id": "p_shop_crystal",
+    "sort": "7"
+  },
+  {
+    "id": "shop_disaster",
+    "is_outgame": "NO",
+    "category_ui_type": "GRID_3",
+    "main_category_name": "shop_category@category_title@shop_crystal",
+    "icon": "NONE",
+    "resource_bg": "NONE",
+    "link_top_menu_id": "page_disaster_shop",
+    "sort": "8"
+  },
+  {
+    "id": "shop_town",
+    "is_outgame": "NO",
+    "category_ui_type": "GRID_3",
+    "main_category_name": "shop_category@category_title@shop_crystal",
+    "icon": "NONE",
+    "resource_bg": "NONE",
+    "link_top_menu_id": "page_town_shop",
+    "sort": "9"
+  },
+  {
+    "id": "shop_seasonpass",
+    "is_outgame": "NO",
+    "category_ui_type": "GRID_3",
+    "main_category_name": "shop_category@category_title@shop_crystal",
+    "icon": "NONE",
+    "resource_bg": "NONE",
+    "link_top_menu_id": "p_shop_crystal",
+    "sort": "10"
+  }
+]

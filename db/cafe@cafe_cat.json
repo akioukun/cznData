@@ -1,0 +1,54 @@
+[
+  {
+    "id": "cafe_cat_1",
+    "cat_name": "ui_facilities_cafe_cat_name_1",
+    "feet_desc": "ui_facilities_cafe_cat_desc_1",
+    "model": "30067",
+    "resource_name": "cat_korean_short",
+    "heart_desc": "[cat_heart_desc_cafe_cat_1_101,cat_heart_desc_cafe_cat_1_102,cat_heart_desc_cafe_cat_1_103]",
+    "appearance": "100",
+    "width": "78",
+    "height": "158",
+    "offset_x": "0",
+    "offset_y": "117"
+  },
+  {
+    "id": "cafe_cat_2",
+    "cat_name": "ui_facilities_cafe_cat_name_2",
+    "feet_desc": "ui_facilities_cafe_cat_desc_2",
+    "model": "30065",
+    "resource_name": "cat_rag_doll",
+    "heart_desc": "[cat_heart_desc_cafe_cat_1_201,cat_heart_desc_cafe_cat_1_202,cat_heart_desc_cafe_cat_1_203]",
+    "appearance": "100",
+    "width": "130",
+    "height": "110",
+    "offset_x": "0",
+    "offset_y": "74"
+  },
+  {
+    "id": "cafe_cat_3",
+    "cat_name": "ui_facilities_cafe_cat_name_3",
+    "feet_desc": "ui_facilities_cafe_cat_desc_3",
+    "model": "30066",
+    "resource_name": "cat_siamese",
+    "heart_desc": "[cat_heart_desc_cafe_cat_1_301,cat_heart_desc_cafe_cat_1_302,cat_heart_desc_cafe_cat_1_303]",
+    "appearance": "100",
+    "width": "110",
+    "height": "126",
+    "offset_x": "0",
+    "offset_y": "90"
+  },
+  {
+    "id": "cafe_cat_4",
+    "cat_name": "ui_facilities_cafe_cat_name_4",
+    "feet_desc": "ui_facilities_cafe_cat_desc_4",
+    "model": "30068",
+    "resource_name": "cat_black",
+    "heart_desc": "[cat_heart_desc_cafe_cat_1_401,cat_heart_desc_cafe_cat_1_402,cat_heart_desc_cafe_cat_1_403]",
+    "appearance": "20",
+    "width": "110",
+    "height": "126",
+    "offset_x": "0",
+    "offset_y": "90"
+  }
+]

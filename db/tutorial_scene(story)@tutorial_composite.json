@@ -1,0 +1,72 @@
+[
+  {
+    "id": "cine_sty_0001_1_1",
+    "group": "cine_sty_0001_1",
+    "component_style": "STORY",
+    "component_multiple_link": "main_part1_ch01p1_01",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "cine_sty_trc_1062_1_1_1",
+    "group": "cine_sty_trc_1062_1_1",
+    "component_style": "STORY",
+    "component_multiple_link": "trauma_1062_ch0401_07",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "cine_ms_1_0_2_01_2_1",
+    "group": "cine_ms_1_0_2_01_2",
+    "component_style": "STORY",
+    "component_multiple_link": "main_part1_ch01p02_10_1",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "cine_ms_1_1_2_02_1_1",
+    "group": "cine_ms_1_1_2_02_1",
+    "component_style": "FOCUS",
+    "component_multiple_link": "tsp_tar_battle_00171",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[-100,-100,-50,50]"
+  },
+  {
+    "id": "cine_ms_1_1_2_01_1_1",
+    "group": "cine_ms_1_1_2_01_1",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_015",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "cine_ms_1_1_2_05_3_1",
+    "group": "cine_ms_1_1_2_05_3",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_022",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  },
+  {
+    "id": "cine_ch_ex_02_2_1",
+    "group": "cine_ch_ex_02_2",
+    "component_style": "POPUP_ALARM",
+    "component_multiple_link": "tt_pop_029",
+    "ui_guide": "none",
+    "ui_guide_offset": "[]",
+    "dim_shape_dia": "NO",
+    "margin": "[0,0,0,0]"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "safety_ability_rest",
+    "name": "ability@name@safety_ability_rest",
+    "desc": "ability@desc@safety_ability_rest",
+    "desc_outgame": "ability@desc_outgame@safety_ability_rest",
+    "rarity": "RARITY_RARE",
+    "illust": "img/icon_spot_ability_rest",
+    "usable_link_nb_condition_id": "[]",
+    "link_nb_eff_id": "[nb_etc_0001,nb_etc_0005]"
+  },
+  {
+    "id": "safety_ability_repair",
+    "name": "ability@name@safety_ability_repair",
+    "desc": "ability@desc@safety_ability_repair",
+    "desc_outgame": "ability@desc_outgame@safety_ability_repair",
+    "rarity": "RARITY_RARE",
+    "illust": "img/icon_spot_ability_repair",
+    "usable_link_nb_condition_id": "[]",
+    "link_nb_eff_id": "[nb_etc_0004]"
+  },
+  {
+    "id": "safety_ability_training",
+    "name": "ability@name@safety_ability_training",
+    "desc": "ability@desc@safety_ability_training",
+    "desc_outgame": "ability@desc_outgame@safety_ability_training",
+    "rarity": "RARITY_RARE",
+    "illust": "img/icon_spot_ability_training",
+    "usable_link_nb_condition_id": "[]",
+    "link_nb_eff_id": "[nb_etc_0002]"
+  }
+]

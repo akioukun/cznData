@@ -1,0 +1,566 @@
+[
+  {
+    "id": "pickup_c_1_rateup_ssr_c_1062",
+    "group": "pickup_c_1_rateup_ssr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1062"
+  },
+  {
+    "id": "pickup_c_1_rateup_sr_c_1039",
+    "group": "pickup_c_1_rateup_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1039"
+  },
+  {
+    "id": "pickup_c_1_rateup_sr_c_1040",
+    "group": "pickup_c_1_rateup_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1040"
+  },
+  {
+    "id": "pickup_c_1_sr_c_1003",
+    "group": "pickup_c_1_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1003"
+  },
+  {
+    "id": "pickup_c_1_sr_c_1005",
+    "group": "pickup_c_1_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1005"
+  },
+  {
+    "id": "pickup_c_1_sr_c_1009",
+    "group": "pickup_c_1_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1009"
+  },
+  {
+    "id": "pickup_c_1_sr_c_1017",
+    "group": "pickup_c_1_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1017"
+  },
+  {
+    "id": "pickup_c_1_sr_c_1021",
+    "group": "pickup_c_1_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1021"
+  },
+  {
+    "id": "pickup_c_1_sr_c_1028",
+    "group": "pickup_c_1_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1028"
+  },
+  {
+    "id": "pickup_c_1_sr_c_1049",
+    "group": "pickup_c_1_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1049"
+  },
+  {
+    "id": "pickup_c_1_sr_c_1050",
+    "group": "pickup_c_1_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1050"
+  },
+  {
+    "id": "pickup_c_1_sr_c_1056",
+    "group": "pickup_c_1_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1056"
+  },
+  {
+    "id": "pickup_s_1_rateup_ssr_s_30045",
+    "group": "pickup_s_1_rateup_ssr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "30045"
+  },
+  {
+    "id": "pickup_s_1_rateup_sr_s_20025",
+    "group": "pickup_s_1_rateup_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20025"
+  },
+  {
+    "id": "pickup_s_1_rateup_sr_s_20003",
+    "group": "pickup_s_1_rateup_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20003"
+  },
+  {
+    "id": "pickup_s_1_sr_s_20001",
+    "group": "pickup_s_1_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20001"
+  },
+  {
+    "id": "pickup_s_1_sr_s_20007",
+    "group": "pickup_s_1_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20007"
+  },
+  {
+    "id": "pickup_s_1_sr_s_20024",
+    "group": "pickup_s_1_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20024"
+  },
+  {
+    "id": "pickup_s_1_sr_s_20027",
+    "group": "pickup_s_1_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20027"
+  },
+  {
+    "id": "pickup_s_1_sr_s_20035",
+    "group": "pickup_s_1_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20035"
+  },
+  {
+    "id": "pickup_s_1_sr_s_20036",
+    "group": "pickup_s_1_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20036"
+  },
+  {
+    "id": "pickup_s_1_sr_s_20032",
+    "group": "pickup_s_1_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20032"
+  },
+  {
+    "id": "pickup_s_1_sr_s_20033",
+    "group": "pickup_s_1_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20033"
+  },
+  {
+    "id": "pickup_s_1_sr_s_20011",
+    "group": "pickup_s_1_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20011"
+  },
+  {
+    "id": "general_ssr_c_1004",
+    "group": "general_ssr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1004"
+  },
+  {
+    "id": "general_ssr_c_1008",
+    "group": "general_ssr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1008"
+  },
+  {
+    "id": "general_ssr_c_1010",
+    "group": "general_ssr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1010"
+  },
+  {
+    "id": "general_ssr_c_1018",
+    "group": "general_ssr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1018"
+  },
+  {
+    "id": "general_ssr_c_1024",
+    "group": "general_ssr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1024"
+  },
+  {
+    "id": "general_ssr_c_1027",
+    "group": "general_ssr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1027"
+  },
+  {
+    "id": "general_ssr_c_1033",
+    "group": "general_ssr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1033"
+  },
+  {
+    "id": "general_ssr_c_1041",
+    "group": "general_ssr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1041"
+  },
+  {
+    "id": "general_ssr_c_1043",
+    "group": "general_ssr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1043"
+  },
+  {
+    "id": "general_ssr_c_1064",
+    "group": "general_ssr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1064"
+  },
+  {
+    "id": "general_sr_c_1040",
+    "group": "general_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1040"
+  },
+  {
+    "id": "general_sr_c_1050",
+    "group": "general_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1050"
+  },
+  {
+    "id": "general_sr_c_1056",
+    "group": "general_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1056"
+  },
+  {
+    "id": "general_sr_c_1005",
+    "group": "general_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1005"
+  },
+  {
+    "id": "general_sr_c_1021",
+    "group": "general_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1021"
+  },
+  {
+    "id": "general_sr_c_1028",
+    "group": "general_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1028"
+  },
+  {
+    "id": "general_sr_c_1009",
+    "group": "general_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1009"
+  },
+  {
+    "id": "general_sr_c_1017",
+    "group": "general_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1017"
+  },
+  {
+    "id": "general_sr_c_1039",
+    "group": "general_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1039"
+  },
+  {
+    "id": "general_sr_c_1003",
+    "group": "general_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1003"
+  },
+  {
+    "id": "general_sr_c_1049",
+    "group": "general_sr_c",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "1049"
+  },
+  {
+    "id": "general_ssr_s_20004",
+    "group": "general_ssr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20004"
+  },
+  {
+    "id": "general_ssr_s_20009",
+    "group": "general_ssr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20009"
+  },
+  {
+    "id": "general_ssr_s_20021",
+    "group": "general_ssr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20021"
+  },
+  {
+    "id": "general_ssr_s_20030",
+    "group": "general_ssr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20030"
+  },
+  {
+    "id": "general_ssr_s_20034",
+    "group": "general_ssr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20034"
+  },
+  {
+    "id": "general_ssr_s_20037",
+    "group": "general_ssr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20037"
+  },
+  {
+    "id": "general_ssr_s_20038",
+    "group": "general_ssr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20038"
+  },
+  {
+    "id": "general_ssr_s_30051",
+    "group": "general_ssr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "30051"
+  },
+  {
+    "id": "general_ssr_s_30052",
+    "group": "general_ssr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "30052"
+  },
+  {
+    "id": "general_ssr_s_30054",
+    "group": "general_ssr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "30054"
+  },
+  {
+    "id": "general_sr_s_20001",
+    "group": "general_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20001"
+  },
+  {
+    "id": "general_sr_s_20003",
+    "group": "general_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20003"
+  },
+  {
+    "id": "general_sr_s_20007",
+    "group": "general_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20007"
+  },
+  {
+    "id": "general_sr_s_20024",
+    "group": "general_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20024"
+  },
+  {
+    "id": "general_sr_s_20025",
+    "group": "general_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20025"
+  },
+  {
+    "id": "general_sr_s_20027",
+    "group": "general_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20027"
+  },
+  {
+    "id": "general_sr_s_20035",
+    "group": "general_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20035"
+  },
+  {
+    "id": "general_sr_s_20036",
+    "group": "general_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20036"
+  },
+  {
+    "id": "general_sr_s_20032",
+    "group": "general_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20032"
+  },
+  {
+    "id": "general_sr_s_20033",
+    "group": "general_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20033"
+  },
+  {
+    "id": "general_sr_s_20011",
+    "group": "general_sr_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20011"
+  },
+  {
+    "id": "general_r_s_20010",
+    "group": "general_r_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20010"
+  },
+  {
+    "id": "general_r_s_20012",
+    "group": "general_r_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20012"
+  },
+  {
+    "id": "general_r_s_20013",
+    "group": "general_r_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20013"
+  },
+  {
+    "id": "general_r_s_20015",
+    "group": "general_r_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20015"
+  },
+  {
+    "id": "general_r_s_20016",
+    "group": "general_r_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20016"
+  },
+  {
+    "id": "general_r_s_20026",
+    "group": "general_r_s",
+    "gacha_reward_type": "GACHA_REWARD_CHARACTER",
+    "multiple_link": "20026"
+  },
+  {
+    "id": "card_factor_ssr_5201004",
+    "group": "card_factor_ssr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201004"
+  },
+  {
+    "id": "card_factor_ssr_5201008",
+    "group": "card_factor_ssr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201008"
+  },
+  {
+    "id": "card_factor_ssr_5201010",
+    "group": "card_factor_ssr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201010"
+  },
+  {
+    "id": "card_factor_ssr_5201018",
+    "group": "card_factor_ssr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201018"
+  },
+  {
+    "id": "card_factor_ssr_5201024",
+    "group": "card_factor_ssr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201024"
+  },
+  {
+    "id": "card_factor_ssr_5201027",
+    "group": "card_factor_ssr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201027"
+  },
+  {
+    "id": "card_factor_ssr_5201033",
+    "group": "card_factor_ssr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201033"
+  },
+  {
+    "id": "card_factor_ssr_5201041",
+    "group": "card_factor_ssr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201041"
+  },
+  {
+    "id": "card_factor_ssr_5201043",
+    "group": "card_factor_ssr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201043"
+  },
+  {
+    "id": "card_factor_ssr_5201062",
+    "group": "card_factor_ssr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201062"
+  },
+  {
+    "id": "card_factor_ssr_5201064",
+    "group": "card_factor_ssr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201064"
+  },
+  {
+    "id": "card_factor_sr_5201040",
+    "group": "card_factor_sr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201040"
+  },
+  {
+    "id": "card_factor_sr_5201050",
+    "group": "card_factor_sr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201050"
+  },
+  {
+    "id": "card_factor_sr_5201056",
+    "group": "card_factor_sr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201056"
+  },
+  {
+    "id": "card_factor_sr_5201005",
+    "group": "card_factor_sr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201005"
+  },
+  {
+    "id": "card_factor_sr_5201021",
+    "group": "card_factor_sr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201021"
+  },
+  {
+    "id": "card_factor_sr_5201028",
+    "group": "card_factor_sr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201028"
+  },
+  {
+    "id": "card_factor_sr_5201009",
+    "group": "card_factor_sr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201009"
+  },
+  {
+    "id": "card_factor_sr_5201017",
+    "group": "card_factor_sr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201017"
+  },
+  {
+    "id": "card_factor_sr_5201039",
+    "group": "card_factor_sr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201039"
+  },
+  {
+    "id": "card_factor_sr_5201003",
+    "group": "card_factor_sr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201003"
+  },
+  {
+    "id": "card_factor_sr_5201049",
+    "group": "card_factor_sr",
+    "gacha_reward_type": "GACHA_REWARD_ITEM",
+    "multiple_link": "5201049"
+  }
+]

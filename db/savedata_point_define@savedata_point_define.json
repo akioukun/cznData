@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cd_remove_unique",
+    "value": "2"
+  },
+  {
+    "id": "cd_remove_abnorm_curse",
+    "value": "0"
+  },
+  {
+    "id": "cd_remove_job",
+    "value": "0"
+  },
+  {
+    "id": "cd_remove_revise_by_count",
+    "value": "[0,1,3,5,7]"
+  },
+  {
+    "id": "cd_copy_revise_by_count",
+    "value": "[0,1,3,5,7]"
+  },
+  {
+    "id": "cd_get_job",
+    "value": "2"
+  },
+  {
+    "id": "cd_get_job_r_spark",
+    "value": "1"
+  },
+  {
+    "id": "god_r_spark",
+    "value": "2"
+  },
+  {
+    "id": "cd_get_sort_monster_unique",
+    "value": "8"
+  },
+  {
+    "id": "cd_transform_default_point",
+    "value": "1"
+  }
+]

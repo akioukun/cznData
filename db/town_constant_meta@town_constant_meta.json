@@ -1,0 +1,122 @@
+[
+  {
+    "id": "town_enter_story",
+    "value": "[town_enter_01,town_enter_02,town_enter_03]"
+  },
+  {
+    "id": "town_visit_ticket_max",
+    "value": "3"
+  },
+  {
+    "id": "town_policy_friendship_exp",
+    "value": "10"
+  },
+  {
+    "id": "town_policy_model_stamp",
+    "value": "3000266"
+  },
+  {
+    "id": "town_policy_init",
+    "value": "[common, common, common]"
+  },
+  {
+    "id": "town_tax_admin",
+    "value": "2000004"
+  },
+  {
+    "id": "town_tax_commercial",
+    "value": "2000001"
+  },
+  {
+    "id": "town_tax_resort",
+    "value": "3100001"
+  },
+  {
+    "id": "town_place_lock_init_id",
+    "value": "[place_admin_2,place_admin_3,place_admin_4,place_commercial_2,place_commercial_3,place_commercial_4,place_academy_2,place_academy_3,place_academy_4,place_resort_2,place_resort_3,place_resort_4]"
+  },
+  {
+    "id": "town_tax_academy",
+    "value": "3100021"
+  },
+  {
+    "id": "calamity_indicator_value_min",
+    "value": "25"
+  },
+  {
+    "id": "calamity_indicator_weight",
+    "value": "90"
+  },
+  {
+    "id": "calamity_indicator_weight_s",
+    "value": "85"
+  },
+  {
+    "id": "calamity_indicator_weight_a",
+    "value": "90"
+  },
+  {
+    "id": "calamity_indicator_weight_b",
+    "value": "95"
+  },
+  {
+    "id": "research_ongoing_time",
+    "value": "3"
+  },
+  {
+    "id": "policy_advisor_pickup_prob",
+    "value": "90"
+  },
+  {
+    "id": "policy_default_grade",
+    "value": "[common, rare, legend,unique]"
+  },
+  {
+    "id": "town_shop_category_id",
+    "value": "shop_town"
+  },
+  {
+    "id": "town_shop_speech_key",
+    "value": "speech_town_1071"
+  },
+  {
+    "id": "penalty_value",
+    "value": "20"
+  },
+  {
+    "id": "penalty_happiness",
+    "value": "50"
+  },
+  {
+    "id": "penalty_politics",
+    "value": "10"
+  },
+  {
+    "id": "penalty_tourist",
+    "value": "40"
+  },
+  {
+    "id": "penalty_population",
+    "value": "100"
+  },
+  {
+    "id": "tutorial_project",
+    "value": "[project_1000_01, project_1000_02, project_1000_03]"
+  },
+  {
+    "id": "tutorial_calamity",
+    "value": "calamity_1000"
+  },
+  {
+    "id": "town_indicator_sort",
+    "value": "[happiness,politics,population,tourist]"
+  },
+  {
+    "id": "town_counseling_currency_item",
+    "value": "2000004"
+  },
+  {
+    "id": "town_counseling_currency_cost",
+    "value": "30"
+  }
+]

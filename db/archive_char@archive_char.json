@@ -1,0 +1,86 @@
+[
+  {
+    "id": "1",
+    "link_faction_id": "terrascion",
+    "list_1_link_sub_faction_id": "terrascion_sub_1",
+    "list_2_link_sub_faction_id": "terrascion_sub_2",
+    "list_3_link_sub_faction_id": "terrascion_sub_3",
+    "list_4_link_sub_faction_id": "terrascion_sub_4",
+    "list_5_link_sub_faction_id": "terrascion_sub_5",
+    "list_6_link_sub_faction_id": "terrascion_sub_none",
+    "list_7_link_sub_faction_id": "none",
+    "list_8_link_sub_faction_id": "none"
+  },
+  {
+    "id": "2",
+    "link_faction_id": "iron_rain",
+    "list_1_link_sub_faction_id": "iron_rain_sub_1",
+    "list_2_link_sub_faction_id": "iron_rain_sub_2",
+    "list_3_link_sub_faction_id": "iron_rain_sub_3",
+    "list_4_link_sub_faction_id": "iron_rain_sub_4",
+    "list_5_link_sub_faction_id": "iron_rain_sub_5",
+    "list_6_link_sub_faction_id": "iron_rain_sub_none",
+    "list_7_link_sub_faction_id": "none",
+    "list_8_link_sub_faction_id": "none"
+  },
+  {
+    "id": "3",
+    "link_faction_id": "stella_familia",
+    "list_1_link_sub_faction_id": "stella_familia_sub_1",
+    "list_2_link_sub_faction_id": "stella_familia_sub_2",
+    "list_3_link_sub_faction_id": "stella_familia_sub_3",
+    "list_4_link_sub_faction_id": "stella_familia_sub_4",
+    "list_5_link_sub_faction_id": "stella_familia_sub_none",
+    "list_6_link_sub_faction_id": "none",
+    "list_7_link_sub_faction_id": "none",
+    "list_8_link_sub_faction_id": "none"
+  },
+  {
+    "id": "4",
+    "link_faction_id": "peltion",
+    "list_1_link_sub_faction_id": "peltion_sub_1",
+    "list_2_link_sub_faction_id": "peltion_sub_2",
+    "list_3_link_sub_faction_id": "peltion_sub_3",
+    "list_4_link_sub_faction_id": "peltion_sub_4",
+    "list_5_link_sub_faction_id": "peltion_sub_none",
+    "list_6_link_sub_faction_id": "none",
+    "list_7_link_sub_faction_id": "none",
+    "list_8_link_sub_faction_id": "none"
+  },
+  {
+    "id": "5",
+    "link_faction_id": "holy_warcross",
+    "list_1_link_sub_faction_id": "holy_warcross_sub_1",
+    "list_2_link_sub_faction_id": "holy_warcross_sub_none",
+    "list_3_link_sub_faction_id": "none",
+    "list_4_link_sub_faction_id": "none",
+    "list_5_link_sub_faction_id": "none",
+    "list_6_link_sub_faction_id": "none",
+    "list_7_link_sub_faction_id": "none",
+    "list_8_link_sub_faction_id": "none"
+  },
+  {
+    "id": "6",
+    "link_faction_id": "silayma",
+    "list_1_link_sub_faction_id": "silayma_sub_1",
+    "list_2_link_sub_faction_id": "silayma_sub_2",
+    "list_3_link_sub_faction_id": "silayma_sub_3",
+    "list_4_link_sub_faction_id": "silayma_sub_4",
+    "list_5_link_sub_faction_id": "silayma_sub_none",
+    "list_6_link_sub_faction_id": "none",
+    "list_7_link_sub_faction_id": "none",
+    "list_8_link_sub_faction_id": "none"
+  },
+  {
+    "id": "7",
+    "link_faction_id": "vagabond",
+    "list_1_link_sub_faction_id": "vagabond_sub_none",
+    "list_2_link_sub_faction_id": "none",
+    "list_3_link_sub_faction_id": "none",
+    "list_4_link_sub_faction_id": "none",
+    "list_5_link_sub_faction_id": "none",
+    "list_6_link_sub_faction_id": "none",
+    "list_7_link_sub_faction_id": "none",
+    "list_8_link_sub_faction_id": "none"
+  }
+]

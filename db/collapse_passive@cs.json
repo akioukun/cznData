@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cs_collapse_000",
+    "own_type": "OWN_CHAR",
+    "link_tooltip_id": "CS_COLLAPSE_000",
+    "show_link_cs_id": "none",
+    "cs_durationstage": "YES",
+    "term_type_1": "TERM_BATTLE",
+    "term_type_2": "TERM_NONE",
+    "cs_delay_type": "CS_DELAY_NONE",
+    "cs_buff_type": "CS_NEUTRAL",
+    "show_type": "SHOW_TYPE_ICON",
+    "ui_expose_priority": "10",
+    "ui_expose_icon_type": "EXPOSE_ICON_BUFF",
+    "ui_expose_value_type": "EXPOSE_VALUE_TERM_VALUE",
+    "icon": "icon_ego_collapse",
+    "overlay_rule": "OVERLAY_ADD_TERM_VALUE",
+    "cs_overlay_tag": "[]",
+    "overlay_value_min": "-MAX",
+    "overlay_value_max": "MAX",
+    "link_skill_eff_id": "[]",
+    "eff_pick_pool_order": "[]",
+    "eff_pick_pool_ratio": "[]",
+    "invoke_value_category": "[]",
+    "operation_rule": "[]",
+    "relic_effect_type": "EFFECT_TYPE_DEFALUT",
+    "motion_type": "none",
+    "loop_aura_eff": "none",
+    "log_self_flag": "YES",
+    "ignore_during_monster_turn": "NO"
+  }
+]

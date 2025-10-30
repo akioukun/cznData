@@ -1,0 +1,62 @@
+[
+  {
+    "id": "50_1",
+    "char_level": "50",
+    "limit_break_level": "1"
+  },
+  {
+    "id": "10_0",
+    "char_level": "10",
+    "limit_break_level": "0"
+  },
+  {
+    "id": "15_0",
+    "char_level": "15",
+    "limit_break_level": "0"
+  },
+  {
+    "id": "20_0",
+    "char_level": "20",
+    "limit_break_level": "0"
+  },
+  {
+    "id": "25_0",
+    "char_level": "25",
+    "limit_break_level": "0"
+  },
+  {
+    "id": "30_0",
+    "char_level": "30",
+    "limit_break_level": "0"
+  },
+  {
+    "id": "35_0",
+    "char_level": "35",
+    "limit_break_level": "0"
+  },
+  {
+    "id": "40_0",
+    "char_level": "40",
+    "limit_break_level": "0"
+  },
+  {
+    "id": "45_0",
+    "char_level": "45",
+    "limit_break_level": "0"
+  },
+  {
+    "id": "50_0",
+    "char_level": "50",
+    "limit_break_level": "0"
+  },
+  {
+    "id": "55_0",
+    "char_level": "55",
+    "limit_break_level": "0"
+  },
+  {
+    "id": "60_0",
+    "char_level": "60",
+    "limit_break_level": "0"
+  }
+]

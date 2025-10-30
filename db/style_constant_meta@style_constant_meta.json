@@ -1,0 +1,66 @@
+[
+  {
+    "id": "savedata_background_count_max",
+    "value": "1"
+  },
+  {
+    "id": "savedata_sticker_count_max",
+    "value": "10"
+  },
+  {
+    "id": "savedata_sticker_scale_init",
+    "value": "0.5"
+  },
+  {
+    "id": "savedata_sticker_scale_min",
+    "value": "0.25"
+  },
+  {
+    "id": "savedata_sticker_scale_max",
+    "value": "1"
+  },
+  {
+    "id": "savedata_custom_scale_init",
+    "value": "1"
+  },
+  {
+    "id": "savedata_custom_scale_min",
+    "value": "1"
+  },
+  {
+    "id": "savedata_custom_scale_max",
+    "value": "2.5"
+  },
+  {
+    "id": "profile_background_count_max",
+    "value": "1"
+  },
+  {
+    "id": "profile_sticker_count_max",
+    "value": "20"
+  },
+  {
+    "id": "profile_sticker_scale_init",
+    "value": "0.5"
+  },
+  {
+    "id": "profile_sticker_scale_min",
+    "value": "0.25"
+  },
+  {
+    "id": "profile_sticker_scale_max",
+    "value": "1"
+  },
+  {
+    "id": "profile_custom_scale_init",
+    "value": "1"
+  },
+  {
+    "id": "profile_custom_scale_min",
+    "value": "1"
+  },
+  {
+    "id": "profile_custom_scale_max",
+    "value": "2.5"
+  }
+]

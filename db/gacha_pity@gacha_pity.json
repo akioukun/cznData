@@ -1,0 +1,93 @@
+[
+  {
+    "id": "gacha_pity_general_combatant",
+    "uid": "1",
+    "use_select": "NO",
+    "select_link_gacha_pool_group": "none",
+    "ssr_pity_max_time": "80",
+    "ssr_pity_increase_prob_time": "62",
+    "ssr_pity_increase_prob_pct": "4500",
+    "sr_pity_max_time": "10",
+    "ssr_rate_up_pct": "-1",
+    "sr_rate_up_pct": "-1",
+    "gacha_mileage": "-1"
+  },
+  {
+    "id": "gacha_pity_general_supporter",
+    "uid": "2",
+    "use_select": "NO",
+    "select_link_gacha_pool_group": "none",
+    "ssr_pity_max_time": "70",
+    "ssr_pity_increase_prob_time": "58",
+    "ssr_pity_increase_prob_pct": "4500",
+    "sr_pity_max_time": "10",
+    "ssr_rate_up_pct": "-1",
+    "sr_rate_up_pct": "-1",
+    "gacha_mileage": "-1"
+  },
+  {
+    "id": "gacha_pity_pickup_combatant",
+    "uid": "3",
+    "use_select": "NO",
+    "select_link_gacha_pool_group": "none",
+    "ssr_pity_max_time": "70",
+    "ssr_pity_increase_prob_time": "58",
+    "ssr_pity_increase_prob_pct": "4500",
+    "sr_pity_max_time": "10",
+    "ssr_rate_up_pct": "50000",
+    "sr_rate_up_pct": "50000",
+    "gacha_mileage": "-1"
+  },
+  {
+    "id": "gacha_pity_pickup_supporter",
+    "uid": "4",
+    "use_select": "NO",
+    "select_link_gacha_pool_group": "none",
+    "ssr_pity_max_time": "70",
+    "ssr_pity_increase_prob_time": "58",
+    "ssr_pity_increase_prob_pct": "4500",
+    "sr_pity_max_time": "10",
+    "ssr_rate_up_pct": "100000",
+    "sr_rate_up_pct": "50000",
+    "gacha_mileage": "-1"
+  },
+  {
+    "id": "gacha_pity_general",
+    "uid": "5",
+    "use_select": "NO",
+    "select_link_gacha_pool_group": "none",
+    "ssr_pity_max_time": "70",
+    "ssr_pity_increase_prob_time": "58",
+    "ssr_pity_increase_prob_pct": "4500",
+    "sr_pity_max_time": "10",
+    "ssr_rate_up_pct": "-1",
+    "sr_rate_up_pct": "-1",
+    "gacha_mileage": "300"
+  },
+  {
+    "id": "gacha_pity_card_factor",
+    "uid": "6",
+    "use_select": "YES",
+    "select_link_gacha_pool_group": "card_factor_ssr",
+    "ssr_pity_max_time": "70",
+    "ssr_pity_increase_prob_time": "58",
+    "ssr_pity_increase_prob_pct": "4500",
+    "sr_pity_max_time": "10",
+    "ssr_rate_up_pct": "-1",
+    "sr_rate_up_pct": "-1",
+    "gacha_mileage": "-1"
+  },
+  {
+    "id": "general_new_register_1",
+    "uid": "7",
+    "use_select": "NO",
+    "select_link_gacha_pool_group": "none",
+    "ssr_pity_max_time": "50",
+    "ssr_pity_increase_prob_time": "9999",
+    "ssr_pity_increase_prob_pct": "0",
+    "sr_pity_max_time": "10",
+    "ssr_rate_up_pct": "-1",
+    "sr_rate_up_pct": "-1",
+    "gacha_mileage": "-1"
+  }
+]

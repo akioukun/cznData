@@ -1,0 +1,9 @@
+[
+  {
+    "id": "uk_900_s02",
+    "pack_type": "PACK_FACTION",
+    "name": "encounter_pack@name@diallos",
+    "planet_tag": "none",
+    "link_faction_id": "diallos"
+  }
+]

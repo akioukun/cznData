@@ -1,0 +1,212 @@
+[
+  {
+    "id": "psychosis_1001_1",
+    "name": "psychosis@name@psychosis_1001_1",
+    "desc": "psychosis@desc@psychosis_1001_1",
+    "link_cs_id": "cs00_0225",
+    "link_nb_eff_id": "none"
+  },
+  {
+    "id": "psychosis_1001_2",
+    "name": "psychosis@name@psychosis_1001_2",
+    "desc": "psychosis@desc@psychosis_1001_2",
+    "link_cs_id": "cs00_0225",
+    "link_nb_eff_id": "none"
+  },
+  {
+    "id": "psychosis_1001_3",
+    "name": "psychosis@name@psychosis_1001_3",
+    "desc": "psychosis@desc@psychosis_1001_3",
+    "link_cs_id": "cs00_0225",
+    "link_nb_eff_id": "none"
+  },
+  {
+    "id": "psychosis_1002_1",
+    "name": "psychosis@name@psychosis_1002_1",
+    "desc": "psychosis@desc@psychosis_1002_1",
+    "link_cs_id": "cs00_0222",
+    "link_nb_eff_id": "none"
+  },
+  {
+    "id": "psychosis_1002_2",
+    "name": "psychosis@name@psychosis_1002_2",
+    "desc": "psychosis@desc@psychosis_1002_2",
+    "link_cs_id": "cs00_0222",
+    "link_nb_eff_id": "none"
+  },
+  {
+    "id": "psychosis_1002_3",
+    "name": "psychosis@name@psychosis_1002_3",
+    "desc": "psychosis@desc@psychosis_1002_3",
+    "link_cs_id": "cs00_0222",
+    "link_nb_eff_id": "none"
+  },
+  {
+    "id": "psychosis_1003_1",
+    "name": "psychosis@name@psychosis_1003_1",
+    "desc": "psychosis@desc@psychosis_1003_1",
+    "link_cs_id": "none",
+    "link_nb_eff_id": "nb_etc_0032"
+  },
+  {
+    "id": "psychosis_1003_2",
+    "name": "psychosis@name@psychosis_1003_2",
+    "desc": "psychosis@desc@psychosis_1003_2",
+    "link_cs_id": "none",
+    "link_nb_eff_id": "nb_etc_0032"
+  },
+  {
+    "id": "psychosis_1003_3",
+    "name": "psychosis@name@psychosis_1003_3",
+    "desc": "psychosis@desc@psychosis_1003_3",
+    "link_cs_id": "none",
+    "link_nb_eff_id": "nb_etc_0032"
+  },
+  {
+    "id": "psychosis_1004_1",
+    "name": "psychosis@name@psychosis_1004_1",
+    "desc": "psychosis@desc@psychosis_1004_1",
+    "link_cs_id": "cs00_0224",
+    "link_nb_eff_id": "none"
+  },
+  {
+    "id": "psychosis_1004_2",
+    "name": "psychosis@name@psychosis_1004_2",
+    "desc": "psychosis@desc@psychosis_1004_2",
+    "link_cs_id": "cs00_0224",
+    "link_nb_eff_id": "none"
+  },
+  {
+    "id": "psychosis_1004_3",
+    "name": "psychosis@name@psychosis_1004_3",
+    "desc": "psychosis@desc@psychosis_1004_3",
+    "link_cs_id": "cs00_0224",
+    "link_nb_eff_id": "none"
+  },
+  {
+    "id": "psychosis_1005_1",
+    "name": "psychosis@name@psychosis_1005_1",
+    "desc": "psychosis@desc@psychosis_1005_1",
+    "link_cs_id": "none",
+    "link_nb_eff_id": "nb_etc_0036"
+  },
+  {
+    "id": "psychosis_1005_2",
+    "name": "psychosis@name@psychosis_1005_2",
+    "desc": "psychosis@desc@psychosis_1005_2",
+    "link_cs_id": "none",
+    "link_nb_eff_id": "nb_etc_0036"
+  },
+  {
+    "id": "psychosis_1005_3",
+    "name": "psychosis@name@psychosis_1005_3",
+    "desc": "psychosis@desc@psychosis_1005_3",
+    "link_cs_id": "none",
+    "link_nb_eff_id": "nb_etc_0036"
+  },
+  {
+    "id": "psychosis_1006_1",
+    "name": "psychosis@name@psychosis_1006_1",
+    "desc": "psychosis@desc@psychosis_1006_1",
+    "link_cs_id": "none",
+    "link_nb_eff_id": "nb_etc_0034"
+  },
+  {
+    "id": "psychosis_1006_2",
+    "name": "psychosis@name@psychosis_1006_2",
+    "desc": "psychosis@desc@psychosis_1006_2",
+    "link_cs_id": "none",
+    "link_nb_eff_id": "nb_etc_0034"
+  },
+  {
+    "id": "psychosis_1006_3",
+    "name": "psychosis@name@psychosis_1006_3",
+    "desc": "psychosis@desc@psychosis_1006_3",
+    "link_cs_id": "none",
+    "link_nb_eff_id": "nb_etc_0034"
+  },
+  {
+    "id": "psychosis_1007_1",
+    "name": "psychosis@name@psychosis_1007_1",
+    "desc": "psychosis@desc@psychosis_1007_1",
+    "link_cs_id": "cs00_0230",
+    "link_nb_eff_id": "nb_etc_0035"
+  },
+  {
+    "id": "psychosis_1007_2",
+    "name": "psychosis@name@psychosis_1007_2",
+    "desc": "psychosis@desc@psychosis_1007_2",
+    "link_cs_id": "cs00_0230",
+    "link_nb_eff_id": "nb_etc_0035"
+  },
+  {
+    "id": "psychosis_1007_3",
+    "name": "psychosis@name@psychosis_1007_3",
+    "desc": "psychosis@desc@psychosis_1007_3",
+    "link_cs_id": "cs00_0230",
+    "link_nb_eff_id": "nb_etc_0035"
+  },
+  {
+    "id": "psychosis_1008_1",
+    "name": "psychosis@name@psychosis_1008_1",
+    "desc": "psychosis@desc@psychosis_1008_1",
+    "link_cs_id": "cs00_0223",
+    "link_nb_eff_id": "none"
+  },
+  {
+    "id": "psychosis_1008_2",
+    "name": "psychosis@name@psychosis_1008_2",
+    "desc": "psychosis@desc@psychosis_1008_2",
+    "link_cs_id": "cs00_0223",
+    "link_nb_eff_id": "none"
+  },
+  {
+    "id": "psychosis_1008_3",
+    "name": "psychosis@name@psychosis_1008_3",
+    "desc": "psychosis@desc@psychosis_1008_3",
+    "link_cs_id": "cs00_0223",
+    "link_nb_eff_id": "none"
+  },
+  {
+    "id": "psychosis_1009_1",
+    "name": "psychosis@name@psychosis_1009_1",
+    "desc": "psychosis@desc@psychosis_1009_1",
+    "link_cs_id": "none",
+    "link_nb_eff_id": "nb_etc_0033"
+  },
+  {
+    "id": "psychosis_1009_2",
+    "name": "psychosis@name@psychosis_1009_2",
+    "desc": "psychosis@desc@psychosis_1009_2",
+    "link_cs_id": "none",
+    "link_nb_eff_id": "nb_etc_0033"
+  },
+  {
+    "id": "psychosis_1009_3",
+    "name": "psychosis@name@psychosis_1009_3",
+    "desc": "psychosis@desc@psychosis_1009_3",
+    "link_cs_id": "none",
+    "link_nb_eff_id": "nb_etc_0033"
+  },
+  {
+    "id": "psychosis_1010_1",
+    "name": "psychosis@name@psychosis_1010_1",
+    "desc": "psychosis@desc@psychosis_1010_1",
+    "link_cs_id": "none",
+    "link_nb_eff_id": "nb_etc_0037"
+  },
+  {
+    "id": "psychosis_1010_2",
+    "name": "psychosis@name@psychosis_1010_2",
+    "desc": "psychosis@desc@psychosis_1010_2",
+    "link_cs_id": "none",
+    "link_nb_eff_id": "nb_etc_0037"
+  },
+  {
+    "id": "psychosis_1010_3",
+    "name": "psychosis@name@psychosis_1010_3",
+    "desc": "psychosis@desc@psychosis_1010_3",
+    "link_cs_id": "none",
+    "link_nb_eff_id": "nb_etc_0037"
+  }
+]

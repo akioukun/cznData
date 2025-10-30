@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cash_shop_gacha_dup_unique",
+    "category_type": "normal",
+    "category_goods_design_type": "normal",
+    "category_title": "cash_shop_category@category_title@cash_shop_gacha_dup_unique",
+    "link_top_menu_id": "p_shop_gacha_dup_unique",
+    "order": "1"
+  },
+  {
+    "id": "cash_shop_gacha_dup_legend",
+    "category_type": "normal",
+    "category_goods_design_type": "normal",
+    "category_title": "cash_shop_category@category_title@cash_shop_gacha_dup_legend",
+    "link_top_menu_id": "p_shop_gacha_dup_legend",
+    "order": "2"
+  },
+  {
+    "id": "cash_shop_hyperspace",
+    "category_type": "normal",
+    "category_goods_design_type": "normal",
+    "category_title": "cash_shop_category@category_title@cash_shop_hyperspace",
+    "link_top_menu_id": "p_shop_hyperspace",
+    "order": "3"
+  },
+  {
+    "id": "cash_shop_gacha_ticket",
+    "category_type": "normal",
+    "category_goods_design_type": "normal",
+    "category_title": "cash_shop_category@category_title@cash_shop_gacha_ticket",
+    "link_top_menu_id": "p_shop_gacha_ticket",
+    "order": "4"
+  },
+  {
+    "id": "cash_shop_card_factor",
+    "category_type": "normal",
+    "category_goods_design_type": "normal",
+    "category_title": "cash_shop_category@category_title@cash_shop_card_factor",
+    "link_top_menu_id": "p_shop_card_factor",
+    "order": "6"
+  },
+  {
+    "id": "cash_shop_crystal",
+    "category_type": "normal",
+    "category_goods_design_type": "normal",
+    "category_title": "cash_shop_category@category_title@cash_shop_crystal",
+    "link_top_menu_id": "p_shop_crystal",
+    "order": "7"
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "1",
+    "group": "c_limit_break_r",
+    "break_level": "0",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "2",
+    "group": "c_limit_break_r",
+    "break_level": "1",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "3",
+    "group": "c_limit_break_r",
+    "break_level": "2",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "4",
+    "group": "c_limit_break_r",
+    "break_level": "3",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "5",
+    "group": "c_limit_break_r",
+    "break_level": "4",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "6",
+    "group": "c_limit_break_r",
+    "break_level": "5",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "7",
+    "group": "c_limit_break_r",
+    "break_level": "6",
+    "next_level_require_amount": "-1"
+  },
+  {
+    "id": "8",
+    "group": "c_limit_break_sr",
+    "break_level": "0",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "9",
+    "group": "c_limit_break_sr",
+    "break_level": "1",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "10",
+    "group": "c_limit_break_sr",
+    "break_level": "2",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "11",
+    "group": "c_limit_break_sr",
+    "break_level": "3",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "12",
+    "group": "c_limit_break_sr",
+    "break_level": "4",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "13",
+    "group": "c_limit_break_sr",
+    "break_level": "5",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "14",
+    "group": "c_limit_break_sr",
+    "break_level": "6",
+    "next_level_require_amount": "-1"
+  },
+  {
+    "id": "15",
+    "group": "c_limit_break_ssr",
+    "break_level": "0",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "16",
+    "group": "c_limit_break_ssr",
+    "break_level": "1",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "17",
+    "group": "c_limit_break_ssr",
+    "break_level": "2",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "18",
+    "group": "c_limit_break_ssr",
+    "break_level": "3",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "19",
+    "group": "c_limit_break_ssr",
+    "break_level": "4",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "20",
+    "group": "c_limit_break_ssr",
+    "break_level": "5",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "21",
+    "group": "c_limit_break_ssr",
+    "break_level": "6",
+    "next_level_require_amount": "-1"
+  },
+  {
+    "id": "22",
+    "group": "s_limit_break_r",
+    "break_level": "0",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "23",
+    "group": "s_limit_break_r",
+    "break_level": "1",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "24",
+    "group": "s_limit_break_r",
+    "break_level": "2",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "25",
+    "group": "s_limit_break_r",
+    "break_level": "3",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "26",
+    "group": "s_limit_break_r",
+    "break_level": "4",
+    "next_level_require_amount": "-1"
+  },
+  {
+    "id": "27",
+    "group": "s_limit_break_sr",
+    "break_level": "0",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "28",
+    "group": "s_limit_break_sr",
+    "break_level": "1",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "29",
+    "group": "s_limit_break_sr",
+    "break_level": "2",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "30",
+    "group": "s_limit_break_sr",
+    "break_level": "3",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "31",
+    "group": "s_limit_break_sr",
+    "break_level": "4",
+    "next_level_require_amount": "-1"
+  },
+  {
+    "id": "32",
+    "group": "s_limit_break_ssr",
+    "break_level": "0",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "33",
+    "group": "s_limit_break_ssr",
+    "break_level": "1",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "34",
+    "group": "s_limit_break_ssr",
+    "break_level": "2",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "35",
+    "group": "s_limit_break_ssr",
+    "break_level": "3",
+    "next_level_require_amount": "1"
+  },
+  {
+    "id": "36",
+    "group": "s_limit_break_ssr",
+    "break_level": "4",
+    "next_level_require_amount": "-1"
+  }
+]

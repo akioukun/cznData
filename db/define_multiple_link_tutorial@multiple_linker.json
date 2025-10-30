@@ -1,0 +1,551 @@
+[
+  {
+    "id": "simulate_battle_custom_001",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_FORCE_SPARK",
+    "multiple_column": "source*_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "simulate_battle_custom_002",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_FORCE_SPARK",
+    "multiple_column": "result*_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "simulate_battle_custom_003",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_FORCE_R_SPARK",
+    "multiple_column": "source1_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "simulate_battle_custom_004",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_FORCE_R_SPARK",
+    "multiple_column": "source2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "simulate_battle_custom_005",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_FORCE_R_SPARK",
+    "multiple_column": "source3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "simulate_battle_custom_006",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_FORCE_R_SPARK",
+    "multiple_column": "result1_multiple_link",
+    "multiple_target_scheme": "r_spark",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "simulate_battle_custom_007",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_FORCE_R_SPARK",
+    "multiple_column": "result2_multiple_link",
+    "multiple_target_scheme": "r_spark",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "simulate_battle_custom_008",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_FORCE_R_SPARK",
+    "multiple_column": "result3_multiple_link",
+    "multiple_target_scheme": "r_spark",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "simulate_battle_custom_009",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_TURN_STRESS_VAL",
+    "multiple_column": "source*_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "simulate_battle_custom_010",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_TURN_STRESS_VAL",
+    "multiple_column": "result*_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "simulate_battle_custom_011",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_MON_STRESS_VAL",
+    "multiple_column": "source*_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "simulate_battle_custom_012",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_MON_STRESS_VAL",
+    "multiple_column": "result*_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "simulate_battle_custom_013",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_CELEBRATE_PCT",
+    "multiple_column": "source*_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "simulate_battle_custom_014",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_CELEBRATE_PCT",
+    "multiple_column": "result*_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "simulate_battle_custom_015",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_FORCE_R_SPARK_UNIQUE",
+    "multiple_column": "source1_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "simulate_battle_custom_016",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_FORCE_R_SPARK_UNIQUE",
+    "multiple_column": "source2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "simulate_battle_custom_017",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_FORCE_R_SPARK_UNIQUE",
+    "multiple_column": "source3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "simulate_battle_custom_018",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_FORCE_R_SPARK_UNIQUE",
+    "multiple_column": "result1_multiple_link",
+    "multiple_target_scheme": "card_r_spark",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "simulate_battle_custom_019",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_FORCE_R_SPARK_UNIQUE",
+    "multiple_column": "result2_multiple_link",
+    "multiple_target_scheme": "card_r_spark",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "simulate_battle_custom_020",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_FORCE_R_SPARK_UNIQUE",
+    "multiple_column": "result3_multiple_link",
+    "multiple_target_scheme": "card_r_spark",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "simulate_battle_custom_021",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_STRESS_LIMIT",
+    "multiple_column": "source1_multiple_link",
+    "multiple_target_scheme": "char_base",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "simulate_battle_custom_022",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_STRESS_LIMIT",
+    "multiple_column": "source2_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "simulate_battle_custom_023",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_STRESS_LIMIT",
+    "multiple_column": "source3_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "simulate_battle_custom_024",
+    "scheme": "simulate_battle_custom",
+    "enum_column": "custom_type",
+    "enum": "CUSTOM_STRESS_LIMIT",
+    "multiple_column": "result*_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "tutorial_composite_001",
+    "scheme": "tutorial_composite",
+    "enum_column": "component_style",
+    "enum": "FOCUS",
+    "multiple_column": "component_multiple_link",
+    "multiple_target_scheme": "tutorial_target",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_composite_002",
+    "scheme": "tutorial_composite",
+    "enum_column": "component_style",
+    "enum": "STORY",
+    "multiple_column": "component_multiple_link",
+    "multiple_target_scheme": "story",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_composite_003",
+    "scheme": "tutorial_composite",
+    "enum_column": "component_style",
+    "enum": "TARGET_ONLY",
+    "multiple_column": "component_multiple_link",
+    "multiple_target_scheme": "tutorial_target",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_composite_004",
+    "scheme": "tutorial_composite",
+    "enum_column": "component_style",
+    "enum": "POPUP",
+    "multiple_column": "component_multiple_link",
+    "multiple_target_scheme": "tutorial_popup",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_composite_005",
+    "scheme": "tutorial_composite",
+    "enum_column": "component_style",
+    "enum": "CHAOS_OPEN",
+    "multiple_column": "component_multiple_link",
+    "multiple_target_scheme": "story_map_chaos_mission",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_composite_006",
+    "scheme": "tutorial_composite",
+    "enum_column": "component_style",
+    "enum": "POPUP_ALARM",
+    "multiple_column": "component_multiple_link",
+    "multiple_target_scheme": "tutorial_popup",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_composite_007",
+    "scheme": "tutorial_composite",
+    "enum_column": "component_style",
+    "enum": "FOCUS_STORY",
+    "multiple_column": "component_multiple_link",
+    "multiple_target_scheme": "story_map_node",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_composite_008",
+    "scheme": "tutorial_composite",
+    "enum_column": "component_style",
+    "enum": "IGNORE",
+    "multiple_column": "component_multiple_link",
+    "multiple_target_scheme": "tutorial_target",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_001",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "ENCOUNTER",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_002",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "TUTORIAL_OUTGAME",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "tutorial_outgame",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_003",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "MAP_FIXED",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "map_fixed",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_004",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "QUEST",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "quest_system",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_005",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "STAGE_EDIT",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "stage_edit",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_006",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "DROP_ITEM_GRADE",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "drop_item_grade",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_007",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "ENCOUNTER_OPTION",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "encounter_option",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_008",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "CHAR_BASE",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "char_base",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_009",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "CARD",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_010",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "BATTLE",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_011",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "TUTORIAL_SCENE_POOL",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "tutorial_scene_pool",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_012",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "STAGE_COMPONENT",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "stage_component",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_013",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "STORY_NODE",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "story_map_node",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_014",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "UNLOCK_CONDITION",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "unlock_condition_state",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_015",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "TIER_MONSTER_STAT",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "tier_monster_stat",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_016",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "TOWN_POLICY",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "town_policy",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_017",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "GACHA_LIST",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "gacha_list",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_018",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "UNLOCK",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "unlock",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_019",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "ITEM",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "item",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_020",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "STORY_MAP_NODE",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "story_map_node",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_021",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "STORY_MAP_CONTENTS",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "story_map_contents",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_022",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "STORY_MAP_CHAOS",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "story_map_chaos_mission",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_023",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "STORY_MAP_CHAPTER",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "story_map_chapter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_constant_id_032",
+    "scheme": "tutorial_constant_id",
+    "enum_column": "scheme",
+    "enum": "CHAPTER_ACHIEVEMENT",
+    "multiple_column": "dbres_multiple_link",
+    "multiple_target_scheme": "chapter_achievement",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_outgame_001",
+    "scheme": "tutorial_outgame",
+    "enum_column": "tutorial_style",
+    "enum": "INTRO_MOVIE",
+    "multiple_column": "tutorial_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "tutorial_outgame_002",
+    "scheme": "tutorial_outgame",
+    "enum_column": "tutorial_style",
+    "enum": "ACCOUNT_SETTING",
+    "multiple_column": "tutorial_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "tutorial_outgame_003",
+    "scheme": "tutorial_outgame",
+    "enum_column": "tutorial_style",
+    "enum": "STORY",
+    "multiple_column": "tutorial_multiple_link",
+    "multiple_target_scheme": "story",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_outgame_004",
+    "scheme": "tutorial_outgame",
+    "enum_column": "tutorial_style",
+    "enum": "TUTORIAL_SCENE_POOL",
+    "multiple_column": "tutorial_multiple_link",
+    "multiple_target_scheme": "tutorial_scene_pool",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "tutorial_outgame_005",
+    "scheme": "tutorial_outgame",
+    "enum_column": "tutorial_style",
+    "enum": "TUTORIAL_POPUP",
+    "multiple_column": "tutorial_multiple_link",
+    "multiple_target_scheme": "tutorial_popup",
+    "multiple_target_column": "id"
+  }
+]

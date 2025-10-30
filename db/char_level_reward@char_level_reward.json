@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "ascend": "1",
+    "level": "20",
+    "desc": "ui_char_level_reward_desc",
+    "item_1_link_item_id": "2000001",
+    "item_1_count": "10000",
+    "item_2_link_item_id": "2000016",
+    "item_2_count": "1"
+  },
+  {
+    "id": "2",
+    "ascend": "2",
+    "level": "30",
+    "desc": "ui_char_level_reward_desc",
+    "item_1_link_item_id": "2000001",
+    "item_1_count": "15000",
+    "item_2_link_item_id": "-1",
+    "item_2_count": "-1"
+  },
+  {
+    "id": "3",
+    "ascend": "3",
+    "level": "40",
+    "desc": "ui_char_level_reward_desc",
+    "item_1_link_item_id": "2000001",
+    "item_1_count": "20000",
+    "item_2_link_item_id": "2000016",
+    "item_2_count": "1"
+  },
+  {
+    "id": "4",
+    "ascend": "4",
+    "level": "50",
+    "desc": "ui_char_level_reward_desc",
+    "item_1_link_item_id": "2000001",
+    "item_1_count": "25000",
+    "item_2_link_item_id": "-1",
+    "item_2_count": "-1"
+  },
+  {
+    "id": "5",
+    "ascend": "5",
+    "level": "60",
+    "desc": "ui_char_level_reward_desc",
+    "item_1_link_item_id": "2000001",
+    "item_1_count": "30000",
+    "item_2_link_item_id": "2000016",
+    "item_2_count": "1"
+  }
+]

@@ -1,0 +1,8423 @@
+[
+  {
+    "id": "1",
+    "dmg_revise": "0",
+    "shield_revise": "0",
+    "cure_revise": "0",
+    "hp_revise": "0"
+  },
+  {
+    "id": "2",
+    "dmg_revise": "0.00999999999999901",
+    "shield_revise": "0.00999999999999901",
+    "cure_revise": "0.00999999999999901",
+    "hp_revise": "0.00999999999999901"
+  },
+  {
+    "id": "3",
+    "dmg_revise": "0.019999999999999",
+    "shield_revise": "0.019999999999999",
+    "cure_revise": "0.019999999999999",
+    "hp_revise": "0.019999999999999"
+  },
+  {
+    "id": "4",
+    "dmg_revise": "0.029999999999999",
+    "shield_revise": "0.029999999999999",
+    "cure_revise": "0.029999999999999",
+    "hp_revise": "0.029999999999999"
+  },
+  {
+    "id": "5",
+    "dmg_revise": "0.039999999999999",
+    "shield_revise": "0.039999999999999",
+    "cure_revise": "0.039999999999999",
+    "hp_revise": "0.039999999999999"
+  },
+  {
+    "id": "6",
+    "dmg_revise": "0.049999999999999",
+    "shield_revise": "0.049999999999999",
+    "cure_revise": "0.049999999999999",
+    "hp_revise": "0.049999999999999"
+  },
+  {
+    "id": "7",
+    "dmg_revise": "0.0599999999999991",
+    "shield_revise": "0.0599999999999991",
+    "cure_revise": "0.0599999999999991",
+    "hp_revise": "0.0599999999999991"
+  },
+  {
+    "id": "8",
+    "dmg_revise": "0.069999999999999",
+    "shield_revise": "0.069999999999999",
+    "cure_revise": "0.069999999999999",
+    "hp_revise": "0.069999999999999"
+  },
+  {
+    "id": "9",
+    "dmg_revise": "0.079999999999999",
+    "shield_revise": "0.079999999999999",
+    "cure_revise": "0.079999999999999",
+    "hp_revise": "0.079999999999999"
+  },
+  {
+    "id": "10",
+    "dmg_revise": "0.089999999999999",
+    "shield_revise": "0.089999999999999",
+    "cure_revise": "0.089999999999999",
+    "hp_revise": "0.089999999999999"
+  },
+  {
+    "id": "11",
+    "dmg_revise": "0.099999999999999",
+    "shield_revise": "0.099999999999999",
+    "cure_revise": "0.099999999999999",
+    "hp_revise": "0.099999999999999"
+  },
+  {
+    "id": "12",
+    "dmg_revise": "0.109999999999999",
+    "shield_revise": "0.109999999999999",
+    "cure_revise": "0.109999999999999",
+    "hp_revise": "0.109999999999999"
+  },
+  {
+    "id": "13",
+    "dmg_revise": "0.119999999999999",
+    "shield_revise": "0.119999999999999",
+    "cure_revise": "0.119999999999999",
+    "hp_revise": "0.119999999999999"
+  },
+  {
+    "id": "14",
+    "dmg_revise": "0.129999999999999",
+    "shield_revise": "0.129999999999999",
+    "cure_revise": "0.129999999999999",
+    "hp_revise": "0.129999999999999"
+  },
+  {
+    "id": "15",
+    "dmg_revise": "0.139999999999999",
+    "shield_revise": "0.139999999999999",
+    "cure_revise": "0.139999999999999",
+    "hp_revise": "0.139999999999999"
+  },
+  {
+    "id": "16",
+    "dmg_revise": "0.149999999999999",
+    "shield_revise": "0.149999999999999",
+    "cure_revise": "0.149999999999999",
+    "hp_revise": "0.149999999999999"
+  },
+  {
+    "id": "17",
+    "dmg_revise": "0.159999999999999",
+    "shield_revise": "0.159999999999999",
+    "cure_revise": "0.159999999999999",
+    "hp_revise": "0.159999999999999"
+  },
+  {
+    "id": "18",
+    "dmg_revise": "0.169999999999999",
+    "shield_revise": "0.169999999999999",
+    "cure_revise": "0.169999999999999",
+    "hp_revise": "0.169999999999999"
+  },
+  {
+    "id": "19",
+    "dmg_revise": "0.179999999999999",
+    "shield_revise": "0.179999999999999",
+    "cure_revise": "0.179999999999999",
+    "hp_revise": "0.179999999999999"
+  },
+  {
+    "id": "20",
+    "dmg_revise": "0.189999999999999",
+    "shield_revise": "0.189999999999999",
+    "cure_revise": "0.189999999999999",
+    "hp_revise": "0.189999999999999"
+  },
+  {
+    "id": "21",
+    "dmg_revise": "0.199999999999999",
+    "shield_revise": "0.199999999999999",
+    "cure_revise": "0.199999999999999",
+    "hp_revise": "0.199999999999999"
+  },
+  {
+    "id": "22",
+    "dmg_revise": "0.209999999999999",
+    "shield_revise": "0.209999999999999",
+    "cure_revise": "0.209999999999999",
+    "hp_revise": "0.209999999999999"
+  },
+  {
+    "id": "23",
+    "dmg_revise": "0.219999999999999",
+    "shield_revise": "0.219999999999999",
+    "cure_revise": "0.219999999999999",
+    "hp_revise": "0.219999999999999"
+  },
+  {
+    "id": "24",
+    "dmg_revise": "0.229999999999999",
+    "shield_revise": "0.229999999999999",
+    "cure_revise": "0.229999999999999",
+    "hp_revise": "0.229999999999999"
+  },
+  {
+    "id": "25",
+    "dmg_revise": "0.239999999999999",
+    "shield_revise": "0.239999999999999",
+    "cure_revise": "0.239999999999999",
+    "hp_revise": "0.239999999999999"
+  },
+  {
+    "id": "26",
+    "dmg_revise": "0.249999999999999",
+    "shield_revise": "0.249999999999999",
+    "cure_revise": "0.249999999999999",
+    "hp_revise": "0.249999999999999"
+  },
+  {
+    "id": "27",
+    "dmg_revise": "0.259999999999999",
+    "shield_revise": "0.259999999999999",
+    "cure_revise": "0.259999999999999",
+    "hp_revise": "0.259999999999999"
+  },
+  {
+    "id": "28",
+    "dmg_revise": "0.269999999999999",
+    "shield_revise": "0.269999999999999",
+    "cure_revise": "0.269999999999999",
+    "hp_revise": "0.269999999999999"
+  },
+  {
+    "id": "29",
+    "dmg_revise": "0.279999999999999",
+    "shield_revise": "0.279999999999999",
+    "cure_revise": "0.279999999999999",
+    "hp_revise": "0.279999999999999"
+  },
+  {
+    "id": "30",
+    "dmg_revise": "0.289999999999999",
+    "shield_revise": "0.289999999999999",
+    "cure_revise": "0.289999999999999",
+    "hp_revise": "0.289999999999999"
+  },
+  {
+    "id": "31",
+    "dmg_revise": "0.299999999999999",
+    "shield_revise": "0.299999999999999",
+    "cure_revise": "0.299999999999999",
+    "hp_revise": "0.299999999999999"
+  },
+  {
+    "id": "32",
+    "dmg_revise": "0.309999999999999",
+    "shield_revise": "0.309999999999999",
+    "cure_revise": "0.309999999999999",
+    "hp_revise": "0.309999999999999"
+  },
+  {
+    "id": "33",
+    "dmg_revise": "0.319999999999999",
+    "shield_revise": "0.319999999999999",
+    "cure_revise": "0.319999999999999",
+    "hp_revise": "0.319999999999999"
+  },
+  {
+    "id": "34",
+    "dmg_revise": "0.329999999999999",
+    "shield_revise": "0.329999999999999",
+    "cure_revise": "0.329999999999999",
+    "hp_revise": "0.329999999999999"
+  },
+  {
+    "id": "35",
+    "dmg_revise": "0.339999999999999",
+    "shield_revise": "0.339999999999999",
+    "cure_revise": "0.339999999999999",
+    "hp_revise": "0.339999999999999"
+  },
+  {
+    "id": "36",
+    "dmg_revise": "0.349999999999999",
+    "shield_revise": "0.349999999999999",
+    "cure_revise": "0.349999999999999",
+    "hp_revise": "0.349999999999999"
+  },
+  {
+    "id": "37",
+    "dmg_revise": "0.359999999999999",
+    "shield_revise": "0.359999999999999",
+    "cure_revise": "0.359999999999999",
+    "hp_revise": "0.359999999999999"
+  },
+  {
+    "id": "38",
+    "dmg_revise": "0.369999999999999",
+    "shield_revise": "0.369999999999999",
+    "cure_revise": "0.369999999999999",
+    "hp_revise": "0.369999999999999"
+  },
+  {
+    "id": "39",
+    "dmg_revise": "0.379999999999999",
+    "shield_revise": "0.379999999999999",
+    "cure_revise": "0.379999999999999",
+    "hp_revise": "0.379999999999999"
+  },
+  {
+    "id": "40",
+    "dmg_revise": "0.389999999999999",
+    "shield_revise": "0.389999999999999",
+    "cure_revise": "0.389999999999999",
+    "hp_revise": "0.389999999999999"
+  },
+  {
+    "id": "41",
+    "dmg_revise": "0.399999999999999",
+    "shield_revise": "0.399999999999999",
+    "cure_revise": "0.399999999999999",
+    "hp_revise": "0.399999999999999"
+  },
+  {
+    "id": "42",
+    "dmg_revise": "0.409999999999999",
+    "shield_revise": "0.409999999999999",
+    "cure_revise": "0.409999999999999",
+    "hp_revise": "0.409999999999999"
+  },
+  {
+    "id": "43",
+    "dmg_revise": "0.419999999999999",
+    "shield_revise": "0.419999999999999",
+    "cure_revise": "0.419999999999999",
+    "hp_revise": "0.419999999999999"
+  },
+  {
+    "id": "44",
+    "dmg_revise": "0.429999999999999",
+    "shield_revise": "0.429999999999999",
+    "cure_revise": "0.429999999999999",
+    "hp_revise": "0.429999999999999"
+  },
+  {
+    "id": "45",
+    "dmg_revise": "0.44",
+    "shield_revise": "0.44",
+    "cure_revise": "0.44",
+    "hp_revise": "0.44"
+  },
+  {
+    "id": "46",
+    "dmg_revise": "0.45",
+    "shield_revise": "0.45",
+    "cure_revise": "0.45",
+    "hp_revise": "0.45"
+  },
+  {
+    "id": "47",
+    "dmg_revise": "0.46",
+    "shield_revise": "0.46",
+    "cure_revise": "0.46",
+    "hp_revise": "0.46"
+  },
+  {
+    "id": "48",
+    "dmg_revise": "0.47",
+    "shield_revise": "0.47",
+    "cure_revise": "0.47",
+    "hp_revise": "0.47"
+  },
+  {
+    "id": "49",
+    "dmg_revise": "0.48",
+    "shield_revise": "0.48",
+    "cure_revise": "0.48",
+    "hp_revise": "0.48"
+  },
+  {
+    "id": "50",
+    "dmg_revise": "0.49",
+    "shield_revise": "0.49",
+    "cure_revise": "0.49",
+    "hp_revise": "0.49"
+  },
+  {
+    "id": "51",
+    "dmg_revise": "0.5",
+    "shield_revise": "0.5",
+    "cure_revise": "0.5",
+    "hp_revise": "0.5"
+  },
+  {
+    "id": "52",
+    "dmg_revise": "0.51",
+    "shield_revise": "0.51",
+    "cure_revise": "0.51",
+    "hp_revise": "0.51"
+  },
+  {
+    "id": "53",
+    "dmg_revise": "0.52",
+    "shield_revise": "0.52",
+    "cure_revise": "0.52",
+    "hp_revise": "0.52"
+  },
+  {
+    "id": "54",
+    "dmg_revise": "0.53",
+    "shield_revise": "0.53",
+    "cure_revise": "0.53",
+    "hp_revise": "0.53"
+  },
+  {
+    "id": "55",
+    "dmg_revise": "0.54",
+    "shield_revise": "0.54",
+    "cure_revise": "0.54",
+    "hp_revise": "0.54"
+  },
+  {
+    "id": "56",
+    "dmg_revise": "0.55",
+    "shield_revise": "0.55",
+    "cure_revise": "0.55",
+    "hp_revise": "0.55"
+  },
+  {
+    "id": "57",
+    "dmg_revise": "0.56",
+    "shield_revise": "0.56",
+    "cure_revise": "0.56",
+    "hp_revise": "0.56"
+  },
+  {
+    "id": "58",
+    "dmg_revise": "0.57",
+    "shield_revise": "0.57",
+    "cure_revise": "0.57",
+    "hp_revise": "0.57"
+  },
+  {
+    "id": "59",
+    "dmg_revise": "0.58",
+    "shield_revise": "0.58",
+    "cure_revise": "0.58",
+    "hp_revise": "0.58"
+  },
+  {
+    "id": "60",
+    "dmg_revise": "0.59",
+    "shield_revise": "0.59",
+    "cure_revise": "0.59",
+    "hp_revise": "0.59"
+  },
+  {
+    "id": "61",
+    "dmg_revise": "0.6",
+    "shield_revise": "0.6",
+    "cure_revise": "0.6",
+    "hp_revise": "0.6"
+  },
+  {
+    "id": "62",
+    "dmg_revise": "0.61",
+    "shield_revise": "0.61",
+    "cure_revise": "0.61",
+    "hp_revise": "0.61"
+  },
+  {
+    "id": "63",
+    "dmg_revise": "0.62",
+    "shield_revise": "0.62",
+    "cure_revise": "0.62",
+    "hp_revise": "0.62"
+  },
+  {
+    "id": "64",
+    "dmg_revise": "0.63",
+    "shield_revise": "0.63",
+    "cure_revise": "0.63",
+    "hp_revise": "0.63"
+  },
+  {
+    "id": "65",
+    "dmg_revise": "0.64",
+    "shield_revise": "0.64",
+    "cure_revise": "0.64",
+    "hp_revise": "0.64"
+  },
+  {
+    "id": "66",
+    "dmg_revise": "0.65",
+    "shield_revise": "0.65",
+    "cure_revise": "0.65",
+    "hp_revise": "0.65"
+  },
+  {
+    "id": "67",
+    "dmg_revise": "0.66",
+    "shield_revise": "0.66",
+    "cure_revise": "0.66",
+    "hp_revise": "0.66"
+  },
+  {
+    "id": "68",
+    "dmg_revise": "0.67",
+    "shield_revise": "0.67",
+    "cure_revise": "0.67",
+    "hp_revise": "0.67"
+  },
+  {
+    "id": "69",
+    "dmg_revise": "0.68",
+    "shield_revise": "0.68",
+    "cure_revise": "0.68",
+    "hp_revise": "0.68"
+  },
+  {
+    "id": "70",
+    "dmg_revise": "0.69",
+    "shield_revise": "0.69",
+    "cure_revise": "0.69",
+    "hp_revise": "0.69"
+  },
+  {
+    "id": "71",
+    "dmg_revise": "0.7",
+    "shield_revise": "0.7",
+    "cure_revise": "0.7",
+    "hp_revise": "0.7"
+  },
+  {
+    "id": "72",
+    "dmg_revise": "0.71",
+    "shield_revise": "0.71",
+    "cure_revise": "0.71",
+    "hp_revise": "0.71"
+  },
+  {
+    "id": "73",
+    "dmg_revise": "0.72",
+    "shield_revise": "0.72",
+    "cure_revise": "0.72",
+    "hp_revise": "0.72"
+  },
+  {
+    "id": "74",
+    "dmg_revise": "0.73",
+    "shield_revise": "0.73",
+    "cure_revise": "0.73",
+    "hp_revise": "0.73"
+  },
+  {
+    "id": "75",
+    "dmg_revise": "0.74",
+    "shield_revise": "0.74",
+    "cure_revise": "0.74",
+    "hp_revise": "0.74"
+  },
+  {
+    "id": "76",
+    "dmg_revise": "0.75",
+    "shield_revise": "0.75",
+    "cure_revise": "0.75",
+    "hp_revise": "0.75"
+  },
+  {
+    "id": "77",
+    "dmg_revise": "0.76",
+    "shield_revise": "0.76",
+    "cure_revise": "0.76",
+    "hp_revise": "0.76"
+  },
+  {
+    "id": "78",
+    "dmg_revise": "0.77",
+    "shield_revise": "0.77",
+    "cure_revise": "0.77",
+    "hp_revise": "0.77"
+  },
+  {
+    "id": "79",
+    "dmg_revise": "0.78",
+    "shield_revise": "0.78",
+    "cure_revise": "0.78",
+    "hp_revise": "0.78"
+  },
+  {
+    "id": "80",
+    "dmg_revise": "0.79",
+    "shield_revise": "0.79",
+    "cure_revise": "0.79",
+    "hp_revise": "0.79"
+  },
+  {
+    "id": "81",
+    "dmg_revise": "0.8",
+    "shield_revise": "0.8",
+    "cure_revise": "0.8",
+    "hp_revise": "0.8"
+  },
+  {
+    "id": "82",
+    "dmg_revise": "0.81",
+    "shield_revise": "0.81",
+    "cure_revise": "0.81",
+    "hp_revise": "0.81"
+  },
+  {
+    "id": "83",
+    "dmg_revise": "0.82",
+    "shield_revise": "0.82",
+    "cure_revise": "0.82",
+    "hp_revise": "0.82"
+  },
+  {
+    "id": "84",
+    "dmg_revise": "0.83",
+    "shield_revise": "0.83",
+    "cure_revise": "0.83",
+    "hp_revise": "0.83"
+  },
+  {
+    "id": "85",
+    "dmg_revise": "0.84",
+    "shield_revise": "0.84",
+    "cure_revise": "0.84",
+    "hp_revise": "0.84"
+  },
+  {
+    "id": "86",
+    "dmg_revise": "0.85",
+    "shield_revise": "0.85",
+    "cure_revise": "0.85",
+    "hp_revise": "0.85"
+  },
+  {
+    "id": "87",
+    "dmg_revise": "0.86",
+    "shield_revise": "0.86",
+    "cure_revise": "0.86",
+    "hp_revise": "0.86"
+  },
+  {
+    "id": "88",
+    "dmg_revise": "0.87",
+    "shield_revise": "0.87",
+    "cure_revise": "0.87",
+    "hp_revise": "0.87"
+  },
+  {
+    "id": "89",
+    "dmg_revise": "0.88",
+    "shield_revise": "0.88",
+    "cure_revise": "0.88",
+    "hp_revise": "0.88"
+  },
+  {
+    "id": "90",
+    "dmg_revise": "0.89",
+    "shield_revise": "0.89",
+    "cure_revise": "0.89",
+    "hp_revise": "0.89"
+  },
+  {
+    "id": "91",
+    "dmg_revise": "0.9",
+    "shield_revise": "0.9",
+    "cure_revise": "0.9",
+    "hp_revise": "0.9"
+  },
+  {
+    "id": "92",
+    "dmg_revise": "0.91",
+    "shield_revise": "0.91",
+    "cure_revise": "0.91",
+    "hp_revise": "0.91"
+  },
+  {
+    "id": "93",
+    "dmg_revise": "0.92",
+    "shield_revise": "0.92",
+    "cure_revise": "0.92",
+    "hp_revise": "0.92"
+  },
+  {
+    "id": "94",
+    "dmg_revise": "0.93",
+    "shield_revise": "0.93",
+    "cure_revise": "0.93",
+    "hp_revise": "0.93"
+  },
+  {
+    "id": "95",
+    "dmg_revise": "0.94",
+    "shield_revise": "0.94",
+    "cure_revise": "0.94",
+    "hp_revise": "0.94"
+  },
+  {
+    "id": "96",
+    "dmg_revise": "0.95",
+    "shield_revise": "0.95",
+    "cure_revise": "0.95",
+    "hp_revise": "0.95"
+  },
+  {
+    "id": "97",
+    "dmg_revise": "0.96",
+    "shield_revise": "0.96",
+    "cure_revise": "0.96",
+    "hp_revise": "0.96"
+  },
+  {
+    "id": "98",
+    "dmg_revise": "0.97",
+    "shield_revise": "0.97",
+    "cure_revise": "0.97",
+    "hp_revise": "0.97"
+  },
+  {
+    "id": "99",
+    "dmg_revise": "0.98",
+    "shield_revise": "0.98",
+    "cure_revise": "0.98",
+    "hp_revise": "0.98"
+  },
+  {
+    "id": "100",
+    "dmg_revise": "0.99",
+    "shield_revise": "0.99",
+    "cure_revise": "0.99",
+    "hp_revise": "0.99"
+  },
+  {
+    "id": "101",
+    "dmg_revise": "1",
+    "shield_revise": "1",
+    "cure_revise": "1",
+    "hp_revise": "1"
+  },
+  {
+    "id": "102",
+    "dmg_revise": "1.01",
+    "shield_revise": "1.01",
+    "cure_revise": "1.01",
+    "hp_revise": "1.01"
+  },
+  {
+    "id": "103",
+    "dmg_revise": "1.02",
+    "shield_revise": "1.02",
+    "cure_revise": "1.02",
+    "hp_revise": "1.02"
+  },
+  {
+    "id": "104",
+    "dmg_revise": "1.03",
+    "shield_revise": "1.03",
+    "cure_revise": "1.03",
+    "hp_revise": "1.03"
+  },
+  {
+    "id": "105",
+    "dmg_revise": "1.04",
+    "shield_revise": "1.04",
+    "cure_revise": "1.04",
+    "hp_revise": "1.04"
+  },
+  {
+    "id": "106",
+    "dmg_revise": "1.05",
+    "shield_revise": "1.05",
+    "cure_revise": "1.05",
+    "hp_revise": "1.05"
+  },
+  {
+    "id": "107",
+    "dmg_revise": "1.06",
+    "shield_revise": "1.06",
+    "cure_revise": "1.06",
+    "hp_revise": "1.06"
+  },
+  {
+    "id": "108",
+    "dmg_revise": "1.07",
+    "shield_revise": "1.07",
+    "cure_revise": "1.07",
+    "hp_revise": "1.07"
+  },
+  {
+    "id": "109",
+    "dmg_revise": "1.08",
+    "shield_revise": "1.08",
+    "cure_revise": "1.08",
+    "hp_revise": "1.08"
+  },
+  {
+    "id": "110",
+    "dmg_revise": "1.09",
+    "shield_revise": "1.09",
+    "cure_revise": "1.09",
+    "hp_revise": "1.09"
+  },
+  {
+    "id": "111",
+    "dmg_revise": "1.1",
+    "shield_revise": "1.1",
+    "cure_revise": "1.1",
+    "hp_revise": "1.1"
+  },
+  {
+    "id": "112",
+    "dmg_revise": "1.11",
+    "shield_revise": "1.11",
+    "cure_revise": "1.11",
+    "hp_revise": "1.11"
+  },
+  {
+    "id": "113",
+    "dmg_revise": "1.12",
+    "shield_revise": "1.12",
+    "cure_revise": "1.12",
+    "hp_revise": "1.12"
+  },
+  {
+    "id": "114",
+    "dmg_revise": "1.13",
+    "shield_revise": "1.13",
+    "cure_revise": "1.13",
+    "hp_revise": "1.13"
+  },
+  {
+    "id": "115",
+    "dmg_revise": "1.14",
+    "shield_revise": "1.14",
+    "cure_revise": "1.14",
+    "hp_revise": "1.14"
+  },
+  {
+    "id": "116",
+    "dmg_revise": "1.15",
+    "shield_revise": "1.15",
+    "cure_revise": "1.15",
+    "hp_revise": "1.15"
+  },
+  {
+    "id": "117",
+    "dmg_revise": "1.16",
+    "shield_revise": "1.16",
+    "cure_revise": "1.16",
+    "hp_revise": "1.16"
+  },
+  {
+    "id": "118",
+    "dmg_revise": "1.17",
+    "shield_revise": "1.17",
+    "cure_revise": "1.17",
+    "hp_revise": "1.17"
+  },
+  {
+    "id": "119",
+    "dmg_revise": "1.18",
+    "shield_revise": "1.18",
+    "cure_revise": "1.18",
+    "hp_revise": "1.18"
+  },
+  {
+    "id": "120",
+    "dmg_revise": "1.19",
+    "shield_revise": "1.19",
+    "cure_revise": "1.19",
+    "hp_revise": "1.19"
+  },
+  {
+    "id": "121",
+    "dmg_revise": "1.2",
+    "shield_revise": "1.2",
+    "cure_revise": "1.2",
+    "hp_revise": "1.2"
+  },
+  {
+    "id": "122",
+    "dmg_revise": "1.21",
+    "shield_revise": "1.21",
+    "cure_revise": "1.21",
+    "hp_revise": "1.21"
+  },
+  {
+    "id": "123",
+    "dmg_revise": "1.22",
+    "shield_revise": "1.22",
+    "cure_revise": "1.22",
+    "hp_revise": "1.22"
+  },
+  {
+    "id": "124",
+    "dmg_revise": "1.23",
+    "shield_revise": "1.23",
+    "cure_revise": "1.23",
+    "hp_revise": "1.23"
+  },
+  {
+    "id": "125",
+    "dmg_revise": "1.24",
+    "shield_revise": "1.24",
+    "cure_revise": "1.24",
+    "hp_revise": "1.24"
+  },
+  {
+    "id": "126",
+    "dmg_revise": "1.25",
+    "shield_revise": "1.25",
+    "cure_revise": "1.25",
+    "hp_revise": "1.25"
+  },
+  {
+    "id": "127",
+    "dmg_revise": "1.26",
+    "shield_revise": "1.26",
+    "cure_revise": "1.26",
+    "hp_revise": "1.26"
+  },
+  {
+    "id": "128",
+    "dmg_revise": "1.27",
+    "shield_revise": "1.27",
+    "cure_revise": "1.27",
+    "hp_revise": "1.27"
+  },
+  {
+    "id": "129",
+    "dmg_revise": "1.28",
+    "shield_revise": "1.28",
+    "cure_revise": "1.28",
+    "hp_revise": "1.28"
+  },
+  {
+    "id": "130",
+    "dmg_revise": "1.29",
+    "shield_revise": "1.29",
+    "cure_revise": "1.29",
+    "hp_revise": "1.29"
+  },
+  {
+    "id": "131",
+    "dmg_revise": "1.3",
+    "shield_revise": "1.3",
+    "cure_revise": "1.3",
+    "hp_revise": "1.3"
+  },
+  {
+    "id": "132",
+    "dmg_revise": "1.31",
+    "shield_revise": "1.31",
+    "cure_revise": "1.31",
+    "hp_revise": "1.31"
+  },
+  {
+    "id": "133",
+    "dmg_revise": "1.32",
+    "shield_revise": "1.32",
+    "cure_revise": "1.32",
+    "hp_revise": "1.32"
+  },
+  {
+    "id": "134",
+    "dmg_revise": "1.33",
+    "shield_revise": "1.33",
+    "cure_revise": "1.33",
+    "hp_revise": "1.33"
+  },
+  {
+    "id": "135",
+    "dmg_revise": "1.34",
+    "shield_revise": "1.34",
+    "cure_revise": "1.34",
+    "hp_revise": "1.34"
+  },
+  {
+    "id": "136",
+    "dmg_revise": "1.35",
+    "shield_revise": "1.35",
+    "cure_revise": "1.35",
+    "hp_revise": "1.35"
+  },
+  {
+    "id": "137",
+    "dmg_revise": "1.36",
+    "shield_revise": "1.36",
+    "cure_revise": "1.36",
+    "hp_revise": "1.36"
+  },
+  {
+    "id": "138",
+    "dmg_revise": "1.37",
+    "shield_revise": "1.37",
+    "cure_revise": "1.37",
+    "hp_revise": "1.37"
+  },
+  {
+    "id": "139",
+    "dmg_revise": "1.38",
+    "shield_revise": "1.38",
+    "cure_revise": "1.38",
+    "hp_revise": "1.38"
+  },
+  {
+    "id": "140",
+    "dmg_revise": "1.39",
+    "shield_revise": "1.39",
+    "cure_revise": "1.39",
+    "hp_revise": "1.39"
+  },
+  {
+    "id": "141",
+    "dmg_revise": "1.4",
+    "shield_revise": "1.4",
+    "cure_revise": "1.4",
+    "hp_revise": "1.4"
+  },
+  {
+    "id": "142",
+    "dmg_revise": "1.41",
+    "shield_revise": "1.41",
+    "cure_revise": "1.41",
+    "hp_revise": "1.41"
+  },
+  {
+    "id": "143",
+    "dmg_revise": "1.42",
+    "shield_revise": "1.42",
+    "cure_revise": "1.42",
+    "hp_revise": "1.42"
+  },
+  {
+    "id": "144",
+    "dmg_revise": "1.43",
+    "shield_revise": "1.43",
+    "cure_revise": "1.43",
+    "hp_revise": "1.43"
+  },
+  {
+    "id": "145",
+    "dmg_revise": "1.44",
+    "shield_revise": "1.44",
+    "cure_revise": "1.44",
+    "hp_revise": "1.44"
+  },
+  {
+    "id": "146",
+    "dmg_revise": "1.45",
+    "shield_revise": "1.45",
+    "cure_revise": "1.45",
+    "hp_revise": "1.45"
+  },
+  {
+    "id": "147",
+    "dmg_revise": "1.46",
+    "shield_revise": "1.46",
+    "cure_revise": "1.46",
+    "hp_revise": "1.46"
+  },
+  {
+    "id": "148",
+    "dmg_revise": "1.47",
+    "shield_revise": "1.47",
+    "cure_revise": "1.47",
+    "hp_revise": "1.47"
+  },
+  {
+    "id": "149",
+    "dmg_revise": "1.48",
+    "shield_revise": "1.48",
+    "cure_revise": "1.48",
+    "hp_revise": "1.48"
+  },
+  {
+    "id": "150",
+    "dmg_revise": "1.49",
+    "shield_revise": "1.49",
+    "cure_revise": "1.49",
+    "hp_revise": "1.49"
+  },
+  {
+    "id": "151",
+    "dmg_revise": "1.5",
+    "shield_revise": "1.5",
+    "cure_revise": "1.5",
+    "hp_revise": "1.5"
+  },
+  {
+    "id": "152",
+    "dmg_revise": "1.51",
+    "shield_revise": "1.51",
+    "cure_revise": "1.51",
+    "hp_revise": "1.51"
+  },
+  {
+    "id": "153",
+    "dmg_revise": "1.52",
+    "shield_revise": "1.52",
+    "cure_revise": "1.52",
+    "hp_revise": "1.52"
+  },
+  {
+    "id": "154",
+    "dmg_revise": "1.53",
+    "shield_revise": "1.53",
+    "cure_revise": "1.53",
+    "hp_revise": "1.53"
+  },
+  {
+    "id": "155",
+    "dmg_revise": "1.54",
+    "shield_revise": "1.54",
+    "cure_revise": "1.54",
+    "hp_revise": "1.54"
+  },
+  {
+    "id": "156",
+    "dmg_revise": "1.55",
+    "shield_revise": "1.55",
+    "cure_revise": "1.55",
+    "hp_revise": "1.55"
+  },
+  {
+    "id": "157",
+    "dmg_revise": "1.56",
+    "shield_revise": "1.56",
+    "cure_revise": "1.56",
+    "hp_revise": "1.56"
+  },
+  {
+    "id": "158",
+    "dmg_revise": "1.57",
+    "shield_revise": "1.57",
+    "cure_revise": "1.57",
+    "hp_revise": "1.57"
+  },
+  {
+    "id": "159",
+    "dmg_revise": "1.58",
+    "shield_revise": "1.58",
+    "cure_revise": "1.58",
+    "hp_revise": "1.58"
+  },
+  {
+    "id": "160",
+    "dmg_revise": "1.59",
+    "shield_revise": "1.59",
+    "cure_revise": "1.59",
+    "hp_revise": "1.59"
+  },
+  {
+    "id": "161",
+    "dmg_revise": "1.6",
+    "shield_revise": "1.6",
+    "cure_revise": "1.6",
+    "hp_revise": "1.6"
+  },
+  {
+    "id": "162",
+    "dmg_revise": "1.61",
+    "shield_revise": "1.61",
+    "cure_revise": "1.61",
+    "hp_revise": "1.61"
+  },
+  {
+    "id": "163",
+    "dmg_revise": "1.62",
+    "shield_revise": "1.62",
+    "cure_revise": "1.62",
+    "hp_revise": "1.62"
+  },
+  {
+    "id": "164",
+    "dmg_revise": "1.63",
+    "shield_revise": "1.63",
+    "cure_revise": "1.63",
+    "hp_revise": "1.63"
+  },
+  {
+    "id": "165",
+    "dmg_revise": "1.64",
+    "shield_revise": "1.64",
+    "cure_revise": "1.64",
+    "hp_revise": "1.64"
+  },
+  {
+    "id": "166",
+    "dmg_revise": "1.65",
+    "shield_revise": "1.65",
+    "cure_revise": "1.65",
+    "hp_revise": "1.65"
+  },
+  {
+    "id": "167",
+    "dmg_revise": "1.66",
+    "shield_revise": "1.66",
+    "cure_revise": "1.66",
+    "hp_revise": "1.66"
+  },
+  {
+    "id": "168",
+    "dmg_revise": "1.67",
+    "shield_revise": "1.67",
+    "cure_revise": "1.67",
+    "hp_revise": "1.67"
+  },
+  {
+    "id": "169",
+    "dmg_revise": "1.68",
+    "shield_revise": "1.68",
+    "cure_revise": "1.68",
+    "hp_revise": "1.68"
+  },
+  {
+    "id": "170",
+    "dmg_revise": "1.69",
+    "shield_revise": "1.69",
+    "cure_revise": "1.69",
+    "hp_revise": "1.69"
+  },
+  {
+    "id": "171",
+    "dmg_revise": "1.7",
+    "shield_revise": "1.7",
+    "cure_revise": "1.7",
+    "hp_revise": "1.7"
+  },
+  {
+    "id": "172",
+    "dmg_revise": "1.71",
+    "shield_revise": "1.71",
+    "cure_revise": "1.71",
+    "hp_revise": "1.71"
+  },
+  {
+    "id": "173",
+    "dmg_revise": "1.72",
+    "shield_revise": "1.72",
+    "cure_revise": "1.72",
+    "hp_revise": "1.72"
+  },
+  {
+    "id": "174",
+    "dmg_revise": "1.73",
+    "shield_revise": "1.73",
+    "cure_revise": "1.73",
+    "hp_revise": "1.73"
+  },
+  {
+    "id": "175",
+    "dmg_revise": "1.74",
+    "shield_revise": "1.74",
+    "cure_revise": "1.74",
+    "hp_revise": "1.74"
+  },
+  {
+    "id": "176",
+    "dmg_revise": "1.75",
+    "shield_revise": "1.75",
+    "cure_revise": "1.75",
+    "hp_revise": "1.75"
+  },
+  {
+    "id": "177",
+    "dmg_revise": "1.76",
+    "shield_revise": "1.76",
+    "cure_revise": "1.76",
+    "hp_revise": "1.76"
+  },
+  {
+    "id": "178",
+    "dmg_revise": "1.77",
+    "shield_revise": "1.77",
+    "cure_revise": "1.77",
+    "hp_revise": "1.77"
+  },
+  {
+    "id": "179",
+    "dmg_revise": "1.78",
+    "shield_revise": "1.78",
+    "cure_revise": "1.78",
+    "hp_revise": "1.78"
+  },
+  {
+    "id": "180",
+    "dmg_revise": "1.79",
+    "shield_revise": "1.79",
+    "cure_revise": "1.79",
+    "hp_revise": "1.79"
+  },
+  {
+    "id": "181",
+    "dmg_revise": "1.8",
+    "shield_revise": "1.8",
+    "cure_revise": "1.8",
+    "hp_revise": "1.8"
+  },
+  {
+    "id": "182",
+    "dmg_revise": "1.81",
+    "shield_revise": "1.81",
+    "cure_revise": "1.81",
+    "hp_revise": "1.81"
+  },
+  {
+    "id": "183",
+    "dmg_revise": "1.82",
+    "shield_revise": "1.82",
+    "cure_revise": "1.82",
+    "hp_revise": "1.82"
+  },
+  {
+    "id": "184",
+    "dmg_revise": "1.83",
+    "shield_revise": "1.83",
+    "cure_revise": "1.83",
+    "hp_revise": "1.83"
+  },
+  {
+    "id": "185",
+    "dmg_revise": "1.84",
+    "shield_revise": "1.84",
+    "cure_revise": "1.84",
+    "hp_revise": "1.84"
+  },
+  {
+    "id": "186",
+    "dmg_revise": "1.85",
+    "shield_revise": "1.85",
+    "cure_revise": "1.85",
+    "hp_revise": "1.85"
+  },
+  {
+    "id": "187",
+    "dmg_revise": "1.86",
+    "shield_revise": "1.86",
+    "cure_revise": "1.86",
+    "hp_revise": "1.86"
+  },
+  {
+    "id": "188",
+    "dmg_revise": "1.87",
+    "shield_revise": "1.87",
+    "cure_revise": "1.87",
+    "hp_revise": "1.87"
+  },
+  {
+    "id": "189",
+    "dmg_revise": "1.88",
+    "shield_revise": "1.88",
+    "cure_revise": "1.88",
+    "hp_revise": "1.88"
+  },
+  {
+    "id": "190",
+    "dmg_revise": "1.89",
+    "shield_revise": "1.89",
+    "cure_revise": "1.89",
+    "hp_revise": "1.89"
+  },
+  {
+    "id": "191",
+    "dmg_revise": "1.9",
+    "shield_revise": "1.9",
+    "cure_revise": "1.9",
+    "hp_revise": "1.9"
+  },
+  {
+    "id": "192",
+    "dmg_revise": "1.91",
+    "shield_revise": "1.91",
+    "cure_revise": "1.91",
+    "hp_revise": "1.91"
+  },
+  {
+    "id": "193",
+    "dmg_revise": "1.92",
+    "shield_revise": "1.92",
+    "cure_revise": "1.92",
+    "hp_revise": "1.92"
+  },
+  {
+    "id": "194",
+    "dmg_revise": "1.93",
+    "shield_revise": "1.93",
+    "cure_revise": "1.93",
+    "hp_revise": "1.93"
+  },
+  {
+    "id": "195",
+    "dmg_revise": "1.94",
+    "shield_revise": "1.94",
+    "cure_revise": "1.94",
+    "hp_revise": "1.94"
+  },
+  {
+    "id": "196",
+    "dmg_revise": "1.95",
+    "shield_revise": "1.95",
+    "cure_revise": "1.95",
+    "hp_revise": "1.95"
+  },
+  {
+    "id": "197",
+    "dmg_revise": "1.96",
+    "shield_revise": "1.96",
+    "cure_revise": "1.96",
+    "hp_revise": "1.96"
+  },
+  {
+    "id": "198",
+    "dmg_revise": "1.97",
+    "shield_revise": "1.97",
+    "cure_revise": "1.97",
+    "hp_revise": "1.97"
+  },
+  {
+    "id": "199",
+    "dmg_revise": "1.98",
+    "shield_revise": "1.98",
+    "cure_revise": "1.98",
+    "hp_revise": "1.98"
+  },
+  {
+    "id": "200",
+    "dmg_revise": "1.99",
+    "shield_revise": "1.99",
+    "cure_revise": "1.99",
+    "hp_revise": "1.99"
+  },
+  {
+    "id": "201",
+    "dmg_revise": "2",
+    "shield_revise": "2",
+    "cure_revise": "2",
+    "hp_revise": "2"
+  },
+  {
+    "id": "202",
+    "dmg_revise": "2.01",
+    "shield_revise": "2.01",
+    "cure_revise": "2.01",
+    "hp_revise": "2.01"
+  },
+  {
+    "id": "203",
+    "dmg_revise": "2.02",
+    "shield_revise": "2.02",
+    "cure_revise": "2.02",
+    "hp_revise": "2.02"
+  },
+  {
+    "id": "204",
+    "dmg_revise": "2.03",
+    "shield_revise": "2.03",
+    "cure_revise": "2.03",
+    "hp_revise": "2.03"
+  },
+  {
+    "id": "205",
+    "dmg_revise": "2.04",
+    "shield_revise": "2.04",
+    "cure_revise": "2.04",
+    "hp_revise": "2.04"
+  },
+  {
+    "id": "206",
+    "dmg_revise": "2.05",
+    "shield_revise": "2.05",
+    "cure_revise": "2.05",
+    "hp_revise": "2.05"
+  },
+  {
+    "id": "207",
+    "dmg_revise": "2.06",
+    "shield_revise": "2.06",
+    "cure_revise": "2.06",
+    "hp_revise": "2.06"
+  },
+  {
+    "id": "208",
+    "dmg_revise": "2.07",
+    "shield_revise": "2.07",
+    "cure_revise": "2.07",
+    "hp_revise": "2.07"
+  },
+  {
+    "id": "209",
+    "dmg_revise": "2.08",
+    "shield_revise": "2.08",
+    "cure_revise": "2.08",
+    "hp_revise": "2.08"
+  },
+  {
+    "id": "210",
+    "dmg_revise": "2.09",
+    "shield_revise": "2.09",
+    "cure_revise": "2.09",
+    "hp_revise": "2.09"
+  },
+  {
+    "id": "211",
+    "dmg_revise": "2.1",
+    "shield_revise": "2.1",
+    "cure_revise": "2.1",
+    "hp_revise": "2.1"
+  },
+  {
+    "id": "212",
+    "dmg_revise": "2.11",
+    "shield_revise": "2.11",
+    "cure_revise": "2.11",
+    "hp_revise": "2.11"
+  },
+  {
+    "id": "213",
+    "dmg_revise": "2.12",
+    "shield_revise": "2.12",
+    "cure_revise": "2.12",
+    "hp_revise": "2.12"
+  },
+  {
+    "id": "214",
+    "dmg_revise": "2.13",
+    "shield_revise": "2.13",
+    "cure_revise": "2.13",
+    "hp_revise": "2.13"
+  },
+  {
+    "id": "215",
+    "dmg_revise": "2.14",
+    "shield_revise": "2.14",
+    "cure_revise": "2.14",
+    "hp_revise": "2.14"
+  },
+  {
+    "id": "216",
+    "dmg_revise": "2.15",
+    "shield_revise": "2.15",
+    "cure_revise": "2.15",
+    "hp_revise": "2.15"
+  },
+  {
+    "id": "217",
+    "dmg_revise": "2.16",
+    "shield_revise": "2.16",
+    "cure_revise": "2.16",
+    "hp_revise": "2.16"
+  },
+  {
+    "id": "218",
+    "dmg_revise": "2.17",
+    "shield_revise": "2.17",
+    "cure_revise": "2.17",
+    "hp_revise": "2.17"
+  },
+  {
+    "id": "219",
+    "dmg_revise": "2.18",
+    "shield_revise": "2.18",
+    "cure_revise": "2.18",
+    "hp_revise": "2.18"
+  },
+  {
+    "id": "220",
+    "dmg_revise": "2.19",
+    "shield_revise": "2.19",
+    "cure_revise": "2.19",
+    "hp_revise": "2.19"
+  },
+  {
+    "id": "221",
+    "dmg_revise": "2.2",
+    "shield_revise": "2.2",
+    "cure_revise": "2.2",
+    "hp_revise": "2.2"
+  },
+  {
+    "id": "222",
+    "dmg_revise": "2.21",
+    "shield_revise": "2.21",
+    "cure_revise": "2.21",
+    "hp_revise": "2.21"
+  },
+  {
+    "id": "223",
+    "dmg_revise": "2.22",
+    "shield_revise": "2.22",
+    "cure_revise": "2.22",
+    "hp_revise": "2.22"
+  },
+  {
+    "id": "224",
+    "dmg_revise": "2.23",
+    "shield_revise": "2.23",
+    "cure_revise": "2.23",
+    "hp_revise": "2.23"
+  },
+  {
+    "id": "225",
+    "dmg_revise": "2.24",
+    "shield_revise": "2.24",
+    "cure_revise": "2.24",
+    "hp_revise": "2.24"
+  },
+  {
+    "id": "226",
+    "dmg_revise": "2.25",
+    "shield_revise": "2.25",
+    "cure_revise": "2.25",
+    "hp_revise": "2.25"
+  },
+  {
+    "id": "227",
+    "dmg_revise": "2.26",
+    "shield_revise": "2.26",
+    "cure_revise": "2.26",
+    "hp_revise": "2.26"
+  },
+  {
+    "id": "228",
+    "dmg_revise": "2.27",
+    "shield_revise": "2.27",
+    "cure_revise": "2.27",
+    "hp_revise": "2.27"
+  },
+  {
+    "id": "229",
+    "dmg_revise": "2.28",
+    "shield_revise": "2.28",
+    "cure_revise": "2.28",
+    "hp_revise": "2.28"
+  },
+  {
+    "id": "230",
+    "dmg_revise": "2.29",
+    "shield_revise": "2.29",
+    "cure_revise": "2.29",
+    "hp_revise": "2.29"
+  },
+  {
+    "id": "231",
+    "dmg_revise": "2.3",
+    "shield_revise": "2.3",
+    "cure_revise": "2.3",
+    "hp_revise": "2.3"
+  },
+  {
+    "id": "232",
+    "dmg_revise": "2.31",
+    "shield_revise": "2.31",
+    "cure_revise": "2.31",
+    "hp_revise": "2.31"
+  },
+  {
+    "id": "233",
+    "dmg_revise": "2.32",
+    "shield_revise": "2.32",
+    "cure_revise": "2.32",
+    "hp_revise": "2.32"
+  },
+  {
+    "id": "234",
+    "dmg_revise": "2.33",
+    "shield_revise": "2.33",
+    "cure_revise": "2.33",
+    "hp_revise": "2.33"
+  },
+  {
+    "id": "235",
+    "dmg_revise": "2.34",
+    "shield_revise": "2.34",
+    "cure_revise": "2.34",
+    "hp_revise": "2.34"
+  },
+  {
+    "id": "236",
+    "dmg_revise": "2.35",
+    "shield_revise": "2.35",
+    "cure_revise": "2.35",
+    "hp_revise": "2.35"
+  },
+  {
+    "id": "237",
+    "dmg_revise": "2.36",
+    "shield_revise": "2.36",
+    "cure_revise": "2.36",
+    "hp_revise": "2.36"
+  },
+  {
+    "id": "238",
+    "dmg_revise": "2.37",
+    "shield_revise": "2.37",
+    "cure_revise": "2.37",
+    "hp_revise": "2.37"
+  },
+  {
+    "id": "239",
+    "dmg_revise": "2.38",
+    "shield_revise": "2.38",
+    "cure_revise": "2.38",
+    "hp_revise": "2.38"
+  },
+  {
+    "id": "240",
+    "dmg_revise": "2.39",
+    "shield_revise": "2.39",
+    "cure_revise": "2.39",
+    "hp_revise": "2.39"
+  },
+  {
+    "id": "241",
+    "dmg_revise": "2.4",
+    "shield_revise": "2.4",
+    "cure_revise": "2.4",
+    "hp_revise": "2.4"
+  },
+  {
+    "id": "242",
+    "dmg_revise": "2.41",
+    "shield_revise": "2.41",
+    "cure_revise": "2.41",
+    "hp_revise": "2.41"
+  },
+  {
+    "id": "243",
+    "dmg_revise": "2.42",
+    "shield_revise": "2.42",
+    "cure_revise": "2.42",
+    "hp_revise": "2.42"
+  },
+  {
+    "id": "244",
+    "dmg_revise": "2.43",
+    "shield_revise": "2.43",
+    "cure_revise": "2.43",
+    "hp_revise": "2.43"
+  },
+  {
+    "id": "245",
+    "dmg_revise": "2.44",
+    "shield_revise": "2.44",
+    "cure_revise": "2.44",
+    "hp_revise": "2.44"
+  },
+  {
+    "id": "246",
+    "dmg_revise": "2.45",
+    "shield_revise": "2.45",
+    "cure_revise": "2.45",
+    "hp_revise": "2.45"
+  },
+  {
+    "id": "247",
+    "dmg_revise": "2.46",
+    "shield_revise": "2.46",
+    "cure_revise": "2.46",
+    "hp_revise": "2.46"
+  },
+  {
+    "id": "248",
+    "dmg_revise": "2.47",
+    "shield_revise": "2.47",
+    "cure_revise": "2.47",
+    "hp_revise": "2.47"
+  },
+  {
+    "id": "249",
+    "dmg_revise": "2.48",
+    "shield_revise": "2.48",
+    "cure_revise": "2.48",
+    "hp_revise": "2.48"
+  },
+  {
+    "id": "250",
+    "dmg_revise": "2.49",
+    "shield_revise": "2.49",
+    "cure_revise": "2.49",
+    "hp_revise": "2.49"
+  },
+  {
+    "id": "251",
+    "dmg_revise": "2.5",
+    "shield_revise": "2.5",
+    "cure_revise": "2.5",
+    "hp_revise": "2.5"
+  },
+  {
+    "id": "252",
+    "dmg_revise": "2.51",
+    "shield_revise": "2.51",
+    "cure_revise": "2.51",
+    "hp_revise": "2.51"
+  },
+  {
+    "id": "253",
+    "dmg_revise": "2.52",
+    "shield_revise": "2.52",
+    "cure_revise": "2.52",
+    "hp_revise": "2.52"
+  },
+  {
+    "id": "254",
+    "dmg_revise": "2.53",
+    "shield_revise": "2.53",
+    "cure_revise": "2.53",
+    "hp_revise": "2.53"
+  },
+  {
+    "id": "255",
+    "dmg_revise": "2.54",
+    "shield_revise": "2.54",
+    "cure_revise": "2.54",
+    "hp_revise": "2.54"
+  },
+  {
+    "id": "256",
+    "dmg_revise": "2.55",
+    "shield_revise": "2.55",
+    "cure_revise": "2.55",
+    "hp_revise": "2.55"
+  },
+  {
+    "id": "257",
+    "dmg_revise": "2.56",
+    "shield_revise": "2.56",
+    "cure_revise": "2.56",
+    "hp_revise": "2.56"
+  },
+  {
+    "id": "258",
+    "dmg_revise": "2.57",
+    "shield_revise": "2.57",
+    "cure_revise": "2.57",
+    "hp_revise": "2.57"
+  },
+  {
+    "id": "259",
+    "dmg_revise": "2.58",
+    "shield_revise": "2.58",
+    "cure_revise": "2.58",
+    "hp_revise": "2.58"
+  },
+  {
+    "id": "260",
+    "dmg_revise": "2.59",
+    "shield_revise": "2.59",
+    "cure_revise": "2.59",
+    "hp_revise": "2.59"
+  },
+  {
+    "id": "261",
+    "dmg_revise": "2.6",
+    "shield_revise": "2.6",
+    "cure_revise": "2.6",
+    "hp_revise": "2.6"
+  },
+  {
+    "id": "262",
+    "dmg_revise": "2.61",
+    "shield_revise": "2.61",
+    "cure_revise": "2.61",
+    "hp_revise": "2.61"
+  },
+  {
+    "id": "263",
+    "dmg_revise": "2.62",
+    "shield_revise": "2.62",
+    "cure_revise": "2.62",
+    "hp_revise": "2.62"
+  },
+  {
+    "id": "264",
+    "dmg_revise": "2.63",
+    "shield_revise": "2.63",
+    "cure_revise": "2.63",
+    "hp_revise": "2.63"
+  },
+  {
+    "id": "265",
+    "dmg_revise": "2.64",
+    "shield_revise": "2.64",
+    "cure_revise": "2.64",
+    "hp_revise": "2.64"
+  },
+  {
+    "id": "266",
+    "dmg_revise": "2.65",
+    "shield_revise": "2.65",
+    "cure_revise": "2.65",
+    "hp_revise": "2.65"
+  },
+  {
+    "id": "267",
+    "dmg_revise": "2.66",
+    "shield_revise": "2.66",
+    "cure_revise": "2.66",
+    "hp_revise": "2.66"
+  },
+  {
+    "id": "268",
+    "dmg_revise": "2.67",
+    "shield_revise": "2.67",
+    "cure_revise": "2.67",
+    "hp_revise": "2.67"
+  },
+  {
+    "id": "269",
+    "dmg_revise": "2.68",
+    "shield_revise": "2.68",
+    "cure_revise": "2.68",
+    "hp_revise": "2.68"
+  },
+  {
+    "id": "270",
+    "dmg_revise": "2.69",
+    "shield_revise": "2.69",
+    "cure_revise": "2.69",
+    "hp_revise": "2.69"
+  },
+  {
+    "id": "271",
+    "dmg_revise": "2.7",
+    "shield_revise": "2.7",
+    "cure_revise": "2.7",
+    "hp_revise": "2.7"
+  },
+  {
+    "id": "272",
+    "dmg_revise": "2.71",
+    "shield_revise": "2.71",
+    "cure_revise": "2.71",
+    "hp_revise": "2.71"
+  },
+  {
+    "id": "273",
+    "dmg_revise": "2.72",
+    "shield_revise": "2.72",
+    "cure_revise": "2.72",
+    "hp_revise": "2.72"
+  },
+  {
+    "id": "274",
+    "dmg_revise": "2.73",
+    "shield_revise": "2.73",
+    "cure_revise": "2.73",
+    "hp_revise": "2.73"
+  },
+  {
+    "id": "275",
+    "dmg_revise": "2.74",
+    "shield_revise": "2.74",
+    "cure_revise": "2.74",
+    "hp_revise": "2.74"
+  },
+  {
+    "id": "276",
+    "dmg_revise": "2.75",
+    "shield_revise": "2.75",
+    "cure_revise": "2.75",
+    "hp_revise": "2.75"
+  },
+  {
+    "id": "277",
+    "dmg_revise": "2.76",
+    "shield_revise": "2.76",
+    "cure_revise": "2.76",
+    "hp_revise": "2.76"
+  },
+  {
+    "id": "278",
+    "dmg_revise": "2.77",
+    "shield_revise": "2.77",
+    "cure_revise": "2.77",
+    "hp_revise": "2.77"
+  },
+  {
+    "id": "279",
+    "dmg_revise": "2.78",
+    "shield_revise": "2.78",
+    "cure_revise": "2.78",
+    "hp_revise": "2.78"
+  },
+  {
+    "id": "280",
+    "dmg_revise": "2.79",
+    "shield_revise": "2.79",
+    "cure_revise": "2.79",
+    "hp_revise": "2.79"
+  },
+  {
+    "id": "281",
+    "dmg_revise": "2.8",
+    "shield_revise": "2.8",
+    "cure_revise": "2.8",
+    "hp_revise": "2.8"
+  },
+  {
+    "id": "282",
+    "dmg_revise": "2.81",
+    "shield_revise": "2.81",
+    "cure_revise": "2.81",
+    "hp_revise": "2.81"
+  },
+  {
+    "id": "283",
+    "dmg_revise": "2.82",
+    "shield_revise": "2.82",
+    "cure_revise": "2.82",
+    "hp_revise": "2.82"
+  },
+  {
+    "id": "284",
+    "dmg_revise": "2.83",
+    "shield_revise": "2.83",
+    "cure_revise": "2.83",
+    "hp_revise": "2.83"
+  },
+  {
+    "id": "285",
+    "dmg_revise": "2.84",
+    "shield_revise": "2.84",
+    "cure_revise": "2.84",
+    "hp_revise": "2.84"
+  },
+  {
+    "id": "286",
+    "dmg_revise": "2.85",
+    "shield_revise": "2.85",
+    "cure_revise": "2.85",
+    "hp_revise": "2.85"
+  },
+  {
+    "id": "287",
+    "dmg_revise": "2.86",
+    "shield_revise": "2.86",
+    "cure_revise": "2.86",
+    "hp_revise": "2.86"
+  },
+  {
+    "id": "288",
+    "dmg_revise": "2.87",
+    "shield_revise": "2.87",
+    "cure_revise": "2.87",
+    "hp_revise": "2.87"
+  },
+  {
+    "id": "289",
+    "dmg_revise": "2.88",
+    "shield_revise": "2.88",
+    "cure_revise": "2.88",
+    "hp_revise": "2.88"
+  },
+  {
+    "id": "290",
+    "dmg_revise": "2.89",
+    "shield_revise": "2.89",
+    "cure_revise": "2.89",
+    "hp_revise": "2.89"
+  },
+  {
+    "id": "291",
+    "dmg_revise": "2.9",
+    "shield_revise": "2.9",
+    "cure_revise": "2.9",
+    "hp_revise": "2.9"
+  },
+  {
+    "id": "292",
+    "dmg_revise": "2.91",
+    "shield_revise": "2.91",
+    "cure_revise": "2.91",
+    "hp_revise": "2.91"
+  },
+  {
+    "id": "293",
+    "dmg_revise": "2.92",
+    "shield_revise": "2.92",
+    "cure_revise": "2.92",
+    "hp_revise": "2.92"
+  },
+  {
+    "id": "294",
+    "dmg_revise": "2.93",
+    "shield_revise": "2.93",
+    "cure_revise": "2.93",
+    "hp_revise": "2.93"
+  },
+  {
+    "id": "295",
+    "dmg_revise": "2.94",
+    "shield_revise": "2.94",
+    "cure_revise": "2.94",
+    "hp_revise": "2.94"
+  },
+  {
+    "id": "296",
+    "dmg_revise": "2.95",
+    "shield_revise": "2.95",
+    "cure_revise": "2.95",
+    "hp_revise": "2.95"
+  },
+  {
+    "id": "297",
+    "dmg_revise": "2.96",
+    "shield_revise": "2.96",
+    "cure_revise": "2.96",
+    "hp_revise": "2.96"
+  },
+  {
+    "id": "298",
+    "dmg_revise": "2.97",
+    "shield_revise": "2.97",
+    "cure_revise": "2.97",
+    "hp_revise": "2.97"
+  },
+  {
+    "id": "299",
+    "dmg_revise": "2.98",
+    "shield_revise": "2.98",
+    "cure_revise": "2.98",
+    "hp_revise": "2.98"
+  },
+  {
+    "id": "300",
+    "dmg_revise": "2.99",
+    "shield_revise": "2.99",
+    "cure_revise": "2.99",
+    "hp_revise": "2.99"
+  },
+  {
+    "id": "301",
+    "dmg_revise": "3",
+    "shield_revise": "3",
+    "cure_revise": "3",
+    "hp_revise": "3"
+  },
+  {
+    "id": "302",
+    "dmg_revise": "3.01",
+    "shield_revise": "3.01",
+    "cure_revise": "3.01",
+    "hp_revise": "3.01"
+  },
+  {
+    "id": "303",
+    "dmg_revise": "3.02",
+    "shield_revise": "3.02",
+    "cure_revise": "3.02",
+    "hp_revise": "3.02"
+  },
+  {
+    "id": "304",
+    "dmg_revise": "3.03",
+    "shield_revise": "3.03",
+    "cure_revise": "3.03",
+    "hp_revise": "3.03"
+  },
+  {
+    "id": "305",
+    "dmg_revise": "3.04",
+    "shield_revise": "3.04",
+    "cure_revise": "3.04",
+    "hp_revise": "3.04"
+  },
+  {
+    "id": "306",
+    "dmg_revise": "3.05",
+    "shield_revise": "3.05",
+    "cure_revise": "3.05",
+    "hp_revise": "3.05"
+  },
+  {
+    "id": "307",
+    "dmg_revise": "3.06",
+    "shield_revise": "3.06",
+    "cure_revise": "3.06",
+    "hp_revise": "3.06"
+  },
+  {
+    "id": "308",
+    "dmg_revise": "3.07",
+    "shield_revise": "3.07",
+    "cure_revise": "3.07",
+    "hp_revise": "3.07"
+  },
+  {
+    "id": "309",
+    "dmg_revise": "3.08",
+    "shield_revise": "3.08",
+    "cure_revise": "3.08",
+    "hp_revise": "3.08"
+  },
+  {
+    "id": "310",
+    "dmg_revise": "3.09",
+    "shield_revise": "3.09",
+    "cure_revise": "3.09",
+    "hp_revise": "3.09"
+  },
+  {
+    "id": "311",
+    "dmg_revise": "3.1",
+    "shield_revise": "3.1",
+    "cure_revise": "3.1",
+    "hp_revise": "3.1"
+  },
+  {
+    "id": "312",
+    "dmg_revise": "3.11",
+    "shield_revise": "3.11",
+    "cure_revise": "3.11",
+    "hp_revise": "3.11"
+  },
+  {
+    "id": "313",
+    "dmg_revise": "3.12",
+    "shield_revise": "3.12",
+    "cure_revise": "3.12",
+    "hp_revise": "3.12"
+  },
+  {
+    "id": "314",
+    "dmg_revise": "3.13",
+    "shield_revise": "3.13",
+    "cure_revise": "3.13",
+    "hp_revise": "3.13"
+  },
+  {
+    "id": "315",
+    "dmg_revise": "3.14",
+    "shield_revise": "3.14",
+    "cure_revise": "3.14",
+    "hp_revise": "3.14"
+  },
+  {
+    "id": "316",
+    "dmg_revise": "3.15",
+    "shield_revise": "3.15",
+    "cure_revise": "3.15",
+    "hp_revise": "3.15"
+  },
+  {
+    "id": "317",
+    "dmg_revise": "3.16",
+    "shield_revise": "3.16",
+    "cure_revise": "3.16",
+    "hp_revise": "3.16"
+  },
+  {
+    "id": "318",
+    "dmg_revise": "3.17",
+    "shield_revise": "3.17",
+    "cure_revise": "3.17",
+    "hp_revise": "3.17"
+  },
+  {
+    "id": "319",
+    "dmg_revise": "3.18",
+    "shield_revise": "3.18",
+    "cure_revise": "3.18",
+    "hp_revise": "3.18"
+  },
+  {
+    "id": "320",
+    "dmg_revise": "3.19",
+    "shield_revise": "3.19",
+    "cure_revise": "3.19",
+    "hp_revise": "3.19"
+  },
+  {
+    "id": "321",
+    "dmg_revise": "3.2",
+    "shield_revise": "3.2",
+    "cure_revise": "3.2",
+    "hp_revise": "3.2"
+  },
+  {
+    "id": "322",
+    "dmg_revise": "3.21",
+    "shield_revise": "3.21",
+    "cure_revise": "3.21",
+    "hp_revise": "3.21"
+  },
+  {
+    "id": "323",
+    "dmg_revise": "3.22",
+    "shield_revise": "3.22",
+    "cure_revise": "3.22",
+    "hp_revise": "3.22"
+  },
+  {
+    "id": "324",
+    "dmg_revise": "3.23",
+    "shield_revise": "3.23",
+    "cure_revise": "3.23",
+    "hp_revise": "3.23"
+  },
+  {
+    "id": "325",
+    "dmg_revise": "3.24",
+    "shield_revise": "3.24",
+    "cure_revise": "3.24",
+    "hp_revise": "3.24"
+  },
+  {
+    "id": "326",
+    "dmg_revise": "3.25",
+    "shield_revise": "3.25",
+    "cure_revise": "3.25",
+    "hp_revise": "3.25"
+  },
+  {
+    "id": "327",
+    "dmg_revise": "3.26",
+    "shield_revise": "3.26",
+    "cure_revise": "3.26",
+    "hp_revise": "3.26"
+  },
+  {
+    "id": "328",
+    "dmg_revise": "3.27",
+    "shield_revise": "3.27",
+    "cure_revise": "3.27",
+    "hp_revise": "3.27"
+  },
+  {
+    "id": "329",
+    "dmg_revise": "3.28",
+    "shield_revise": "3.28",
+    "cure_revise": "3.28",
+    "hp_revise": "3.28"
+  },
+  {
+    "id": "330",
+    "dmg_revise": "3.29",
+    "shield_revise": "3.29",
+    "cure_revise": "3.29",
+    "hp_revise": "3.29"
+  },
+  {
+    "id": "331",
+    "dmg_revise": "3.3",
+    "shield_revise": "3.3",
+    "cure_revise": "3.3",
+    "hp_revise": "3.3"
+  },
+  {
+    "id": "332",
+    "dmg_revise": "3.31",
+    "shield_revise": "3.31",
+    "cure_revise": "3.31",
+    "hp_revise": "3.31"
+  },
+  {
+    "id": "333",
+    "dmg_revise": "3.32",
+    "shield_revise": "3.32",
+    "cure_revise": "3.32",
+    "hp_revise": "3.32"
+  },
+  {
+    "id": "334",
+    "dmg_revise": "3.33",
+    "shield_revise": "3.33",
+    "cure_revise": "3.33",
+    "hp_revise": "3.33"
+  },
+  {
+    "id": "335",
+    "dmg_revise": "3.34",
+    "shield_revise": "3.34",
+    "cure_revise": "3.34",
+    "hp_revise": "3.34"
+  },
+  {
+    "id": "336",
+    "dmg_revise": "3.35",
+    "shield_revise": "3.35",
+    "cure_revise": "3.35",
+    "hp_revise": "3.35"
+  },
+  {
+    "id": "337",
+    "dmg_revise": "3.36",
+    "shield_revise": "3.36",
+    "cure_revise": "3.36",
+    "hp_revise": "3.36"
+  },
+  {
+    "id": "338",
+    "dmg_revise": "3.37",
+    "shield_revise": "3.37",
+    "cure_revise": "3.37",
+    "hp_revise": "3.37"
+  },
+  {
+    "id": "339",
+    "dmg_revise": "3.38",
+    "shield_revise": "3.38",
+    "cure_revise": "3.38",
+    "hp_revise": "3.38"
+  },
+  {
+    "id": "340",
+    "dmg_revise": "3.39",
+    "shield_revise": "3.39",
+    "cure_revise": "3.39",
+    "hp_revise": "3.39"
+  },
+  {
+    "id": "341",
+    "dmg_revise": "3.4",
+    "shield_revise": "3.4",
+    "cure_revise": "3.4",
+    "hp_revise": "3.4"
+  },
+  {
+    "id": "342",
+    "dmg_revise": "3.41",
+    "shield_revise": "3.41",
+    "cure_revise": "3.41",
+    "hp_revise": "3.41"
+  },
+  {
+    "id": "343",
+    "dmg_revise": "3.42",
+    "shield_revise": "3.42",
+    "cure_revise": "3.42",
+    "hp_revise": "3.42"
+  },
+  {
+    "id": "344",
+    "dmg_revise": "3.43",
+    "shield_revise": "3.43",
+    "cure_revise": "3.43",
+    "hp_revise": "3.43"
+  },
+  {
+    "id": "345",
+    "dmg_revise": "3.44",
+    "shield_revise": "3.44",
+    "cure_revise": "3.44",
+    "hp_revise": "3.44"
+  },
+  {
+    "id": "346",
+    "dmg_revise": "3.45",
+    "shield_revise": "3.45",
+    "cure_revise": "3.45",
+    "hp_revise": "3.45"
+  },
+  {
+    "id": "347",
+    "dmg_revise": "3.46",
+    "shield_revise": "3.46",
+    "cure_revise": "3.46",
+    "hp_revise": "3.46"
+  },
+  {
+    "id": "348",
+    "dmg_revise": "3.47",
+    "shield_revise": "3.47",
+    "cure_revise": "3.47",
+    "hp_revise": "3.47"
+  },
+  {
+    "id": "349",
+    "dmg_revise": "3.48",
+    "shield_revise": "3.48",
+    "cure_revise": "3.48",
+    "hp_revise": "3.48"
+  },
+  {
+    "id": "350",
+    "dmg_revise": "3.49",
+    "shield_revise": "3.49",
+    "cure_revise": "3.49",
+    "hp_revise": "3.49"
+  },
+  {
+    "id": "351",
+    "dmg_revise": "3.5",
+    "shield_revise": "3.5",
+    "cure_revise": "3.5",
+    "hp_revise": "3.5"
+  },
+  {
+    "id": "352",
+    "dmg_revise": "3.51",
+    "shield_revise": "3.51",
+    "cure_revise": "3.51",
+    "hp_revise": "3.51"
+  },
+  {
+    "id": "353",
+    "dmg_revise": "3.52",
+    "shield_revise": "3.52",
+    "cure_revise": "3.52",
+    "hp_revise": "3.52"
+  },
+  {
+    "id": "354",
+    "dmg_revise": "3.53",
+    "shield_revise": "3.53",
+    "cure_revise": "3.53",
+    "hp_revise": "3.53"
+  },
+  {
+    "id": "355",
+    "dmg_revise": "3.54",
+    "shield_revise": "3.54",
+    "cure_revise": "3.54",
+    "hp_revise": "3.54"
+  },
+  {
+    "id": "356",
+    "dmg_revise": "3.55",
+    "shield_revise": "3.55",
+    "cure_revise": "3.55",
+    "hp_revise": "3.55"
+  },
+  {
+    "id": "357",
+    "dmg_revise": "3.56",
+    "shield_revise": "3.56",
+    "cure_revise": "3.56",
+    "hp_revise": "3.56"
+  },
+  {
+    "id": "358",
+    "dmg_revise": "3.57",
+    "shield_revise": "3.57",
+    "cure_revise": "3.57",
+    "hp_revise": "3.57"
+  },
+  {
+    "id": "359",
+    "dmg_revise": "3.58",
+    "shield_revise": "3.58",
+    "cure_revise": "3.58",
+    "hp_revise": "3.58"
+  },
+  {
+    "id": "360",
+    "dmg_revise": "3.59",
+    "shield_revise": "3.59",
+    "cure_revise": "3.59",
+    "hp_revise": "3.59"
+  },
+  {
+    "id": "361",
+    "dmg_revise": "3.6",
+    "shield_revise": "3.6",
+    "cure_revise": "3.6",
+    "hp_revise": "3.6"
+  },
+  {
+    "id": "362",
+    "dmg_revise": "3.61",
+    "shield_revise": "3.61",
+    "cure_revise": "3.61",
+    "hp_revise": "3.61"
+  },
+  {
+    "id": "363",
+    "dmg_revise": "3.62",
+    "shield_revise": "3.62",
+    "cure_revise": "3.62",
+    "hp_revise": "3.62"
+  },
+  {
+    "id": "364",
+    "dmg_revise": "3.63",
+    "shield_revise": "3.63",
+    "cure_revise": "3.63",
+    "hp_revise": "3.63"
+  },
+  {
+    "id": "365",
+    "dmg_revise": "3.64",
+    "shield_revise": "3.64",
+    "cure_revise": "3.64",
+    "hp_revise": "3.64"
+  },
+  {
+    "id": "366",
+    "dmg_revise": "3.65",
+    "shield_revise": "3.65",
+    "cure_revise": "3.65",
+    "hp_revise": "3.65"
+  },
+  {
+    "id": "367",
+    "dmg_revise": "3.66",
+    "shield_revise": "3.66",
+    "cure_revise": "3.66",
+    "hp_revise": "3.66"
+  },
+  {
+    "id": "368",
+    "dmg_revise": "3.67",
+    "shield_revise": "3.67",
+    "cure_revise": "3.67",
+    "hp_revise": "3.67"
+  },
+  {
+    "id": "369",
+    "dmg_revise": "3.68",
+    "shield_revise": "3.68",
+    "cure_revise": "3.68",
+    "hp_revise": "3.68"
+  },
+  {
+    "id": "370",
+    "dmg_revise": "3.69",
+    "shield_revise": "3.69",
+    "cure_revise": "3.69",
+    "hp_revise": "3.69"
+  },
+  {
+    "id": "371",
+    "dmg_revise": "3.7",
+    "shield_revise": "3.7",
+    "cure_revise": "3.7",
+    "hp_revise": "3.7"
+  },
+  {
+    "id": "372",
+    "dmg_revise": "3.71",
+    "shield_revise": "3.71",
+    "cure_revise": "3.71",
+    "hp_revise": "3.71"
+  },
+  {
+    "id": "373",
+    "dmg_revise": "3.72",
+    "shield_revise": "3.72",
+    "cure_revise": "3.72",
+    "hp_revise": "3.72"
+  },
+  {
+    "id": "374",
+    "dmg_revise": "3.73",
+    "shield_revise": "3.73",
+    "cure_revise": "3.73",
+    "hp_revise": "3.73"
+  },
+  {
+    "id": "375",
+    "dmg_revise": "3.74",
+    "shield_revise": "3.74",
+    "cure_revise": "3.74",
+    "hp_revise": "3.74"
+  },
+  {
+    "id": "376",
+    "dmg_revise": "3.75",
+    "shield_revise": "3.75",
+    "cure_revise": "3.75",
+    "hp_revise": "3.75"
+  },
+  {
+    "id": "377",
+    "dmg_revise": "3.76",
+    "shield_revise": "3.76",
+    "cure_revise": "3.76",
+    "hp_revise": "3.76"
+  },
+  {
+    "id": "378",
+    "dmg_revise": "3.77",
+    "shield_revise": "3.77",
+    "cure_revise": "3.77",
+    "hp_revise": "3.77"
+  },
+  {
+    "id": "379",
+    "dmg_revise": "3.78",
+    "shield_revise": "3.78",
+    "cure_revise": "3.78",
+    "hp_revise": "3.78"
+  },
+  {
+    "id": "380",
+    "dmg_revise": "3.79",
+    "shield_revise": "3.79",
+    "cure_revise": "3.79",
+    "hp_revise": "3.79"
+  },
+  {
+    "id": "381",
+    "dmg_revise": "3.8",
+    "shield_revise": "3.8",
+    "cure_revise": "3.8",
+    "hp_revise": "3.8"
+  },
+  {
+    "id": "382",
+    "dmg_revise": "3.81",
+    "shield_revise": "3.81",
+    "cure_revise": "3.81",
+    "hp_revise": "3.81"
+  },
+  {
+    "id": "383",
+    "dmg_revise": "3.82",
+    "shield_revise": "3.82",
+    "cure_revise": "3.82",
+    "hp_revise": "3.82"
+  },
+  {
+    "id": "384",
+    "dmg_revise": "3.83",
+    "shield_revise": "3.83",
+    "cure_revise": "3.83",
+    "hp_revise": "3.83"
+  },
+  {
+    "id": "385",
+    "dmg_revise": "3.84",
+    "shield_revise": "3.84",
+    "cure_revise": "3.84",
+    "hp_revise": "3.84"
+  },
+  {
+    "id": "386",
+    "dmg_revise": "3.85",
+    "shield_revise": "3.85",
+    "cure_revise": "3.85",
+    "hp_revise": "3.85"
+  },
+  {
+    "id": "387",
+    "dmg_revise": "3.86",
+    "shield_revise": "3.86",
+    "cure_revise": "3.86",
+    "hp_revise": "3.86"
+  },
+  {
+    "id": "388",
+    "dmg_revise": "3.87",
+    "shield_revise": "3.87",
+    "cure_revise": "3.87",
+    "hp_revise": "3.87"
+  },
+  {
+    "id": "389",
+    "dmg_revise": "3.88",
+    "shield_revise": "3.88",
+    "cure_revise": "3.88",
+    "hp_revise": "3.88"
+  },
+  {
+    "id": "390",
+    "dmg_revise": "3.89",
+    "shield_revise": "3.89",
+    "cure_revise": "3.89",
+    "hp_revise": "3.89"
+  },
+  {
+    "id": "391",
+    "dmg_revise": "3.9",
+    "shield_revise": "3.9",
+    "cure_revise": "3.9",
+    "hp_revise": "3.9"
+  },
+  {
+    "id": "392",
+    "dmg_revise": "3.91",
+    "shield_revise": "3.91",
+    "cure_revise": "3.91",
+    "hp_revise": "3.91"
+  },
+  {
+    "id": "393",
+    "dmg_revise": "3.92",
+    "shield_revise": "3.92",
+    "cure_revise": "3.92",
+    "hp_revise": "3.92"
+  },
+  {
+    "id": "394",
+    "dmg_revise": "3.93",
+    "shield_revise": "3.93",
+    "cure_revise": "3.93",
+    "hp_revise": "3.93"
+  },
+  {
+    "id": "395",
+    "dmg_revise": "3.94",
+    "shield_revise": "3.94",
+    "cure_revise": "3.94",
+    "hp_revise": "3.94"
+  },
+  {
+    "id": "396",
+    "dmg_revise": "3.95",
+    "shield_revise": "3.95",
+    "cure_revise": "3.95",
+    "hp_revise": "3.95"
+  },
+  {
+    "id": "397",
+    "dmg_revise": "3.96",
+    "shield_revise": "3.96",
+    "cure_revise": "3.96",
+    "hp_revise": "3.96"
+  },
+  {
+    "id": "398",
+    "dmg_revise": "3.97",
+    "shield_revise": "3.97",
+    "cure_revise": "3.97",
+    "hp_revise": "3.97"
+  },
+  {
+    "id": "399",
+    "dmg_revise": "3.98",
+    "shield_revise": "3.98",
+    "cure_revise": "3.98",
+    "hp_revise": "3.98"
+  },
+  {
+    "id": "400",
+    "dmg_revise": "3.99",
+    "shield_revise": "3.99",
+    "cure_revise": "3.99",
+    "hp_revise": "3.99"
+  },
+  {
+    "id": "401",
+    "dmg_revise": "4",
+    "shield_revise": "4",
+    "cure_revise": "4",
+    "hp_revise": "4"
+  },
+  {
+    "id": "402",
+    "dmg_revise": "4.01",
+    "shield_revise": "4.01",
+    "cure_revise": "4.01",
+    "hp_revise": "4.01"
+  },
+  {
+    "id": "403",
+    "dmg_revise": "4.02",
+    "shield_revise": "4.02",
+    "cure_revise": "4.02",
+    "hp_revise": "4.02"
+  },
+  {
+    "id": "404",
+    "dmg_revise": "4.03",
+    "shield_revise": "4.03",
+    "cure_revise": "4.03",
+    "hp_revise": "4.03"
+  },
+  {
+    "id": "405",
+    "dmg_revise": "4.04",
+    "shield_revise": "4.04",
+    "cure_revise": "4.04",
+    "hp_revise": "4.04"
+  },
+  {
+    "id": "406",
+    "dmg_revise": "4.05",
+    "shield_revise": "4.05",
+    "cure_revise": "4.05",
+    "hp_revise": "4.05"
+  },
+  {
+    "id": "407",
+    "dmg_revise": "4.06",
+    "shield_revise": "4.06",
+    "cure_revise": "4.06",
+    "hp_revise": "4.06"
+  },
+  {
+    "id": "408",
+    "dmg_revise": "4.07",
+    "shield_revise": "4.07",
+    "cure_revise": "4.07",
+    "hp_revise": "4.07"
+  },
+  {
+    "id": "409",
+    "dmg_revise": "4.08",
+    "shield_revise": "4.08",
+    "cure_revise": "4.08",
+    "hp_revise": "4.08"
+  },
+  {
+    "id": "410",
+    "dmg_revise": "4.09",
+    "shield_revise": "4.09",
+    "cure_revise": "4.09",
+    "hp_revise": "4.09"
+  },
+  {
+    "id": "411",
+    "dmg_revise": "4.1",
+    "shield_revise": "4.1",
+    "cure_revise": "4.1",
+    "hp_revise": "4.1"
+  },
+  {
+    "id": "412",
+    "dmg_revise": "4.11",
+    "shield_revise": "4.11",
+    "cure_revise": "4.11",
+    "hp_revise": "4.11"
+  },
+  {
+    "id": "413",
+    "dmg_revise": "4.12",
+    "shield_revise": "4.12",
+    "cure_revise": "4.12",
+    "hp_revise": "4.12"
+  },
+  {
+    "id": "414",
+    "dmg_revise": "4.13",
+    "shield_revise": "4.13",
+    "cure_revise": "4.13",
+    "hp_revise": "4.13"
+  },
+  {
+    "id": "415",
+    "dmg_revise": "4.14",
+    "shield_revise": "4.14",
+    "cure_revise": "4.14",
+    "hp_revise": "4.14"
+  },
+  {
+    "id": "416",
+    "dmg_revise": "4.15",
+    "shield_revise": "4.15",
+    "cure_revise": "4.15",
+    "hp_revise": "4.15"
+  },
+  {
+    "id": "417",
+    "dmg_revise": "4.16",
+    "shield_revise": "4.16",
+    "cure_revise": "4.16",
+    "hp_revise": "4.16"
+  },
+  {
+    "id": "418",
+    "dmg_revise": "4.17",
+    "shield_revise": "4.17",
+    "cure_revise": "4.17",
+    "hp_revise": "4.17"
+  },
+  {
+    "id": "419",
+    "dmg_revise": "4.18",
+    "shield_revise": "4.18",
+    "cure_revise": "4.18",
+    "hp_revise": "4.18"
+  },
+  {
+    "id": "420",
+    "dmg_revise": "4.19",
+    "shield_revise": "4.19",
+    "cure_revise": "4.19",
+    "hp_revise": "4.19"
+  },
+  {
+    "id": "421",
+    "dmg_revise": "4.2",
+    "shield_revise": "4.2",
+    "cure_revise": "4.2",
+    "hp_revise": "4.2"
+  },
+  {
+    "id": "422",
+    "dmg_revise": "4.21",
+    "shield_revise": "4.21",
+    "cure_revise": "4.21",
+    "hp_revise": "4.21"
+  },
+  {
+    "id": "423",
+    "dmg_revise": "4.22",
+    "shield_revise": "4.22",
+    "cure_revise": "4.22",
+    "hp_revise": "4.22"
+  },
+  {
+    "id": "424",
+    "dmg_revise": "4.23",
+    "shield_revise": "4.23",
+    "cure_revise": "4.23",
+    "hp_revise": "4.23"
+  },
+  {
+    "id": "425",
+    "dmg_revise": "4.24",
+    "shield_revise": "4.24",
+    "cure_revise": "4.24",
+    "hp_revise": "4.24"
+  },
+  {
+    "id": "426",
+    "dmg_revise": "4.25",
+    "shield_revise": "4.25",
+    "cure_revise": "4.25",
+    "hp_revise": "4.25"
+  },
+  {
+    "id": "427",
+    "dmg_revise": "4.26",
+    "shield_revise": "4.26",
+    "cure_revise": "4.26",
+    "hp_revise": "4.26"
+  },
+  {
+    "id": "428",
+    "dmg_revise": "4.27",
+    "shield_revise": "4.27",
+    "cure_revise": "4.27",
+    "hp_revise": "4.27"
+  },
+  {
+    "id": "429",
+    "dmg_revise": "4.28",
+    "shield_revise": "4.28",
+    "cure_revise": "4.28",
+    "hp_revise": "4.28"
+  },
+  {
+    "id": "430",
+    "dmg_revise": "4.29",
+    "shield_revise": "4.29",
+    "cure_revise": "4.29",
+    "hp_revise": "4.29"
+  },
+  {
+    "id": "431",
+    "dmg_revise": "4.3",
+    "shield_revise": "4.3",
+    "cure_revise": "4.3",
+    "hp_revise": "4.3"
+  },
+  {
+    "id": "432",
+    "dmg_revise": "4.31",
+    "shield_revise": "4.31",
+    "cure_revise": "4.31",
+    "hp_revise": "4.31"
+  },
+  {
+    "id": "433",
+    "dmg_revise": "4.32",
+    "shield_revise": "4.32",
+    "cure_revise": "4.32",
+    "hp_revise": "4.32"
+  },
+  {
+    "id": "434",
+    "dmg_revise": "4.33",
+    "shield_revise": "4.33",
+    "cure_revise": "4.33",
+    "hp_revise": "4.33"
+  },
+  {
+    "id": "435",
+    "dmg_revise": "4.34",
+    "shield_revise": "4.34",
+    "cure_revise": "4.34",
+    "hp_revise": "4.34"
+  },
+  {
+    "id": "436",
+    "dmg_revise": "4.35",
+    "shield_revise": "4.35",
+    "cure_revise": "4.35",
+    "hp_revise": "4.35"
+  },
+  {
+    "id": "437",
+    "dmg_revise": "4.36",
+    "shield_revise": "4.36",
+    "cure_revise": "4.36",
+    "hp_revise": "4.36"
+  },
+  {
+    "id": "438",
+    "dmg_revise": "4.37",
+    "shield_revise": "4.37",
+    "cure_revise": "4.37",
+    "hp_revise": "4.37"
+  },
+  {
+    "id": "439",
+    "dmg_revise": "4.38",
+    "shield_revise": "4.38",
+    "cure_revise": "4.38",
+    "hp_revise": "4.38"
+  },
+  {
+    "id": "440",
+    "dmg_revise": "4.39",
+    "shield_revise": "4.39",
+    "cure_revise": "4.39",
+    "hp_revise": "4.39"
+  },
+  {
+    "id": "441",
+    "dmg_revise": "4.4",
+    "shield_revise": "4.4",
+    "cure_revise": "4.4",
+    "hp_revise": "4.4"
+  },
+  {
+    "id": "442",
+    "dmg_revise": "4.41",
+    "shield_revise": "4.41",
+    "cure_revise": "4.41",
+    "hp_revise": "4.41"
+  },
+  {
+    "id": "443",
+    "dmg_revise": "4.42",
+    "shield_revise": "4.42",
+    "cure_revise": "4.42",
+    "hp_revise": "4.42"
+  },
+  {
+    "id": "444",
+    "dmg_revise": "4.43",
+    "shield_revise": "4.43",
+    "cure_revise": "4.43",
+    "hp_revise": "4.43"
+  },
+  {
+    "id": "445",
+    "dmg_revise": "4.44",
+    "shield_revise": "4.44",
+    "cure_revise": "4.44",
+    "hp_revise": "4.44"
+  },
+  {
+    "id": "446",
+    "dmg_revise": "4.45",
+    "shield_revise": "4.45",
+    "cure_revise": "4.45",
+    "hp_revise": "4.45"
+  },
+  {
+    "id": "447",
+    "dmg_revise": "4.46",
+    "shield_revise": "4.46",
+    "cure_revise": "4.46",
+    "hp_revise": "4.46"
+  },
+  {
+    "id": "448",
+    "dmg_revise": "4.47",
+    "shield_revise": "4.47",
+    "cure_revise": "4.47",
+    "hp_revise": "4.47"
+  },
+  {
+    "id": "449",
+    "dmg_revise": "4.48",
+    "shield_revise": "4.48",
+    "cure_revise": "4.48",
+    "hp_revise": "4.48"
+  },
+  {
+    "id": "450",
+    "dmg_revise": "4.49",
+    "shield_revise": "4.49",
+    "cure_revise": "4.49",
+    "hp_revise": "4.49"
+  },
+  {
+    "id": "451",
+    "dmg_revise": "4.5",
+    "shield_revise": "4.5",
+    "cure_revise": "4.5",
+    "hp_revise": "4.5"
+  },
+  {
+    "id": "452",
+    "dmg_revise": "4.51",
+    "shield_revise": "4.51",
+    "cure_revise": "4.51",
+    "hp_revise": "4.51"
+  },
+  {
+    "id": "453",
+    "dmg_revise": "4.52",
+    "shield_revise": "4.52",
+    "cure_revise": "4.52",
+    "hp_revise": "4.52"
+  },
+  {
+    "id": "454",
+    "dmg_revise": "4.53",
+    "shield_revise": "4.53",
+    "cure_revise": "4.53",
+    "hp_revise": "4.53"
+  },
+  {
+    "id": "455",
+    "dmg_revise": "4.54",
+    "shield_revise": "4.54",
+    "cure_revise": "4.54",
+    "hp_revise": "4.54"
+  },
+  {
+    "id": "456",
+    "dmg_revise": "4.55",
+    "shield_revise": "4.55",
+    "cure_revise": "4.55",
+    "hp_revise": "4.55"
+  },
+  {
+    "id": "457",
+    "dmg_revise": "4.56",
+    "shield_revise": "4.56",
+    "cure_revise": "4.56",
+    "hp_revise": "4.56"
+  },
+  {
+    "id": "458",
+    "dmg_revise": "4.57",
+    "shield_revise": "4.57",
+    "cure_revise": "4.57",
+    "hp_revise": "4.57"
+  },
+  {
+    "id": "459",
+    "dmg_revise": "4.58",
+    "shield_revise": "4.58",
+    "cure_revise": "4.58",
+    "hp_revise": "4.58"
+  },
+  {
+    "id": "460",
+    "dmg_revise": "4.59",
+    "shield_revise": "4.59",
+    "cure_revise": "4.59",
+    "hp_revise": "4.59"
+  },
+  {
+    "id": "461",
+    "dmg_revise": "4.6",
+    "shield_revise": "4.6",
+    "cure_revise": "4.6",
+    "hp_revise": "4.6"
+  },
+  {
+    "id": "462",
+    "dmg_revise": "4.61",
+    "shield_revise": "4.61",
+    "cure_revise": "4.61",
+    "hp_revise": "4.61"
+  },
+  {
+    "id": "463",
+    "dmg_revise": "4.62",
+    "shield_revise": "4.62",
+    "cure_revise": "4.62",
+    "hp_revise": "4.62"
+  },
+  {
+    "id": "464",
+    "dmg_revise": "4.63",
+    "shield_revise": "4.63",
+    "cure_revise": "4.63",
+    "hp_revise": "4.63"
+  },
+  {
+    "id": "465",
+    "dmg_revise": "4.64",
+    "shield_revise": "4.64",
+    "cure_revise": "4.64",
+    "hp_revise": "4.64"
+  },
+  {
+    "id": "466",
+    "dmg_revise": "4.65",
+    "shield_revise": "4.65",
+    "cure_revise": "4.65",
+    "hp_revise": "4.65"
+  },
+  {
+    "id": "467",
+    "dmg_revise": "4.66",
+    "shield_revise": "4.66",
+    "cure_revise": "4.66",
+    "hp_revise": "4.66"
+  },
+  {
+    "id": "468",
+    "dmg_revise": "4.67",
+    "shield_revise": "4.67",
+    "cure_revise": "4.67",
+    "hp_revise": "4.67"
+  },
+  {
+    "id": "469",
+    "dmg_revise": "4.68",
+    "shield_revise": "4.68",
+    "cure_revise": "4.68",
+    "hp_revise": "4.68"
+  },
+  {
+    "id": "470",
+    "dmg_revise": "4.69",
+    "shield_revise": "4.69",
+    "cure_revise": "4.69",
+    "hp_revise": "4.69"
+  },
+  {
+    "id": "471",
+    "dmg_revise": "4.7",
+    "shield_revise": "4.7",
+    "cure_revise": "4.7",
+    "hp_revise": "4.7"
+  },
+  {
+    "id": "472",
+    "dmg_revise": "4.71",
+    "shield_revise": "4.71",
+    "cure_revise": "4.71",
+    "hp_revise": "4.71"
+  },
+  {
+    "id": "473",
+    "dmg_revise": "4.72",
+    "shield_revise": "4.72",
+    "cure_revise": "4.72",
+    "hp_revise": "4.72"
+  },
+  {
+    "id": "474",
+    "dmg_revise": "4.73",
+    "shield_revise": "4.73",
+    "cure_revise": "4.73",
+    "hp_revise": "4.73"
+  },
+  {
+    "id": "475",
+    "dmg_revise": "4.74",
+    "shield_revise": "4.74",
+    "cure_revise": "4.74",
+    "hp_revise": "4.74"
+  },
+  {
+    "id": "476",
+    "dmg_revise": "4.75",
+    "shield_revise": "4.75",
+    "cure_revise": "4.75",
+    "hp_revise": "4.75"
+  },
+  {
+    "id": "477",
+    "dmg_revise": "4.76",
+    "shield_revise": "4.76",
+    "cure_revise": "4.76",
+    "hp_revise": "4.76"
+  },
+  {
+    "id": "478",
+    "dmg_revise": "4.77",
+    "shield_revise": "4.77",
+    "cure_revise": "4.77",
+    "hp_revise": "4.77"
+  },
+  {
+    "id": "479",
+    "dmg_revise": "4.78",
+    "shield_revise": "4.78",
+    "cure_revise": "4.78",
+    "hp_revise": "4.78"
+  },
+  {
+    "id": "480",
+    "dmg_revise": "4.79",
+    "shield_revise": "4.79",
+    "cure_revise": "4.79",
+    "hp_revise": "4.79"
+  },
+  {
+    "id": "481",
+    "dmg_revise": "4.8",
+    "shield_revise": "4.8",
+    "cure_revise": "4.8",
+    "hp_revise": "4.8"
+  },
+  {
+    "id": "482",
+    "dmg_revise": "4.81",
+    "shield_revise": "4.81",
+    "cure_revise": "4.81",
+    "hp_revise": "4.81"
+  },
+  {
+    "id": "483",
+    "dmg_revise": "4.82",
+    "shield_revise": "4.82",
+    "cure_revise": "4.82",
+    "hp_revise": "4.82"
+  },
+  {
+    "id": "484",
+    "dmg_revise": "4.83",
+    "shield_revise": "4.83",
+    "cure_revise": "4.83",
+    "hp_revise": "4.83"
+  },
+  {
+    "id": "485",
+    "dmg_revise": "4.84",
+    "shield_revise": "4.84",
+    "cure_revise": "4.84",
+    "hp_revise": "4.84"
+  },
+  {
+    "id": "486",
+    "dmg_revise": "4.85",
+    "shield_revise": "4.85",
+    "cure_revise": "4.85",
+    "hp_revise": "4.85"
+  },
+  {
+    "id": "487",
+    "dmg_revise": "4.86",
+    "shield_revise": "4.86",
+    "cure_revise": "4.86",
+    "hp_revise": "4.86"
+  },
+  {
+    "id": "488",
+    "dmg_revise": "4.87",
+    "shield_revise": "4.87",
+    "cure_revise": "4.87",
+    "hp_revise": "4.87"
+  },
+  {
+    "id": "489",
+    "dmg_revise": "4.88",
+    "shield_revise": "4.88",
+    "cure_revise": "4.88",
+    "hp_revise": "4.88"
+  },
+  {
+    "id": "490",
+    "dmg_revise": "4.89",
+    "shield_revise": "4.89",
+    "cure_revise": "4.89",
+    "hp_revise": "4.89"
+  },
+  {
+    "id": "491",
+    "dmg_revise": "4.9",
+    "shield_revise": "4.9",
+    "cure_revise": "4.9",
+    "hp_revise": "4.9"
+  },
+  {
+    "id": "492",
+    "dmg_revise": "4.91",
+    "shield_revise": "4.91",
+    "cure_revise": "4.91",
+    "hp_revise": "4.91"
+  },
+  {
+    "id": "493",
+    "dmg_revise": "4.92",
+    "shield_revise": "4.92",
+    "cure_revise": "4.92",
+    "hp_revise": "4.92"
+  },
+  {
+    "id": "494",
+    "dmg_revise": "4.93",
+    "shield_revise": "4.93",
+    "cure_revise": "4.93",
+    "hp_revise": "4.93"
+  },
+  {
+    "id": "495",
+    "dmg_revise": "4.94",
+    "shield_revise": "4.94",
+    "cure_revise": "4.94",
+    "hp_revise": "4.94"
+  },
+  {
+    "id": "496",
+    "dmg_revise": "4.95",
+    "shield_revise": "4.95",
+    "cure_revise": "4.95",
+    "hp_revise": "4.95"
+  },
+  {
+    "id": "497",
+    "dmg_revise": "4.96",
+    "shield_revise": "4.96",
+    "cure_revise": "4.96",
+    "hp_revise": "4.96"
+  },
+  {
+    "id": "498",
+    "dmg_revise": "4.97",
+    "shield_revise": "4.97",
+    "cure_revise": "4.97",
+    "hp_revise": "4.97"
+  },
+  {
+    "id": "499",
+    "dmg_revise": "4.98",
+    "shield_revise": "4.98",
+    "cure_revise": "4.98",
+    "hp_revise": "4.98"
+  },
+  {
+    "id": "500",
+    "dmg_revise": "4.99",
+    "shield_revise": "4.99",
+    "cure_revise": "4.99",
+    "hp_revise": "4.99"
+  },
+  {
+    "id": "501",
+    "dmg_revise": "5",
+    "shield_revise": "5",
+    "cure_revise": "5",
+    "hp_revise": "5"
+  },
+  {
+    "id": "502",
+    "dmg_revise": "5.01",
+    "shield_revise": "5.01",
+    "cure_revise": "5.01",
+    "hp_revise": "5.01"
+  },
+  {
+    "id": "503",
+    "dmg_revise": "5.02",
+    "shield_revise": "5.02",
+    "cure_revise": "5.02",
+    "hp_revise": "5.02"
+  },
+  {
+    "id": "504",
+    "dmg_revise": "5.03",
+    "shield_revise": "5.03",
+    "cure_revise": "5.03",
+    "hp_revise": "5.03"
+  },
+  {
+    "id": "505",
+    "dmg_revise": "5.04",
+    "shield_revise": "5.04",
+    "cure_revise": "5.04",
+    "hp_revise": "5.04"
+  },
+  {
+    "id": "506",
+    "dmg_revise": "5.05",
+    "shield_revise": "5.05",
+    "cure_revise": "5.05",
+    "hp_revise": "5.05"
+  },
+  {
+    "id": "507",
+    "dmg_revise": "5.06",
+    "shield_revise": "5.06",
+    "cure_revise": "5.06",
+    "hp_revise": "5.06"
+  },
+  {
+    "id": "508",
+    "dmg_revise": "5.07",
+    "shield_revise": "5.07",
+    "cure_revise": "5.07",
+    "hp_revise": "5.07"
+  },
+  {
+    "id": "509",
+    "dmg_revise": "5.08",
+    "shield_revise": "5.08",
+    "cure_revise": "5.08",
+    "hp_revise": "5.08"
+  },
+  {
+    "id": "510",
+    "dmg_revise": "5.09",
+    "shield_revise": "5.09",
+    "cure_revise": "5.09",
+    "hp_revise": "5.09"
+  },
+  {
+    "id": "511",
+    "dmg_revise": "5.1",
+    "shield_revise": "5.1",
+    "cure_revise": "5.1",
+    "hp_revise": "5.1"
+  },
+  {
+    "id": "512",
+    "dmg_revise": "5.11",
+    "shield_revise": "5.11",
+    "cure_revise": "5.11",
+    "hp_revise": "5.11"
+  },
+  {
+    "id": "513",
+    "dmg_revise": "5.12",
+    "shield_revise": "5.12",
+    "cure_revise": "5.12",
+    "hp_revise": "5.12"
+  },
+  {
+    "id": "514",
+    "dmg_revise": "5.13",
+    "shield_revise": "5.13",
+    "cure_revise": "5.13",
+    "hp_revise": "5.13"
+  },
+  {
+    "id": "515",
+    "dmg_revise": "5.14",
+    "shield_revise": "5.14",
+    "cure_revise": "5.14",
+    "hp_revise": "5.14"
+  },
+  {
+    "id": "516",
+    "dmg_revise": "5.15",
+    "shield_revise": "5.15",
+    "cure_revise": "5.15",
+    "hp_revise": "5.15"
+  },
+  {
+    "id": "517",
+    "dmg_revise": "5.16",
+    "shield_revise": "5.16",
+    "cure_revise": "5.16",
+    "hp_revise": "5.16"
+  },
+  {
+    "id": "518",
+    "dmg_revise": "5.17",
+    "shield_revise": "5.17",
+    "cure_revise": "5.17",
+    "hp_revise": "5.17"
+  },
+  {
+    "id": "519",
+    "dmg_revise": "5.18",
+    "shield_revise": "5.18",
+    "cure_revise": "5.18",
+    "hp_revise": "5.18"
+  },
+  {
+    "id": "520",
+    "dmg_revise": "5.19",
+    "shield_revise": "5.19",
+    "cure_revise": "5.19",
+    "hp_revise": "5.19"
+  },
+  {
+    "id": "521",
+    "dmg_revise": "5.2",
+    "shield_revise": "5.2",
+    "cure_revise": "5.2",
+    "hp_revise": "5.2"
+  },
+  {
+    "id": "522",
+    "dmg_revise": "5.21",
+    "shield_revise": "5.21",
+    "cure_revise": "5.21",
+    "hp_revise": "5.21"
+  },
+  {
+    "id": "523",
+    "dmg_revise": "5.22",
+    "shield_revise": "5.22",
+    "cure_revise": "5.22",
+    "hp_revise": "5.22"
+  },
+  {
+    "id": "524",
+    "dmg_revise": "5.23",
+    "shield_revise": "5.23",
+    "cure_revise": "5.23",
+    "hp_revise": "5.23"
+  },
+  {
+    "id": "525",
+    "dmg_revise": "5.24",
+    "shield_revise": "5.24",
+    "cure_revise": "5.24",
+    "hp_revise": "5.24"
+  },
+  {
+    "id": "526",
+    "dmg_revise": "5.25",
+    "shield_revise": "5.25",
+    "cure_revise": "5.25",
+    "hp_revise": "5.25"
+  },
+  {
+    "id": "527",
+    "dmg_revise": "5.26",
+    "shield_revise": "5.26",
+    "cure_revise": "5.26",
+    "hp_revise": "5.26"
+  },
+  {
+    "id": "528",
+    "dmg_revise": "5.27",
+    "shield_revise": "5.27",
+    "cure_revise": "5.27",
+    "hp_revise": "5.27"
+  },
+  {
+    "id": "529",
+    "dmg_revise": "5.28",
+    "shield_revise": "5.28",
+    "cure_revise": "5.28",
+    "hp_revise": "5.28"
+  },
+  {
+    "id": "530",
+    "dmg_revise": "5.29",
+    "shield_revise": "5.29",
+    "cure_revise": "5.29",
+    "hp_revise": "5.29"
+  },
+  {
+    "id": "531",
+    "dmg_revise": "5.3",
+    "shield_revise": "5.3",
+    "cure_revise": "5.3",
+    "hp_revise": "5.3"
+  },
+  {
+    "id": "532",
+    "dmg_revise": "5.31",
+    "shield_revise": "5.31",
+    "cure_revise": "5.31",
+    "hp_revise": "5.31"
+  },
+  {
+    "id": "533",
+    "dmg_revise": "5.32",
+    "shield_revise": "5.32",
+    "cure_revise": "5.32",
+    "hp_revise": "5.32"
+  },
+  {
+    "id": "534",
+    "dmg_revise": "5.33",
+    "shield_revise": "5.33",
+    "cure_revise": "5.33",
+    "hp_revise": "5.33"
+  },
+  {
+    "id": "535",
+    "dmg_revise": "5.34",
+    "shield_revise": "5.34",
+    "cure_revise": "5.34",
+    "hp_revise": "5.34"
+  },
+  {
+    "id": "536",
+    "dmg_revise": "5.35",
+    "shield_revise": "5.35",
+    "cure_revise": "5.35",
+    "hp_revise": "5.35"
+  },
+  {
+    "id": "537",
+    "dmg_revise": "5.36",
+    "shield_revise": "5.36",
+    "cure_revise": "5.36",
+    "hp_revise": "5.36"
+  },
+  {
+    "id": "538",
+    "dmg_revise": "5.37",
+    "shield_revise": "5.37",
+    "cure_revise": "5.37",
+    "hp_revise": "5.37"
+  },
+  {
+    "id": "539",
+    "dmg_revise": "5.38",
+    "shield_revise": "5.38",
+    "cure_revise": "5.38",
+    "hp_revise": "5.38"
+  },
+  {
+    "id": "540",
+    "dmg_revise": "5.39",
+    "shield_revise": "5.39",
+    "cure_revise": "5.39",
+    "hp_revise": "5.39"
+  },
+  {
+    "id": "541",
+    "dmg_revise": "5.4",
+    "shield_revise": "5.4",
+    "cure_revise": "5.4",
+    "hp_revise": "5.4"
+  },
+  {
+    "id": "542",
+    "dmg_revise": "5.41",
+    "shield_revise": "5.41",
+    "cure_revise": "5.41",
+    "hp_revise": "5.41"
+  },
+  {
+    "id": "543",
+    "dmg_revise": "5.42",
+    "shield_revise": "5.42",
+    "cure_revise": "5.42",
+    "hp_revise": "5.42"
+  },
+  {
+    "id": "544",
+    "dmg_revise": "5.43",
+    "shield_revise": "5.43",
+    "cure_revise": "5.43",
+    "hp_revise": "5.43"
+  },
+  {
+    "id": "545",
+    "dmg_revise": "5.44",
+    "shield_revise": "5.44",
+    "cure_revise": "5.44",
+    "hp_revise": "5.44"
+  },
+  {
+    "id": "546",
+    "dmg_revise": "5.45",
+    "shield_revise": "5.45",
+    "cure_revise": "5.45",
+    "hp_revise": "5.45"
+  },
+  {
+    "id": "547",
+    "dmg_revise": "5.46",
+    "shield_revise": "5.46",
+    "cure_revise": "5.46",
+    "hp_revise": "5.46"
+  },
+  {
+    "id": "548",
+    "dmg_revise": "5.47",
+    "shield_revise": "5.47",
+    "cure_revise": "5.47",
+    "hp_revise": "5.47"
+  },
+  {
+    "id": "549",
+    "dmg_revise": "5.48",
+    "shield_revise": "5.48",
+    "cure_revise": "5.48",
+    "hp_revise": "5.48"
+  },
+  {
+    "id": "550",
+    "dmg_revise": "5.49",
+    "shield_revise": "5.49",
+    "cure_revise": "5.49",
+    "hp_revise": "5.49"
+  },
+  {
+    "id": "551",
+    "dmg_revise": "5.5",
+    "shield_revise": "5.5",
+    "cure_revise": "5.5",
+    "hp_revise": "5.5"
+  },
+  {
+    "id": "552",
+    "dmg_revise": "5.51",
+    "shield_revise": "5.51",
+    "cure_revise": "5.51",
+    "hp_revise": "5.51"
+  },
+  {
+    "id": "553",
+    "dmg_revise": "5.52",
+    "shield_revise": "5.52",
+    "cure_revise": "5.52",
+    "hp_revise": "5.52"
+  },
+  {
+    "id": "554",
+    "dmg_revise": "5.53",
+    "shield_revise": "5.53",
+    "cure_revise": "5.53",
+    "hp_revise": "5.53"
+  },
+  {
+    "id": "555",
+    "dmg_revise": "5.54",
+    "shield_revise": "5.54",
+    "cure_revise": "5.54",
+    "hp_revise": "5.54"
+  },
+  {
+    "id": "556",
+    "dmg_revise": "5.55",
+    "shield_revise": "5.55",
+    "cure_revise": "5.55",
+    "hp_revise": "5.55"
+  },
+  {
+    "id": "557",
+    "dmg_revise": "5.56",
+    "shield_revise": "5.56",
+    "cure_revise": "5.56",
+    "hp_revise": "5.56"
+  },
+  {
+    "id": "558",
+    "dmg_revise": "5.57",
+    "shield_revise": "5.57",
+    "cure_revise": "5.57",
+    "hp_revise": "5.57"
+  },
+  {
+    "id": "559",
+    "dmg_revise": "5.58",
+    "shield_revise": "5.58",
+    "cure_revise": "5.58",
+    "hp_revise": "5.58"
+  },
+  {
+    "id": "560",
+    "dmg_revise": "5.59",
+    "shield_revise": "5.59",
+    "cure_revise": "5.59",
+    "hp_revise": "5.59"
+  },
+  {
+    "id": "561",
+    "dmg_revise": "5.6",
+    "shield_revise": "5.6",
+    "cure_revise": "5.6",
+    "hp_revise": "5.6"
+  },
+  {
+    "id": "562",
+    "dmg_revise": "5.61",
+    "shield_revise": "5.61",
+    "cure_revise": "5.61",
+    "hp_revise": "5.61"
+  },
+  {
+    "id": "563",
+    "dmg_revise": "5.62",
+    "shield_revise": "5.62",
+    "cure_revise": "5.62",
+    "hp_revise": "5.62"
+  },
+  {
+    "id": "564",
+    "dmg_revise": "5.63",
+    "shield_revise": "5.63",
+    "cure_revise": "5.63",
+    "hp_revise": "5.63"
+  },
+  {
+    "id": "565",
+    "dmg_revise": "5.64",
+    "shield_revise": "5.64",
+    "cure_revise": "5.64",
+    "hp_revise": "5.64"
+  },
+  {
+    "id": "566",
+    "dmg_revise": "5.65",
+    "shield_revise": "5.65",
+    "cure_revise": "5.65",
+    "hp_revise": "5.65"
+  },
+  {
+    "id": "567",
+    "dmg_revise": "5.66",
+    "shield_revise": "5.66",
+    "cure_revise": "5.66",
+    "hp_revise": "5.66"
+  },
+  {
+    "id": "568",
+    "dmg_revise": "5.67",
+    "shield_revise": "5.67",
+    "cure_revise": "5.67",
+    "hp_revise": "5.67"
+  },
+  {
+    "id": "569",
+    "dmg_revise": "5.68",
+    "shield_revise": "5.68",
+    "cure_revise": "5.68",
+    "hp_revise": "5.68"
+  },
+  {
+    "id": "570",
+    "dmg_revise": "5.69",
+    "shield_revise": "5.69",
+    "cure_revise": "5.69",
+    "hp_revise": "5.69"
+  },
+  {
+    "id": "571",
+    "dmg_revise": "5.7",
+    "shield_revise": "5.7",
+    "cure_revise": "5.7",
+    "hp_revise": "5.7"
+  },
+  {
+    "id": "572",
+    "dmg_revise": "5.71",
+    "shield_revise": "5.71",
+    "cure_revise": "5.71",
+    "hp_revise": "5.71"
+  },
+  {
+    "id": "573",
+    "dmg_revise": "5.72",
+    "shield_revise": "5.72",
+    "cure_revise": "5.72",
+    "hp_revise": "5.72"
+  },
+  {
+    "id": "574",
+    "dmg_revise": "5.73",
+    "shield_revise": "5.73",
+    "cure_revise": "5.73",
+    "hp_revise": "5.73"
+  },
+  {
+    "id": "575",
+    "dmg_revise": "5.74",
+    "shield_revise": "5.74",
+    "cure_revise": "5.74",
+    "hp_revise": "5.74"
+  },
+  {
+    "id": "576",
+    "dmg_revise": "5.75",
+    "shield_revise": "5.75",
+    "cure_revise": "5.75",
+    "hp_revise": "5.75"
+  },
+  {
+    "id": "577",
+    "dmg_revise": "5.76",
+    "shield_revise": "5.76",
+    "cure_revise": "5.76",
+    "hp_revise": "5.76"
+  },
+  {
+    "id": "578",
+    "dmg_revise": "5.77",
+    "shield_revise": "5.77",
+    "cure_revise": "5.77",
+    "hp_revise": "5.77"
+  },
+  {
+    "id": "579",
+    "dmg_revise": "5.78",
+    "shield_revise": "5.78",
+    "cure_revise": "5.78",
+    "hp_revise": "5.78"
+  },
+  {
+    "id": "580",
+    "dmg_revise": "5.79",
+    "shield_revise": "5.79",
+    "cure_revise": "5.79",
+    "hp_revise": "5.79"
+  },
+  {
+    "id": "581",
+    "dmg_revise": "5.8",
+    "shield_revise": "5.8",
+    "cure_revise": "5.8",
+    "hp_revise": "5.8"
+  },
+  {
+    "id": "582",
+    "dmg_revise": "5.81",
+    "shield_revise": "5.81",
+    "cure_revise": "5.81",
+    "hp_revise": "5.81"
+  },
+  {
+    "id": "583",
+    "dmg_revise": "5.82",
+    "shield_revise": "5.82",
+    "cure_revise": "5.82",
+    "hp_revise": "5.82"
+  },
+  {
+    "id": "584",
+    "dmg_revise": "5.83",
+    "shield_revise": "5.83",
+    "cure_revise": "5.83",
+    "hp_revise": "5.83"
+  },
+  {
+    "id": "585",
+    "dmg_revise": "5.84",
+    "shield_revise": "5.84",
+    "cure_revise": "5.84",
+    "hp_revise": "5.84"
+  },
+  {
+    "id": "586",
+    "dmg_revise": "5.85",
+    "shield_revise": "5.85",
+    "cure_revise": "5.85",
+    "hp_revise": "5.85"
+  },
+  {
+    "id": "587",
+    "dmg_revise": "5.86",
+    "shield_revise": "5.86",
+    "cure_revise": "5.86",
+    "hp_revise": "5.86"
+  },
+  {
+    "id": "588",
+    "dmg_revise": "5.87",
+    "shield_revise": "5.87",
+    "cure_revise": "5.87",
+    "hp_revise": "5.87"
+  },
+  {
+    "id": "589",
+    "dmg_revise": "5.88",
+    "shield_revise": "5.88",
+    "cure_revise": "5.88",
+    "hp_revise": "5.88"
+  },
+  {
+    "id": "590",
+    "dmg_revise": "5.89",
+    "shield_revise": "5.89",
+    "cure_revise": "5.89",
+    "hp_revise": "5.89"
+  },
+  {
+    "id": "591",
+    "dmg_revise": "5.9",
+    "shield_revise": "5.9",
+    "cure_revise": "5.9",
+    "hp_revise": "5.9"
+  },
+  {
+    "id": "592",
+    "dmg_revise": "5.91",
+    "shield_revise": "5.91",
+    "cure_revise": "5.91",
+    "hp_revise": "5.91"
+  },
+  {
+    "id": "593",
+    "dmg_revise": "5.92",
+    "shield_revise": "5.92",
+    "cure_revise": "5.92",
+    "hp_revise": "5.92"
+  },
+  {
+    "id": "594",
+    "dmg_revise": "5.93",
+    "shield_revise": "5.93",
+    "cure_revise": "5.93",
+    "hp_revise": "5.93"
+  },
+  {
+    "id": "595",
+    "dmg_revise": "5.94",
+    "shield_revise": "5.94",
+    "cure_revise": "5.94",
+    "hp_revise": "5.94"
+  },
+  {
+    "id": "596",
+    "dmg_revise": "5.94999999999999",
+    "shield_revise": "5.94999999999999",
+    "cure_revise": "5.94999999999999",
+    "hp_revise": "5.94999999999999"
+  },
+  {
+    "id": "597",
+    "dmg_revise": "5.95999999999999",
+    "shield_revise": "5.95999999999999",
+    "cure_revise": "5.95999999999999",
+    "hp_revise": "5.95999999999999"
+  },
+  {
+    "id": "598",
+    "dmg_revise": "5.96999999999999",
+    "shield_revise": "5.96999999999999",
+    "cure_revise": "5.96999999999999",
+    "hp_revise": "5.96999999999999"
+  },
+  {
+    "id": "599",
+    "dmg_revise": "5.97999999999999",
+    "shield_revise": "5.97999999999999",
+    "cure_revise": "5.97999999999999",
+    "hp_revise": "5.97999999999999"
+  },
+  {
+    "id": "600",
+    "dmg_revise": "5.98999999999999",
+    "shield_revise": "5.98999999999999",
+    "cure_revise": "5.98999999999999",
+    "hp_revise": "5.98999999999999"
+  },
+  {
+    "id": "601",
+    "dmg_revise": "6",
+    "shield_revise": "6",
+    "cure_revise": "6",
+    "hp_revise": "6"
+  },
+  {
+    "id": "602",
+    "dmg_revise": "6.00999999999999",
+    "shield_revise": "6.00999999999999",
+    "cure_revise": "6.00999999999999",
+    "hp_revise": "6.00999999999999"
+  },
+  {
+    "id": "603",
+    "dmg_revise": "6.01999999999999",
+    "shield_revise": "6.01999999999999",
+    "cure_revise": "6.01999999999999",
+    "hp_revise": "6.01999999999999"
+  },
+  {
+    "id": "604",
+    "dmg_revise": "6.02999999999999",
+    "shield_revise": "6.02999999999999",
+    "cure_revise": "6.02999999999999",
+    "hp_revise": "6.02999999999999"
+  },
+  {
+    "id": "605",
+    "dmg_revise": "6.03999999999999",
+    "shield_revise": "6.03999999999999",
+    "cure_revise": "6.03999999999999",
+    "hp_revise": "6.03999999999999"
+  },
+  {
+    "id": "606",
+    "dmg_revise": "6.04999999999999",
+    "shield_revise": "6.04999999999999",
+    "cure_revise": "6.04999999999999",
+    "hp_revise": "6.04999999999999"
+  },
+  {
+    "id": "607",
+    "dmg_revise": "6.05999999999999",
+    "shield_revise": "6.05999999999999",
+    "cure_revise": "6.05999999999999",
+    "hp_revise": "6.05999999999999"
+  },
+  {
+    "id": "608",
+    "dmg_revise": "6.06999999999999",
+    "shield_revise": "6.06999999999999",
+    "cure_revise": "6.06999999999999",
+    "hp_revise": "6.06999999999999"
+  },
+  {
+    "id": "609",
+    "dmg_revise": "6.07999999999999",
+    "shield_revise": "6.07999999999999",
+    "cure_revise": "6.07999999999999",
+    "hp_revise": "6.07999999999999"
+  },
+  {
+    "id": "610",
+    "dmg_revise": "6.08999999999999",
+    "shield_revise": "6.08999999999999",
+    "cure_revise": "6.08999999999999",
+    "hp_revise": "6.08999999999999"
+  },
+  {
+    "id": "611",
+    "dmg_revise": "6.09999999999999",
+    "shield_revise": "6.09999999999999",
+    "cure_revise": "6.09999999999999",
+    "hp_revise": "6.09999999999999"
+  },
+  {
+    "id": "612",
+    "dmg_revise": "6.10999999999999",
+    "shield_revise": "6.10999999999999",
+    "cure_revise": "6.10999999999999",
+    "hp_revise": "6.10999999999999"
+  },
+  {
+    "id": "613",
+    "dmg_revise": "6.11999999999999",
+    "shield_revise": "6.11999999999999",
+    "cure_revise": "6.11999999999999",
+    "hp_revise": "6.11999999999999"
+  },
+  {
+    "id": "614",
+    "dmg_revise": "6.12999999999999",
+    "shield_revise": "6.12999999999999",
+    "cure_revise": "6.12999999999999",
+    "hp_revise": "6.12999999999999"
+  },
+  {
+    "id": "615",
+    "dmg_revise": "6.13999999999999",
+    "shield_revise": "6.13999999999999",
+    "cure_revise": "6.13999999999999",
+    "hp_revise": "6.13999999999999"
+  },
+  {
+    "id": "616",
+    "dmg_revise": "6.14999999999999",
+    "shield_revise": "6.14999999999999",
+    "cure_revise": "6.14999999999999",
+    "hp_revise": "6.14999999999999"
+  },
+  {
+    "id": "617",
+    "dmg_revise": "6.15999999999999",
+    "shield_revise": "6.15999999999999",
+    "cure_revise": "6.15999999999999",
+    "hp_revise": "6.15999999999999"
+  },
+  {
+    "id": "618",
+    "dmg_revise": "6.16999999999999",
+    "shield_revise": "6.16999999999999",
+    "cure_revise": "6.16999999999999",
+    "hp_revise": "6.16999999999999"
+  },
+  {
+    "id": "619",
+    "dmg_revise": "6.17999999999999",
+    "shield_revise": "6.17999999999999",
+    "cure_revise": "6.17999999999999",
+    "hp_revise": "6.17999999999999"
+  },
+  {
+    "id": "620",
+    "dmg_revise": "6.18999999999999",
+    "shield_revise": "6.18999999999999",
+    "cure_revise": "6.18999999999999",
+    "hp_revise": "6.18999999999999"
+  },
+  {
+    "id": "621",
+    "dmg_revise": "6.19999999999999",
+    "shield_revise": "6.19999999999999",
+    "cure_revise": "6.19999999999999",
+    "hp_revise": "6.19999999999999"
+  },
+  {
+    "id": "622",
+    "dmg_revise": "6.20999999999999",
+    "shield_revise": "6.20999999999999",
+    "cure_revise": "6.20999999999999",
+    "hp_revise": "6.20999999999999"
+  },
+  {
+    "id": "623",
+    "dmg_revise": "6.21999999999999",
+    "shield_revise": "6.21999999999999",
+    "cure_revise": "6.21999999999999",
+    "hp_revise": "6.21999999999999"
+  },
+  {
+    "id": "624",
+    "dmg_revise": "6.22999999999999",
+    "shield_revise": "6.22999999999999",
+    "cure_revise": "6.22999999999999",
+    "hp_revise": "6.22999999999999"
+  },
+  {
+    "id": "625",
+    "dmg_revise": "6.23999999999999",
+    "shield_revise": "6.23999999999999",
+    "cure_revise": "6.23999999999999",
+    "hp_revise": "6.23999999999999"
+  },
+  {
+    "id": "626",
+    "dmg_revise": "6.24999999999999",
+    "shield_revise": "6.24999999999999",
+    "cure_revise": "6.24999999999999",
+    "hp_revise": "6.24999999999999"
+  },
+  {
+    "id": "627",
+    "dmg_revise": "6.25999999999999",
+    "shield_revise": "6.25999999999999",
+    "cure_revise": "6.25999999999999",
+    "hp_revise": "6.25999999999999"
+  },
+  {
+    "id": "628",
+    "dmg_revise": "6.26999999999999",
+    "shield_revise": "6.26999999999999",
+    "cure_revise": "6.26999999999999",
+    "hp_revise": "6.26999999999999"
+  },
+  {
+    "id": "629",
+    "dmg_revise": "6.27999999999999",
+    "shield_revise": "6.27999999999999",
+    "cure_revise": "6.27999999999999",
+    "hp_revise": "6.27999999999999"
+  },
+  {
+    "id": "630",
+    "dmg_revise": "6.28999999999999",
+    "shield_revise": "6.28999999999999",
+    "cure_revise": "6.28999999999999",
+    "hp_revise": "6.28999999999999"
+  },
+  {
+    "id": "631",
+    "dmg_revise": "6.29999999999999",
+    "shield_revise": "6.29999999999999",
+    "cure_revise": "6.29999999999999",
+    "hp_revise": "6.29999999999999"
+  },
+  {
+    "id": "632",
+    "dmg_revise": "6.30999999999999",
+    "shield_revise": "6.30999999999999",
+    "cure_revise": "6.30999999999999",
+    "hp_revise": "6.30999999999999"
+  },
+  {
+    "id": "633",
+    "dmg_revise": "6.31999999999999",
+    "shield_revise": "6.31999999999999",
+    "cure_revise": "6.31999999999999",
+    "hp_revise": "6.31999999999999"
+  },
+  {
+    "id": "634",
+    "dmg_revise": "6.32999999999999",
+    "shield_revise": "6.32999999999999",
+    "cure_revise": "6.32999999999999",
+    "hp_revise": "6.32999999999999"
+  },
+  {
+    "id": "635",
+    "dmg_revise": "6.33999999999999",
+    "shield_revise": "6.33999999999999",
+    "cure_revise": "6.33999999999999",
+    "hp_revise": "6.33999999999999"
+  },
+  {
+    "id": "636",
+    "dmg_revise": "6.34999999999999",
+    "shield_revise": "6.34999999999999",
+    "cure_revise": "6.34999999999999",
+    "hp_revise": "6.34999999999999"
+  },
+  {
+    "id": "637",
+    "dmg_revise": "6.35999999999999",
+    "shield_revise": "6.35999999999999",
+    "cure_revise": "6.35999999999999",
+    "hp_revise": "6.35999999999999"
+  },
+  {
+    "id": "638",
+    "dmg_revise": "6.36999999999999",
+    "shield_revise": "6.36999999999999",
+    "cure_revise": "6.36999999999999",
+    "hp_revise": "6.36999999999999"
+  },
+  {
+    "id": "639",
+    "dmg_revise": "6.37999999999999",
+    "shield_revise": "6.37999999999999",
+    "cure_revise": "6.37999999999999",
+    "hp_revise": "6.37999999999999"
+  },
+  {
+    "id": "640",
+    "dmg_revise": "6.38999999999999",
+    "shield_revise": "6.38999999999999",
+    "cure_revise": "6.38999999999999",
+    "hp_revise": "6.38999999999999"
+  },
+  {
+    "id": "641",
+    "dmg_revise": "6.39999999999999",
+    "shield_revise": "6.39999999999999",
+    "cure_revise": "6.39999999999999",
+    "hp_revise": "6.39999999999999"
+  },
+  {
+    "id": "642",
+    "dmg_revise": "6.40999999999999",
+    "shield_revise": "6.40999999999999",
+    "cure_revise": "6.40999999999999",
+    "hp_revise": "6.40999999999999"
+  },
+  {
+    "id": "643",
+    "dmg_revise": "6.41999999999998",
+    "shield_revise": "6.41999999999998",
+    "cure_revise": "6.41999999999998",
+    "hp_revise": "6.41999999999998"
+  },
+  {
+    "id": "644",
+    "dmg_revise": "6.42999999999998",
+    "shield_revise": "6.42999999999998",
+    "cure_revise": "6.42999999999998",
+    "hp_revise": "6.42999999999998"
+  },
+  {
+    "id": "645",
+    "dmg_revise": "6.43999999999998",
+    "shield_revise": "6.43999999999998",
+    "cure_revise": "6.43999999999998",
+    "hp_revise": "6.43999999999998"
+  },
+  {
+    "id": "646",
+    "dmg_revise": "6.44999999999998",
+    "shield_revise": "6.44999999999998",
+    "cure_revise": "6.44999999999998",
+    "hp_revise": "6.44999999999998"
+  },
+  {
+    "id": "647",
+    "dmg_revise": "6.45999999999998",
+    "shield_revise": "6.45999999999998",
+    "cure_revise": "6.45999999999998",
+    "hp_revise": "6.45999999999998"
+  },
+  {
+    "id": "648",
+    "dmg_revise": "6.46999999999998",
+    "shield_revise": "6.46999999999998",
+    "cure_revise": "6.46999999999998",
+    "hp_revise": "6.46999999999998"
+  },
+  {
+    "id": "649",
+    "dmg_revise": "6.47999999999998",
+    "shield_revise": "6.47999999999998",
+    "cure_revise": "6.47999999999998",
+    "hp_revise": "6.47999999999998"
+  },
+  {
+    "id": "650",
+    "dmg_revise": "6.48999999999998",
+    "shield_revise": "6.48999999999998",
+    "cure_revise": "6.48999999999998",
+    "hp_revise": "6.48999999999998"
+  },
+  {
+    "id": "651",
+    "dmg_revise": "6.49999999999998",
+    "shield_revise": "6.49999999999998",
+    "cure_revise": "6.49999999999998",
+    "hp_revise": "6.49999999999998"
+  },
+  {
+    "id": "652",
+    "dmg_revise": "6.50999999999998",
+    "shield_revise": "6.50999999999998",
+    "cure_revise": "6.50999999999998",
+    "hp_revise": "6.50999999999998"
+  },
+  {
+    "id": "653",
+    "dmg_revise": "6.51999999999998",
+    "shield_revise": "6.51999999999998",
+    "cure_revise": "6.51999999999998",
+    "hp_revise": "6.51999999999998"
+  },
+  {
+    "id": "654",
+    "dmg_revise": "6.52999999999998",
+    "shield_revise": "6.52999999999998",
+    "cure_revise": "6.52999999999998",
+    "hp_revise": "6.52999999999998"
+  },
+  {
+    "id": "655",
+    "dmg_revise": "6.53999999999998",
+    "shield_revise": "6.53999999999998",
+    "cure_revise": "6.53999999999998",
+    "hp_revise": "6.53999999999998"
+  },
+  {
+    "id": "656",
+    "dmg_revise": "6.54999999999998",
+    "shield_revise": "6.54999999999998",
+    "cure_revise": "6.54999999999998",
+    "hp_revise": "6.54999999999998"
+  },
+  {
+    "id": "657",
+    "dmg_revise": "6.55999999999998",
+    "shield_revise": "6.55999999999998",
+    "cure_revise": "6.55999999999998",
+    "hp_revise": "6.55999999999998"
+  },
+  {
+    "id": "658",
+    "dmg_revise": "6.56999999999998",
+    "shield_revise": "6.56999999999998",
+    "cure_revise": "6.56999999999998",
+    "hp_revise": "6.56999999999998"
+  },
+  {
+    "id": "659",
+    "dmg_revise": "6.57999999999998",
+    "shield_revise": "6.57999999999998",
+    "cure_revise": "6.57999999999998",
+    "hp_revise": "6.57999999999998"
+  },
+  {
+    "id": "660",
+    "dmg_revise": "6.58999999999998",
+    "shield_revise": "6.58999999999998",
+    "cure_revise": "6.58999999999998",
+    "hp_revise": "6.58999999999998"
+  },
+  {
+    "id": "661",
+    "dmg_revise": "6.59999999999998",
+    "shield_revise": "6.59999999999998",
+    "cure_revise": "6.59999999999998",
+    "hp_revise": "6.59999999999998"
+  },
+  {
+    "id": "662",
+    "dmg_revise": "6.60999999999998",
+    "shield_revise": "6.60999999999998",
+    "cure_revise": "6.60999999999998",
+    "hp_revise": "6.60999999999998"
+  },
+  {
+    "id": "663",
+    "dmg_revise": "6.61999999999998",
+    "shield_revise": "6.61999999999998",
+    "cure_revise": "6.61999999999998",
+    "hp_revise": "6.61999999999998"
+  },
+  {
+    "id": "664",
+    "dmg_revise": "6.62999999999998",
+    "shield_revise": "6.62999999999998",
+    "cure_revise": "6.62999999999998",
+    "hp_revise": "6.62999999999998"
+  },
+  {
+    "id": "665",
+    "dmg_revise": "6.63999999999998",
+    "shield_revise": "6.63999999999998",
+    "cure_revise": "6.63999999999998",
+    "hp_revise": "6.63999999999998"
+  },
+  {
+    "id": "666",
+    "dmg_revise": "6.64999999999998",
+    "shield_revise": "6.64999999999998",
+    "cure_revise": "6.64999999999998",
+    "hp_revise": "6.64999999999998"
+  },
+  {
+    "id": "667",
+    "dmg_revise": "6.65999999999998",
+    "shield_revise": "6.65999999999998",
+    "cure_revise": "6.65999999999998",
+    "hp_revise": "6.65999999999998"
+  },
+  {
+    "id": "668",
+    "dmg_revise": "6.66999999999998",
+    "shield_revise": "6.66999999999998",
+    "cure_revise": "6.66999999999998",
+    "hp_revise": "6.66999999999998"
+  },
+  {
+    "id": "669",
+    "dmg_revise": "6.67999999999998",
+    "shield_revise": "6.67999999999998",
+    "cure_revise": "6.67999999999998",
+    "hp_revise": "6.67999999999998"
+  },
+  {
+    "id": "670",
+    "dmg_revise": "6.68999999999998",
+    "shield_revise": "6.68999999999998",
+    "cure_revise": "6.68999999999998",
+    "hp_revise": "6.68999999999998"
+  },
+  {
+    "id": "671",
+    "dmg_revise": "6.69999999999998",
+    "shield_revise": "6.69999999999998",
+    "cure_revise": "6.69999999999998",
+    "hp_revise": "6.69999999999998"
+  },
+  {
+    "id": "672",
+    "dmg_revise": "6.70999999999998",
+    "shield_revise": "6.70999999999998",
+    "cure_revise": "6.70999999999998",
+    "hp_revise": "6.70999999999998"
+  },
+  {
+    "id": "673",
+    "dmg_revise": "6.71999999999998",
+    "shield_revise": "6.71999999999998",
+    "cure_revise": "6.71999999999998",
+    "hp_revise": "6.71999999999998"
+  },
+  {
+    "id": "674",
+    "dmg_revise": "6.72999999999998",
+    "shield_revise": "6.72999999999998",
+    "cure_revise": "6.72999999999998",
+    "hp_revise": "6.72999999999998"
+  },
+  {
+    "id": "675",
+    "dmg_revise": "6.73999999999998",
+    "shield_revise": "6.73999999999998",
+    "cure_revise": "6.73999999999998",
+    "hp_revise": "6.73999999999998"
+  },
+  {
+    "id": "676",
+    "dmg_revise": "6.74999999999998",
+    "shield_revise": "6.74999999999998",
+    "cure_revise": "6.74999999999998",
+    "hp_revise": "6.74999999999998"
+  },
+  {
+    "id": "677",
+    "dmg_revise": "6.75999999999998",
+    "shield_revise": "6.75999999999998",
+    "cure_revise": "6.75999999999998",
+    "hp_revise": "6.75999999999998"
+  },
+  {
+    "id": "678",
+    "dmg_revise": "6.76999999999998",
+    "shield_revise": "6.76999999999998",
+    "cure_revise": "6.76999999999998",
+    "hp_revise": "6.76999999999998"
+  },
+  {
+    "id": "679",
+    "dmg_revise": "6.77999999999998",
+    "shield_revise": "6.77999999999998",
+    "cure_revise": "6.77999999999998",
+    "hp_revise": "6.77999999999998"
+  },
+  {
+    "id": "680",
+    "dmg_revise": "6.78999999999998",
+    "shield_revise": "6.78999999999998",
+    "cure_revise": "6.78999999999998",
+    "hp_revise": "6.78999999999998"
+  },
+  {
+    "id": "681",
+    "dmg_revise": "6.79999999999998",
+    "shield_revise": "6.79999999999998",
+    "cure_revise": "6.79999999999998",
+    "hp_revise": "6.79999999999998"
+  },
+  {
+    "id": "682",
+    "dmg_revise": "6.80999999999998",
+    "shield_revise": "6.80999999999998",
+    "cure_revise": "6.80999999999998",
+    "hp_revise": "6.80999999999998"
+  },
+  {
+    "id": "683",
+    "dmg_revise": "6.81999999999998",
+    "shield_revise": "6.81999999999998",
+    "cure_revise": "6.81999999999998",
+    "hp_revise": "6.81999999999998"
+  },
+  {
+    "id": "684",
+    "dmg_revise": "6.82999999999998",
+    "shield_revise": "6.82999999999998",
+    "cure_revise": "6.82999999999998",
+    "hp_revise": "6.82999999999998"
+  },
+  {
+    "id": "685",
+    "dmg_revise": "6.83999999999998",
+    "shield_revise": "6.83999999999998",
+    "cure_revise": "6.83999999999998",
+    "hp_revise": "6.83999999999998"
+  },
+  {
+    "id": "686",
+    "dmg_revise": "6.84999999999998",
+    "shield_revise": "6.84999999999998",
+    "cure_revise": "6.84999999999998",
+    "hp_revise": "6.84999999999998"
+  },
+  {
+    "id": "687",
+    "dmg_revise": "6.85999999999998",
+    "shield_revise": "6.85999999999998",
+    "cure_revise": "6.85999999999998",
+    "hp_revise": "6.85999999999998"
+  },
+  {
+    "id": "688",
+    "dmg_revise": "6.86999999999997",
+    "shield_revise": "6.86999999999997",
+    "cure_revise": "6.86999999999997",
+    "hp_revise": "6.86999999999997"
+  },
+  {
+    "id": "689",
+    "dmg_revise": "6.87999999999997",
+    "shield_revise": "6.87999999999997",
+    "cure_revise": "6.87999999999997",
+    "hp_revise": "6.87999999999997"
+  },
+  {
+    "id": "690",
+    "dmg_revise": "6.88999999999997",
+    "shield_revise": "6.88999999999997",
+    "cure_revise": "6.88999999999997",
+    "hp_revise": "6.88999999999997"
+  },
+  {
+    "id": "691",
+    "dmg_revise": "6.89999999999997",
+    "shield_revise": "6.89999999999997",
+    "cure_revise": "6.89999999999997",
+    "hp_revise": "6.89999999999997"
+  },
+  {
+    "id": "692",
+    "dmg_revise": "6.90999999999997",
+    "shield_revise": "6.90999999999997",
+    "cure_revise": "6.90999999999997",
+    "hp_revise": "6.90999999999997"
+  },
+  {
+    "id": "693",
+    "dmg_revise": "6.91999999999997",
+    "shield_revise": "6.91999999999997",
+    "cure_revise": "6.91999999999997",
+    "hp_revise": "6.91999999999997"
+  },
+  {
+    "id": "694",
+    "dmg_revise": "6.92999999999997",
+    "shield_revise": "6.92999999999997",
+    "cure_revise": "6.92999999999997",
+    "hp_revise": "6.92999999999997"
+  },
+  {
+    "id": "695",
+    "dmg_revise": "6.93999999999997",
+    "shield_revise": "6.93999999999997",
+    "cure_revise": "6.93999999999997",
+    "hp_revise": "6.93999999999997"
+  },
+  {
+    "id": "696",
+    "dmg_revise": "6.94999999999997",
+    "shield_revise": "6.94999999999997",
+    "cure_revise": "6.94999999999997",
+    "hp_revise": "6.94999999999997"
+  },
+  {
+    "id": "697",
+    "dmg_revise": "6.95999999999997",
+    "shield_revise": "6.95999999999997",
+    "cure_revise": "6.95999999999997",
+    "hp_revise": "6.95999999999997"
+  },
+  {
+    "id": "698",
+    "dmg_revise": "6.96999999999997",
+    "shield_revise": "6.96999999999997",
+    "cure_revise": "6.96999999999997",
+    "hp_revise": "6.96999999999997"
+  },
+  {
+    "id": "699",
+    "dmg_revise": "6.97999999999997",
+    "shield_revise": "6.97999999999997",
+    "cure_revise": "6.97999999999997",
+    "hp_revise": "6.97999999999997"
+  },
+  {
+    "id": "700",
+    "dmg_revise": "6.98999999999997",
+    "shield_revise": "6.98999999999997",
+    "cure_revise": "6.98999999999997",
+    "hp_revise": "6.98999999999997"
+  },
+  {
+    "id": "701",
+    "dmg_revise": "7",
+    "shield_revise": "7",
+    "cure_revise": "7",
+    "hp_revise": "7"
+  },
+  {
+    "id": "702",
+    "dmg_revise": "7.00999999999997",
+    "shield_revise": "7.00999999999997",
+    "cure_revise": "7.00999999999997",
+    "hp_revise": "7.00999999999997"
+  },
+  {
+    "id": "703",
+    "dmg_revise": "7.01999999999997",
+    "shield_revise": "7.01999999999997",
+    "cure_revise": "7.01999999999997",
+    "hp_revise": "7.01999999999997"
+  },
+  {
+    "id": "704",
+    "dmg_revise": "7.02999999999997",
+    "shield_revise": "7.02999999999997",
+    "cure_revise": "7.02999999999997",
+    "hp_revise": "7.02999999999997"
+  },
+  {
+    "id": "705",
+    "dmg_revise": "7.03999999999997",
+    "shield_revise": "7.03999999999997",
+    "cure_revise": "7.03999999999997",
+    "hp_revise": "7.03999999999997"
+  },
+  {
+    "id": "706",
+    "dmg_revise": "7.04999999999997",
+    "shield_revise": "7.04999999999997",
+    "cure_revise": "7.04999999999997",
+    "hp_revise": "7.04999999999997"
+  },
+  {
+    "id": "707",
+    "dmg_revise": "7.05999999999997",
+    "shield_revise": "7.05999999999997",
+    "cure_revise": "7.05999999999997",
+    "hp_revise": "7.05999999999997"
+  },
+  {
+    "id": "708",
+    "dmg_revise": "7.06999999999997",
+    "shield_revise": "7.06999999999997",
+    "cure_revise": "7.06999999999997",
+    "hp_revise": "7.06999999999997"
+  },
+  {
+    "id": "709",
+    "dmg_revise": "7.07999999999997",
+    "shield_revise": "7.07999999999997",
+    "cure_revise": "7.07999999999997",
+    "hp_revise": "7.07999999999997"
+  },
+  {
+    "id": "710",
+    "dmg_revise": "7.08999999999997",
+    "shield_revise": "7.08999999999997",
+    "cure_revise": "7.08999999999997",
+    "hp_revise": "7.08999999999997"
+  },
+  {
+    "id": "711",
+    "dmg_revise": "7.09999999999997",
+    "shield_revise": "7.09999999999997",
+    "cure_revise": "7.09999999999997",
+    "hp_revise": "7.09999999999997"
+  },
+  {
+    "id": "712",
+    "dmg_revise": "7.10999999999997",
+    "shield_revise": "7.10999999999997",
+    "cure_revise": "7.10999999999997",
+    "hp_revise": "7.10999999999997"
+  },
+  {
+    "id": "713",
+    "dmg_revise": "7.11999999999997",
+    "shield_revise": "7.11999999999997",
+    "cure_revise": "7.11999999999997",
+    "hp_revise": "7.11999999999997"
+  },
+  {
+    "id": "714",
+    "dmg_revise": "7.12999999999997",
+    "shield_revise": "7.12999999999997",
+    "cure_revise": "7.12999999999997",
+    "hp_revise": "7.12999999999997"
+  },
+  {
+    "id": "715",
+    "dmg_revise": "7.13999999999997",
+    "shield_revise": "7.13999999999997",
+    "cure_revise": "7.13999999999997",
+    "hp_revise": "7.13999999999997"
+  },
+  {
+    "id": "716",
+    "dmg_revise": "7.14999999999997",
+    "shield_revise": "7.14999999999997",
+    "cure_revise": "7.14999999999997",
+    "hp_revise": "7.14999999999997"
+  },
+  {
+    "id": "717",
+    "dmg_revise": "7.15999999999997",
+    "shield_revise": "7.15999999999997",
+    "cure_revise": "7.15999999999997",
+    "hp_revise": "7.15999999999997"
+  },
+  {
+    "id": "718",
+    "dmg_revise": "7.16999999999997",
+    "shield_revise": "7.16999999999997",
+    "cure_revise": "7.16999999999997",
+    "hp_revise": "7.16999999999997"
+  },
+  {
+    "id": "719",
+    "dmg_revise": "7.17999999999997",
+    "shield_revise": "7.17999999999997",
+    "cure_revise": "7.17999999999997",
+    "hp_revise": "7.17999999999997"
+  },
+  {
+    "id": "720",
+    "dmg_revise": "7.18999999999997",
+    "shield_revise": "7.18999999999997",
+    "cure_revise": "7.18999999999997",
+    "hp_revise": "7.18999999999997"
+  },
+  {
+    "id": "721",
+    "dmg_revise": "7.19999999999997",
+    "shield_revise": "7.19999999999997",
+    "cure_revise": "7.19999999999997",
+    "hp_revise": "7.19999999999997"
+  },
+  {
+    "id": "722",
+    "dmg_revise": "7.20999999999997",
+    "shield_revise": "7.20999999999997",
+    "cure_revise": "7.20999999999997",
+    "hp_revise": "7.20999999999997"
+  },
+  {
+    "id": "723",
+    "dmg_revise": "7.21999999999997",
+    "shield_revise": "7.21999999999997",
+    "cure_revise": "7.21999999999997",
+    "hp_revise": "7.21999999999997"
+  },
+  {
+    "id": "724",
+    "dmg_revise": "7.22999999999997",
+    "shield_revise": "7.22999999999997",
+    "cure_revise": "7.22999999999997",
+    "hp_revise": "7.22999999999997"
+  },
+  {
+    "id": "725",
+    "dmg_revise": "7.23999999999997",
+    "shield_revise": "7.23999999999997",
+    "cure_revise": "7.23999999999997",
+    "hp_revise": "7.23999999999997"
+  },
+  {
+    "id": "726",
+    "dmg_revise": "7.24999999999997",
+    "shield_revise": "7.24999999999997",
+    "cure_revise": "7.24999999999997",
+    "hp_revise": "7.24999999999997"
+  },
+  {
+    "id": "727",
+    "dmg_revise": "7.25999999999997",
+    "shield_revise": "7.25999999999997",
+    "cure_revise": "7.25999999999997",
+    "hp_revise": "7.25999999999997"
+  },
+  {
+    "id": "728",
+    "dmg_revise": "7.26999999999997",
+    "shield_revise": "7.26999999999997",
+    "cure_revise": "7.26999999999997",
+    "hp_revise": "7.26999999999997"
+  },
+  {
+    "id": "729",
+    "dmg_revise": "7.27999999999997",
+    "shield_revise": "7.27999999999997",
+    "cure_revise": "7.27999999999997",
+    "hp_revise": "7.27999999999997"
+  },
+  {
+    "id": "730",
+    "dmg_revise": "7.28999999999997",
+    "shield_revise": "7.28999999999997",
+    "cure_revise": "7.28999999999997",
+    "hp_revise": "7.28999999999997"
+  },
+  {
+    "id": "731",
+    "dmg_revise": "7.29999999999997",
+    "shield_revise": "7.29999999999997",
+    "cure_revise": "7.29999999999997",
+    "hp_revise": "7.29999999999997"
+  },
+  {
+    "id": "732",
+    "dmg_revise": "7.30999999999997",
+    "shield_revise": "7.30999999999997",
+    "cure_revise": "7.30999999999997",
+    "hp_revise": "7.30999999999997"
+  },
+  {
+    "id": "733",
+    "dmg_revise": "7.31999999999997",
+    "shield_revise": "7.31999999999997",
+    "cure_revise": "7.31999999999997",
+    "hp_revise": "7.31999999999997"
+  },
+  {
+    "id": "734",
+    "dmg_revise": "7.32999999999997",
+    "shield_revise": "7.32999999999997",
+    "cure_revise": "7.32999999999997",
+    "hp_revise": "7.32999999999997"
+  },
+  {
+    "id": "735",
+    "dmg_revise": "7.33999999999996",
+    "shield_revise": "7.33999999999996",
+    "cure_revise": "7.33999999999996",
+    "hp_revise": "7.33999999999996"
+  },
+  {
+    "id": "736",
+    "dmg_revise": "7.34999999999996",
+    "shield_revise": "7.34999999999996",
+    "cure_revise": "7.34999999999996",
+    "hp_revise": "7.34999999999996"
+  },
+  {
+    "id": "737",
+    "dmg_revise": "7.35999999999996",
+    "shield_revise": "7.35999999999996",
+    "cure_revise": "7.35999999999996",
+    "hp_revise": "7.35999999999996"
+  },
+  {
+    "id": "738",
+    "dmg_revise": "7.36999999999996",
+    "shield_revise": "7.36999999999996",
+    "cure_revise": "7.36999999999996",
+    "hp_revise": "7.36999999999996"
+  },
+  {
+    "id": "739",
+    "dmg_revise": "7.37999999999996",
+    "shield_revise": "7.37999999999996",
+    "cure_revise": "7.37999999999996",
+    "hp_revise": "7.37999999999996"
+  },
+  {
+    "id": "740",
+    "dmg_revise": "7.38999999999996",
+    "shield_revise": "7.38999999999996",
+    "cure_revise": "7.38999999999996",
+    "hp_revise": "7.38999999999996"
+  },
+  {
+    "id": "741",
+    "dmg_revise": "7.39999999999996",
+    "shield_revise": "7.39999999999996",
+    "cure_revise": "7.39999999999996",
+    "hp_revise": "7.39999999999996"
+  },
+  {
+    "id": "742",
+    "dmg_revise": "7.40999999999996",
+    "shield_revise": "7.40999999999996",
+    "cure_revise": "7.40999999999996",
+    "hp_revise": "7.40999999999996"
+  },
+  {
+    "id": "743",
+    "dmg_revise": "7.41999999999996",
+    "shield_revise": "7.41999999999996",
+    "cure_revise": "7.41999999999996",
+    "hp_revise": "7.41999999999996"
+  },
+  {
+    "id": "744",
+    "dmg_revise": "7.42999999999996",
+    "shield_revise": "7.42999999999996",
+    "cure_revise": "7.42999999999996",
+    "hp_revise": "7.42999999999996"
+  },
+  {
+    "id": "745",
+    "dmg_revise": "7.43999999999996",
+    "shield_revise": "7.43999999999996",
+    "cure_revise": "7.43999999999996",
+    "hp_revise": "7.43999999999996"
+  },
+  {
+    "id": "746",
+    "dmg_revise": "7.44999999999996",
+    "shield_revise": "7.44999999999996",
+    "cure_revise": "7.44999999999996",
+    "hp_revise": "7.44999999999996"
+  },
+  {
+    "id": "747",
+    "dmg_revise": "7.45999999999996",
+    "shield_revise": "7.45999999999996",
+    "cure_revise": "7.45999999999996",
+    "hp_revise": "7.45999999999996"
+  },
+  {
+    "id": "748",
+    "dmg_revise": "7.46999999999996",
+    "shield_revise": "7.46999999999996",
+    "cure_revise": "7.46999999999996",
+    "hp_revise": "7.46999999999996"
+  },
+  {
+    "id": "749",
+    "dmg_revise": "7.47999999999996",
+    "shield_revise": "7.47999999999996",
+    "cure_revise": "7.47999999999996",
+    "hp_revise": "7.47999999999996"
+  },
+  {
+    "id": "750",
+    "dmg_revise": "7.48999999999996",
+    "shield_revise": "7.48999999999996",
+    "cure_revise": "7.48999999999996",
+    "hp_revise": "7.48999999999996"
+  },
+  {
+    "id": "751",
+    "dmg_revise": "7.49999999999996",
+    "shield_revise": "7.49999999999996",
+    "cure_revise": "7.49999999999996",
+    "hp_revise": "7.49999999999996"
+  },
+  {
+    "id": "752",
+    "dmg_revise": "7.50999999999996",
+    "shield_revise": "7.50999999999996",
+    "cure_revise": "7.50999999999996",
+    "hp_revise": "7.50999999999996"
+  },
+  {
+    "id": "753",
+    "dmg_revise": "7.51999999999996",
+    "shield_revise": "7.51999999999996",
+    "cure_revise": "7.51999999999996",
+    "hp_revise": "7.51999999999996"
+  },
+  {
+    "id": "754",
+    "dmg_revise": "7.52999999999996",
+    "shield_revise": "7.52999999999996",
+    "cure_revise": "7.52999999999996",
+    "hp_revise": "7.52999999999996"
+  },
+  {
+    "id": "755",
+    "dmg_revise": "7.53999999999996",
+    "shield_revise": "7.53999999999996",
+    "cure_revise": "7.53999999999996",
+    "hp_revise": "7.53999999999996"
+  },
+  {
+    "id": "756",
+    "dmg_revise": "7.54999999999996",
+    "shield_revise": "7.54999999999996",
+    "cure_revise": "7.54999999999996",
+    "hp_revise": "7.54999999999996"
+  },
+  {
+    "id": "757",
+    "dmg_revise": "7.55999999999996",
+    "shield_revise": "7.55999999999996",
+    "cure_revise": "7.55999999999996",
+    "hp_revise": "7.55999999999996"
+  },
+  {
+    "id": "758",
+    "dmg_revise": "7.56999999999996",
+    "shield_revise": "7.56999999999996",
+    "cure_revise": "7.56999999999996",
+    "hp_revise": "7.56999999999996"
+  },
+  {
+    "id": "759",
+    "dmg_revise": "7.57999999999996",
+    "shield_revise": "7.57999999999996",
+    "cure_revise": "7.57999999999996",
+    "hp_revise": "7.57999999999996"
+  },
+  {
+    "id": "760",
+    "dmg_revise": "7.58999999999996",
+    "shield_revise": "7.58999999999996",
+    "cure_revise": "7.58999999999996",
+    "hp_revise": "7.58999999999996"
+  },
+  {
+    "id": "761",
+    "dmg_revise": "7.59999999999996",
+    "shield_revise": "7.59999999999996",
+    "cure_revise": "7.59999999999996",
+    "hp_revise": "7.59999999999996"
+  },
+  {
+    "id": "762",
+    "dmg_revise": "7.60999999999996",
+    "shield_revise": "7.60999999999996",
+    "cure_revise": "7.60999999999996",
+    "hp_revise": "7.60999999999996"
+  },
+  {
+    "id": "763",
+    "dmg_revise": "7.61999999999996",
+    "shield_revise": "7.61999999999996",
+    "cure_revise": "7.61999999999996",
+    "hp_revise": "7.61999999999996"
+  },
+  {
+    "id": "764",
+    "dmg_revise": "7.62999999999996",
+    "shield_revise": "7.62999999999996",
+    "cure_revise": "7.62999999999996",
+    "hp_revise": "7.62999999999996"
+  },
+  {
+    "id": "765",
+    "dmg_revise": "7.63999999999996",
+    "shield_revise": "7.63999999999996",
+    "cure_revise": "7.63999999999996",
+    "hp_revise": "7.63999999999996"
+  },
+  {
+    "id": "766",
+    "dmg_revise": "7.64999999999996",
+    "shield_revise": "7.64999999999996",
+    "cure_revise": "7.64999999999996",
+    "hp_revise": "7.64999999999996"
+  },
+  {
+    "id": "767",
+    "dmg_revise": "7.65999999999996",
+    "shield_revise": "7.65999999999996",
+    "cure_revise": "7.65999999999996",
+    "hp_revise": "7.65999999999996"
+  },
+  {
+    "id": "768",
+    "dmg_revise": "7.66999999999996",
+    "shield_revise": "7.66999999999996",
+    "cure_revise": "7.66999999999996",
+    "hp_revise": "7.66999999999996"
+  },
+  {
+    "id": "769",
+    "dmg_revise": "7.67999999999996",
+    "shield_revise": "7.67999999999996",
+    "cure_revise": "7.67999999999996",
+    "hp_revise": "7.67999999999996"
+  },
+  {
+    "id": "770",
+    "dmg_revise": "7.68999999999996",
+    "shield_revise": "7.68999999999996",
+    "cure_revise": "7.68999999999996",
+    "hp_revise": "7.68999999999996"
+  },
+  {
+    "id": "771",
+    "dmg_revise": "7.69999999999996",
+    "shield_revise": "7.69999999999996",
+    "cure_revise": "7.69999999999996",
+    "hp_revise": "7.69999999999996"
+  },
+  {
+    "id": "772",
+    "dmg_revise": "7.70999999999996",
+    "shield_revise": "7.70999999999996",
+    "cure_revise": "7.70999999999996",
+    "hp_revise": "7.70999999999996"
+  },
+  {
+    "id": "773",
+    "dmg_revise": "7.71999999999996",
+    "shield_revise": "7.71999999999996",
+    "cure_revise": "7.71999999999996",
+    "hp_revise": "7.71999999999996"
+  },
+  {
+    "id": "774",
+    "dmg_revise": "7.72999999999996",
+    "shield_revise": "7.72999999999996",
+    "cure_revise": "7.72999999999996",
+    "hp_revise": "7.72999999999996"
+  },
+  {
+    "id": "775",
+    "dmg_revise": "7.73999999999996",
+    "shield_revise": "7.73999999999996",
+    "cure_revise": "7.73999999999996",
+    "hp_revise": "7.73999999999996"
+  },
+  {
+    "id": "776",
+    "dmg_revise": "7.74999999999996",
+    "shield_revise": "7.74999999999996",
+    "cure_revise": "7.74999999999996",
+    "hp_revise": "7.74999999999996"
+  },
+  {
+    "id": "777",
+    "dmg_revise": "7.75999999999996",
+    "shield_revise": "7.75999999999996",
+    "cure_revise": "7.75999999999996",
+    "hp_revise": "7.75999999999996"
+  },
+  {
+    "id": "778",
+    "dmg_revise": "7.76999999999996",
+    "shield_revise": "7.76999999999996",
+    "cure_revise": "7.76999999999996",
+    "hp_revise": "7.76999999999996"
+  },
+  {
+    "id": "779",
+    "dmg_revise": "7.77999999999996",
+    "shield_revise": "7.77999999999996",
+    "cure_revise": "7.77999999999996",
+    "hp_revise": "7.77999999999996"
+  },
+  {
+    "id": "780",
+    "dmg_revise": "7.78999999999996",
+    "shield_revise": "7.78999999999996",
+    "cure_revise": "7.78999999999996",
+    "hp_revise": "7.78999999999996"
+  },
+  {
+    "id": "781",
+    "dmg_revise": "7.79999999999996",
+    "shield_revise": "7.79999999999996",
+    "cure_revise": "7.79999999999996",
+    "hp_revise": "7.79999999999996"
+  },
+  {
+    "id": "782",
+    "dmg_revise": "7.80999999999995",
+    "shield_revise": "7.80999999999995",
+    "cure_revise": "7.80999999999995",
+    "hp_revise": "7.80999999999995"
+  },
+  {
+    "id": "783",
+    "dmg_revise": "7.81999999999995",
+    "shield_revise": "7.81999999999995",
+    "cure_revise": "7.81999999999995",
+    "hp_revise": "7.81999999999995"
+  },
+  {
+    "id": "784",
+    "dmg_revise": "7.82999999999995",
+    "shield_revise": "7.82999999999995",
+    "cure_revise": "7.82999999999995",
+    "hp_revise": "7.82999999999995"
+  },
+  {
+    "id": "785",
+    "dmg_revise": "7.83999999999995",
+    "shield_revise": "7.83999999999995",
+    "cure_revise": "7.83999999999995",
+    "hp_revise": "7.83999999999995"
+  },
+  {
+    "id": "786",
+    "dmg_revise": "7.84999999999995",
+    "shield_revise": "7.84999999999995",
+    "cure_revise": "7.84999999999995",
+    "hp_revise": "7.84999999999995"
+  },
+  {
+    "id": "787",
+    "dmg_revise": "7.85999999999995",
+    "shield_revise": "7.85999999999995",
+    "cure_revise": "7.85999999999995",
+    "hp_revise": "7.85999999999995"
+  },
+  {
+    "id": "788",
+    "dmg_revise": "7.86999999999995",
+    "shield_revise": "7.86999999999995",
+    "cure_revise": "7.86999999999995",
+    "hp_revise": "7.86999999999995"
+  },
+  {
+    "id": "789",
+    "dmg_revise": "7.87999999999995",
+    "shield_revise": "7.87999999999995",
+    "cure_revise": "7.87999999999995",
+    "hp_revise": "7.87999999999995"
+  },
+  {
+    "id": "790",
+    "dmg_revise": "7.88999999999995",
+    "shield_revise": "7.88999999999995",
+    "cure_revise": "7.88999999999995",
+    "hp_revise": "7.88999999999995"
+  },
+  {
+    "id": "791",
+    "dmg_revise": "7.89999999999995",
+    "shield_revise": "7.89999999999995",
+    "cure_revise": "7.89999999999995",
+    "hp_revise": "7.89999999999995"
+  },
+  {
+    "id": "792",
+    "dmg_revise": "7.90999999999995",
+    "shield_revise": "7.90999999999995",
+    "cure_revise": "7.90999999999995",
+    "hp_revise": "7.90999999999995"
+  },
+  {
+    "id": "793",
+    "dmg_revise": "7.91999999999995",
+    "shield_revise": "7.91999999999995",
+    "cure_revise": "7.91999999999995",
+    "hp_revise": "7.91999999999995"
+  },
+  {
+    "id": "794",
+    "dmg_revise": "7.92999999999995",
+    "shield_revise": "7.92999999999995",
+    "cure_revise": "7.92999999999995",
+    "hp_revise": "7.92999999999995"
+  },
+  {
+    "id": "795",
+    "dmg_revise": "7.93999999999995",
+    "shield_revise": "7.93999999999995",
+    "cure_revise": "7.93999999999995",
+    "hp_revise": "7.93999999999995"
+  },
+  {
+    "id": "796",
+    "dmg_revise": "7.94999999999995",
+    "shield_revise": "7.94999999999995",
+    "cure_revise": "7.94999999999995",
+    "hp_revise": "7.94999999999995"
+  },
+  {
+    "id": "797",
+    "dmg_revise": "7.95999999999995",
+    "shield_revise": "7.95999999999995",
+    "cure_revise": "7.95999999999995",
+    "hp_revise": "7.95999999999995"
+  },
+  {
+    "id": "798",
+    "dmg_revise": "7.96999999999995",
+    "shield_revise": "7.96999999999995",
+    "cure_revise": "7.96999999999995",
+    "hp_revise": "7.96999999999995"
+  },
+  {
+    "id": "799",
+    "dmg_revise": "7.97999999999995",
+    "shield_revise": "7.97999999999995",
+    "cure_revise": "7.97999999999995",
+    "hp_revise": "7.97999999999995"
+  },
+  {
+    "id": "800",
+    "dmg_revise": "7.98999999999995",
+    "shield_revise": "7.98999999999995",
+    "cure_revise": "7.98999999999995",
+    "hp_revise": "7.98999999999995"
+  },
+  {
+    "id": "801",
+    "dmg_revise": "8",
+    "shield_revise": "8",
+    "cure_revise": "8",
+    "hp_revise": "8"
+  },
+  {
+    "id": "802",
+    "dmg_revise": "8.00999999999995",
+    "shield_revise": "8.00999999999995",
+    "cure_revise": "8.00999999999995",
+    "hp_revise": "8.00999999999995"
+  },
+  {
+    "id": "803",
+    "dmg_revise": "8.01999999999995",
+    "shield_revise": "8.01999999999995",
+    "cure_revise": "8.01999999999995",
+    "hp_revise": "8.01999999999995"
+  },
+  {
+    "id": "804",
+    "dmg_revise": "8.02999999999995",
+    "shield_revise": "8.02999999999995",
+    "cure_revise": "8.02999999999995",
+    "hp_revise": "8.02999999999995"
+  },
+  {
+    "id": "805",
+    "dmg_revise": "8.03999999999995",
+    "shield_revise": "8.03999999999995",
+    "cure_revise": "8.03999999999995",
+    "hp_revise": "8.03999999999995"
+  },
+  {
+    "id": "806",
+    "dmg_revise": "8.04999999999995",
+    "shield_revise": "8.04999999999995",
+    "cure_revise": "8.04999999999995",
+    "hp_revise": "8.04999999999995"
+  },
+  {
+    "id": "807",
+    "dmg_revise": "8.05999999999995",
+    "shield_revise": "8.05999999999995",
+    "cure_revise": "8.05999999999995",
+    "hp_revise": "8.05999999999995"
+  },
+  {
+    "id": "808",
+    "dmg_revise": "8.06999999999995",
+    "shield_revise": "8.06999999999995",
+    "cure_revise": "8.06999999999995",
+    "hp_revise": "8.06999999999995"
+  },
+  {
+    "id": "809",
+    "dmg_revise": "8.07999999999995",
+    "shield_revise": "8.07999999999995",
+    "cure_revise": "8.07999999999995",
+    "hp_revise": "8.07999999999995"
+  },
+  {
+    "id": "810",
+    "dmg_revise": "8.08999999999995",
+    "shield_revise": "8.08999999999995",
+    "cure_revise": "8.08999999999995",
+    "hp_revise": "8.08999999999995"
+  },
+  {
+    "id": "811",
+    "dmg_revise": "8.09999999999995",
+    "shield_revise": "8.09999999999995",
+    "cure_revise": "8.09999999999995",
+    "hp_revise": "8.09999999999995"
+  },
+  {
+    "id": "812",
+    "dmg_revise": "8.10999999999995",
+    "shield_revise": "8.10999999999995",
+    "cure_revise": "8.10999999999995",
+    "hp_revise": "8.10999999999995"
+  },
+  {
+    "id": "813",
+    "dmg_revise": "8.11999999999995",
+    "shield_revise": "8.11999999999995",
+    "cure_revise": "8.11999999999995",
+    "hp_revise": "8.11999999999995"
+  },
+  {
+    "id": "814",
+    "dmg_revise": "8.12999999999995",
+    "shield_revise": "8.12999999999995",
+    "cure_revise": "8.12999999999995",
+    "hp_revise": "8.12999999999995"
+  },
+  {
+    "id": "815",
+    "dmg_revise": "8.13999999999995",
+    "shield_revise": "8.13999999999995",
+    "cure_revise": "8.13999999999995",
+    "hp_revise": "8.13999999999995"
+  },
+  {
+    "id": "816",
+    "dmg_revise": "8.14999999999995",
+    "shield_revise": "8.14999999999995",
+    "cure_revise": "8.14999999999995",
+    "hp_revise": "8.14999999999995"
+  },
+  {
+    "id": "817",
+    "dmg_revise": "8.15999999999995",
+    "shield_revise": "8.15999999999995",
+    "cure_revise": "8.15999999999995",
+    "hp_revise": "8.15999999999995"
+  },
+  {
+    "id": "818",
+    "dmg_revise": "8.16999999999995",
+    "shield_revise": "8.16999999999995",
+    "cure_revise": "8.16999999999995",
+    "hp_revise": "8.16999999999995"
+  },
+  {
+    "id": "819",
+    "dmg_revise": "8.17999999999995",
+    "shield_revise": "8.17999999999995",
+    "cure_revise": "8.17999999999995",
+    "hp_revise": "8.17999999999995"
+  },
+  {
+    "id": "820",
+    "dmg_revise": "8.18999999999995",
+    "shield_revise": "8.18999999999995",
+    "cure_revise": "8.18999999999995",
+    "hp_revise": "8.18999999999995"
+  },
+  {
+    "id": "821",
+    "dmg_revise": "8.19999999999995",
+    "shield_revise": "8.19999999999995",
+    "cure_revise": "8.19999999999995",
+    "hp_revise": "8.19999999999995"
+  },
+  {
+    "id": "822",
+    "dmg_revise": "8.20999999999995",
+    "shield_revise": "8.20999999999995",
+    "cure_revise": "8.20999999999995",
+    "hp_revise": "8.20999999999995"
+  },
+  {
+    "id": "823",
+    "dmg_revise": "8.21999999999995",
+    "shield_revise": "8.21999999999995",
+    "cure_revise": "8.21999999999995",
+    "hp_revise": "8.21999999999995"
+  },
+  {
+    "id": "824",
+    "dmg_revise": "8.22999999999995",
+    "shield_revise": "8.22999999999995",
+    "cure_revise": "8.22999999999995",
+    "hp_revise": "8.22999999999995"
+  },
+  {
+    "id": "825",
+    "dmg_revise": "8.23999999999995",
+    "shield_revise": "8.23999999999995",
+    "cure_revise": "8.23999999999995",
+    "hp_revise": "8.23999999999995"
+  },
+  {
+    "id": "826",
+    "dmg_revise": "8.24999999999995",
+    "shield_revise": "8.24999999999995",
+    "cure_revise": "8.24999999999995",
+    "hp_revise": "8.24999999999995"
+  },
+  {
+    "id": "827",
+    "dmg_revise": "8.25999999999995",
+    "shield_revise": "8.25999999999995",
+    "cure_revise": "8.25999999999995",
+    "hp_revise": "8.25999999999995"
+  },
+  {
+    "id": "828",
+    "dmg_revise": "8.26999999999995",
+    "shield_revise": "8.26999999999995",
+    "cure_revise": "8.26999999999995",
+    "hp_revise": "8.26999999999995"
+  },
+  {
+    "id": "829",
+    "dmg_revise": "8.27999999999994",
+    "shield_revise": "8.27999999999994",
+    "cure_revise": "8.27999999999994",
+    "hp_revise": "8.27999999999994"
+  },
+  {
+    "id": "830",
+    "dmg_revise": "8.28999999999994",
+    "shield_revise": "8.28999999999994",
+    "cure_revise": "8.28999999999994",
+    "hp_revise": "8.28999999999994"
+  },
+  {
+    "id": "831",
+    "dmg_revise": "8.29999999999994",
+    "shield_revise": "8.29999999999994",
+    "cure_revise": "8.29999999999994",
+    "hp_revise": "8.29999999999994"
+  },
+  {
+    "id": "832",
+    "dmg_revise": "8.30999999999994",
+    "shield_revise": "8.30999999999994",
+    "cure_revise": "8.30999999999994",
+    "hp_revise": "8.30999999999994"
+  },
+  {
+    "id": "833",
+    "dmg_revise": "8.31999999999994",
+    "shield_revise": "8.31999999999994",
+    "cure_revise": "8.31999999999994",
+    "hp_revise": "8.31999999999994"
+  },
+  {
+    "id": "834",
+    "dmg_revise": "8.32999999999994",
+    "shield_revise": "8.32999999999994",
+    "cure_revise": "8.32999999999994",
+    "hp_revise": "8.32999999999994"
+  },
+  {
+    "id": "835",
+    "dmg_revise": "8.33999999999994",
+    "shield_revise": "8.33999999999994",
+    "cure_revise": "8.33999999999994",
+    "hp_revise": "8.33999999999994"
+  },
+  {
+    "id": "836",
+    "dmg_revise": "8.34999999999994",
+    "shield_revise": "8.34999999999994",
+    "cure_revise": "8.34999999999994",
+    "hp_revise": "8.34999999999994"
+  },
+  {
+    "id": "837",
+    "dmg_revise": "8.35999999999994",
+    "shield_revise": "8.35999999999994",
+    "cure_revise": "8.35999999999994",
+    "hp_revise": "8.35999999999994"
+  },
+  {
+    "id": "838",
+    "dmg_revise": "8.36999999999994",
+    "shield_revise": "8.36999999999994",
+    "cure_revise": "8.36999999999994",
+    "hp_revise": "8.36999999999994"
+  },
+  {
+    "id": "839",
+    "dmg_revise": "8.37999999999994",
+    "shield_revise": "8.37999999999994",
+    "cure_revise": "8.37999999999994",
+    "hp_revise": "8.37999999999994"
+  },
+  {
+    "id": "840",
+    "dmg_revise": "8.38999999999994",
+    "shield_revise": "8.38999999999994",
+    "cure_revise": "8.38999999999994",
+    "hp_revise": "8.38999999999994"
+  },
+  {
+    "id": "841",
+    "dmg_revise": "8.39999999999994",
+    "shield_revise": "8.39999999999994",
+    "cure_revise": "8.39999999999994",
+    "hp_revise": "8.39999999999994"
+  },
+  {
+    "id": "842",
+    "dmg_revise": "8.40999999999994",
+    "shield_revise": "8.40999999999994",
+    "cure_revise": "8.40999999999994",
+    "hp_revise": "8.40999999999994"
+  },
+  {
+    "id": "843",
+    "dmg_revise": "8.41999999999994",
+    "shield_revise": "8.41999999999994",
+    "cure_revise": "8.41999999999994",
+    "hp_revise": "8.41999999999994"
+  },
+  {
+    "id": "844",
+    "dmg_revise": "8.42999999999994",
+    "shield_revise": "8.42999999999994",
+    "cure_revise": "8.42999999999994",
+    "hp_revise": "8.42999999999994"
+  },
+  {
+    "id": "845",
+    "dmg_revise": "8.43999999999994",
+    "shield_revise": "8.43999999999994",
+    "cure_revise": "8.43999999999994",
+    "hp_revise": "8.43999999999994"
+  },
+  {
+    "id": "846",
+    "dmg_revise": "8.44999999999994",
+    "shield_revise": "8.44999999999994",
+    "cure_revise": "8.44999999999994",
+    "hp_revise": "8.44999999999994"
+  },
+  {
+    "id": "847",
+    "dmg_revise": "8.45999999999994",
+    "shield_revise": "8.45999999999994",
+    "cure_revise": "8.45999999999994",
+    "hp_revise": "8.45999999999994"
+  },
+  {
+    "id": "848",
+    "dmg_revise": "8.46999999999994",
+    "shield_revise": "8.46999999999994",
+    "cure_revise": "8.46999999999994",
+    "hp_revise": "8.46999999999994"
+  },
+  {
+    "id": "849",
+    "dmg_revise": "8.47999999999994",
+    "shield_revise": "8.47999999999994",
+    "cure_revise": "8.47999999999994",
+    "hp_revise": "8.47999999999994"
+  },
+  {
+    "id": "850",
+    "dmg_revise": "8.48999999999994",
+    "shield_revise": "8.48999999999994",
+    "cure_revise": "8.48999999999994",
+    "hp_revise": "8.48999999999994"
+  },
+  {
+    "id": "851",
+    "dmg_revise": "8.49999999999994",
+    "shield_revise": "8.49999999999994",
+    "cure_revise": "8.49999999999994",
+    "hp_revise": "8.49999999999994"
+  },
+  {
+    "id": "852",
+    "dmg_revise": "8.50999999999994",
+    "shield_revise": "8.50999999999994",
+    "cure_revise": "8.50999999999994",
+    "hp_revise": "8.50999999999994"
+  },
+  {
+    "id": "853",
+    "dmg_revise": "8.51999999999994",
+    "shield_revise": "8.51999999999994",
+    "cure_revise": "8.51999999999994",
+    "hp_revise": "8.51999999999994"
+  },
+  {
+    "id": "854",
+    "dmg_revise": "8.52999999999994",
+    "shield_revise": "8.52999999999994",
+    "cure_revise": "8.52999999999994",
+    "hp_revise": "8.52999999999994"
+  },
+  {
+    "id": "855",
+    "dmg_revise": "8.53999999999994",
+    "shield_revise": "8.53999999999994",
+    "cure_revise": "8.53999999999994",
+    "hp_revise": "8.53999999999994"
+  },
+  {
+    "id": "856",
+    "dmg_revise": "8.54999999999994",
+    "shield_revise": "8.54999999999994",
+    "cure_revise": "8.54999999999994",
+    "hp_revise": "8.54999999999994"
+  },
+  {
+    "id": "857",
+    "dmg_revise": "8.55999999999994",
+    "shield_revise": "8.55999999999994",
+    "cure_revise": "8.55999999999994",
+    "hp_revise": "8.55999999999994"
+  },
+  {
+    "id": "858",
+    "dmg_revise": "8.56999999999994",
+    "shield_revise": "8.56999999999994",
+    "cure_revise": "8.56999999999994",
+    "hp_revise": "8.56999999999994"
+  },
+  {
+    "id": "859",
+    "dmg_revise": "8.57999999999994",
+    "shield_revise": "8.57999999999994",
+    "cure_revise": "8.57999999999994",
+    "hp_revise": "8.57999999999994"
+  },
+  {
+    "id": "860",
+    "dmg_revise": "8.58999999999994",
+    "shield_revise": "8.58999999999994",
+    "cure_revise": "8.58999999999994",
+    "hp_revise": "8.58999999999994"
+  },
+  {
+    "id": "861",
+    "dmg_revise": "8.59999999999994",
+    "shield_revise": "8.59999999999994",
+    "cure_revise": "8.59999999999994",
+    "hp_revise": "8.59999999999994"
+  },
+  {
+    "id": "862",
+    "dmg_revise": "8.60999999999994",
+    "shield_revise": "8.60999999999994",
+    "cure_revise": "8.60999999999994",
+    "hp_revise": "8.60999999999994"
+  },
+  {
+    "id": "863",
+    "dmg_revise": "8.61999999999994",
+    "shield_revise": "8.61999999999994",
+    "cure_revise": "8.61999999999994",
+    "hp_revise": "8.61999999999994"
+  },
+  {
+    "id": "864",
+    "dmg_revise": "8.62999999999994",
+    "shield_revise": "8.62999999999994",
+    "cure_revise": "8.62999999999994",
+    "hp_revise": "8.62999999999994"
+  },
+  {
+    "id": "865",
+    "dmg_revise": "8.63999999999994",
+    "shield_revise": "8.63999999999994",
+    "cure_revise": "8.63999999999994",
+    "hp_revise": "8.63999999999994"
+  },
+  {
+    "id": "866",
+    "dmg_revise": "8.64999999999994",
+    "shield_revise": "8.64999999999994",
+    "cure_revise": "8.64999999999994",
+    "hp_revise": "8.64999999999994"
+  },
+  {
+    "id": "867",
+    "dmg_revise": "8.65999999999994",
+    "shield_revise": "8.65999999999994",
+    "cure_revise": "8.65999999999994",
+    "hp_revise": "8.65999999999994"
+  },
+  {
+    "id": "868",
+    "dmg_revise": "8.66999999999994",
+    "shield_revise": "8.66999999999994",
+    "cure_revise": "8.66999999999994",
+    "hp_revise": "8.66999999999994"
+  },
+  {
+    "id": "869",
+    "dmg_revise": "8.67999999999994",
+    "shield_revise": "8.67999999999994",
+    "cure_revise": "8.67999999999994",
+    "hp_revise": "8.67999999999994"
+  },
+  {
+    "id": "870",
+    "dmg_revise": "8.68999999999994",
+    "shield_revise": "8.68999999999994",
+    "cure_revise": "8.68999999999994",
+    "hp_revise": "8.68999999999994"
+  },
+  {
+    "id": "871",
+    "dmg_revise": "8.69999999999994",
+    "shield_revise": "8.69999999999994",
+    "cure_revise": "8.69999999999994",
+    "hp_revise": "8.69999999999994"
+  },
+  {
+    "id": "872",
+    "dmg_revise": "8.70999999999994",
+    "shield_revise": "8.70999999999994",
+    "cure_revise": "8.70999999999994",
+    "hp_revise": "8.70999999999994"
+  },
+  {
+    "id": "873",
+    "dmg_revise": "8.71999999999994",
+    "shield_revise": "8.71999999999994",
+    "cure_revise": "8.71999999999994",
+    "hp_revise": "8.71999999999994"
+  },
+  {
+    "id": "874",
+    "dmg_revise": "8.72999999999994",
+    "shield_revise": "8.72999999999994",
+    "cure_revise": "8.72999999999994",
+    "hp_revise": "8.72999999999994"
+  },
+  {
+    "id": "875",
+    "dmg_revise": "8.73999999999993",
+    "shield_revise": "8.73999999999993",
+    "cure_revise": "8.73999999999993",
+    "hp_revise": "8.73999999999993"
+  },
+  {
+    "id": "876",
+    "dmg_revise": "8.74999999999993",
+    "shield_revise": "8.74999999999993",
+    "cure_revise": "8.74999999999993",
+    "hp_revise": "8.74999999999993"
+  },
+  {
+    "id": "877",
+    "dmg_revise": "8.75999999999993",
+    "shield_revise": "8.75999999999993",
+    "cure_revise": "8.75999999999993",
+    "hp_revise": "8.75999999999993"
+  },
+  {
+    "id": "878",
+    "dmg_revise": "8.76999999999993",
+    "shield_revise": "8.76999999999993",
+    "cure_revise": "8.76999999999993",
+    "hp_revise": "8.76999999999993"
+  },
+  {
+    "id": "879",
+    "dmg_revise": "8.77999999999993",
+    "shield_revise": "8.77999999999993",
+    "cure_revise": "8.77999999999993",
+    "hp_revise": "8.77999999999993"
+  },
+  {
+    "id": "880",
+    "dmg_revise": "8.78999999999993",
+    "shield_revise": "8.78999999999993",
+    "cure_revise": "8.78999999999993",
+    "hp_revise": "8.78999999999993"
+  },
+  {
+    "id": "881",
+    "dmg_revise": "8.79999999999993",
+    "shield_revise": "8.79999999999993",
+    "cure_revise": "8.79999999999993",
+    "hp_revise": "8.79999999999993"
+  },
+  {
+    "id": "882",
+    "dmg_revise": "8.80999999999993",
+    "shield_revise": "8.80999999999993",
+    "cure_revise": "8.80999999999993",
+    "hp_revise": "8.80999999999993"
+  },
+  {
+    "id": "883",
+    "dmg_revise": "8.81999999999993",
+    "shield_revise": "8.81999999999993",
+    "cure_revise": "8.81999999999993",
+    "hp_revise": "8.81999999999993"
+  },
+  {
+    "id": "884",
+    "dmg_revise": "8.82999999999993",
+    "shield_revise": "8.82999999999993",
+    "cure_revise": "8.82999999999993",
+    "hp_revise": "8.82999999999993"
+  },
+  {
+    "id": "885",
+    "dmg_revise": "8.83999999999993",
+    "shield_revise": "8.83999999999993",
+    "cure_revise": "8.83999999999993",
+    "hp_revise": "8.83999999999993"
+  },
+  {
+    "id": "886",
+    "dmg_revise": "8.84999999999993",
+    "shield_revise": "8.84999999999993",
+    "cure_revise": "8.84999999999993",
+    "hp_revise": "8.84999999999993"
+  },
+  {
+    "id": "887",
+    "dmg_revise": "8.85999999999993",
+    "shield_revise": "8.85999999999993",
+    "cure_revise": "8.85999999999993",
+    "hp_revise": "8.85999999999993"
+  },
+  {
+    "id": "888",
+    "dmg_revise": "8.86999999999993",
+    "shield_revise": "8.86999999999993",
+    "cure_revise": "8.86999999999993",
+    "hp_revise": "8.86999999999993"
+  },
+  {
+    "id": "889",
+    "dmg_revise": "8.87999999999993",
+    "shield_revise": "8.87999999999993",
+    "cure_revise": "8.87999999999993",
+    "hp_revise": "8.87999999999993"
+  },
+  {
+    "id": "890",
+    "dmg_revise": "8.88999999999993",
+    "shield_revise": "8.88999999999993",
+    "cure_revise": "8.88999999999993",
+    "hp_revise": "8.88999999999993"
+  },
+  {
+    "id": "891",
+    "dmg_revise": "8.89999999999993",
+    "shield_revise": "8.89999999999993",
+    "cure_revise": "8.89999999999993",
+    "hp_revise": "8.89999999999993"
+  },
+  {
+    "id": "892",
+    "dmg_revise": "8.90999999999993",
+    "shield_revise": "8.90999999999993",
+    "cure_revise": "8.90999999999993",
+    "hp_revise": "8.90999999999993"
+  },
+  {
+    "id": "893",
+    "dmg_revise": "8.91999999999993",
+    "shield_revise": "8.91999999999993",
+    "cure_revise": "8.91999999999993",
+    "hp_revise": "8.91999999999993"
+  },
+  {
+    "id": "894",
+    "dmg_revise": "8.92999999999993",
+    "shield_revise": "8.92999999999993",
+    "cure_revise": "8.92999999999993",
+    "hp_revise": "8.92999999999993"
+  },
+  {
+    "id": "895",
+    "dmg_revise": "8.93999999999993",
+    "shield_revise": "8.93999999999993",
+    "cure_revise": "8.93999999999993",
+    "hp_revise": "8.93999999999993"
+  },
+  {
+    "id": "896",
+    "dmg_revise": "8.94999999999993",
+    "shield_revise": "8.94999999999993",
+    "cure_revise": "8.94999999999993",
+    "hp_revise": "8.94999999999993"
+  },
+  {
+    "id": "897",
+    "dmg_revise": "8.95999999999993",
+    "shield_revise": "8.95999999999993",
+    "cure_revise": "8.95999999999993",
+    "hp_revise": "8.95999999999993"
+  },
+  {
+    "id": "898",
+    "dmg_revise": "8.96999999999993",
+    "shield_revise": "8.96999999999993",
+    "cure_revise": "8.96999999999993",
+    "hp_revise": "8.96999999999993"
+  },
+  {
+    "id": "899",
+    "dmg_revise": "8.97999999999993",
+    "shield_revise": "8.97999999999993",
+    "cure_revise": "8.97999999999993",
+    "hp_revise": "8.97999999999993"
+  },
+  {
+    "id": "900",
+    "dmg_revise": "8.98999999999993",
+    "shield_revise": "8.98999999999993",
+    "cure_revise": "8.98999999999993",
+    "hp_revise": "8.98999999999993"
+  },
+  {
+    "id": "901",
+    "dmg_revise": "9",
+    "shield_revise": "9",
+    "cure_revise": "9",
+    "hp_revise": "9"
+  },
+  {
+    "id": "902",
+    "dmg_revise": "9.00999999999993",
+    "shield_revise": "9.00999999999993",
+    "cure_revise": "9.00999999999993",
+    "hp_revise": "9.00999999999993"
+  },
+  {
+    "id": "903",
+    "dmg_revise": "9.01999999999993",
+    "shield_revise": "9.01999999999993",
+    "cure_revise": "9.01999999999993",
+    "hp_revise": "9.01999999999993"
+  },
+  {
+    "id": "904",
+    "dmg_revise": "9.02999999999993",
+    "shield_revise": "9.02999999999993",
+    "cure_revise": "9.02999999999993",
+    "hp_revise": "9.02999999999993"
+  },
+  {
+    "id": "905",
+    "dmg_revise": "9.03999999999993",
+    "shield_revise": "9.03999999999993",
+    "cure_revise": "9.03999999999993",
+    "hp_revise": "9.03999999999993"
+  },
+  {
+    "id": "906",
+    "dmg_revise": "9.04999999999993",
+    "shield_revise": "9.04999999999993",
+    "cure_revise": "9.04999999999993",
+    "hp_revise": "9.04999999999993"
+  },
+  {
+    "id": "907",
+    "dmg_revise": "9.05999999999993",
+    "shield_revise": "9.05999999999993",
+    "cure_revise": "9.05999999999993",
+    "hp_revise": "9.05999999999993"
+  },
+  {
+    "id": "908",
+    "dmg_revise": "9.06999999999993",
+    "shield_revise": "9.06999999999993",
+    "cure_revise": "9.06999999999993",
+    "hp_revise": "9.06999999999993"
+  },
+  {
+    "id": "909",
+    "dmg_revise": "9.07999999999993",
+    "shield_revise": "9.07999999999993",
+    "cure_revise": "9.07999999999993",
+    "hp_revise": "9.07999999999993"
+  },
+  {
+    "id": "910",
+    "dmg_revise": "9.08999999999993",
+    "shield_revise": "9.08999999999993",
+    "cure_revise": "9.08999999999993",
+    "hp_revise": "9.08999999999993"
+  },
+  {
+    "id": "911",
+    "dmg_revise": "9.09999999999993",
+    "shield_revise": "9.09999999999993",
+    "cure_revise": "9.09999999999993",
+    "hp_revise": "9.09999999999993"
+  },
+  {
+    "id": "912",
+    "dmg_revise": "9.10999999999993",
+    "shield_revise": "9.10999999999993",
+    "cure_revise": "9.10999999999993",
+    "hp_revise": "9.10999999999993"
+  },
+  {
+    "id": "913",
+    "dmg_revise": "9.11999999999993",
+    "shield_revise": "9.11999999999993",
+    "cure_revise": "9.11999999999993",
+    "hp_revise": "9.11999999999993"
+  },
+  {
+    "id": "914",
+    "dmg_revise": "9.12999999999993",
+    "shield_revise": "9.12999999999993",
+    "cure_revise": "9.12999999999993",
+    "hp_revise": "9.12999999999993"
+  },
+  {
+    "id": "915",
+    "dmg_revise": "9.13999999999993",
+    "shield_revise": "9.13999999999993",
+    "cure_revise": "9.13999999999993",
+    "hp_revise": "9.13999999999993"
+  },
+  {
+    "id": "916",
+    "dmg_revise": "9.14999999999993",
+    "shield_revise": "9.14999999999993",
+    "cure_revise": "9.14999999999993",
+    "hp_revise": "9.14999999999993"
+  },
+  {
+    "id": "917",
+    "dmg_revise": "9.15999999999993",
+    "shield_revise": "9.15999999999993",
+    "cure_revise": "9.15999999999993",
+    "hp_revise": "9.15999999999993"
+  },
+  {
+    "id": "918",
+    "dmg_revise": "9.16999999999993",
+    "shield_revise": "9.16999999999993",
+    "cure_revise": "9.16999999999993",
+    "hp_revise": "9.16999999999993"
+  },
+  {
+    "id": "919",
+    "dmg_revise": "9.17999999999993",
+    "shield_revise": "9.17999999999993",
+    "cure_revise": "9.17999999999993",
+    "hp_revise": "9.17999999999993"
+  },
+  {
+    "id": "920",
+    "dmg_revise": "9.18999999999993",
+    "shield_revise": "9.18999999999993",
+    "cure_revise": "9.18999999999993",
+    "hp_revise": "9.18999999999993"
+  },
+  {
+    "id": "921",
+    "dmg_revise": "9.19999999999993",
+    "shield_revise": "9.19999999999993",
+    "cure_revise": "9.19999999999993",
+    "hp_revise": "9.19999999999993"
+  },
+  {
+    "id": "922",
+    "dmg_revise": "9.20999999999992",
+    "shield_revise": "9.20999999999992",
+    "cure_revise": "9.20999999999992",
+    "hp_revise": "9.20999999999992"
+  },
+  {
+    "id": "923",
+    "dmg_revise": "9.21999999999992",
+    "shield_revise": "9.21999999999992",
+    "cure_revise": "9.21999999999992",
+    "hp_revise": "9.21999999999992"
+  },
+  {
+    "id": "924",
+    "dmg_revise": "9.22999999999992",
+    "shield_revise": "9.22999999999992",
+    "cure_revise": "9.22999999999992",
+    "hp_revise": "9.22999999999992"
+  },
+  {
+    "id": "925",
+    "dmg_revise": "9.23999999999992",
+    "shield_revise": "9.23999999999992",
+    "cure_revise": "9.23999999999992",
+    "hp_revise": "9.23999999999992"
+  },
+  {
+    "id": "926",
+    "dmg_revise": "9.24999999999992",
+    "shield_revise": "9.24999999999992",
+    "cure_revise": "9.24999999999992",
+    "hp_revise": "9.24999999999992"
+  },
+  {
+    "id": "927",
+    "dmg_revise": "9.25999999999992",
+    "shield_revise": "9.25999999999992",
+    "cure_revise": "9.25999999999992",
+    "hp_revise": "9.25999999999992"
+  },
+  {
+    "id": "928",
+    "dmg_revise": "9.26999999999992",
+    "shield_revise": "9.26999999999992",
+    "cure_revise": "9.26999999999992",
+    "hp_revise": "9.26999999999992"
+  },
+  {
+    "id": "929",
+    "dmg_revise": "9.27999999999992",
+    "shield_revise": "9.27999999999992",
+    "cure_revise": "9.27999999999992",
+    "hp_revise": "9.27999999999992"
+  },
+  {
+    "id": "930",
+    "dmg_revise": "9.28999999999992",
+    "shield_revise": "9.28999999999992",
+    "cure_revise": "9.28999999999992",
+    "hp_revise": "9.28999999999992"
+  },
+  {
+    "id": "931",
+    "dmg_revise": "9.29999999999992",
+    "shield_revise": "9.29999999999992",
+    "cure_revise": "9.29999999999992",
+    "hp_revise": "9.29999999999992"
+  },
+  {
+    "id": "932",
+    "dmg_revise": "9.30999999999992",
+    "shield_revise": "9.30999999999992",
+    "cure_revise": "9.30999999999992",
+    "hp_revise": "9.30999999999992"
+  },
+  {
+    "id": "933",
+    "dmg_revise": "9.31999999999992",
+    "shield_revise": "9.31999999999992",
+    "cure_revise": "9.31999999999992",
+    "hp_revise": "9.31999999999992"
+  },
+  {
+    "id": "934",
+    "dmg_revise": "9.32999999999992",
+    "shield_revise": "9.32999999999992",
+    "cure_revise": "9.32999999999992",
+    "hp_revise": "9.32999999999992"
+  },
+  {
+    "id": "935",
+    "dmg_revise": "9.33999999999992",
+    "shield_revise": "9.33999999999992",
+    "cure_revise": "9.33999999999992",
+    "hp_revise": "9.33999999999992"
+  },
+  {
+    "id": "936",
+    "dmg_revise": "9.34999999999992",
+    "shield_revise": "9.34999999999992",
+    "cure_revise": "9.34999999999992",
+    "hp_revise": "9.34999999999992"
+  },
+  {
+    "id": "937",
+    "dmg_revise": "9.35999999999992",
+    "shield_revise": "9.35999999999992",
+    "cure_revise": "9.35999999999992",
+    "hp_revise": "9.35999999999992"
+  },
+  {
+    "id": "938",
+    "dmg_revise": "9.36999999999992",
+    "shield_revise": "9.36999999999992",
+    "cure_revise": "9.36999999999992",
+    "hp_revise": "9.36999999999992"
+  },
+  {
+    "id": "939",
+    "dmg_revise": "9.37999999999992",
+    "shield_revise": "9.37999999999992",
+    "cure_revise": "9.37999999999992",
+    "hp_revise": "9.37999999999992"
+  },
+  {
+    "id": "940",
+    "dmg_revise": "9.38999999999992",
+    "shield_revise": "9.38999999999992",
+    "cure_revise": "9.38999999999992",
+    "hp_revise": "9.38999999999992"
+  },
+  {
+    "id": "941",
+    "dmg_revise": "9.39999999999992",
+    "shield_revise": "9.39999999999992",
+    "cure_revise": "9.39999999999992",
+    "hp_revise": "9.39999999999992"
+  },
+  {
+    "id": "942",
+    "dmg_revise": "9.40999999999992",
+    "shield_revise": "9.40999999999992",
+    "cure_revise": "9.40999999999992",
+    "hp_revise": "9.40999999999992"
+  },
+  {
+    "id": "943",
+    "dmg_revise": "9.41999999999992",
+    "shield_revise": "9.41999999999992",
+    "cure_revise": "9.41999999999992",
+    "hp_revise": "9.41999999999992"
+  },
+  {
+    "id": "944",
+    "dmg_revise": "9.42999999999992",
+    "shield_revise": "9.42999999999992",
+    "cure_revise": "9.42999999999992",
+    "hp_revise": "9.42999999999992"
+  },
+  {
+    "id": "945",
+    "dmg_revise": "9.43999999999992",
+    "shield_revise": "9.43999999999992",
+    "cure_revise": "9.43999999999992",
+    "hp_revise": "9.43999999999992"
+  },
+  {
+    "id": "946",
+    "dmg_revise": "9.44999999999992",
+    "shield_revise": "9.44999999999992",
+    "cure_revise": "9.44999999999992",
+    "hp_revise": "9.44999999999992"
+  },
+  {
+    "id": "947",
+    "dmg_revise": "9.45999999999992",
+    "shield_revise": "9.45999999999992",
+    "cure_revise": "9.45999999999992",
+    "hp_revise": "9.45999999999992"
+  },
+  {
+    "id": "948",
+    "dmg_revise": "9.46999999999992",
+    "shield_revise": "9.46999999999992",
+    "cure_revise": "9.46999999999992",
+    "hp_revise": "9.46999999999992"
+  },
+  {
+    "id": "949",
+    "dmg_revise": "9.47999999999992",
+    "shield_revise": "9.47999999999992",
+    "cure_revise": "9.47999999999992",
+    "hp_revise": "9.47999999999992"
+  },
+  {
+    "id": "950",
+    "dmg_revise": "9.48999999999992",
+    "shield_revise": "9.48999999999992",
+    "cure_revise": "9.48999999999992",
+    "hp_revise": "9.48999999999992"
+  },
+  {
+    "id": "951",
+    "dmg_revise": "9.49999999999992",
+    "shield_revise": "9.49999999999992",
+    "cure_revise": "9.49999999999992",
+    "hp_revise": "9.49999999999992"
+  },
+  {
+    "id": "952",
+    "dmg_revise": "9.50999999999992",
+    "shield_revise": "9.50999999999992",
+    "cure_revise": "9.50999999999992",
+    "hp_revise": "9.50999999999992"
+  },
+  {
+    "id": "953",
+    "dmg_revise": "9.51999999999992",
+    "shield_revise": "9.51999999999992",
+    "cure_revise": "9.51999999999992",
+    "hp_revise": "9.51999999999992"
+  },
+  {
+    "id": "954",
+    "dmg_revise": "9.52999999999992",
+    "shield_revise": "9.52999999999992",
+    "cure_revise": "9.52999999999992",
+    "hp_revise": "9.52999999999992"
+  },
+  {
+    "id": "955",
+    "dmg_revise": "9.53999999999992",
+    "shield_revise": "9.53999999999992",
+    "cure_revise": "9.53999999999992",
+    "hp_revise": "9.53999999999992"
+  },
+  {
+    "id": "956",
+    "dmg_revise": "9.54999999999992",
+    "shield_revise": "9.54999999999992",
+    "cure_revise": "9.54999999999992",
+    "hp_revise": "9.54999999999992"
+  },
+  {
+    "id": "957",
+    "dmg_revise": "9.55999999999992",
+    "shield_revise": "9.55999999999992",
+    "cure_revise": "9.55999999999992",
+    "hp_revise": "9.55999999999992"
+  },
+  {
+    "id": "958",
+    "dmg_revise": "9.56999999999992",
+    "shield_revise": "9.56999999999992",
+    "cure_revise": "9.56999999999992",
+    "hp_revise": "9.56999999999992"
+  },
+  {
+    "id": "959",
+    "dmg_revise": "9.57999999999992",
+    "shield_revise": "9.57999999999992",
+    "cure_revise": "9.57999999999992",
+    "hp_revise": "9.57999999999992"
+  },
+  {
+    "id": "960",
+    "dmg_revise": "9.58999999999992",
+    "shield_revise": "9.58999999999992",
+    "cure_revise": "9.58999999999992",
+    "hp_revise": "9.58999999999992"
+  },
+  {
+    "id": "961",
+    "dmg_revise": "9.59999999999992",
+    "shield_revise": "9.59999999999992",
+    "cure_revise": "9.59999999999992",
+    "hp_revise": "9.59999999999992"
+  },
+  {
+    "id": "962",
+    "dmg_revise": "9.60999999999992",
+    "shield_revise": "9.60999999999992",
+    "cure_revise": "9.60999999999992",
+    "hp_revise": "9.60999999999992"
+  },
+  {
+    "id": "963",
+    "dmg_revise": "9.61999999999992",
+    "shield_revise": "9.61999999999992",
+    "cure_revise": "9.61999999999992",
+    "hp_revise": "9.61999999999992"
+  },
+  {
+    "id": "964",
+    "dmg_revise": "9.62999999999992",
+    "shield_revise": "9.62999999999992",
+    "cure_revise": "9.62999999999992",
+    "hp_revise": "9.62999999999992"
+  },
+  {
+    "id": "965",
+    "dmg_revise": "9.63999999999992",
+    "shield_revise": "9.63999999999992",
+    "cure_revise": "9.63999999999992",
+    "hp_revise": "9.63999999999992"
+  },
+  {
+    "id": "966",
+    "dmg_revise": "9.64999999999992",
+    "shield_revise": "9.64999999999992",
+    "cure_revise": "9.64999999999992",
+    "hp_revise": "9.64999999999992"
+  },
+  {
+    "id": "967",
+    "dmg_revise": "9.65999999999992",
+    "shield_revise": "9.65999999999992",
+    "cure_revise": "9.65999999999992",
+    "hp_revise": "9.65999999999992"
+  },
+  {
+    "id": "968",
+    "dmg_revise": "9.66999999999992",
+    "shield_revise": "9.66999999999992",
+    "cure_revise": "9.66999999999992",
+    "hp_revise": "9.66999999999992"
+  },
+  {
+    "id": "969",
+    "dmg_revise": "9.67999999999991",
+    "shield_revise": "9.67999999999991",
+    "cure_revise": "9.67999999999991",
+    "hp_revise": "9.67999999999991"
+  },
+  {
+    "id": "970",
+    "dmg_revise": "9.68999999999991",
+    "shield_revise": "9.68999999999991",
+    "cure_revise": "9.68999999999991",
+    "hp_revise": "9.68999999999991"
+  },
+  {
+    "id": "971",
+    "dmg_revise": "9.69999999999991",
+    "shield_revise": "9.69999999999991",
+    "cure_revise": "9.69999999999991",
+    "hp_revise": "9.69999999999991"
+  },
+  {
+    "id": "972",
+    "dmg_revise": "9.70999999999991",
+    "shield_revise": "9.70999999999991",
+    "cure_revise": "9.70999999999991",
+    "hp_revise": "9.70999999999991"
+  },
+  {
+    "id": "973",
+    "dmg_revise": "9.71999999999991",
+    "shield_revise": "9.71999999999991",
+    "cure_revise": "9.71999999999991",
+    "hp_revise": "9.71999999999991"
+  },
+  {
+    "id": "974",
+    "dmg_revise": "9.72999999999991",
+    "shield_revise": "9.72999999999991",
+    "cure_revise": "9.72999999999991",
+    "hp_revise": "9.72999999999991"
+  },
+  {
+    "id": "975",
+    "dmg_revise": "9.73999999999991",
+    "shield_revise": "9.73999999999991",
+    "cure_revise": "9.73999999999991",
+    "hp_revise": "9.73999999999991"
+  },
+  {
+    "id": "976",
+    "dmg_revise": "9.74999999999991",
+    "shield_revise": "9.74999999999991",
+    "cure_revise": "9.74999999999991",
+    "hp_revise": "9.74999999999991"
+  },
+  {
+    "id": "977",
+    "dmg_revise": "9.75999999999991",
+    "shield_revise": "9.75999999999991",
+    "cure_revise": "9.75999999999991",
+    "hp_revise": "9.75999999999991"
+  },
+  {
+    "id": "978",
+    "dmg_revise": "9.76999999999991",
+    "shield_revise": "9.76999999999991",
+    "cure_revise": "9.76999999999991",
+    "hp_revise": "9.76999999999991"
+  },
+  {
+    "id": "979",
+    "dmg_revise": "9.77999999999991",
+    "shield_revise": "9.77999999999991",
+    "cure_revise": "9.77999999999991",
+    "hp_revise": "9.77999999999991"
+  },
+  {
+    "id": "980",
+    "dmg_revise": "9.78999999999991",
+    "shield_revise": "9.78999999999991",
+    "cure_revise": "9.78999999999991",
+    "hp_revise": "9.78999999999991"
+  },
+  {
+    "id": "981",
+    "dmg_revise": "9.79999999999991",
+    "shield_revise": "9.79999999999991",
+    "cure_revise": "9.79999999999991",
+    "hp_revise": "9.79999999999991"
+  },
+  {
+    "id": "982",
+    "dmg_revise": "9.80999999999991",
+    "shield_revise": "9.80999999999991",
+    "cure_revise": "9.80999999999991",
+    "hp_revise": "9.80999999999991"
+  },
+  {
+    "id": "983",
+    "dmg_revise": "9.81999999999991",
+    "shield_revise": "9.81999999999991",
+    "cure_revise": "9.81999999999991",
+    "hp_revise": "9.81999999999991"
+  },
+  {
+    "id": "984",
+    "dmg_revise": "9.82999999999991",
+    "shield_revise": "9.82999999999991",
+    "cure_revise": "9.82999999999991",
+    "hp_revise": "9.82999999999991"
+  },
+  {
+    "id": "985",
+    "dmg_revise": "9.83999999999991",
+    "shield_revise": "9.83999999999991",
+    "cure_revise": "9.83999999999991",
+    "hp_revise": "9.83999999999991"
+  },
+  {
+    "id": "986",
+    "dmg_revise": "9.84999999999991",
+    "shield_revise": "9.84999999999991",
+    "cure_revise": "9.84999999999991",
+    "hp_revise": "9.84999999999991"
+  },
+  {
+    "id": "987",
+    "dmg_revise": "9.85999999999991",
+    "shield_revise": "9.85999999999991",
+    "cure_revise": "9.85999999999991",
+    "hp_revise": "9.85999999999991"
+  },
+  {
+    "id": "988",
+    "dmg_revise": "9.86999999999991",
+    "shield_revise": "9.86999999999991",
+    "cure_revise": "9.86999999999991",
+    "hp_revise": "9.86999999999991"
+  },
+  {
+    "id": "989",
+    "dmg_revise": "9.87999999999991",
+    "shield_revise": "9.87999999999991",
+    "cure_revise": "9.87999999999991",
+    "hp_revise": "9.87999999999991"
+  },
+  {
+    "id": "990",
+    "dmg_revise": "9.88999999999991",
+    "shield_revise": "9.88999999999991",
+    "cure_revise": "9.88999999999991",
+    "hp_revise": "9.88999999999991"
+  },
+  {
+    "id": "991",
+    "dmg_revise": "9.89999999999991",
+    "shield_revise": "9.89999999999991",
+    "cure_revise": "9.89999999999991",
+    "hp_revise": "9.89999999999991"
+  },
+  {
+    "id": "992",
+    "dmg_revise": "9.90999999999991",
+    "shield_revise": "9.90999999999991",
+    "cure_revise": "9.90999999999991",
+    "hp_revise": "9.90999999999991"
+  },
+  {
+    "id": "993",
+    "dmg_revise": "9.91999999999991",
+    "shield_revise": "9.91999999999991",
+    "cure_revise": "9.91999999999991",
+    "hp_revise": "9.91999999999991"
+  },
+  {
+    "id": "994",
+    "dmg_revise": "9.92999999999991",
+    "shield_revise": "9.92999999999991",
+    "cure_revise": "9.92999999999991",
+    "hp_revise": "9.92999999999991"
+  },
+  {
+    "id": "995",
+    "dmg_revise": "9.93999999999991",
+    "shield_revise": "9.93999999999991",
+    "cure_revise": "9.93999999999991",
+    "hp_revise": "9.93999999999991"
+  },
+  {
+    "id": "996",
+    "dmg_revise": "9.94999999999991",
+    "shield_revise": "9.94999999999991",
+    "cure_revise": "9.94999999999991",
+    "hp_revise": "9.94999999999991"
+  },
+  {
+    "id": "997",
+    "dmg_revise": "9.95999999999991",
+    "shield_revise": "9.95999999999991",
+    "cure_revise": "9.95999999999991",
+    "hp_revise": "9.95999999999991"
+  },
+  {
+    "id": "998",
+    "dmg_revise": "9.96999999999991",
+    "shield_revise": "9.96999999999991",
+    "cure_revise": "9.96999999999991",
+    "hp_revise": "9.96999999999991"
+  },
+  {
+    "id": "999",
+    "dmg_revise": "9.97999999999991",
+    "shield_revise": "9.97999999999991",
+    "cure_revise": "9.97999999999991",
+    "hp_revise": "9.97999999999991"
+  },
+  {
+    "id": "1000",
+    "dmg_revise": "9.98999999999991",
+    "shield_revise": "9.98999999999991",
+    "cure_revise": "9.98999999999991",
+    "hp_revise": "9.98999999999991"
+  },
+  {
+    "id": "1001",
+    "dmg_revise": "10",
+    "shield_revise": "10",
+    "cure_revise": "10",
+    "hp_revise": "10"
+  },
+  {
+    "id": "1002",
+    "dmg_revise": "10.0099999999999",
+    "shield_revise": "10.0099999999999",
+    "cure_revise": "10.0099999999999",
+    "hp_revise": "10.0099999999999"
+  },
+  {
+    "id": "1003",
+    "dmg_revise": "10.0199999999999",
+    "shield_revise": "10.0199999999999",
+    "cure_revise": "10.0199999999999",
+    "hp_revise": "10.0199999999999"
+  },
+  {
+    "id": "1004",
+    "dmg_revise": "10.0299999999999",
+    "shield_revise": "10.0299999999999",
+    "cure_revise": "10.0299999999999",
+    "hp_revise": "10.0299999999999"
+  },
+  {
+    "id": "1005",
+    "dmg_revise": "10.0399999999999",
+    "shield_revise": "10.0399999999999",
+    "cure_revise": "10.0399999999999",
+    "hp_revise": "10.0399999999999"
+  },
+  {
+    "id": "1006",
+    "dmg_revise": "10.0499999999999",
+    "shield_revise": "10.0499999999999",
+    "cure_revise": "10.0499999999999",
+    "hp_revise": "10.0499999999999"
+  },
+  {
+    "id": "1007",
+    "dmg_revise": "10.0599999999999",
+    "shield_revise": "10.0599999999999",
+    "cure_revise": "10.0599999999999",
+    "hp_revise": "10.0599999999999"
+  },
+  {
+    "id": "1008",
+    "dmg_revise": "10.0699999999999",
+    "shield_revise": "10.0699999999999",
+    "cure_revise": "10.0699999999999",
+    "hp_revise": "10.0699999999999"
+  },
+  {
+    "id": "1009",
+    "dmg_revise": "10.0799999999999",
+    "shield_revise": "10.0799999999999",
+    "cure_revise": "10.0799999999999",
+    "hp_revise": "10.0799999999999"
+  },
+  {
+    "id": "1010",
+    "dmg_revise": "10.0899999999999",
+    "shield_revise": "10.0899999999999",
+    "cure_revise": "10.0899999999999",
+    "hp_revise": "10.0899999999999"
+  },
+  {
+    "id": "1011",
+    "dmg_revise": "10.0999999999999",
+    "shield_revise": "10.0999999999999",
+    "cure_revise": "10.0999999999999",
+    "hp_revise": "10.0999999999999"
+  },
+  {
+    "id": "1012",
+    "dmg_revise": "10.1099999999999",
+    "shield_revise": "10.1099999999999",
+    "cure_revise": "10.1099999999999",
+    "hp_revise": "10.1099999999999"
+  },
+  {
+    "id": "1013",
+    "dmg_revise": "10.1199999999999",
+    "shield_revise": "10.1199999999999",
+    "cure_revise": "10.1199999999999",
+    "hp_revise": "10.1199999999999"
+  },
+  {
+    "id": "1014",
+    "dmg_revise": "10.1299999999999",
+    "shield_revise": "10.1299999999999",
+    "cure_revise": "10.1299999999999",
+    "hp_revise": "10.1299999999999"
+  },
+  {
+    "id": "1015",
+    "dmg_revise": "10.1399999999999",
+    "shield_revise": "10.1399999999999",
+    "cure_revise": "10.1399999999999",
+    "hp_revise": "10.1399999999999"
+  },
+  {
+    "id": "1016",
+    "dmg_revise": "10.1499999999999",
+    "shield_revise": "10.1499999999999",
+    "cure_revise": "10.1499999999999",
+    "hp_revise": "10.1499999999999"
+  },
+  {
+    "id": "1017",
+    "dmg_revise": "10.1599999999999",
+    "shield_revise": "10.1599999999999",
+    "cure_revise": "10.1599999999999",
+    "hp_revise": "10.1599999999999"
+  },
+  {
+    "id": "1018",
+    "dmg_revise": "10.1699999999999",
+    "shield_revise": "10.1699999999999",
+    "cure_revise": "10.1699999999999",
+    "hp_revise": "10.1699999999999"
+  },
+  {
+    "id": "1019",
+    "dmg_revise": "10.1799999999999",
+    "shield_revise": "10.1799999999999",
+    "cure_revise": "10.1799999999999",
+    "hp_revise": "10.1799999999999"
+  },
+  {
+    "id": "1020",
+    "dmg_revise": "10.1899999999999",
+    "shield_revise": "10.1899999999999",
+    "cure_revise": "10.1899999999999",
+    "hp_revise": "10.1899999999999"
+  },
+  {
+    "id": "1021",
+    "dmg_revise": "10.1999999999999",
+    "shield_revise": "10.1999999999999",
+    "cure_revise": "10.1999999999999",
+    "hp_revise": "10.1999999999999"
+  },
+  {
+    "id": "1022",
+    "dmg_revise": "10.2099999999999",
+    "shield_revise": "10.2099999999999",
+    "cure_revise": "10.2099999999999",
+    "hp_revise": "10.2099999999999"
+  },
+  {
+    "id": "1023",
+    "dmg_revise": "10.2199999999999",
+    "shield_revise": "10.2199999999999",
+    "cure_revise": "10.2199999999999",
+    "hp_revise": "10.2199999999999"
+  },
+  {
+    "id": "1024",
+    "dmg_revise": "10.2299999999999",
+    "shield_revise": "10.2299999999999",
+    "cure_revise": "10.2299999999999",
+    "hp_revise": "10.2299999999999"
+  },
+  {
+    "id": "1025",
+    "dmg_revise": "10.2399999999999",
+    "shield_revise": "10.2399999999999",
+    "cure_revise": "10.2399999999999",
+    "hp_revise": "10.2399999999999"
+  },
+  {
+    "id": "1026",
+    "dmg_revise": "10.2499999999999",
+    "shield_revise": "10.2499999999999",
+    "cure_revise": "10.2499999999999",
+    "hp_revise": "10.2499999999999"
+  },
+  {
+    "id": "1027",
+    "dmg_revise": "10.2599999999999",
+    "shield_revise": "10.2599999999999",
+    "cure_revise": "10.2599999999999",
+    "hp_revise": "10.2599999999999"
+  },
+  {
+    "id": "1028",
+    "dmg_revise": "10.2699999999999",
+    "shield_revise": "10.2699999999999",
+    "cure_revise": "10.2699999999999",
+    "hp_revise": "10.2699999999999"
+  },
+  {
+    "id": "1029",
+    "dmg_revise": "10.2799999999999",
+    "shield_revise": "10.2799999999999",
+    "cure_revise": "10.2799999999999",
+    "hp_revise": "10.2799999999999"
+  },
+  {
+    "id": "1030",
+    "dmg_revise": "10.2899999999999",
+    "shield_revise": "10.2899999999999",
+    "cure_revise": "10.2899999999999",
+    "hp_revise": "10.2899999999999"
+  },
+  {
+    "id": "1031",
+    "dmg_revise": "10.2999999999999",
+    "shield_revise": "10.2999999999999",
+    "cure_revise": "10.2999999999999",
+    "hp_revise": "10.2999999999999"
+  },
+  {
+    "id": "1032",
+    "dmg_revise": "10.3099999999999",
+    "shield_revise": "10.3099999999999",
+    "cure_revise": "10.3099999999999",
+    "hp_revise": "10.3099999999999"
+  },
+  {
+    "id": "1033",
+    "dmg_revise": "10.3199999999999",
+    "shield_revise": "10.3199999999999",
+    "cure_revise": "10.3199999999999",
+    "hp_revise": "10.3199999999999"
+  },
+  {
+    "id": "1034",
+    "dmg_revise": "10.3299999999999",
+    "shield_revise": "10.3299999999999",
+    "cure_revise": "10.3299999999999",
+    "hp_revise": "10.3299999999999"
+  },
+  {
+    "id": "1035",
+    "dmg_revise": "10.3399999999999",
+    "shield_revise": "10.3399999999999",
+    "cure_revise": "10.3399999999999",
+    "hp_revise": "10.3399999999999"
+  },
+  {
+    "id": "1036",
+    "dmg_revise": "10.3499999999999",
+    "shield_revise": "10.3499999999999",
+    "cure_revise": "10.3499999999999",
+    "hp_revise": "10.3499999999999"
+  },
+  {
+    "id": "1037",
+    "dmg_revise": "10.3599999999999",
+    "shield_revise": "10.3599999999999",
+    "cure_revise": "10.3599999999999",
+    "hp_revise": "10.3599999999999"
+  },
+  {
+    "id": "1038",
+    "dmg_revise": "10.3699999999999",
+    "shield_revise": "10.3699999999999",
+    "cure_revise": "10.3699999999999",
+    "hp_revise": "10.3699999999999"
+  },
+  {
+    "id": "1039",
+    "dmg_revise": "10.3799999999999",
+    "shield_revise": "10.3799999999999",
+    "cure_revise": "10.3799999999999",
+    "hp_revise": "10.3799999999999"
+  },
+  {
+    "id": "1040",
+    "dmg_revise": "10.3899999999999",
+    "shield_revise": "10.3899999999999",
+    "cure_revise": "10.3899999999999",
+    "hp_revise": "10.3899999999999"
+  },
+  {
+    "id": "1041",
+    "dmg_revise": "10.3999999999999",
+    "shield_revise": "10.3999999999999",
+    "cure_revise": "10.3999999999999",
+    "hp_revise": "10.3999999999999"
+  },
+  {
+    "id": "1042",
+    "dmg_revise": "10.4099999999999",
+    "shield_revise": "10.4099999999999",
+    "cure_revise": "10.4099999999999",
+    "hp_revise": "10.4099999999999"
+  },
+  {
+    "id": "1043",
+    "dmg_revise": "10.4199999999999",
+    "shield_revise": "10.4199999999999",
+    "cure_revise": "10.4199999999999",
+    "hp_revise": "10.4199999999999"
+  },
+  {
+    "id": "1044",
+    "dmg_revise": "10.4299999999999",
+    "shield_revise": "10.4299999999999",
+    "cure_revise": "10.4299999999999",
+    "hp_revise": "10.4299999999999"
+  },
+  {
+    "id": "1045",
+    "dmg_revise": "10.4399999999999",
+    "shield_revise": "10.4399999999999",
+    "cure_revise": "10.4399999999999",
+    "hp_revise": "10.4399999999999"
+  },
+  {
+    "id": "1046",
+    "dmg_revise": "10.4499999999999",
+    "shield_revise": "10.4499999999999",
+    "cure_revise": "10.4499999999999",
+    "hp_revise": "10.4499999999999"
+  },
+  {
+    "id": "1047",
+    "dmg_revise": "10.4599999999999",
+    "shield_revise": "10.4599999999999",
+    "cure_revise": "10.4599999999999",
+    "hp_revise": "10.4599999999999"
+  },
+  {
+    "id": "1048",
+    "dmg_revise": "10.4699999999999",
+    "shield_revise": "10.4699999999999",
+    "cure_revise": "10.4699999999999",
+    "hp_revise": "10.4699999999999"
+  },
+  {
+    "id": "1049",
+    "dmg_revise": "10.4799999999999",
+    "shield_revise": "10.4799999999999",
+    "cure_revise": "10.4799999999999",
+    "hp_revise": "10.4799999999999"
+  },
+  {
+    "id": "1050",
+    "dmg_revise": "10.4899999999999",
+    "shield_revise": "10.4899999999999",
+    "cure_revise": "10.4899999999999",
+    "hp_revise": "10.4899999999999"
+  },
+  {
+    "id": "1051",
+    "dmg_revise": "10.4999999999999",
+    "shield_revise": "10.4999999999999",
+    "cure_revise": "10.4999999999999",
+    "hp_revise": "10.4999999999999"
+  },
+  {
+    "id": "1052",
+    "dmg_revise": "10.5099999999999",
+    "shield_revise": "10.5099999999999",
+    "cure_revise": "10.5099999999999",
+    "hp_revise": "10.5099999999999"
+  },
+  {
+    "id": "1053",
+    "dmg_revise": "10.5199999999999",
+    "shield_revise": "10.5199999999999",
+    "cure_revise": "10.5199999999999",
+    "hp_revise": "10.5199999999999"
+  },
+  {
+    "id": "1054",
+    "dmg_revise": "10.5299999999999",
+    "shield_revise": "10.5299999999999",
+    "cure_revise": "10.5299999999999",
+    "hp_revise": "10.5299999999999"
+  },
+  {
+    "id": "1055",
+    "dmg_revise": "10.5399999999999",
+    "shield_revise": "10.5399999999999",
+    "cure_revise": "10.5399999999999",
+    "hp_revise": "10.5399999999999"
+  },
+  {
+    "id": "1056",
+    "dmg_revise": "10.5499999999999",
+    "shield_revise": "10.5499999999999",
+    "cure_revise": "10.5499999999999",
+    "hp_revise": "10.5499999999999"
+  },
+  {
+    "id": "1057",
+    "dmg_revise": "10.5599999999999",
+    "shield_revise": "10.5599999999999",
+    "cure_revise": "10.5599999999999",
+    "hp_revise": "10.5599999999999"
+  },
+  {
+    "id": "1058",
+    "dmg_revise": "10.5699999999999",
+    "shield_revise": "10.5699999999999",
+    "cure_revise": "10.5699999999999",
+    "hp_revise": "10.5699999999999"
+  },
+  {
+    "id": "1059",
+    "dmg_revise": "10.5799999999999",
+    "shield_revise": "10.5799999999999",
+    "cure_revise": "10.5799999999999",
+    "hp_revise": "10.5799999999999"
+  },
+  {
+    "id": "1060",
+    "dmg_revise": "10.5899999999999",
+    "shield_revise": "10.5899999999999",
+    "cure_revise": "10.5899999999999",
+    "hp_revise": "10.5899999999999"
+  },
+  {
+    "id": "1061",
+    "dmg_revise": "10.5999999999999",
+    "shield_revise": "10.5999999999999",
+    "cure_revise": "10.5999999999999",
+    "hp_revise": "10.5999999999999"
+  },
+  {
+    "id": "1062",
+    "dmg_revise": "10.6099999999999",
+    "shield_revise": "10.6099999999999",
+    "cure_revise": "10.6099999999999",
+    "hp_revise": "10.6099999999999"
+  },
+  {
+    "id": "1063",
+    "dmg_revise": "10.6199999999999",
+    "shield_revise": "10.6199999999999",
+    "cure_revise": "10.6199999999999",
+    "hp_revise": "10.6199999999999"
+  },
+  {
+    "id": "1064",
+    "dmg_revise": "10.6299999999999",
+    "shield_revise": "10.6299999999999",
+    "cure_revise": "10.6299999999999",
+    "hp_revise": "10.6299999999999"
+  },
+  {
+    "id": "1065",
+    "dmg_revise": "10.6399999999999",
+    "shield_revise": "10.6399999999999",
+    "cure_revise": "10.6399999999999",
+    "hp_revise": "10.6399999999999"
+  },
+  {
+    "id": "1066",
+    "dmg_revise": "10.6499999999999",
+    "shield_revise": "10.6499999999999",
+    "cure_revise": "10.6499999999999",
+    "hp_revise": "10.6499999999999"
+  },
+  {
+    "id": "1067",
+    "dmg_revise": "10.6599999999999",
+    "shield_revise": "10.6599999999999",
+    "cure_revise": "10.6599999999999",
+    "hp_revise": "10.6599999999999"
+  },
+  {
+    "id": "1068",
+    "dmg_revise": "10.6699999999999",
+    "shield_revise": "10.6699999999999",
+    "cure_revise": "10.6699999999999",
+    "hp_revise": "10.6699999999999"
+  },
+  {
+    "id": "1069",
+    "dmg_revise": "10.6799999999999",
+    "shield_revise": "10.6799999999999",
+    "cure_revise": "10.6799999999999",
+    "hp_revise": "10.6799999999999"
+  },
+  {
+    "id": "1070",
+    "dmg_revise": "10.6899999999999",
+    "shield_revise": "10.6899999999999",
+    "cure_revise": "10.6899999999999",
+    "hp_revise": "10.6899999999999"
+  },
+  {
+    "id": "1071",
+    "dmg_revise": "10.6999999999999",
+    "shield_revise": "10.6999999999999",
+    "cure_revise": "10.6999999999999",
+    "hp_revise": "10.6999999999999"
+  },
+  {
+    "id": "1072",
+    "dmg_revise": "10.7099999999999",
+    "shield_revise": "10.7099999999999",
+    "cure_revise": "10.7099999999999",
+    "hp_revise": "10.7099999999999"
+  },
+  {
+    "id": "1073",
+    "dmg_revise": "10.7199999999999",
+    "shield_revise": "10.7199999999999",
+    "cure_revise": "10.7199999999999",
+    "hp_revise": "10.7199999999999"
+  },
+  {
+    "id": "1074",
+    "dmg_revise": "10.7299999999999",
+    "shield_revise": "10.7299999999999",
+    "cure_revise": "10.7299999999999",
+    "hp_revise": "10.7299999999999"
+  },
+  {
+    "id": "1075",
+    "dmg_revise": "10.7399999999999",
+    "shield_revise": "10.7399999999999",
+    "cure_revise": "10.7399999999999",
+    "hp_revise": "10.7399999999999"
+  },
+  {
+    "id": "1076",
+    "dmg_revise": "10.7499999999999",
+    "shield_revise": "10.7499999999999",
+    "cure_revise": "10.7499999999999",
+    "hp_revise": "10.7499999999999"
+  },
+  {
+    "id": "1077",
+    "dmg_revise": "10.7599999999999",
+    "shield_revise": "10.7599999999999",
+    "cure_revise": "10.7599999999999",
+    "hp_revise": "10.7599999999999"
+  },
+  {
+    "id": "1078",
+    "dmg_revise": "10.7699999999999",
+    "shield_revise": "10.7699999999999",
+    "cure_revise": "10.7699999999999",
+    "hp_revise": "10.7699999999999"
+  },
+  {
+    "id": "1079",
+    "dmg_revise": "10.7799999999999",
+    "shield_revise": "10.7799999999999",
+    "cure_revise": "10.7799999999999",
+    "hp_revise": "10.7799999999999"
+  },
+  {
+    "id": "1080",
+    "dmg_revise": "10.7899999999999",
+    "shield_revise": "10.7899999999999",
+    "cure_revise": "10.7899999999999",
+    "hp_revise": "10.7899999999999"
+  },
+  {
+    "id": "1081",
+    "dmg_revise": "10.7999999999999",
+    "shield_revise": "10.7999999999999",
+    "cure_revise": "10.7999999999999",
+    "hp_revise": "10.7999999999999"
+  },
+  {
+    "id": "1082",
+    "dmg_revise": "10.8099999999999",
+    "shield_revise": "10.8099999999999",
+    "cure_revise": "10.8099999999999",
+    "hp_revise": "10.8099999999999"
+  },
+  {
+    "id": "1083",
+    "dmg_revise": "10.8199999999999",
+    "shield_revise": "10.8199999999999",
+    "cure_revise": "10.8199999999999",
+    "hp_revise": "10.8199999999999"
+  },
+  {
+    "id": "1084",
+    "dmg_revise": "10.8299999999999",
+    "shield_revise": "10.8299999999999",
+    "cure_revise": "10.8299999999999",
+    "hp_revise": "10.8299999999999"
+  },
+  {
+    "id": "1085",
+    "dmg_revise": "10.8399999999999",
+    "shield_revise": "10.8399999999999",
+    "cure_revise": "10.8399999999999",
+    "hp_revise": "10.8399999999999"
+  },
+  {
+    "id": "1086",
+    "dmg_revise": "10.8499999999999",
+    "shield_revise": "10.8499999999999",
+    "cure_revise": "10.8499999999999",
+    "hp_revise": "10.8499999999999"
+  },
+  {
+    "id": "1087",
+    "dmg_revise": "10.8599999999999",
+    "shield_revise": "10.8599999999999",
+    "cure_revise": "10.8599999999999",
+    "hp_revise": "10.8599999999999"
+  },
+  {
+    "id": "1088",
+    "dmg_revise": "10.8699999999999",
+    "shield_revise": "10.8699999999999",
+    "cure_revise": "10.8699999999999",
+    "hp_revise": "10.8699999999999"
+  },
+  {
+    "id": "1089",
+    "dmg_revise": "10.8799999999999",
+    "shield_revise": "10.8799999999999",
+    "cure_revise": "10.8799999999999",
+    "hp_revise": "10.8799999999999"
+  },
+  {
+    "id": "1090",
+    "dmg_revise": "10.8899999999999",
+    "shield_revise": "10.8899999999999",
+    "cure_revise": "10.8899999999999",
+    "hp_revise": "10.8899999999999"
+  },
+  {
+    "id": "1091",
+    "dmg_revise": "10.8999999999999",
+    "shield_revise": "10.8999999999999",
+    "cure_revise": "10.8999999999999",
+    "hp_revise": "10.8999999999999"
+  },
+  {
+    "id": "1092",
+    "dmg_revise": "10.9099999999999",
+    "shield_revise": "10.9099999999999",
+    "cure_revise": "10.9099999999999",
+    "hp_revise": "10.9099999999999"
+  },
+  {
+    "id": "1093",
+    "dmg_revise": "10.9199999999999",
+    "shield_revise": "10.9199999999999",
+    "cure_revise": "10.9199999999999",
+    "hp_revise": "10.9199999999999"
+  },
+  {
+    "id": "1094",
+    "dmg_revise": "10.9299999999999",
+    "shield_revise": "10.9299999999999",
+    "cure_revise": "10.9299999999999",
+    "hp_revise": "10.9299999999999"
+  },
+  {
+    "id": "1095",
+    "dmg_revise": "10.9399999999999",
+    "shield_revise": "10.9399999999999",
+    "cure_revise": "10.9399999999999",
+    "hp_revise": "10.9399999999999"
+  },
+  {
+    "id": "1096",
+    "dmg_revise": "10.9499999999999",
+    "shield_revise": "10.9499999999999",
+    "cure_revise": "10.9499999999999",
+    "hp_revise": "10.9499999999999"
+  },
+  {
+    "id": "1097",
+    "dmg_revise": "10.9599999999999",
+    "shield_revise": "10.9599999999999",
+    "cure_revise": "10.9599999999999",
+    "hp_revise": "10.9599999999999"
+  },
+  {
+    "id": "1098",
+    "dmg_revise": "10.9699999999999",
+    "shield_revise": "10.9699999999999",
+    "cure_revise": "10.9699999999999",
+    "hp_revise": "10.9699999999999"
+  },
+  {
+    "id": "1099",
+    "dmg_revise": "10.9799999999999",
+    "shield_revise": "10.9799999999999",
+    "cure_revise": "10.9799999999999",
+    "hp_revise": "10.9799999999999"
+  },
+  {
+    "id": "1100",
+    "dmg_revise": "10.9899999999999",
+    "shield_revise": "10.9899999999999",
+    "cure_revise": "10.9899999999999",
+    "hp_revise": "10.9899999999999"
+  },
+  {
+    "id": "1101",
+    "dmg_revise": "11",
+    "shield_revise": "11",
+    "cure_revise": "11",
+    "hp_revise": "11"
+  },
+  {
+    "id": "1102",
+    "dmg_revise": "11.0099999999999",
+    "shield_revise": "11.0099999999999",
+    "cure_revise": "11.0099999999999",
+    "hp_revise": "11.0099999999999"
+  },
+  {
+    "id": "1103",
+    "dmg_revise": "11.0199999999999",
+    "shield_revise": "11.0199999999999",
+    "cure_revise": "11.0199999999999",
+    "hp_revise": "11.0199999999999"
+  },
+  {
+    "id": "1104",
+    "dmg_revise": "11.0299999999999",
+    "shield_revise": "11.0299999999999",
+    "cure_revise": "11.0299999999999",
+    "hp_revise": "11.0299999999999"
+  },
+  {
+    "id": "1105",
+    "dmg_revise": "11.0399999999999",
+    "shield_revise": "11.0399999999999",
+    "cure_revise": "11.0399999999999",
+    "hp_revise": "11.0399999999999"
+  },
+  {
+    "id": "1106",
+    "dmg_revise": "11.0499999999999",
+    "shield_revise": "11.0499999999999",
+    "cure_revise": "11.0499999999999",
+    "hp_revise": "11.0499999999999"
+  },
+  {
+    "id": "1107",
+    "dmg_revise": "11.0599999999999",
+    "shield_revise": "11.0599999999999",
+    "cure_revise": "11.0599999999999",
+    "hp_revise": "11.0599999999999"
+  },
+  {
+    "id": "1108",
+    "dmg_revise": "11.0699999999999",
+    "shield_revise": "11.0699999999999",
+    "cure_revise": "11.0699999999999",
+    "hp_revise": "11.0699999999999"
+  },
+  {
+    "id": "1109",
+    "dmg_revise": "11.0799999999999",
+    "shield_revise": "11.0799999999999",
+    "cure_revise": "11.0799999999999",
+    "hp_revise": "11.0799999999999"
+  },
+  {
+    "id": "1110",
+    "dmg_revise": "11.0899999999999",
+    "shield_revise": "11.0899999999999",
+    "cure_revise": "11.0899999999999",
+    "hp_revise": "11.0899999999999"
+  },
+  {
+    "id": "1111",
+    "dmg_revise": "11.0999999999999",
+    "shield_revise": "11.0999999999999",
+    "cure_revise": "11.0999999999999",
+    "hp_revise": "11.0999999999999"
+  },
+  {
+    "id": "1112",
+    "dmg_revise": "11.1099999999999",
+    "shield_revise": "11.1099999999999",
+    "cure_revise": "11.1099999999999",
+    "hp_revise": "11.1099999999999"
+  },
+  {
+    "id": "1113",
+    "dmg_revise": "11.1199999999999",
+    "shield_revise": "11.1199999999999",
+    "cure_revise": "11.1199999999999",
+    "hp_revise": "11.1199999999999"
+  },
+  {
+    "id": "1114",
+    "dmg_revise": "11.1299999999999",
+    "shield_revise": "11.1299999999999",
+    "cure_revise": "11.1299999999999",
+    "hp_revise": "11.1299999999999"
+  },
+  {
+    "id": "1115",
+    "dmg_revise": "11.1399999999999",
+    "shield_revise": "11.1399999999999",
+    "cure_revise": "11.1399999999999",
+    "hp_revise": "11.1399999999999"
+  },
+  {
+    "id": "1116",
+    "dmg_revise": "11.1499999999999",
+    "shield_revise": "11.1499999999999",
+    "cure_revise": "11.1499999999999",
+    "hp_revise": "11.1499999999999"
+  },
+  {
+    "id": "1117",
+    "dmg_revise": "11.1599999999999",
+    "shield_revise": "11.1599999999999",
+    "cure_revise": "11.1599999999999",
+    "hp_revise": "11.1599999999999"
+  },
+  {
+    "id": "1118",
+    "dmg_revise": "11.1699999999999",
+    "shield_revise": "11.1699999999999",
+    "cure_revise": "11.1699999999999",
+    "hp_revise": "11.1699999999999"
+  },
+  {
+    "id": "1119",
+    "dmg_revise": "11.1799999999999",
+    "shield_revise": "11.1799999999999",
+    "cure_revise": "11.1799999999999",
+    "hp_revise": "11.1799999999999"
+  },
+  {
+    "id": "1120",
+    "dmg_revise": "11.1899999999999",
+    "shield_revise": "11.1899999999999",
+    "cure_revise": "11.1899999999999",
+    "hp_revise": "11.1899999999999"
+  },
+  {
+    "id": "1121",
+    "dmg_revise": "11.1999999999999",
+    "shield_revise": "11.1999999999999",
+    "cure_revise": "11.1999999999999",
+    "hp_revise": "11.1999999999999"
+  },
+  {
+    "id": "1122",
+    "dmg_revise": "11.2099999999999",
+    "shield_revise": "11.2099999999999",
+    "cure_revise": "11.2099999999999",
+    "hp_revise": "11.2099999999999"
+  },
+  {
+    "id": "1123",
+    "dmg_revise": "11.2199999999999",
+    "shield_revise": "11.2199999999999",
+    "cure_revise": "11.2199999999999",
+    "hp_revise": "11.2199999999999"
+  },
+  {
+    "id": "1124",
+    "dmg_revise": "11.2299999999999",
+    "shield_revise": "11.2299999999999",
+    "cure_revise": "11.2299999999999",
+    "hp_revise": "11.2299999999999"
+  },
+  {
+    "id": "1125",
+    "dmg_revise": "11.2399999999999",
+    "shield_revise": "11.2399999999999",
+    "cure_revise": "11.2399999999999",
+    "hp_revise": "11.2399999999999"
+  },
+  {
+    "id": "1126",
+    "dmg_revise": "11.2499999999999",
+    "shield_revise": "11.2499999999999",
+    "cure_revise": "11.2499999999999",
+    "hp_revise": "11.2499999999999"
+  },
+  {
+    "id": "1127",
+    "dmg_revise": "11.2599999999999",
+    "shield_revise": "11.2599999999999",
+    "cure_revise": "11.2599999999999",
+    "hp_revise": "11.2599999999999"
+  },
+  {
+    "id": "1128",
+    "dmg_revise": "11.2699999999999",
+    "shield_revise": "11.2699999999999",
+    "cure_revise": "11.2699999999999",
+    "hp_revise": "11.2699999999999"
+  },
+  {
+    "id": "1129",
+    "dmg_revise": "11.2799999999999",
+    "shield_revise": "11.2799999999999",
+    "cure_revise": "11.2799999999999",
+    "hp_revise": "11.2799999999999"
+  },
+  {
+    "id": "1130",
+    "dmg_revise": "11.2899999999999",
+    "shield_revise": "11.2899999999999",
+    "cure_revise": "11.2899999999999",
+    "hp_revise": "11.2899999999999"
+  },
+  {
+    "id": "1131",
+    "dmg_revise": "11.2999999999999",
+    "shield_revise": "11.2999999999999",
+    "cure_revise": "11.2999999999999",
+    "hp_revise": "11.2999999999999"
+  },
+  {
+    "id": "1132",
+    "dmg_revise": "11.3099999999999",
+    "shield_revise": "11.3099999999999",
+    "cure_revise": "11.3099999999999",
+    "hp_revise": "11.3099999999999"
+  },
+  {
+    "id": "1133",
+    "dmg_revise": "11.3199999999999",
+    "shield_revise": "11.3199999999999",
+    "cure_revise": "11.3199999999999",
+    "hp_revise": "11.3199999999999"
+  },
+  {
+    "id": "1134",
+    "dmg_revise": "11.3299999999999",
+    "shield_revise": "11.3299999999999",
+    "cure_revise": "11.3299999999999",
+    "hp_revise": "11.3299999999999"
+  },
+  {
+    "id": "1135",
+    "dmg_revise": "11.3399999999999",
+    "shield_revise": "11.3399999999999",
+    "cure_revise": "11.3399999999999",
+    "hp_revise": "11.3399999999999"
+  },
+  {
+    "id": "1136",
+    "dmg_revise": "11.3499999999999",
+    "shield_revise": "11.3499999999999",
+    "cure_revise": "11.3499999999999",
+    "hp_revise": "11.3499999999999"
+  },
+  {
+    "id": "1137",
+    "dmg_revise": "11.3599999999999",
+    "shield_revise": "11.3599999999999",
+    "cure_revise": "11.3599999999999",
+    "hp_revise": "11.3599999999999"
+  },
+  {
+    "id": "1138",
+    "dmg_revise": "11.3699999999999",
+    "shield_revise": "11.3699999999999",
+    "cure_revise": "11.3699999999999",
+    "hp_revise": "11.3699999999999"
+  },
+  {
+    "id": "1139",
+    "dmg_revise": "11.3799999999999",
+    "shield_revise": "11.3799999999999",
+    "cure_revise": "11.3799999999999",
+    "hp_revise": "11.3799999999999"
+  },
+  {
+    "id": "1140",
+    "dmg_revise": "11.3899999999999",
+    "shield_revise": "11.3899999999999",
+    "cure_revise": "11.3899999999999",
+    "hp_revise": "11.3899999999999"
+  },
+  {
+    "id": "1141",
+    "dmg_revise": "11.3999999999999",
+    "shield_revise": "11.3999999999999",
+    "cure_revise": "11.3999999999999",
+    "hp_revise": "11.3999999999999"
+  },
+  {
+    "id": "1142",
+    "dmg_revise": "11.4099999999999",
+    "shield_revise": "11.4099999999999",
+    "cure_revise": "11.4099999999999",
+    "hp_revise": "11.4099999999999"
+  },
+  {
+    "id": "1143",
+    "dmg_revise": "11.4199999999999",
+    "shield_revise": "11.4199999999999",
+    "cure_revise": "11.4199999999999",
+    "hp_revise": "11.4199999999999"
+  },
+  {
+    "id": "1144",
+    "dmg_revise": "11.4299999999999",
+    "shield_revise": "11.4299999999999",
+    "cure_revise": "11.4299999999999",
+    "hp_revise": "11.4299999999999"
+  },
+  {
+    "id": "1145",
+    "dmg_revise": "11.4399999999999",
+    "shield_revise": "11.4399999999999",
+    "cure_revise": "11.4399999999999",
+    "hp_revise": "11.4399999999999"
+  },
+  {
+    "id": "1146",
+    "dmg_revise": "11.4499999999999",
+    "shield_revise": "11.4499999999999",
+    "cure_revise": "11.4499999999999",
+    "hp_revise": "11.4499999999999"
+  },
+  {
+    "id": "1147",
+    "dmg_revise": "11.4599999999999",
+    "shield_revise": "11.4599999999999",
+    "cure_revise": "11.4599999999999",
+    "hp_revise": "11.4599999999999"
+  },
+  {
+    "id": "1148",
+    "dmg_revise": "11.4699999999999",
+    "shield_revise": "11.4699999999999",
+    "cure_revise": "11.4699999999999",
+    "hp_revise": "11.4699999999999"
+  },
+  {
+    "id": "1149",
+    "dmg_revise": "11.4799999999999",
+    "shield_revise": "11.4799999999999",
+    "cure_revise": "11.4799999999999",
+    "hp_revise": "11.4799999999999"
+  },
+  {
+    "id": "1150",
+    "dmg_revise": "11.4899999999999",
+    "shield_revise": "11.4899999999999",
+    "cure_revise": "11.4899999999999",
+    "hp_revise": "11.4899999999999"
+  },
+  {
+    "id": "1151",
+    "dmg_revise": "11.4999999999999",
+    "shield_revise": "11.4999999999999",
+    "cure_revise": "11.4999999999999",
+    "hp_revise": "11.4999999999999"
+  },
+  {
+    "id": "1152",
+    "dmg_revise": "11.5099999999999",
+    "shield_revise": "11.5099999999999",
+    "cure_revise": "11.5099999999999",
+    "hp_revise": "11.5099999999999"
+  },
+  {
+    "id": "1153",
+    "dmg_revise": "11.5199999999999",
+    "shield_revise": "11.5199999999999",
+    "cure_revise": "11.5199999999999",
+    "hp_revise": "11.5199999999999"
+  },
+  {
+    "id": "1154",
+    "dmg_revise": "11.5299999999999",
+    "shield_revise": "11.5299999999999",
+    "cure_revise": "11.5299999999999",
+    "hp_revise": "11.5299999999999"
+  },
+  {
+    "id": "1155",
+    "dmg_revise": "11.5399999999999",
+    "shield_revise": "11.5399999999999",
+    "cure_revise": "11.5399999999999",
+    "hp_revise": "11.5399999999999"
+  },
+  {
+    "id": "1156",
+    "dmg_revise": "11.5499999999999",
+    "shield_revise": "11.5499999999999",
+    "cure_revise": "11.5499999999999",
+    "hp_revise": "11.5499999999999"
+  },
+  {
+    "id": "1157",
+    "dmg_revise": "11.5599999999999",
+    "shield_revise": "11.5599999999999",
+    "cure_revise": "11.5599999999999",
+    "hp_revise": "11.5599999999999"
+  },
+  {
+    "id": "1158",
+    "dmg_revise": "11.5699999999999",
+    "shield_revise": "11.5699999999999",
+    "cure_revise": "11.5699999999999",
+    "hp_revise": "11.5699999999999"
+  },
+  {
+    "id": "1159",
+    "dmg_revise": "11.5799999999999",
+    "shield_revise": "11.5799999999999",
+    "cure_revise": "11.5799999999999",
+    "hp_revise": "11.5799999999999"
+  },
+  {
+    "id": "1160",
+    "dmg_revise": "11.5899999999999",
+    "shield_revise": "11.5899999999999",
+    "cure_revise": "11.5899999999999",
+    "hp_revise": "11.5899999999999"
+  },
+  {
+    "id": "1161",
+    "dmg_revise": "11.5999999999999",
+    "shield_revise": "11.5999999999999",
+    "cure_revise": "11.5999999999999",
+    "hp_revise": "11.5999999999999"
+  },
+  {
+    "id": "1162",
+    "dmg_revise": "11.6099999999999",
+    "shield_revise": "11.6099999999999",
+    "cure_revise": "11.6099999999999",
+    "hp_revise": "11.6099999999999"
+  },
+  {
+    "id": "1163",
+    "dmg_revise": "11.6199999999999",
+    "shield_revise": "11.6199999999999",
+    "cure_revise": "11.6199999999999",
+    "hp_revise": "11.6199999999999"
+  },
+  {
+    "id": "1164",
+    "dmg_revise": "11.6299999999999",
+    "shield_revise": "11.6299999999999",
+    "cure_revise": "11.6299999999999",
+    "hp_revise": "11.6299999999999"
+  },
+  {
+    "id": "1165",
+    "dmg_revise": "11.6399999999999",
+    "shield_revise": "11.6399999999999",
+    "cure_revise": "11.6399999999999",
+    "hp_revise": "11.6399999999999"
+  },
+  {
+    "id": "1166",
+    "dmg_revise": "11.6499999999999",
+    "shield_revise": "11.6499999999999",
+    "cure_revise": "11.6499999999999",
+    "hp_revise": "11.6499999999999"
+  },
+  {
+    "id": "1167",
+    "dmg_revise": "11.6599999999999",
+    "shield_revise": "11.6599999999999",
+    "cure_revise": "11.6599999999999",
+    "hp_revise": "11.6599999999999"
+  },
+  {
+    "id": "1168",
+    "dmg_revise": "11.6699999999999",
+    "shield_revise": "11.6699999999999",
+    "cure_revise": "11.6699999999999",
+    "hp_revise": "11.6699999999999"
+  },
+  {
+    "id": "1169",
+    "dmg_revise": "11.6799999999999",
+    "shield_revise": "11.6799999999999",
+    "cure_revise": "11.6799999999999",
+    "hp_revise": "11.6799999999999"
+  },
+  {
+    "id": "1170",
+    "dmg_revise": "11.6899999999999",
+    "shield_revise": "11.6899999999999",
+    "cure_revise": "11.6899999999999",
+    "hp_revise": "11.6899999999999"
+  },
+  {
+    "id": "1171",
+    "dmg_revise": "11.6999999999999",
+    "shield_revise": "11.6999999999999",
+    "cure_revise": "11.6999999999999",
+    "hp_revise": "11.6999999999999"
+  },
+  {
+    "id": "1172",
+    "dmg_revise": "11.7099999999999",
+    "shield_revise": "11.7099999999999",
+    "cure_revise": "11.7099999999999",
+    "hp_revise": "11.7099999999999"
+  },
+  {
+    "id": "1173",
+    "dmg_revise": "11.7199999999999",
+    "shield_revise": "11.7199999999999",
+    "cure_revise": "11.7199999999999",
+    "hp_revise": "11.7199999999999"
+  },
+  {
+    "id": "1174",
+    "dmg_revise": "11.7299999999999",
+    "shield_revise": "11.7299999999999",
+    "cure_revise": "11.7299999999999",
+    "hp_revise": "11.7299999999999"
+  },
+  {
+    "id": "1175",
+    "dmg_revise": "11.7399999999999",
+    "shield_revise": "11.7399999999999",
+    "cure_revise": "11.7399999999999",
+    "hp_revise": "11.7399999999999"
+  },
+  {
+    "id": "1176",
+    "dmg_revise": "11.7499999999999",
+    "shield_revise": "11.7499999999999",
+    "cure_revise": "11.7499999999999",
+    "hp_revise": "11.7499999999999"
+  },
+  {
+    "id": "1177",
+    "dmg_revise": "11.7599999999999",
+    "shield_revise": "11.7599999999999",
+    "cure_revise": "11.7599999999999",
+    "hp_revise": "11.7599999999999"
+  },
+  {
+    "id": "1178",
+    "dmg_revise": "11.7699999999999",
+    "shield_revise": "11.7699999999999",
+    "cure_revise": "11.7699999999999",
+    "hp_revise": "11.7699999999999"
+  },
+  {
+    "id": "1179",
+    "dmg_revise": "11.7799999999999",
+    "shield_revise": "11.7799999999999",
+    "cure_revise": "11.7799999999999",
+    "hp_revise": "11.7799999999999"
+  },
+  {
+    "id": "1180",
+    "dmg_revise": "11.7899999999999",
+    "shield_revise": "11.7899999999999",
+    "cure_revise": "11.7899999999999",
+    "hp_revise": "11.7899999999999"
+  },
+  {
+    "id": "1181",
+    "dmg_revise": "11.7999999999999",
+    "shield_revise": "11.7999999999999",
+    "cure_revise": "11.7999999999999",
+    "hp_revise": "11.7999999999999"
+  },
+  {
+    "id": "1182",
+    "dmg_revise": "11.8099999999999",
+    "shield_revise": "11.8099999999999",
+    "cure_revise": "11.8099999999999",
+    "hp_revise": "11.8099999999999"
+  },
+  {
+    "id": "1183",
+    "dmg_revise": "11.8199999999999",
+    "shield_revise": "11.8199999999999",
+    "cure_revise": "11.8199999999999",
+    "hp_revise": "11.8199999999999"
+  },
+  {
+    "id": "1184",
+    "dmg_revise": "11.8299999999999",
+    "shield_revise": "11.8299999999999",
+    "cure_revise": "11.8299999999999",
+    "hp_revise": "11.8299999999999"
+  },
+  {
+    "id": "1185",
+    "dmg_revise": "11.8399999999999",
+    "shield_revise": "11.8399999999999",
+    "cure_revise": "11.8399999999999",
+    "hp_revise": "11.8399999999999"
+  },
+  {
+    "id": "1186",
+    "dmg_revise": "11.8499999999999",
+    "shield_revise": "11.8499999999999",
+    "cure_revise": "11.8499999999999",
+    "hp_revise": "11.8499999999999"
+  },
+  {
+    "id": "1187",
+    "dmg_revise": "11.8599999999999",
+    "shield_revise": "11.8599999999999",
+    "cure_revise": "11.8599999999999",
+    "hp_revise": "11.8599999999999"
+  },
+  {
+    "id": "1188",
+    "dmg_revise": "11.8699999999999",
+    "shield_revise": "11.8699999999999",
+    "cure_revise": "11.8699999999999",
+    "hp_revise": "11.8699999999999"
+  },
+  {
+    "id": "1189",
+    "dmg_revise": "11.8799999999999",
+    "shield_revise": "11.8799999999999",
+    "cure_revise": "11.8799999999999",
+    "hp_revise": "11.8799999999999"
+  },
+  {
+    "id": "1190",
+    "dmg_revise": "11.8899999999999",
+    "shield_revise": "11.8899999999999",
+    "cure_revise": "11.8899999999999",
+    "hp_revise": "11.8899999999999"
+  },
+  {
+    "id": "1191",
+    "dmg_revise": "11.8999999999999",
+    "shield_revise": "11.8999999999999",
+    "cure_revise": "11.8999999999999",
+    "hp_revise": "11.8999999999999"
+  },
+  {
+    "id": "1192",
+    "dmg_revise": "11.9099999999999",
+    "shield_revise": "11.9099999999999",
+    "cure_revise": "11.9099999999999",
+    "hp_revise": "11.9099999999999"
+  },
+  {
+    "id": "1193",
+    "dmg_revise": "11.9199999999999",
+    "shield_revise": "11.9199999999999",
+    "cure_revise": "11.9199999999999",
+    "hp_revise": "11.9199999999999"
+  },
+  {
+    "id": "1194",
+    "dmg_revise": "11.9299999999999",
+    "shield_revise": "11.9299999999999",
+    "cure_revise": "11.9299999999999",
+    "hp_revise": "11.9299999999999"
+  },
+  {
+    "id": "1195",
+    "dmg_revise": "11.9399999999999",
+    "shield_revise": "11.9399999999999",
+    "cure_revise": "11.9399999999999",
+    "hp_revise": "11.9399999999999"
+  },
+  {
+    "id": "1196",
+    "dmg_revise": "11.9499999999999",
+    "shield_revise": "11.9499999999999",
+    "cure_revise": "11.9499999999999",
+    "hp_revise": "11.9499999999999"
+  },
+  {
+    "id": "1197",
+    "dmg_revise": "11.9599999999999",
+    "shield_revise": "11.9599999999999",
+    "cure_revise": "11.9599999999999",
+    "hp_revise": "11.9599999999999"
+  },
+  {
+    "id": "1198",
+    "dmg_revise": "11.9699999999999",
+    "shield_revise": "11.9699999999999",
+    "cure_revise": "11.9699999999999",
+    "hp_revise": "11.9699999999999"
+  },
+  {
+    "id": "1199",
+    "dmg_revise": "11.9799999999999",
+    "shield_revise": "11.9799999999999",
+    "cure_revise": "11.9799999999999",
+    "hp_revise": "11.9799999999999"
+  },
+  {
+    "id": "1200",
+    "dmg_revise": "11.9899999999999",
+    "shield_revise": "11.9899999999999",
+    "cure_revise": "11.9899999999999",
+    "hp_revise": "11.9899999999999"
+  },
+  {
+    "id": "1201",
+    "dmg_revise": "12",
+    "shield_revise": "12",
+    "cure_revise": "12",
+    "hp_revise": "12"
+  },
+  {
+    "id": "1202",
+    "dmg_revise": "12.0099999999999",
+    "shield_revise": "12.0099999999999",
+    "cure_revise": "12.0099999999999",
+    "hp_revise": "12.0099999999999"
+  },
+  {
+    "id": "1203",
+    "dmg_revise": "12.0199999999999",
+    "shield_revise": "12.0199999999999",
+    "cure_revise": "12.0199999999999",
+    "hp_revise": "12.0199999999999"
+  }
+]

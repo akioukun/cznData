@@ -1,0 +1,72 @@
+[
+  {
+    "id": "story_chapter_1_01",
+    "normal_link_story_map_chapter_id": "none",
+    "hard_link_story_map_chapter_id": "none",
+    "story_link_story_map_chapter_id": "story_chapter_1_01",
+    "battle_normal_link_story_map_chapter_id": "battle_chapter_1_01",
+    "battle_hard_link_story_map_chapter_id": "battle_chapter_hd_1_01",
+    "type": "main_story",
+    "order": "1",
+    "part": "1",
+    "number": "1",
+    "name": "story_map_chapter@name@m0101",
+    "desc": "story_map_chapter@desc@m0101"
+  },
+  {
+    "id": "story_chapter_1_02",
+    "normal_link_story_map_chapter_id": "none",
+    "hard_link_story_map_chapter_id": "none",
+    "story_link_story_map_chapter_id": "story_chapter_1_02",
+    "battle_normal_link_story_map_chapter_id": "battle_chapter_1_02",
+    "battle_hard_link_story_map_chapter_id": "battle_chapter_hd_1_02",
+    "type": "main_story",
+    "order": "2",
+    "part": "1",
+    "number": "2",
+    "name": "story_map_chapter@name@m0102",
+    "desc": "story_map_chapter@desc@m0102"
+  },
+  {
+    "id": "story_chapter_1_03",
+    "normal_link_story_map_chapter_id": "none",
+    "hard_link_story_map_chapter_id": "none",
+    "story_link_story_map_chapter_id": "story_chapter_1_03",
+    "battle_normal_link_story_map_chapter_id": "battle_chapter_1_03",
+    "battle_hard_link_story_map_chapter_id": "battle_chapter_hd_1_03",
+    "type": "main_story",
+    "order": "3",
+    "part": "1",
+    "number": "3",
+    "name": "story_map_chapter@name@m0103",
+    "desc": "story_map_chapter@desc@m0103"
+  },
+  {
+    "id": "story_chapter_1_04",
+    "normal_link_story_map_chapter_id": "none",
+    "hard_link_story_map_chapter_id": "none",
+    "story_link_story_map_chapter_id": "story_chapter_1_04",
+    "battle_normal_link_story_map_chapter_id": "battle_chapter_1_04",
+    "battle_hard_link_story_map_chapter_id": "battle_chapter_hd_1_04",
+    "type": "main_story",
+    "order": "4",
+    "part": "1",
+    "number": "4",
+    "name": "story_map_chapter@name@m0104",
+    "desc": "story_map_chapter@desc@m0104"
+  },
+  {
+    "id": "story_chapter_1_05",
+    "normal_link_story_map_chapter_id": "none",
+    "hard_link_story_map_chapter_id": "none",
+    "story_link_story_map_chapter_id": "story_chapter_1_05",
+    "battle_normal_link_story_map_chapter_id": "battle_chapter_1_05",
+    "battle_hard_link_story_map_chapter_id": "battle_chapter_hd_1_05",
+    "type": "main_story",
+    "order": "5",
+    "part": "1",
+    "number": "5",
+    "name": "story_map_chapter@name@m0105",
+    "desc": "story_map_chapter@desc@m0105"
+  }
+]

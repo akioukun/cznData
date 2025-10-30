@@ -1,0 +1,218 @@
+[
+  {
+    "id": "disaster_s01_penalty_01_01",
+    "link_cs_id": "[cs02_0482]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0482",
+    "score": "1000",
+    "sort": "1",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "disaster_s01_penalty_01_02",
+    "link_cs_id": "[cs02_0483]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0483",
+    "score": "1000",
+    "sort": "2",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "disaster_s01_penalty_01_03",
+    "link_cs_id": "[cs02_0486]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0486",
+    "score": "1000",
+    "sort": "3",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_01_01]"
+  },
+  {
+    "id": "disaster_s01_penalty_01_04",
+    "link_cs_id": "[cs02_0487]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0487",
+    "score": "1000",
+    "sort": "4",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_01_01]"
+  },
+  {
+    "id": "disaster_s01_penalty_01_05",
+    "link_cs_id": "[cs02_0488]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0488",
+    "score": "1000",
+    "sort": "5",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_01_02]"
+  },
+  {
+    "id": "disaster_s01_penalty_01_06",
+    "link_cs_id": "[cs02_0492]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0492",
+    "score": "1000",
+    "sort": "6",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_01_02]"
+  },
+  {
+    "id": "disaster_s01_penalty_01_07",
+    "link_cs_id": "[cs02_0505]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0505",
+    "score": "1000",
+    "sort": "7",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_01_03]"
+  },
+  {
+    "id": "disaster_s01_penalty_01_08",
+    "link_cs_id": "[cs02_0506]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0506",
+    "score": "1000",
+    "sort": "8",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_01_03]"
+  },
+  {
+    "id": "disaster_s01_penalty_01_09",
+    "link_cs_id": "[cs02_0507]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0507",
+    "score": "1000",
+    "sort": "9",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_01_04]"
+  },
+  {
+    "id": "disaster_s01_penalty_02_01",
+    "link_cs_id": "[cs02_0482]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0482",
+    "score": "1000",
+    "sort": "1",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "disaster_s01_penalty_02_02",
+    "link_cs_id": "[cs02_0483]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0483",
+    "score": "1000",
+    "sort": "2",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "disaster_s01_penalty_02_03",
+    "link_cs_id": "[cs02_0486]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0486",
+    "score": "1000",
+    "sort": "3",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_02_01]"
+  },
+  {
+    "id": "disaster_s01_penalty_02_04",
+    "link_cs_id": "[cs02_0487]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0487",
+    "score": "1000",
+    "sort": "4",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_02_01]"
+  },
+  {
+    "id": "disaster_s01_penalty_02_05",
+    "link_cs_id": "[cs02_0488]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0488",
+    "score": "1000",
+    "sort": "5",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_02_02]"
+  },
+  {
+    "id": "disaster_s01_penalty_02_06",
+    "link_cs_id": "[cs02_0492]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0492",
+    "score": "1000",
+    "sort": "6",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_02_02]"
+  },
+  {
+    "id": "disaster_s01_penalty_02_07",
+    "link_cs_id": "[cs02_0484]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0484",
+    "score": "1000",
+    "sort": "7",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_02_03]"
+  },
+  {
+    "id": "disaster_s01_penalty_02_08",
+    "link_cs_id": "[cs02_0508]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0508",
+    "score": "1000",
+    "sort": "8",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_02_03]"
+  },
+  {
+    "id": "disaster_s01_penalty_02_09",
+    "link_cs_id": "[cs02_0509]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0509",
+    "score": "1000",
+    "sort": "9",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_02_04]"
+  },
+  {
+    "id": "disaster_s01_penalty_03_01",
+    "link_cs_id": "[cs02_0482]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0482",
+    "score": "1000",
+    "sort": "1",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "disaster_s01_penalty_03_02",
+    "link_cs_id": "[cs02_0483]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0483",
+    "score": "1000",
+    "sort": "2",
+    "link_unlock_condition_state_id": "[]"
+  },
+  {
+    "id": "disaster_s01_penalty_03_03",
+    "link_cs_id": "[cs02_0486]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0486",
+    "score": "1000",
+    "sort": "3",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_03_01]"
+  },
+  {
+    "id": "disaster_s01_penalty_03_04",
+    "link_cs_id": "[cs02_0487]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0487",
+    "score": "1000",
+    "sort": "4",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_03_01]"
+  },
+  {
+    "id": "disaster_s01_penalty_03_05",
+    "link_cs_id": "[cs02_0488]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0488",
+    "score": "1000",
+    "sort": "5",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_03_02]"
+  },
+  {
+    "id": "disaster_s01_penalty_03_06",
+    "link_cs_id": "[cs02_0492]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0492",
+    "score": "1000",
+    "sort": "6",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_03_02]"
+  },
+  {
+    "id": "disaster_s01_penalty_03_07",
+    "link_cs_id": "[cs02_0493]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0493",
+    "score": "1000",
+    "sort": "7",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_03_03]"
+  },
+  {
+    "id": "disaster_s01_penalty_03_08",
+    "link_cs_id": "[cs02_0494]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0494",
+    "score": "1000",
+    "sort": "8",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_03_03]"
+  },
+  {
+    "id": "disaster_s01_penalty_03_09",
+    "link_cs_id": "[cs02_0495]",
+    "cs_desc": "penalty_eff@cs_desc@cs02_0495",
+    "score": "1000",
+    "sort": "9",
+    "link_unlock_condition_state_id": "[disaster_penalty_count_03_04]"
+  }
+]

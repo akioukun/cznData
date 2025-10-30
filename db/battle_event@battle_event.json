@@ -1,0 +1,26 @@
+[
+  {
+    "id": "battle_event_100_001",
+    "name": "battle_event@name@battle_event_100_001",
+    "before_narration_text": "battle_event@text@battle_event_100_001",
+    "link_battle_event_option_id": "[battle_event_100_001_1,battle_event_100_001_2]"
+  },
+  {
+    "id": "battle_event_100_002",
+    "name": "battle_event@name@battle_event_100_002",
+    "before_narration_text": "battle_event@text@battle_event_100_002",
+    "link_battle_event_option_id": "[battle_event_100_002_1,battle_event_100_002_2,battle_event_100_002_3]"
+  },
+  {
+    "id": "battle_event_100_003",
+    "name": "battle_event@name@battle_event_100_003",
+    "before_narration_text": "battle_event@text@battle_event_100_003",
+    "link_battle_event_option_id": "[battle_event_100_003_1,battle_event_100_003_2]"
+  },
+  {
+    "id": "battle_event_302_003",
+    "name": "battle_event@name@battle_event_302_003",
+    "before_narration_text": "battle_event@text@battle_event_302_003",
+    "link_battle_event_option_id": "[battle_event_302_003_1,battle_event_302_003_2]"
+  }
+]

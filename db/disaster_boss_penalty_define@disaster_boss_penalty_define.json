@@ -1,0 +1,23 @@
+[
+  {
+    "id": "disaster_s01_penalty_01",
+    "stage_type": "STAGE_TYPE_BOSS",
+    "stage_multiple_link": "5000004",
+    "link_disaster_boss_penalty_list_key": "disaster_s01_penalty_01",
+    "link_penalty_eff_key": "disaster_s01_penalty_01"
+  },
+  {
+    "id": "disaster_s01_penalty_02",
+    "stage_type": "STAGE_TYPE_BOSS",
+    "stage_multiple_link": "5000003",
+    "link_disaster_boss_penalty_list_key": "disaster_s01_penalty_02",
+    "link_penalty_eff_key": "disaster_s01_penalty_02"
+  },
+  {
+    "id": "disaster_s01_penalty_03",
+    "stage_type": "STAGE_TYPE_BOSS",
+    "stage_multiple_link": "5000000",
+    "link_disaster_boss_penalty_list_key": "disaster_s01_penalty_03",
+    "link_penalty_eff_key": "disaster_s01_penalty_03"
+  }
+]

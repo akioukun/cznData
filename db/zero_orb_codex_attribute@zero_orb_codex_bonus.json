@@ -1,0 +1,192 @@
+[
+  {
+    "id": "zero_orb_bonus_001",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_5",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_bonus_001",
+    "codex_currency_pct": "0",
+    "savedata_max_point_add_value": "0"
+  },
+  {
+    "id": "zero_orb_bonus_002",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_5",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_bonus_002",
+    "codex_currency_pct": "0",
+    "savedata_max_point_add_value": "0"
+  },
+  {
+    "id": "zero_orb_bonus_003",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_5",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_bonus_003",
+    "codex_currency_pct": "0",
+    "savedata_max_point_add_value": "0"
+  },
+  {
+    "id": "zero_orb_bonus_004",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_6",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_bonus_004",
+    "codex_currency_pct": "0",
+    "savedata_max_point_add_value": "0"
+  },
+  {
+    "id": "zero_orb_bonus_005",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_6",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_bonus_005",
+    "codex_currency_pct": "0",
+    "savedata_max_point_add_value": "0"
+  },
+  {
+    "id": "zero_orb_bonus_006",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_7",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_bonus_006",
+    "codex_currency_pct": "0",
+    "savedata_max_point_add_value": "0"
+  },
+  {
+    "id": "zero_orb_bonus_007",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_7",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_bonus_007",
+    "codex_currency_pct": "0",
+    "savedata_max_point_add_value": "0"
+  },
+  {
+    "id": "zero_orb_bonus_008",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_8",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_bonus_008",
+    "codex_currency_pct": "0",
+    "savedata_max_point_add_value": "0"
+  },
+  {
+    "id": "zero_orb_bonus_009",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_8",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_bonus_009",
+    "codex_currency_pct": "0",
+    "savedata_max_point_add_value": "0"
+  },
+  {
+    "id": "zero_orb_bonus_010",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_9",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_bonus_010",
+    "codex_currency_pct": "0",
+    "savedata_max_point_add_value": "0"
+  },
+  {
+    "id": "zero_orb_chaos_01_bonus_01",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_1",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_chaos_01_bonus_01",
+    "codex_currency_pct": "0",
+    "savedata_max_point_add_value": "0"
+  },
+  {
+    "id": "zero_orb_chaos_02_bonus_01",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_1",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_chaos_02_bonus_01",
+    "codex_currency_pct": "0",
+    "savedata_max_point_add_value": "0"
+  },
+  {
+    "id": "zero_orb_chaos_03_bonus_01",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_1",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_chaos_03_bonus_01",
+    "codex_currency_pct": "0",
+    "savedata_max_point_add_value": "0"
+  },
+  {
+    "id": "zero_orb_chaos_04_bonus_01",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_1",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_chaos_04_bonus_01",
+    "codex_currency_pct": "0",
+    "savedata_max_point_add_value": "0"
+  },
+  {
+    "id": "zero_orb_chaos_05_bonus_01",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_1",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_chaos_05_bonus_01",
+    "codex_currency_pct": "0",
+    "savedata_max_point_add_value": "0"
+  },
+  {
+    "id": "zero_orb_chaos_06_bonus_01",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_1",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_chaos_06_bonus_01",
+    "codex_currency_pct": "100",
+    "savedata_max_point_add_value": "1"
+  },
+  {
+    "id": "zero_orb_chaos_06_bonus_02",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_1",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_chaos_06_bonus_01",
+    "codex_currency_pct": "150",
+    "savedata_max_point_add_value": "1"
+  },
+  {
+    "id": "zero_orb_chaos_06_bonus_03",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_1",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_chaos_06_bonus_01",
+    "codex_currency_pct": "200",
+    "savedata_max_point_add_value": "1"
+  },
+  {
+    "id": "zero_orb_chaos_06_bonus_04",
+    "no_use": "NO",
+    "attribute_type": "BONUS_1",
+    "min_difficulty_level": "DIFFICULTY_LEVEL_1",
+    "max_difficulty_level": "DIFFICULTY_LEVEL_10",
+    "link_zero_system_eff_id": "zero_orb_chaos_06_bonus_01",
+    "codex_currency_pct": "250",
+    "savedata_max_point_add_value": "1"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "season_1",
+    "start_time": "20231208",
+    "end_time": "20240108",
+    "reward_period_time": "20240208",
+    "link_stage_component_id": "1010001",
+    "resource_name": "season_a",
+    "repetition": "season_a",
+    "medal": "season_a",
+    "season_link_item_id": "-1",
+    "season_shop": "-1"
+  },
+  {
+    "id": "season_2",
+    "start_time": "20240209",
+    "end_time": "20240309",
+    "reward_period_time": "20240409",
+    "link_stage_component_id": "1020001",
+    "resource_name": "season_a",
+    "repetition": "season_a",
+    "medal": "season_a",
+    "season_link_item_id": "-1",
+    "season_shop": "-1"
+  }
+]

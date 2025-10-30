@@ -1,0 +1,25 @@
+[
+  {
+    "id": "disaster_s01",
+    "title": "chaos@title@disaster_s01",
+    "material_link_item_id": "3920001",
+    "shop_link_speech_key": "speech_1071",
+    "achievement_reward_title": "disaster_define@achievement_reward_title@_disaster_s01",
+    "achievement_reward_desc": "disaster_define@achievement_reward_desc@_disaster_s01",
+    "penalty_link_unlock_condition_state_id": "[disaster_chaos_clear]",
+    "chaos_link_unlock_condition_state_id": "[]",
+    "rank_1_link_unlock_condition_state_id": "[]",
+    "rank_2_link_unlock_condition_state_id": "[]",
+    "link_disaster_chaos_list_key": "disaster_s01",
+    "max_clear_score": "8000",
+    "story_1_link_story_map_chapter_id": "disaster_s01_01",
+    "story_2_link_story_map_chapter_id": "disaster_s01_02",
+    "story_3_link_story_map_chapter_id": "disaster_s01_03",
+    "link_disaster_achievement_key": "disaster_s01",
+    "link_disaster_boss_rank_define_key": "disaster_s01_rank",
+    "link_disaster_boss_penalty_define_key": "disaster_s01_penalty",
+    "link_shop_category_id": "shop_disaster",
+    "season_resource": "disaster_s01",
+    "season_link_disaster_schedule_id": "disaster_s01"
+  }
+]

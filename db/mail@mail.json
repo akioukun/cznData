@@ -1,0 +1,146 @@
+[
+  {
+    "id": "cheat_ui",
+    "portrait": "face/character/face_character_1003",
+    "sender": "mail@sender@czn",
+    "title": "mail@title@cheat_ui",
+    "text": "mail@text@cheat_ui",
+    "duration": "60",
+    "important": "0"
+  },
+  {
+    "id": "test_1",
+    "portrait": "face/character/face_character_1003",
+    "sender": "mail@sender@czn",
+    "title": "mail@title@test_1",
+    "text": "mail@text@test_1",
+    "duration": "5",
+    "important": "0"
+  },
+  {
+    "id": "test_2",
+    "portrait": "face/character/face_character_1003",
+    "sender": "mail@sender@czn",
+    "title": "mail@title@test_2",
+    "text": "mail@text@test_2",
+    "duration": "360",
+    "important": "0"
+  },
+  {
+    "id": "test_3",
+    "portrait": "face/character/face_character_1003",
+    "sender": "mail@sender@czn",
+    "title": "mail@title@test_3",
+    "text": "mail@text@test_3",
+    "duration": "1440",
+    "important": "0"
+  },
+  {
+    "id": "cash_shop",
+    "portrait": "face/character/face_character_1003",
+    "sender": "mail@sender@czn",
+    "title": "mail@title@cash_shop",
+    "text": "mail@text@cash_shop",
+    "duration": "-1",
+    "important": "1"
+  },
+  {
+    "id": "monthly_package",
+    "portrait": "face/character/face_character_1003",
+    "sender": "mail@sender@czn",
+    "title": "mail@title@monthly_package",
+    "text": "mail@text@monthly_package",
+    "duration": "-1",
+    "important": "1"
+  },
+  {
+    "id": "mail_common",
+    "portrait": "face/character/face_character_1003",
+    "sender": "mail@sender@czn",
+    "title": "",
+    "text": "",
+    "duration": "1440",
+    "important": "0"
+  },
+  {
+    "id": "mail_event_reward",
+    "portrait": "face/character/face_character_1003",
+    "sender": "mail@sender@czn",
+    "title": "mail@title@event_reward",
+    "text": "",
+    "duration": "1440",
+    "important": "0"
+  },
+  {
+    "id": "mail_log_in_reward",
+    "portrait": "face/character/face_character_1003",
+    "sender": "mail@sender@czn",
+    "title": "mail@title@log_in_reward",
+    "text": "",
+    "duration": "1440",
+    "important": "0"
+  },
+  {
+    "id": "mail_maintenance_reward",
+    "portrait": "face/character/face_character_1003",
+    "sender": "mail@sender@czn",
+    "title": "mail@title@maintenance_reward",
+    "text": "",
+    "duration": "1440",
+    "important": "0"
+  },
+  {
+    "id": "mail_issue_compensation",
+    "portrait": "face/character/face_character_1003",
+    "sender": "mail@sender@czn",
+    "title": "mail@title@issue_compensation",
+    "text": "",
+    "duration": "1440",
+    "important": "0"
+  },
+  {
+    "id": "mail_apology_compensation",
+    "portrait": "face/character/face_character_1003",
+    "sender": "mail@sender@czn",
+    "title": "mail@title@apology_compensation",
+    "text": "",
+    "duration": "1440",
+    "important": "0"
+  },
+  {
+    "id": "mail_pre_registeration_reward",
+    "portrait": "face/character/face_character_1003",
+    "sender": "mail@sender@czn",
+    "title": "mail@title@pre_registeration_reward",
+    "text": "",
+    "duration": "1440",
+    "important": "0"
+  },
+  {
+    "id": "mail_surprise_reward",
+    "portrait": "face/character/face_character_1003",
+    "sender": "mail@sender@czn",
+    "title": "mail@title@surprise_reward",
+    "text": "",
+    "duration": "1440",
+    "important": "0"
+  },
+  {
+    "id": "mail_cs_inquiry_response",
+    "portrait": "face/character/face_character_1003",
+    "sender": "mail@sender@czn",
+    "title": "mail@title@cs_inquiry_response",
+    "text": "",
+    "duration": "1440",
+    "important": "0"
+  },
+  {
+    "id": "mail_coupon_reward",
+    "portrait": "face/character/face_character_1003",
+    "sender": "mail@sender@czn",
+    "title": "mail@title@coupon_reward",
+    "text": "",
+    "duration": "43200",
+    "important": "0"
+  }
+]

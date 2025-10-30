@@ -1,0 +1,16 @@
+[
+  {
+    "id": "T_EQ_P_NIH_006_02",
+    "link_cs_id": "eq_p_nih_006_02",
+    "title": "tooltip@desc@T_EQ_P_NIH_006_02",
+    "desc": "",
+    "desc_outgame": "",
+    "desc_battle": "tooltip@desc_battle@T_EQ_P_NIH_006_02",
+    "desc_battle_monster": "600",
+    "box_tooltip_priority": "600",
+    "color_control_type": "none",
+    "color_control_link_condition_id": "none",
+    "tooltipbox_tooltip_active_kr": "none",
+    "box_tooltip_icon": "none"
+  }
+]

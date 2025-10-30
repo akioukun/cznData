@@ -1,0 +1,817 @@
+[
+  {
+    "id": "chaos_01_relic_01",
+    "link_relic_id": "eq_p_var_001",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_02",
+    "link_relic_id": "eq_p_var_002",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_03",
+    "link_relic_id": "eq_p_var_003",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_04",
+    "link_relic_id": "eq_p_var_004",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_05",
+    "link_relic_id": "eq_p_var_005",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_06",
+    "link_relic_id": "eq_p_var_006",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_07",
+    "link_relic_id": "eq_p_var_007",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_08",
+    "link_relic_id": "eq_p_var_008",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_09",
+    "link_relic_id": "eq_p_var_009",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_10",
+    "link_relic_id": "eq_p_var_010",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_11",
+    "link_relic_id": "eq_chr_001",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_12",
+    "link_relic_id": "eq_chr_002",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_13",
+    "link_relic_id": "eq_chr_003",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_14",
+    "link_relic_id": "eq_chr_005",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_15",
+    "link_relic_id": "eq_chr_006",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_16",
+    "link_relic_id": "eq_chr_008",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_17",
+    "link_relic_id": "eq_chr_010",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_18",
+    "link_relic_id": "eq_chr_011",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_19",
+    "link_relic_id": "eq_chr_012",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_20",
+    "link_relic_id": "eq_chr_013",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_21",
+    "link_relic_id": "eq_chr_014",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_22",
+    "link_relic_id": "eq_chr_016",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_23",
+    "link_relic_id": "eq_chr_007",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_24",
+    "link_relic_id": "eq_chr_017",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_25",
+    "link_relic_id": "eq_chr_018",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_26",
+    "link_relic_id": "eq_chr_019",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_27",
+    "link_relic_id": "eq_chr_020",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_28",
+    "link_relic_id": "eq_chr_021",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_29",
+    "link_relic_id": "eq_chr_022",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_01_relic_30",
+    "link_relic_id": "eq_chr_023",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_01",
+    "link_relic_id": "eq_inv_001",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_02",
+    "link_relic_id": "eq_inv_002",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_03",
+    "link_relic_id": "eq_inv_003",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_04",
+    "link_relic_id": "eq_inv_004",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_05",
+    "link_relic_id": "eq_inv_005",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_06",
+    "link_relic_id": "eq_inv_006",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_07",
+    "link_relic_id": "eq_inv_007",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_08",
+    "link_relic_id": "eq_inv_008",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_09",
+    "link_relic_id": "eq_inv_009",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_10",
+    "link_relic_id": "eq_p_inv_001",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_11",
+    "link_relic_id": "eq_p_inv_002",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_12",
+    "link_relic_id": "eq_p_inv_003",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_13",
+    "link_relic_id": "eq_p_inv_004",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_14",
+    "link_relic_id": "eq_p_inv_005",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_15",
+    "link_relic_id": "eq_p_inv_006",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_16",
+    "link_relic_id": "eq_p_inv_007",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_17",
+    "link_relic_id": "eq_p_inv_008",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_18",
+    "link_relic_id": "eq_p_inv_009",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_19",
+    "link_relic_id": "eq_p_inv_010",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_20",
+    "link_relic_id": "eq_chr_018",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_21",
+    "link_relic_id": "eq_chr_019",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_22",
+    "link_relic_id": "eq_chr_020",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_23",
+    "link_relic_id": "eq_chr_021",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_02_relic_24",
+    "link_relic_id": "eq_chr_022",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_01",
+    "link_relic_id": "eq_nih_001",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_02",
+    "link_relic_id": "eq_nih_002",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_03",
+    "link_relic_id": "eq_nih_003",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_04",
+    "link_relic_id": "eq_nih_004",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_05",
+    "link_relic_id": "eq_nih_005",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_06",
+    "link_relic_id": "eq_nih_006",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_07",
+    "link_relic_id": "eq_nih_007",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_08",
+    "link_relic_id": "eq_nih_008",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_09",
+    "link_relic_id": "eq_nih_009",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_10",
+    "link_relic_id": "eq_nih_010",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_11",
+    "link_relic_id": "eq_nih_011",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_12",
+    "link_relic_id": "eq_p_nih_001",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_13",
+    "link_relic_id": "eq_p_nih_002",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_14",
+    "link_relic_id": "eq_p_nih_003",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_15",
+    "link_relic_id": "eq_p_nih_004",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_16",
+    "link_relic_id": "eq_p_nih_005",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_17",
+    "link_relic_id": "eq_p_nih_006",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_18",
+    "link_relic_id": "eq_p_nih_007",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_19",
+    "link_relic_id": "eq_p_nih_008",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_20",
+    "link_relic_id": "eq_p_nih_009",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_21",
+    "link_relic_id": "eq_p_var_002",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_22",
+    "link_relic_id": "eq_p_var_003",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_23",
+    "link_relic_id": "eq_p_var_004",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_24",
+    "link_relic_id": "eq_p_var_007",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_25",
+    "link_relic_id": "eq_p_var_008",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_03_relic_26",
+    "link_relic_id": "eq_p_var_009",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_01",
+    "link_relic_id": "eq_p_sec_001",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_02",
+    "link_relic_id": "eq_p_sec_002",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_03",
+    "link_relic_id": "eq_p_sec_003",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_04",
+    "link_relic_id": "eq_p_sec_004",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_05",
+    "link_relic_id": "eq_p_sec_005",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_06",
+    "link_relic_id": "eq_p_sec_006",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_07",
+    "link_relic_id": "eq_p_sec_007",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_08",
+    "link_relic_id": "eq_p_sec_008",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_09",
+    "link_relic_id": "eq_p_sec_009",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_10",
+    "link_relic_id": "eq_p_sec_010",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_11",
+    "link_relic_id": "eq_sec_003",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_12",
+    "link_relic_id": "eq_sec_004",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_13",
+    "link_relic_id": "eq_sec_005",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_14",
+    "link_relic_id": "eq_sec_006",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_15",
+    "link_relic_id": "eq_sec_007",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_16",
+    "link_relic_id": "eq_sec_008",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_17",
+    "link_relic_id": "eq_sec_009",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_18",
+    "link_relic_id": "eq_sec_010",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_19",
+    "link_relic_id": "eq_sec_011",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_20",
+    "link_relic_id": "eq_sec_012",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_21",
+    "link_relic_id": "eq_sec_013",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_22",
+    "link_relic_id": "eq_p_dll_001",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_23",
+    "link_relic_id": "eq_p_dll_005",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_24",
+    "link_relic_id": "eq_p_dll_006",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_25",
+    "link_relic_id": "eq_p_dll_007",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_26",
+    "link_relic_id": "eq_p_dll_009",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_04_relic_27",
+    "link_relic_id": "eq_p_dll_010",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_01",
+    "link_relic_id": "eq_dll_001",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_02",
+    "link_relic_id": "eq_dll_002",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_03",
+    "link_relic_id": "eq_dll_003",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_04",
+    "link_relic_id": "eq_dll_004",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_05",
+    "link_relic_id": "eq_dll_005",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_06",
+    "link_relic_id": "eq_dll_006",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_07",
+    "link_relic_id": "eq_dll_007",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_08",
+    "link_relic_id": "eq_dll_008",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_09",
+    "link_relic_id": "eq_dll_009",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_10",
+    "link_relic_id": "eq_dll_010",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_11",
+    "link_relic_id": "eq_p_dll_001",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_12",
+    "link_relic_id": "eq_p_dll_002",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_13",
+    "link_relic_id": "eq_p_dll_004",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_14",
+    "link_relic_id": "eq_p_dll_005",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_15",
+    "link_relic_id": "eq_p_dll_006",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_16",
+    "link_relic_id": "eq_p_dll_007",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_17",
+    "link_relic_id": "eq_p_dll_008",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_18",
+    "link_relic_id": "eq_p_dll_009",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_19",
+    "link_relic_id": "eq_p_dll_010",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_20",
+    "link_relic_id": "eq_chr_018",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_21",
+    "link_relic_id": "eq_chr_019",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_22",
+    "link_relic_id": "eq_chr_020",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_23",
+    "link_relic_id": "eq_chr_021",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_05_relic_24",
+    "link_relic_id": "eq_chr_022",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_01",
+    "link_relic_id": "eq_p_nih_001",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_02",
+    "link_relic_id": "eq_p_nih_002",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_03",
+    "link_relic_id": "eq_p_nih_003",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_04",
+    "link_relic_id": "eq_p_nih_004",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_05",
+    "link_relic_id": "eq_p_nih_005",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_06",
+    "link_relic_id": "eq_p_nih_006",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_07",
+    "link_relic_id": "eq_p_nih_007",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_08",
+    "link_relic_id": "eq_p_nih_008",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_09",
+    "link_relic_id": "eq_p_nih_009",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_10",
+    "link_relic_id": "eq_ds01_001",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_11",
+    "link_relic_id": "eq_ds01_002",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_12",
+    "link_relic_id": "eq_ds01_003",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_13",
+    "link_relic_id": "eq_ds01_004",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_14",
+    "link_relic_id": "eq_ds01_005",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_15",
+    "link_relic_id": "eq_ds01_006",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_16",
+    "link_relic_id": "eq_ds01_007",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_17",
+    "link_relic_id": "eq_ds01_008",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_18",
+    "link_relic_id": "eq_ds01_009",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_19",
+    "link_relic_id": "eq_ds01_010",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_20",
+    "link_relic_id": "eq_g01_001",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_21",
+    "link_relic_id": "eq_g01_002",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_22",
+    "link_relic_id": "eq_g01_003",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_23",
+    "link_relic_id": "eq_g01_004",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_24",
+    "link_relic_id": "eq_g01_005",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_25",
+    "link_relic_id": "eq_g01_006",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_26",
+    "link_relic_id": "eq_g01_007",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_27",
+    "link_relic_id": "eq_p_var_002",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_28",
+    "link_relic_id": "eq_p_var_003",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_29",
+    "link_relic_id": "eq_p_var_004",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_30",
+    "link_relic_id": "eq_p_var_007",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_31",
+    "link_relic_id": "eq_p_var_008",
+    "point": "[8,10,12,14,16]"
+  },
+  {
+    "id": "chaos_06_relic_32",
+    "link_relic_id": "eq_p_var_009",
+    "point": "[8,10,12,14,16]"
+  }
+]

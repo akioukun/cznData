@@ -1,0 +1,93 @@
+[
+  {
+    "id": "pt_mercenary_2100110_stance1",
+    "link_monster_pattern_card_key": "none",
+    "command_set_name": "2100110_stance1",
+    "start_link_monster_card_id": "none",
+    "passive0_link_monster_card_id": "none",
+    "passive1_link_monster_card_id": "none",
+    "pattern_type": "PATTERN_TYPE_COMMON",
+    "skin": "default",
+    "effect_color": "none",
+    "motion": "none",
+    "skill_noti_flag": "YES"
+  },
+  {
+    "id": "pt_mercenary_2300007",
+    "link_monster_pattern_card_key": "none",
+    "command_set_name": "2300007",
+    "start_link_monster_card_id": "none",
+    "passive0_link_monster_card_id": "none",
+    "passive1_link_monster_card_id": "none",
+    "pattern_type": "PATTERN_TYPE_COMMON",
+    "skin": "default",
+    "effect_color": "none",
+    "motion": "none",
+    "skill_noti_flag": "YES"
+  },
+  {
+    "id": "pt_mercenary_2104104",
+    "link_monster_pattern_card_key": "none",
+    "command_set_name": "2104104",
+    "start_link_monster_card_id": "none",
+    "passive0_link_monster_card_id": "none",
+    "passive1_link_monster_card_id": "none",
+    "pattern_type": "PATTERN_TYPE_COMMON",
+    "skin": "default",
+    "effect_color": "none",
+    "motion": "none",
+    "skill_noti_flag": "YES"
+  },
+  {
+    "id": "pt_mercenary_3000052",
+    "link_monster_pattern_card_key": "none",
+    "command_set_name": "3000052",
+    "start_link_monster_card_id": "none",
+    "passive0_link_monster_card_id": "none",
+    "passive1_link_monster_card_id": "none",
+    "pattern_type": "PATTERN_TYPE_COMMON",
+    "skin": "default",
+    "effect_color": "none",
+    "motion": "none",
+    "skill_noti_flag": "YES"
+  },
+  {
+    "id": "pt_mercenary_2302106",
+    "link_monster_pattern_card_key": "none",
+    "command_set_name": "2302106",
+    "start_link_monster_card_id": "none",
+    "passive0_link_monster_card_id": "none",
+    "passive1_link_monster_card_id": "none",
+    "pattern_type": "PATTERN_TYPE_COMMON",
+    "skin": "default",
+    "effect_color": "none",
+    "motion": "none",
+    "skill_noti_flag": "YES"
+  },
+  {
+    "id": "pt_mercenary_3000296",
+    "link_monster_pattern_card_key": "none",
+    "command_set_name": "3000296",
+    "start_link_monster_card_id": "none",
+    "passive0_link_monster_card_id": "none",
+    "passive1_link_monster_card_id": "none",
+    "pattern_type": "PATTERN_TYPE_COMMON",
+    "skin": "default",
+    "effect_color": "none",
+    "motion": "none",
+    "skill_noti_flag": "YES"
+  },
+  {
+    "id": "pt_mercenary_3000298",
+    "link_monster_pattern_card_key": "none",
+    "command_set_name": "3000298",
+    "start_link_monster_card_id": "none",
+    "passive0_link_monster_card_id": "none",
+    "passive1_link_monster_card_id": "none",
+    "pattern_type": "PATTERN_TYPE_COMMON",
+    "skin": "default",
+    "effect_color": "none",
+    "motion": "none",
+    "skill_noti_flag": "YES"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1",
+    "difficulty_level": "DIFFICULTY_LEVEL_1",
+    "link_unlock_condition_state_id": "account_level_70"
+  },
+  {
+    "id": "2",
+    "difficulty_level": "DIFFICULTY_LEVEL_2",
+    "link_unlock_condition_state_id": "account_level_70"
+  },
+  {
+    "id": "3",
+    "difficulty_level": "DIFFICULTY_LEVEL_3",
+    "link_unlock_condition_state_id": "account_title_03"
+  },
+  {
+    "id": "4",
+    "difficulty_level": "DIFFICULTY_LEVEL_4",
+    "link_unlock_condition_state_id": "account_title_04"
+  },
+  {
+    "id": "5",
+    "difficulty_level": "DIFFICULTY_LEVEL_5",
+    "link_unlock_condition_state_id": "account_title_05"
+  }
+]

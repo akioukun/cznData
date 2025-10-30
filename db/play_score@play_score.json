@@ -1,0 +1,222 @@
+[
+  {
+    "id": "battle_normal",
+    "content_category": "CONTENT_CHAOS",
+    "link_ingame_content_config_id": "content_chaos_embody_chaos",
+    "difficulty_1_score": "28",
+    "difficulty_2_score": "34",
+    "difficulty_3_score": "42",
+    "difficulty_4_score": "51",
+    "difficulty_5_score": "56"
+  },
+  {
+    "id": "battle_elite",
+    "content_category": "CONTENT_CHAOS",
+    "link_ingame_content_config_id": "content_chaos_embody_chaos",
+    "difficulty_1_score": "28",
+    "difficulty_2_score": "34",
+    "difficulty_3_score": "42",
+    "difficulty_4_score": "51",
+    "difficulty_5_score": "56"
+  },
+  {
+    "id": "battle_boss",
+    "content_category": "CONTENT_CHAOS",
+    "link_ingame_content_config_id": "content_chaos_embody_chaos",
+    "difficulty_1_score": "52",
+    "difficulty_2_score": "56",
+    "difficulty_3_score": "78",
+    "difficulty_4_score": "84",
+    "difficulty_5_score": "104"
+  },
+  {
+    "id": "encounter_common",
+    "content_category": "CONTENT_CHAOS",
+    "link_ingame_content_config_id": "content_chaos_embody_chaos",
+    "difficulty_1_score": "28",
+    "difficulty_2_score": "34",
+    "difficulty_3_score": "42",
+    "difficulty_4_score": "51",
+    "difficulty_5_score": "56"
+  },
+  {
+    "id": "encounter_rare",
+    "content_category": "CONTENT_CHAOS",
+    "link_ingame_content_config_id": "content_chaos_embody_chaos",
+    "difficulty_1_score": "28",
+    "difficulty_2_score": "34",
+    "difficulty_3_score": "42",
+    "difficulty_4_score": "51",
+    "difficulty_5_score": "56"
+  },
+  {
+    "id": "encounter_legend",
+    "content_category": "CONTENT_CHAOS",
+    "link_ingame_content_config_id": "content_chaos_embody_chaos",
+    "difficulty_1_score": "28",
+    "difficulty_2_score": "34",
+    "difficulty_3_score": "42",
+    "difficulty_4_score": "51",
+    "difficulty_5_score": "56"
+  },
+  {
+    "id": "encounter_unique",
+    "content_category": "CONTENT_CHAOS",
+    "link_ingame_content_config_id": "content_chaos_embody_chaos",
+    "difficulty_1_score": "28",
+    "difficulty_2_score": "34",
+    "difficulty_3_score": "42",
+    "difficulty_4_score": "51",
+    "difficulty_5_score": "56"
+  },
+  {
+    "id": "safety_spot",
+    "content_category": "CONTENT_CHAOS",
+    "link_ingame_content_config_id": "content_chaos_embody_chaos",
+    "difficulty_1_score": "28",
+    "difficulty_2_score": "34",
+    "difficulty_3_score": "42",
+    "difficulty_4_score": "51",
+    "difficulty_5_score": "56"
+  },
+  {
+    "id": "boundary_spot",
+    "content_category": "CONTENT_CHAOS",
+    "link_ingame_content_config_id": "content_chaos_embody_chaos",
+    "difficulty_1_score": "28",
+    "difficulty_2_score": "34",
+    "difficulty_3_score": "42",
+    "difficulty_4_score": "51",
+    "difficulty_5_score": "56"
+  },
+  {
+    "id": "bonus_no_rewind",
+    "content_category": "CONTENT_CHAOS",
+    "link_ingame_content_config_id": "content_chaos_embody_chaos",
+    "difficulty_1_score": "0",
+    "difficulty_2_score": "0",
+    "difficulty_3_score": "0",
+    "difficulty_4_score": "0",
+    "difficulty_5_score": "0"
+  },
+  {
+    "id": "bonus_ego_break",
+    "content_category": "CONTENT_CODEX",
+    "link_ingame_content_config_id": "content_chaos_zero",
+    "difficulty_1_score": "0",
+    "difficulty_2_score": "0",
+    "difficulty_3_score": "0",
+    "difficulty_4_score": "0",
+    "difficulty_5_score": "0"
+  },
+  {
+    "id": "battle_normal_codex",
+    "content_category": "CONTENT_CODEX",
+    "link_ingame_content_config_id": "content_chaos_zero",
+    "difficulty_1_score": "28",
+    "difficulty_2_score": "34",
+    "difficulty_3_score": "42",
+    "difficulty_4_score": "51",
+    "difficulty_5_score": "56"
+  },
+  {
+    "id": "battle_elite_codex",
+    "content_category": "CONTENT_CODEX",
+    "link_ingame_content_config_id": "content_chaos_zero",
+    "difficulty_1_score": "28",
+    "difficulty_2_score": "34",
+    "difficulty_3_score": "42",
+    "difficulty_4_score": "51",
+    "difficulty_5_score": "56"
+  },
+  {
+    "id": "battle_boss_codex",
+    "content_category": "CONTENT_CODEX",
+    "link_ingame_content_config_id": "content_chaos_zero",
+    "difficulty_1_score": "52",
+    "difficulty_2_score": "56",
+    "difficulty_3_score": "78",
+    "difficulty_4_score": "84",
+    "difficulty_5_score": "104"
+  },
+  {
+    "id": "encounter_common_codex",
+    "content_category": "CONTENT_CODEX",
+    "link_ingame_content_config_id": "content_chaos_zero",
+    "difficulty_1_score": "28",
+    "difficulty_2_score": "34",
+    "difficulty_3_score": "42",
+    "difficulty_4_score": "51",
+    "difficulty_5_score": "56"
+  },
+  {
+    "id": "encounter_rare_codex",
+    "content_category": "CONTENT_CODEX",
+    "link_ingame_content_config_id": "content_chaos_zero",
+    "difficulty_1_score": "28",
+    "difficulty_2_score": "34",
+    "difficulty_3_score": "42",
+    "difficulty_4_score": "51",
+    "difficulty_5_score": "56"
+  },
+  {
+    "id": "encounter_legend_codex",
+    "content_category": "CONTENT_CODEX",
+    "link_ingame_content_config_id": "content_chaos_zero",
+    "difficulty_1_score": "28",
+    "difficulty_2_score": "34",
+    "difficulty_3_score": "42",
+    "difficulty_4_score": "51",
+    "difficulty_5_score": "56"
+  },
+  {
+    "id": "encounter_unique_codex",
+    "content_category": "CONTENT_CODEX",
+    "link_ingame_content_config_id": "content_chaos_zero",
+    "difficulty_1_score": "28",
+    "difficulty_2_score": "34",
+    "difficulty_3_score": "42",
+    "difficulty_4_score": "51",
+    "difficulty_5_score": "56"
+  },
+  {
+    "id": "safety_spot_codex",
+    "content_category": "CONTENT_CODEX",
+    "link_ingame_content_config_id": "content_chaos_zero",
+    "difficulty_1_score": "28",
+    "difficulty_2_score": "34",
+    "difficulty_3_score": "42",
+    "difficulty_4_score": "51",
+    "difficulty_5_score": "56"
+  },
+  {
+    "id": "boundary_spot_codex",
+    "content_category": "CONTENT_CODEX",
+    "link_ingame_content_config_id": "content_chaos_zero",
+    "difficulty_1_score": "28",
+    "difficulty_2_score": "34",
+    "difficulty_3_score": "42",
+    "difficulty_4_score": "51",
+    "difficulty_5_score": "56"
+  },
+  {
+    "id": "bonus_no_rewind_codex",
+    "content_category": "CONTENT_CODEX",
+    "link_ingame_content_config_id": "content_chaos_zero",
+    "difficulty_1_score": "0",
+    "difficulty_2_score": "0",
+    "difficulty_3_score": "0",
+    "difficulty_4_score": "0",
+    "difficulty_5_score": "0"
+  },
+  {
+    "id": "bonus_ego_break_codex",
+    "content_category": "CONTENT_CODEX",
+    "link_ingame_content_config_id": "content_chaos_zero",
+    "difficulty_1_score": "0",
+    "difficulty_2_score": "0",
+    "difficulty_3_score": "0",
+    "difficulty_4_score": "0",
+    "difficulty_5_score": "0"
+  }
+]

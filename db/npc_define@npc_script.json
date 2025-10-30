@@ -1,0 +1,47 @@
+[
+  {
+    "id": "30063_default",
+    "type": "DEFAULT",
+    "dialogue_text": "[npc_define@dialogue_text@npc_town_cefe_30063_1,npc_define@dialogue_text@npc_town_cefe_30063_2,npc_define@dialogue_text@npc_town_cefe_30063_3]"
+  },
+  {
+    "id": "30064_default",
+    "type": "DEFAULT",
+    "dialogue_text": "[npc_define@dialogue_text@npc_town_restaurant_30064_1,npc_define@dialogue_text@npc_town_restaurant_30064_2,npc_define@dialogue_text@npc_town_restaurant_30064_3]"
+  },
+  {
+    "id": "30070_default",
+    "type": "DEFAULT",
+    "dialogue_text": "[npc_define@dialogue_text@npc_town_restaurant_30070_1,npc_define@dialogue_text@npc_town_restaurant_30070_2,npc_define@dialogue_text@npc_town_restaurant_30070_3]"
+  },
+  {
+    "id": "30037_default",
+    "type": "DEFAULT",
+    "dialogue_text": "[psychosis_npc_script@script@default_1,psychosis_npc_script@script@default_2,psychosis_npc_script@script@default_3]"
+  },
+  {
+    "id": "30037_recover",
+    "type": "MENTALCLINIC_RECOVER",
+    "dialogue_text": "[psychosis_npc_script@script@recover_1,psychosis_npc_script@script@recover_2,psychosis_npc_script@script@recover_3]"
+  },
+  {
+    "id": "30072_default",
+    "type": "DEFAULT",
+    "dialogue_text": "[]"
+  },
+  {
+    "id": "1071_policy_ing",
+    "type": "POLICY_HAVE",
+    "dialogue_text": "[ui_town_policy_character_talk_policy_waiting]"
+  },
+  {
+    "id": "1071_policy_end",
+    "type": "POLICY_EMPTY",
+    "dialogue_text": "[ui_town_policy_character_talk_policy_empty]"
+  },
+  {
+    "id": "1071_policy_mission",
+    "type": "POLICY_MISSION",
+    "dialogue_text": "[ui_town_policy_character_talk_policy_mission]"
+  }
+]

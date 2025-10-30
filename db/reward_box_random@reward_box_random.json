@@ -1,0 +1,212 @@
+[
+  {
+    "id": "box_random_01_01",
+    "group": "box_random_01",
+    "link_item_id": "2000001",
+    "count": "10000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_02_01",
+    "group": "box_random_02",
+    "link_item_id": "2000001",
+    "count": "20000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_03_01",
+    "group": "box_random_03",
+    "link_item_id": "2000001",
+    "count": "30000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_04_01",
+    "group": "box_random_04",
+    "link_item_id": "2000001",
+    "count": "40000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_05_01",
+    "group": "box_random_05",
+    "link_item_id": "2000001",
+    "count": "50000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_06_01",
+    "group": "box_random_06",
+    "link_item_id": "2000001",
+    "count": "60000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_07_01",
+    "group": "box_random_07",
+    "link_item_id": "2000001",
+    "count": "70000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_08_01",
+    "group": "box_random_08",
+    "link_item_id": "2000001",
+    "count": "80000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_09_01",
+    "group": "box_random_09",
+    "link_item_id": "2000001",
+    "count": "90000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_10_01",
+    "group": "box_random_10",
+    "link_item_id": "2000001",
+    "count": "100000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_11_01",
+    "group": "box_random_11",
+    "link_item_id": "2000001",
+    "count": "150000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_12_01",
+    "group": "box_random_12",
+    "link_item_id": "2000001",
+    "count": "200000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_13_01",
+    "group": "box_random_13",
+    "link_item_id": "2000001",
+    "count": "250000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_14_01",
+    "group": "box_random_14",
+    "link_item_id": "2000001",
+    "count": "300000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_15_01",
+    "group": "box_random_15",
+    "link_item_id": "2000001",
+    "count": "350000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_16_01",
+    "group": "box_random_16",
+    "link_item_id": "2000001",
+    "count": "400000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_17_01",
+    "group": "box_random_17",
+    "link_item_id": "2000001",
+    "count": "450000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_18_01",
+    "group": "box_random_18",
+    "link_item_id": "2000001",
+    "count": "500000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_19_01",
+    "group": "box_random_19",
+    "link_item_id": "2000001",
+    "count": "550000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_20_01",
+    "group": "box_random_20",
+    "link_item_id": "2000001",
+    "count": "600000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_21_01",
+    "group": "box_random_21",
+    "link_item_id": "2000001",
+    "count": "650000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_22_01",
+    "group": "box_random_22",
+    "link_item_id": "2000001",
+    "count": "700000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_23_01",
+    "group": "box_random_23",
+    "link_item_id": "2000001",
+    "count": "750000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_24_01",
+    "group": "box_random_24",
+    "link_item_id": "2000001",
+    "count": "800000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_25_01",
+    "group": "box_random_25",
+    "link_item_id": "2000001",
+    "count": "1000000",
+    "ratio": "100"
+  },
+  {
+    "id": "box_random_98_01",
+    "group": "box_random_98",
+    "link_item_id": "3120001",
+    "count": "1",
+    "ratio": "5"
+  },
+  {
+    "id": "box_random_98_02",
+    "group": "box_random_98",
+    "link_item_id": "3120002",
+    "count": "1",
+    "ratio": "3"
+  },
+  {
+    "id": "box_random_98_03",
+    "group": "box_random_98",
+    "link_item_id": "3120003",
+    "count": "1",
+    "ratio": "2"
+  },
+  {
+    "id": "box_random_99_01",
+    "group": "box_random_99",
+    "link_item_id": "3120001",
+    "count": "1",
+    "ratio": "5"
+  },
+  {
+    "id": "box_random_99_02",
+    "group": "box_random_99",
+    "link_item_id": "3120002",
+    "count": "1",
+    "ratio": "3"
+  }
+]

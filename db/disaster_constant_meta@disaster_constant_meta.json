@@ -1,0 +1,126 @@
+[
+  {
+    "id": "chaos_erosion_score_1",
+    "value": "0"
+  },
+  {
+    "id": "chaos_erosion_score_2",
+    "value": "3000"
+  },
+  {
+    "id": "chaos_erosion_score_3",
+    "value": "5000"
+  },
+  {
+    "id": "chaos_erosion_score_4",
+    "value": "7000"
+  },
+  {
+    "id": "chaos_erosion_score_5",
+    "value": "9000"
+  },
+  {
+    "id": "boss_rank_turn_limit",
+    "value": "10"
+  },
+  {
+    "id": "open_story_2",
+    "value": "0"
+  },
+  {
+    "id": "open_story_3",
+    "value": "0"
+  },
+  {
+    "id": "open_boss_1",
+    "value": "0"
+  },
+  {
+    "id": "period_boss_1",
+    "value": "7"
+  },
+  {
+    "id": "open_result_1",
+    "value": "7"
+  },
+  {
+    "id": "period_result_1",
+    "value": "1"
+  },
+  {
+    "id": "open_boss_2",
+    "value": "8"
+  },
+  {
+    "id": "period_boss_2",
+    "value": "7"
+  },
+  {
+    "id": "open_result_2",
+    "value": "15"
+  },
+  {
+    "id": "period_result_2",
+    "value": "1"
+  },
+  {
+    "id": "open_pre_1",
+    "value": "14"
+  },
+  {
+    "id": "period_pre_1",
+    "value": "30"
+  },
+  {
+    "id": "open_penalty_2",
+    "value": "0"
+  },
+  {
+    "id": "open_penalty_3",
+    "value": "0"
+  },
+  {
+    "id": "rank_level_title_1",
+    "value": "ui_rank_level_title_1"
+  },
+  {
+    "id": "rank_level_title_2",
+    "value": "ui_rank_level_title_2"
+  },
+  {
+    "id": "rank_level_title_3",
+    "value": "ui_rank_level_title_3"
+  },
+  {
+    "id": "rank_level_title_4",
+    "value": "ui_rank_level_title_4"
+  },
+  {
+    "id": "sns_reward_item",
+    "value": "2000004"
+  },
+  {
+    "id": "sns_reward_item_count",
+    "value": "100"
+  },
+  {
+    "id": "rank_score_max_digit",
+    "value": "100000000"
+  },
+  {
+    "id": "rank_difficulty_bonus_1",
+    "value": "0.1"
+  },
+  {
+    "id": "rank_difficulty_bonus_2",
+    "value": "0.3"
+  },
+  {
+    "id": "rank_difficulty_bonus_3",
+    "value": "0.5"
+  },
+  {
+    "id": "rank_difficulty_bonus_4",
+    "value": "0.8"
+  }
+]

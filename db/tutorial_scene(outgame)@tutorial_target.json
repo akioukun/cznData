@@ -1,0 +1,1177 @@
+[
+  {
+    "id": "tsp_tar_outgame_00000",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_quick_menu_outgame|n_menu|right|n_main|n_explore|btn_explore"
+  },
+  {
+    "id": "tsp_tar_outgame_00001",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_quick_menu_outgame|n_menu|right|n_main|n_gacha|btn_gacha"
+  },
+  {
+    "id": "tsp_tar_outgame_00002",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_quick_menu_outgame|n_menu|right|n_main|n_town|btn_town"
+  },
+  {
+    "id": "tsp_tar_outgame_00003",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_quest_main|n_front|right|scrollview_quest|CHILD_0|CHILD_3|renderer_object|n_list|frame_highlight"
+  },
+  {
+    "id": "tsp_tar_outgame_00004",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_quest_main|n_front|right|touch_btn_accept|btn_accept"
+  },
+  {
+    "id": "tsp_tar_outgame_00005",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_team_manage|center|sup_btn_touch01"
+  },
+  {
+    "id": "tsp_tar_outgame_00006",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_character_list_supporter|bottom|n_manage_list|right|btn_edit"
+  },
+  {
+    "id": "tsp_tar_outgame_00007",
+    "target_type": "node",
+    "dimmed_focus_node": "TEAM_MANAGE_SAVEDATA_SLOT_ID:1009"
+  },
+  {
+    "id": "tsp_tar_outgame_00008",
+    "target_type": "preset",
+    "dimmed_focus_node": "NOT_ENOUGH_LEVEL_COMBATANT"
+  },
+  {
+    "id": "tsp_tar_outgame_00009",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_savedata_manage|n_savedata|n_savedata_info|bg_back"
+  },
+  {
+    "id": "tsp_tar_outgame_00010",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_savedata_manage|n_bottom|n_content|btn_change"
+  },
+  {
+    "id": "tsp_tar_outgame_00011",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_savedata_manage|top|left|n_scrollview|scrollview_savedata|CHILD_0|CHILD_1|wnd/tab_savedata_archive_manage|n_tab_savedata|savedata_archive_list|n_slot_manage_savedata|btn_team_manage"
+  },
+  {
+    "id": "tsp_tar_outgame_00012",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_savedata_manage|n_savedata|n_savedata_info|n_right|scrollview_list_card|CHILD_0|CHILD_4|wnd/list_card_size_28|n_card|wnd/card|unit_card|button"
+  },
+  {
+    "id": "tsp_tar_outgame_00013",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_savedata_manage|n_bottom|n_content|btn_confirm"
+  },
+  {
+    "id": "tsp_tar_outgame_00014",
+    "target_type": "node",
+    "dimmed_focus_node": "GACHA_LIST:gacha_general"
+  },
+  {
+    "id": "tsp_tar_outgame_00015",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_gacha|CHILD_2|bottom|btn_gacha_1"
+  },
+  {
+    "id": "tsp_tar_outgame_00016",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_gacha|left|n_unit_gacha_banner|wnd/unit_gacha_banner|n_banner_info|touch_btn_char_change"
+  },
+  {
+    "id": "tsp_tar_outgame_00017",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_popup_gacha_supporter_select|n_popup|popup_size|scrollview_list|CHILD_0|CHILD_1|wnd/list_character_support|n_character_support|wnd/character_support_list|btn_edit"
+  },
+  {
+    "id": "tsp_tar_outgame_00018",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_popup_gacha_supporter_select|n_popup|popup_size|n_confirm|btn_confirm"
+  },
+  {
+    "id": "tsp_tar_outgame_00019",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_popup_gacha|n_popup|popup_size|n_confirm|btn_confirm"
+  },
+  {
+    "id": "tsp_tar_outgame_00020",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/unit_gacha_banner|n_banner_info|n_title|text_title_small"
+  },
+  {
+    "id": "tsp_tar_outgame_00021",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/unit_gacha_banner|n_banner_info|n_bottom_text|text_count"
+  },
+  {
+    "id": "tsp_tar_outgame_00022",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_town_main|bottom|n_lobby|n_menu_btn|btn_town_policy|btn_town_contents"
+  },
+  {
+    "id": "tsp_tar_outgame_00023",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_town_main|bottom|n_lobby|n_menu_btn|btn_town_tax|btn_town_contents"
+  },
+  {
+    "id": "tsp_tar_outgame_00024",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_town_main|bottom|n_lobby|n_menu_btn|btn_town_mentalclinic|btn_town_contents"
+  },
+  {
+    "id": "tsp_tar_outgame_00025",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/town_indicator|n_indicator|btn_town_indicator"
+  },
+  {
+    "id": "tsp_tar_outgame_00026",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_town_policy|n_attach_town_policy_default|wnd/attach_town_policy_default|n_default|n_policy|n_case_3|n_policy_1|wnd/town_policy|n_policy|n_info|btn_policy"
+  },
+  {
+    "id": "tsp_tar_outgame_00027",
+    "target_type": "preset",
+    "dimmed_focus_node": "SCREEN_CENTER"
+  },
+  {
+    "id": "tsp_tar_outgame_00028",
+    "target_type": "node",
+    "dimmed_focus_node": "SCREEN_CENTER"
+  },
+  {
+    "id": "tsp_tar_outgame_00029",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_town_policy_select|n_result|n_result_1|wnd/option_policy_result|n_option|CHILD_0"
+  },
+  {
+    "id": "tsp_tar_outgame_00030",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_town_medical_center|n_btn_content_trauma_code|btn_trauma_code"
+  },
+  {
+    "id": "tsp_tar_outgame_00031",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/top_menu|n_dark_mode|left|touch_btn_back|btn_back"
+  },
+  {
+    "id": "tsp_tar_outgame_00032",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_popup_town_tax|center"
+  },
+  {
+    "id": "tsp_tar_outgame_00033",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_popup_town_tax|n_countdown|btn_receive"
+  },
+  {
+    "id": "tsp_tar_outgame_00034",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_character_info|body|attach_character_piece|body|center|pivot|content|n_piece_03|n_piece_slot_03|wnd/slot_piece_round|CHILD_0"
+  },
+  {
+    "id": "tsp_tar_outgame_00035",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_quick_menu_outgame|n_menu|right|n_main|n_simulation|btn_simulation"
+  },
+  {
+    "id": "tsp_tar_outgame_00036",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_battle_content|scrollview_battle_content_main|CHILD_0|btn_touch"
+  },
+  {
+    "id": "tsp_tar_outgame_00037",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_battle_content|attach_battle_content|wnd/attach_battle_content|right|scrollview_list_battle_content_detail|CHILD_0|CHILD_1|wnd/list_battle_content_detail|btn_touch"
+  },
+  {
+    "id": "tsp_tar_outgame_00038",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_battle_content|attach_battle_content|wnd/attach_battle_content|right|scrollview_list_battle_content_detail|CHILD_0|CHILD_1|wnd/list_battle_content_detail|btn_touch"
+  },
+  {
+    "id": "tsp_tar_outgame_00039",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_team_manage_savedata|center|right|n_content_info|n_node_list|n_count"
+  },
+  {
+    "id": "tsp_tar_outgame_00040",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_team_manage_savedata|center|right|n_content_info|btn_start_currency"
+  },
+  {
+    "id": "tsp_tar_outgame_00041",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_team_manage_savedata|center|n_slot_buttons|empty_btn_touch01"
+  },
+  {
+    "id": "tsp_tar_outgame_00042",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_battle_content|scrollview_battle_content_main|CHILD_4|btn_touch"
+  },
+  {
+    "id": "tsp_tar_outgame_00043",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_battle_content|right|scrollview_list_battle_content_detail|CHILD_0|CHILD_0|wnd/list_battle_content_detail|btn_touch"
+  },
+  {
+    "id": "tsp_tar_outgame_00044",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_team_manage_savedata|center|n_scroll_layer|CHILD_1|scrollview_item|CHILD_0|CHILD_0|CHILD_0|n_item|wnd/item|n_root|btn_select"
+  },
+  {
+    "id": "tsp_tar_outgame_00045",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_team_manage_savedata|center|left|n_auto_select|btn_auto_select"
+  },
+  {
+    "id": "tsp_tar_outgame_00046",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_battle_content|scrollview_battle_content_main|wnd/list_battle_content_main|n_content_codex|wnd/battle_content_banner_01|btn_touch"
+  },
+  {
+    "id": "tsp_tar_outgame_00047",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_ai_zero_main|right|scrollview_codex|CHILD_0|R_CHILD_1|btn_select"
+  },
+  {
+    "id": "tsp_tar_outgame_00048",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_ai_zero_main|right|n_codex|n_codex_info"
+  },
+  {
+    "id": "tsp_tar_outgame_00049",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_ai_zero_main|right|n_codex|btn_start_currency"
+  },
+  {
+    "id": "tsp_tar_outgame_00050",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_ai_zero_main|center|n_item_slot|btn_replace"
+  },
+  {
+    "id": "tsp_tar_outgame_00051",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_popup_zero_codex_get|n_list|n_codex_2|wnd/ai_zero_codex_info|n_codex_popup|btn_select"
+  },
+  {
+    "id": "tsp_tar_outgame_00052",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_popup_zero_codex_get|btn_confirm"
+  },
+  {
+    "id": "tsp_tar_outgame_00053",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_popup_result_psychosis|bottom|right|btn_mentalclinic"
+  },
+  {
+    "id": "tsp_tar_outgame_00054",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_account_info|n_id_card|n_unit_id_card_detail|n_id_card_detail|btn_illust_select"
+  },
+  {
+    "id": "tsp_tar_outgame_00055",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_zero_system_main|n_codex|btn"
+  },
+  {
+    "id": "tsp_tar_outgame_00056",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_ai_zero_main|left|bottom|btn_skill"
+  },
+  {
+    "id": "tsp_tar_outgame_00057",
+    "target_type": "preset",
+    "dimmed_focus_node": "ZERO_SKILL_NODE_ID:1"
+  },
+  {
+    "id": "tsp_tar_outgame_00058",
+    "target_type": "preset",
+    "dimmed_focus_node": "ZERO_SKILL_NODE_ID:180"
+  },
+  {
+    "id": "tsp_tar_outgame_00059",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_zero_skill|right|n_info|n_skill|btn_skill_on"
+  },
+  {
+    "id": "tsp_tar_outgame_00060",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_zero_skill|right|n_info|scrollview|CHILD_0|CHILD_0|text_desc"
+  },
+  {
+    "id": "tsp_tar_outgame_00061",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_popup_zero_node_quick_active|n_popup|popup_size|n_confirm|btn_confirm"
+  },
+  {
+    "id": "tsp_tar_outgame_00062",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_infiltration|n_list_infiltration_01|wnd/list_infiltration"
+  },
+  {
+    "id": "tsp_tar_outgame_00063",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_infiltration|n_list_infiltration_02|wnd/list_infiltration"
+  },
+  {
+    "id": "tsp_tar_outgame_00064",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_quest_main|n_front|right|scrollview_quest|CHILD_0|cloneWidget0|renderer_object|n_list|line_frame"
+  },
+  {
+    "id": "tsp_tar_outgame_00065",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_character_list|top|left|scrollview_list|CHILD_0|CHILD_0|CHILD_0"
+  },
+  {
+    "id": "tsp_tar_outgame_00066",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_info|body|right|n_info|n_combatant_info|n_level|text_lv_count"
+  },
+  {
+    "id": "tsp_tar_outgame_00067",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_info|body|right|n_info|n_combatant_info|n_content|n_bottom|btn_confirm"
+  },
+  {
+    "id": "tsp_tar_outgame_00068",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_info_enhance|body|right|n_level_up|n_bottom|n_price|n_price_2|btn_select"
+  },
+  {
+    "id": "tsp_tar_outgame_00069",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_info_enhance|body|right|n_level_up|n_bottom|btn_confirm"
+  },
+  {
+    "id": "tsp_tar_outgame_00070",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_info|body|right|n_info|n_combatant_info|scrollview_status"
+  },
+  {
+    "id": "tsp_tar_outgame_00071",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_character_info|CHILD_1|n_combatant_tab|attach_character_info_tab|n_tab|tab_06|tab_h_character_info|n_tab|btn_tab"
+  },
+  {
+    "id": "tsp_tar_outgame_00072",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_character_info|body|attach_character_piece|body|center|pivot|content"
+  },
+  {
+    "id": "tsp_tar_outgame_00073",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_character_info|body|attach_character_piece|body|center|pivot|content|n_piece_01|btn_touch_piece_01"
+  },
+  {
+    "id": "tsp_tar_outgame_00074",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_piece_manage|left|scrollview_item_piece|CHILD_0|CHILD_0|CHILD_0|n_item|wnd/item|n_root|btn_select"
+  },
+  {
+    "id": "tsp_tar_outgame_00075",
+    "target_type": "node",
+    "dimmed_focus_node": "n_piece_info_selected|wnd/piece_info|n_piece_info|n_option_piece"
+  },
+  {
+    "id": "tsp_tar_outgame_00076",
+    "target_type": "node",
+    "dimmed_focus_node": "n_piece_info_selected|wnd/piece_info|n_piece_info|scrollview_set"
+  },
+  {
+    "id": "tsp_tar_outgame_00077",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_piece_manage|right|n_piece_info_selected|n_info_bottom|btn_equip"
+  },
+  {
+    "id": "tsp_tar_outgame_00078",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_piece_manage|n_progress"
+  },
+  {
+    "id": "tsp_tar_outgame_00079",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_piece_manage|right|n_piece_info_selected|n_reinforce_bottom|n_price"
+  },
+  {
+    "id": "tsp_tar_outgame_00080",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_piece_manage|right|n_piece_info_selected|n_reinforce_bottom|n_material|n_material_1|n_root"
+  },
+  {
+    "id": "tsp_tar_outgame_00081",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_character_list|bottom|right|btn_detail"
+  },
+  {
+    "id": "tsp_tar_outgame_00082",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_character_list_supporter|bottom|n_manage_list|right|btn_detail_long"
+  },
+  {
+    "id": "tsp_tar_outgame_00083",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_info|body|right|n_info|n_supporter_info|n_content|n_bottom|btn_confirm"
+  },
+  {
+    "id": "tsp_tar_outgame_00084",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_info_enhance|body|right|n_level_up|n_bottom|n_price|n_price_1|n_root|btn_select"
+  },
+  {
+    "id": "tsp_tar_outgame_00085",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_info_enhance|body|right|n_level_up|n_bottom|btn_confirm"
+  },
+  {
+    "id": "tsp_tar_outgame_00086",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/top_menu|n_dark_mode|left|touch_btn_close|btn_close"
+  },
+  {
+    "id": "tsp_tar_outgame_00087",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_quick_menu_outgame|n_menu|right|n_main|n_character|btn_character"
+  },
+  {
+    "id": "tsp_tar_outgame_00088",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/top_lobby|RIGHT|n_quick_menu|btn_quick_menu"
+  },
+  {
+    "id": "tsp_tar_outgame_00089",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/top_menu|n_light_mode|right|touch_btn_quick_menu|btn_quick_menu"
+  },
+  {
+    "id": "tsp_tar_outgame_00090",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_piece_manage|wnd/overlay_quick_menu_outgame|n_menu|right|n_main|n_simulation|btn_simulation"
+  },
+  {
+    "id": "tsp_tar_outgame_00091",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_quick_menu_outgame|n_menu|right|n_menu_sub|scrollview_menu|CHILD_3"
+  },
+  {
+    "id": "tsp_tar_outgame_00092",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_info_enhance|body|right|n_level_up|n_bottom|btn_auto_select"
+  },
+  {
+    "id": "tsp_tar_outgame_00093",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_popup_unlock_zero_system_chaos|n_popup|n_confirm|btn_shorcut"
+  },
+  {
+    "id": "tsp_tar_outgame_00094",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_zero_system_main|n_chaos|btn"
+  },
+  {
+    "id": "tsp_tar_outgame_00095",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_zero_system_chaos|left|scrollview_chaos|CHILD_0|n_list_b|wnd/unit_zero_system_chaos|n_chaos|btn_chaos"
+  },
+  {
+    "id": "tsp_tar_outgame_00096",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/ai_zero_codex_info|n_codex_popup|btn_select"
+  },
+  {
+    "id": "tsp_tar_outgame_00097",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_zero_system_chaos_info|left|btn_exploration"
+  },
+  {
+    "id": "tsp_tar_outgame_00098",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_zero_system_chaos_info|right|btn_start"
+  },
+  {
+    "id": "tsp_tar_outgame_00099",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_ai_zero_main|center|n_main_btn|n_btn_codex|wnd/btn_ai_zero_right|btn_zero"
+  },
+  {
+    "id": "tsp_tar_outgame_00100",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_ai_zero_main|CHILD_6|scrollview_list_zero_chaos_stage"
+  },
+  {
+    "id": "tsp_tar_outgame_00101",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_ai_zero_main|CHILD_6|n_reward_count|text_reward_count"
+  },
+  {
+    "id": "tsp_tar_outgame_00102",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_ai_zero_main|CHILD_6|scrollview_list_zero_chaos_stage|CHILD_0|CHILD_0|wnd/list_zero_chaos_stage|n_battle_detail|n_info|n_reward"
+  },
+  {
+    "id": "tsp_tar_outgame_00103",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_ai_zero_main|left|bottom|btn_reward_season"
+  },
+  {
+    "id": "tsp_tar_outgame_00104",
+    "target_type": "node",
+    "dimmed_focus_node": "SCREEN_CENTER"
+  },
+  {
+    "id": "tsp_tar_outgame_00105",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/list_zero_chaos_stage|btn_touch"
+  },
+  {
+    "id": "tsp_tar_outgame_00106",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_story_part|CHILD_2|n_chaos_explore|n_btn_chaos_explore|btn_chaos_explore_normal"
+  },
+  {
+    "id": "tsp_tar_outgame_00107",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_story_play|n_confirm|btn_confirm"
+  },
+  {
+    "id": "tsp_tar_outgame_00108",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_story_part|scrollview_episode|n_episode|CHILD_3|n_episode|btn_episode"
+  },
+  {
+    "id": "tsp_tar_outgame_00109",
+    "target_type": "preset",
+    "dimmed_focus_node": "FOCUS_STORY_MAP_NODE_ID:story_node_01_01_6"
+  },
+  {
+    "id": "tsp_tar_outgame_00110",
+    "target_type": "preset",
+    "dimmed_focus_node": "FOCUS_STORY_MAP_NODE_ID:story_node_01_01_13"
+  },
+  {
+    "id": "tsp_tar_outgame_00111",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_story_chaos_explore|n_info|n_mission"
+  },
+  {
+    "id": "tsp_tar_outgame_00112",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_mission_main|n_simulation_battle|n_dim|btn_simulation_battle"
+  },
+  {
+    "id": "tsp_tar_outgame_00113",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_story_part|n_story_chapter|left|scrollview_episode|n_episode|CHILD_0|n_episode|btn_episode"
+  },
+  {
+    "id": "tsp_tar_outgame_00114",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_story_part|attach_story_play|n_info|bg"
+  },
+  {
+    "id": "tsp_tar_outgame_00115",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_story_part|attach_story_play|wnd/attach_story_play|n_info|n_confirm|btn_confirm"
+  },
+  {
+    "id": "tsp_tar_outgame_00116",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_team_manage_savedata|center|right|n_content_info|btn_start"
+  },
+  {
+    "id": "tsp_tar_outgame_00117",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_team_manage|bottom|right|btn_start_currency"
+  },
+  {
+    "id": "tsp_tar_outgame_00118",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_quick_menu_outgame|n_menu|right|n_main|n_zero|btn_zero"
+  },
+  {
+    "id": "tsp_tar_outgame_00119",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_story_chaos_explore|n_info|text_progress_current"
+  },
+  {
+    "id": "tsp_tar_outgame_00120",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_story_chaos_explore|n_info|n_reward"
+  },
+  {
+    "id": "tsp_tar_outgame_00121",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_story_chaos_explore|n_info|btn_start"
+  },
+  {
+    "id": "tsp_tar_outgame_00122",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_story_chaos_explore|n_info|n_chaos_info"
+  },
+  {
+    "id": "tsp_tar_outgame_00123",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_story_part|n_chaos_explore|n_circle"
+  },
+  {
+    "id": "tsp_tar_outgame_00124",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_popup_tutorial_chaos_explore|n_tutorial|btn_close"
+  },
+  {
+    "id": "tsp_tar_outgame_00125",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_team_manage_savedata|center|n_slot_buttons|com_btn_touch01"
+  },
+  {
+    "id": "tsp_tar_outgame_00126",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_team_manage_savedata|center|n_slot_buttons|com_btn_touch03"
+  },
+  {
+    "id": "tsp_tar_outgame_00127",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_character_list|bottom|right|btn_edit"
+  },
+  {
+    "id": "tsp_tar_outgame_00128",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_team_manage|center|n_slot_buttons|com_btn_touch01"
+  },
+  {
+    "id": "tsp_tar_outgame_00129",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_town_mentalclinic|scrollview_list|CHILD_0|CHILD_0|wnd/list_character_mentalclinic|n_character_list_mentalclinic|wnd/character_list_mentalclinic|n_character|btn_edit"
+  },
+  {
+    "id": "tsp_tar_outgame_00130",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_town_mentalclinic|bottom|right|n_confirm|btn_stability"
+  },
+  {
+    "id": "tsp_tar_outgame_00131",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/btn_trauma_code_l|n_btn_story_trauma_code|btn_story_trauma_code"
+  },
+  {
+    "id": "tsp_tar_outgame_00132",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_trauma_code|center|scrollview|CHILD_0"
+  },
+  {
+    "id": "tsp_tar_outgame_00133",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_trauma_code|wnd/top_menu|right|n_currency_1|wnd/currency_no_btn|currency|btn_touch"
+  },
+  {
+    "id": "tsp_tar_outgame_00134",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_trauma_code|left|bottom"
+  },
+  {
+    "id": "tsp_tar_outgame_00135",
+    "target_type": "node",
+    "dimmed_focus_node": "SELECT_COMBATANT_ID:1009"
+  },
+  {
+    "id": "tsp_tar_outgame_00136",
+    "target_type": "node",
+    "dimmed_focus_node": "SELECT_SUPPORTER_ID:20012"
+  },
+  {
+    "id": "tsp_tar_outgame_00137",
+    "target_type": "node",
+    "dimmed_focus_node": "SELECT_COMBATANT_ID:1039"
+  },
+  {
+    "id": "tsp_tar_outgame_00138",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_ai_zero_main|center|n_main_btn|n_btn_chaos|wnd/btn_ai_zero_right|btn_zero"
+  },
+  {
+    "id": "tsp_tar_outgame_00139",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_battle_content|CHILD_7|n_tab|tab_1|wnd/tab_v_hyperspace|n_tab|btn_tab"
+  },
+  {
+    "id": "tsp_tar_outgame_00140",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/battle_content_hyperspace|btn_touch"
+  },
+  {
+    "id": "tsp_tar_outgame_00141",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_hyperspace_main|center|left|n_minimap|btn_minimap"
+  },
+  {
+    "id": "tsp_tar_outgame_00142",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_hyperspace_main|center|right|btn_start"
+  },
+  {
+    "id": "tsp_tar_outgame_00143",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_hyperspace_main|center|left|n_stage_info|n_singularity"
+  },
+  {
+    "id": "tsp_tar_outgame_00144",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_hyperspace_main|center|left|n_stage_info|n_mission"
+  },
+  {
+    "id": "tsp_tar_outgame_00145",
+    "target_type": "preset",
+    "dimmed_focus_node": "SCREEN_CENTER"
+  },
+  {
+    "id": "tsp_tar_outgame_00146",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_season_pass_main|n_season_pass_reward|bg"
+  },
+  {
+    "id": "tsp_tar_outgame_00147",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_season_pass_main|n_season_pass_reward|bg"
+  },
+  {
+    "id": "tsp_tar_outgame_00148",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_season_pass_main|n_season_pass_reward|bg"
+  },
+  {
+    "id": "tsp_tar_outgame_00149",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_season_pass|CHILD_10|n_tab|tab_season_pass_mission|btn_tab|icon"
+  },
+  {
+    "id": "tsp_tar_outgame_00150",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_season_pass|CHILD_10|n_tab|tab_season_pass_reward|btn_tab|icon"
+  },
+  {
+    "id": "tsp_tar_outgame_00151",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_season_pass|n_season_pass_level|wnd/season_pass_level|frame"
+  },
+  {
+    "id": "tsp_tar_outgame_00152",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_season_pass_mission|n_right|bg"
+  },
+  {
+    "id": "tsp_tar_outgame_00153",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_season_pass_reward|n_reward|n_rewards_list"
+  },
+  {
+    "id": "tsp_tar_outgame_00154",
+    "target_type": "preset",
+    "dimmed_focus_node": "SCREEN_CENTER"
+  },
+  {
+    "id": "tsp_tar_outgame_00155",
+    "target_type": "preset",
+    "dimmed_focus_node": "SCREEN_CENTER"
+  },
+  {
+    "id": "tsp_tar_outgame_00156",
+    "target_type": "preset",
+    "dimmed_focus_node": "SCREEN_CENTER"
+  },
+  {
+    "id": "tsp_tar_outgame_00157",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_guide_daily|n_time|bg_time"
+  },
+  {
+    "id": "tsp_tar_outgame_00158",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_popup_guide_system|n_popup|n_tab_chapter|btn_touch_02"
+  },
+  {
+    "id": "tsp_tar_outgame_00159",
+    "target_type": "preset",
+    "dimmed_focus_node": "SCREEN_CENTER"
+  },
+  {
+    "id": "tsp_tar_outgame_00160",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_guide_chapter|n_progress|n_progress_bar"
+  },
+  {
+    "id": "tsp_tar_outgame_00161",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_popup_guide_system|n_popup|n_tab_level|btn_touch_03"
+  },
+  {
+    "id": "tsp_tar_outgame_00162",
+    "target_type": "preset",
+    "dimmed_focus_node": "SCREEN_CENTER"
+  },
+  {
+    "id": "tsp_tar_outgame_00163",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_info|body|right|n_info|n_supporter_info|n_level|text_lv_count"
+  },
+  {
+    "id": "tsp_tar_outgame_00164",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_info_enhance|body|right|n_level_up|n_bottom"
+  },
+  {
+    "id": "tsp_tar_outgame_00165",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/top_lobby|RIGHT|n_guide|btn_guide"
+  },
+  {
+    "id": "tsp_tar_outgame_00166",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_lobby|left|n_guide|btn_guide_shortcut"
+  },
+  {
+    "id": "tsp_tar_outgame_00167",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_popup_recommend_level_notice|n_popup|popup_size|n_title|n_recommend_level"
+  },
+  {
+    "id": "tsp_tar_outgame_00168",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/list_character_common_level|list|bg"
+  },
+  {
+    "id": "tsp_tar_outgame_00169",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_popup_character_limit_break_clear|fit|btn_close"
+  },
+  {
+    "id": "tsp_tar_outgame_00170",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/profile_id_card|btn_edit"
+  },
+  {
+    "id": "tsp_tar_outgame_00171",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_character_list_supporter|top|center|scrollview_list|CHILD_0|CHILD_0|wnd/list_character_support_item|character_support_item|wnd/character_support_list_item|btn_edit"
+  },
+  {
+    "id": "tsp_tar_outgame_00172",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/list_character_info_support_content|n_character_info_support_content|n_passive_skill|n_skill"
+  },
+  {
+    "id": "tsp_tar_outgame_00173",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_info|body|right|n_info|n_supporter_info|scrollview_status"
+  },
+  {
+    "id": "tsp_tar_outgame_00174",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/list_character_info_support_content|n_character_info_support_content|n_active_skill"
+  },
+  {
+    "id": "tsp_tar_outgame_00175",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_hyperspace_main|center|n_node_map|n_map_hyperspace_1"
+  },
+  {
+    "id": "tsp_tar_outgame_00176",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_hyperspace_main|center|n_node_map|n_map_hyperspace_1|n_map_node_1|wnd/hyperspace_map_node|btn_touch"
+  },
+  {
+    "id": "tsp_tar_outgame_00177",
+    "target_type": "node",
+    "dimmed_focus_node": "SELECT_COMBATANT_ID:1040"
+  },
+  {
+    "id": "tsp_tar_outgame_00178",
+    "target_type": "node",
+    "dimmed_focus_node": "SELECT_SUPPORTER_ID:20010"
+  },
+  {
+    "id": "tsp_tar_outgame_00179",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_story_play|n_info|n_confirm"
+  },
+  {
+    "id": "tsp_tar_outgame_00180",
+    "target_type": "preset",
+    "dimmed_focus_node": "FOCUS_STORY_MAP_NODE_ID:battle_node_01_01_16"
+  },
+  {
+    "id": "tsp_tar_outgame_00181",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/story_episode_chaos|n_lock|n_num|n_unlock|btn_unlock"
+  },
+  {
+    "id": "tsp_tar_outgame_00182",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/story_episode_chaos|n_episode|btn_episode"
+  },
+  {
+    "id": "tsp_tar_outgame_00183",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_character_piece_making|center|n_catalog"
+  },
+  {
+    "id": "tsp_tar_outgame_00184",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_character_piece_making|center|n_catalog|content|n_piece_04|btn_touch_piece_04"
+  },
+  {
+    "id": "tsp_tar_outgame_00185",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_character_piece_making|center|n_piece_option"
+  },
+  {
+    "id": "tsp_tar_outgame_00186",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_character_piece_making|right|btn_making"
+  },
+  {
+    "id": "tsp_tar_outgame_00187",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_savedata_manage|n_savedata|n_savedata_info|n_top|n_bookmark|btn_edit"
+  },
+  {
+    "id": "tsp_tar_outgame_00188",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_info_savedata_bookmark|n_bookmark_2|wnd/unit_savedata_bookmark|n_slot|btn_edit"
+  },
+  {
+    "id": "tsp_tar_outgame_00189",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/attach_character_savedata_manage|n_bottom|n_content|btn_savedata_edit"
+  },
+  {
+    "id": "tsp_tar_outgame_00190",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_style|CHILD_4|n_sticker_list|tab_style_1"
+  },
+  {
+    "id": "tsp_tar_outgame_00191",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_style|CHILD_4|n_sticker_list|tab_style_1"
+  },
+  {
+    "id": "tsp_tar_outgame_00192",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_style|right|n_layer_list|bottom|btn_confirm"
+  },
+  {
+    "id": "tsp_tar_outgame_00193",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_town_main|bottom|center|n_lobby"
+  },
+  {
+    "id": "tsp_tar_outgame_00194",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_town_calamity_info|left|n_pos_calamity_info_3|n_calamity_info|icon_notice"
+  },
+  {
+    "id": "tsp_tar_outgame_00195",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_town_calamity_info|n_project_1|wnd/unit_town_project|n_project|frame_rarity"
+  },
+  {
+    "id": "tsp_tar_outgame_00196",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_town_calamity_info|n_project_1|wnd/unit_town_project|n_project|frame_rarity"
+  },
+  {
+    "id": "tsp_tar_outgame_00197",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_town_calamity_info|right|btn_confirm"
+  },
+  {
+    "id": "tsp_tar_outgame_00198",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_town_calamity_info|right|btn_auto_select"
+  },
+  {
+    "id": "tsp_tar_outgame_00199",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/town_indicator|n_rank"
+  },
+  {
+    "id": "tsp_tar_outgame_00200",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_town_calamity_info|left|n_combatant|text_title_combatant"
+  },
+  {
+    "id": "tsp_tar_outgame_00201",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_ai_zero_main|left|n_codex|n_codex_1|wnd/tab_zero_codex|btn_codex"
+  },
+  {
+    "id": "tsp_tar_outgame_00202",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_ai_zero_main|right|n_codex_right|n_codex_info"
+  },
+  {
+    "id": "tsp_tar_outgame_00203",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_ai_zero_main|right|n_codex_right|btn_start_currency"
+  },
+  {
+    "id": "tsp_tar_outgame_00204",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_zero_system_main|n_codex|btn"
+  },
+  {
+    "id": "tsp_tar_outgame_00205",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/scene_town_mentalclinic|bottom|right|n_confirm|btn_delete_data"
+  },
+  {
+    "id": "tsp_tar_outgame_00206",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_mission_main|n_story|btn_story"
+  },
+  {
+    "id": "tsp_tar_outgame_00207",
+    "target_type": "node",
+    "dimmed_focus_node": "FOCUS_STORY_MAP_NODE_ID:story_node_01_01_7"
+  },
+  {
+    "id": "tsp_tar_outgame_00208",
+    "target_type": "node",
+    "dimmed_focus_node": "FOCUS_STORY_MAP_NODE_ID:battle_node_01_01_4"
+  },
+  {
+    "id": "tsp_tar_outgame_00209",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_town_main|bottom|n_lobby|n_menu_btn|btn_town_shop|btn_town_contents"
+  },
+  {
+    "id": "tsp_tar_outgame_00210",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_town_shop|right|scrollview|CHILD_0|CHILD_2|wnd/list_shop_grid4|n_shop_item|btn_buy_touch"
+  },
+  {
+    "id": "tsp_tar_outgame_00211",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_town_main|bottom|n_lobby|n_menu_btn|btn_town_shop"
+  },
+  {
+    "id": "tsp_tar_outgame_00212",
+    "target_type": "node",
+    "dimmed_focus_node": "SCREEN_CENTER"
+  },
+  {
+    "id": "tsp_tar_outgame_00213",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_town_main|bottom|n_lobby|n_menu_btn|btn_town_research|btn_town_contents"
+  },
+  {
+    "id": "tsp_tar_outgame_00214",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_town_research|left|scrollview|renderer_1|n_node_4|wnd/town_research_node|n_research_node|btn_select"
+  },
+  {
+    "id": "tsp_tar_outgame_00215",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_town_research|right|n_info|btn_skill_on"
+  },
+  {
+    "id": "tsp_tar_outgame_00216",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_town_research|wnd/top_menu|n_dark_mode|right|touch_btn_home|btn_home"
+  },
+  {
+    "id": "tsp_tar_outgame_00217",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_team_manage_savedata|center|n_slot_buttons|com_btn_touch01"
+  },
+  {
+    "id": "tsp_tar_outgame_00218",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_character_info|CHILD_1|n_combatant_tab|attach_character_info_tab|n_tab|tab_03|tab_h_character_info|n_tab|btn_tab"
+  },
+  {
+    "id": "tsp_tar_outgame_00219",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_popup_gacha_combatant_select|n_popup|popup_size"
+  },
+  {
+    "id": "tsp_tar_outgame_00220",
+    "target_type": "node",
+    "dimmed_focus_node": "GACHA_LIST:gacha_card_factor"
+  },
+  {
+    "id": "tsp_tar_outgame_00221",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/overlay_popup_gacha_combatant_select|n_popup|popup_size|n_confirm|btn_cancel"
+  },
+  {
+    "id": "tsp_tar_outgame_00222",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_gacha|left|n_unit_gacha_banner|wnd/unit_gacha_banner|n_banner_info|right|btn_char_change"
+  },
+  {
+    "id": "tsp_tar_outgame_00223",
+    "target_type": "node",
+    "dimmed_focus_node": "SCREEN_CENTER"
+  },
+  {
+    "id": "tsp_tar_outgame_00224",
+    "target_type": "node",
+    "dimmed_focus_node": "SCREEN_CENTER"
+  },
+  {
+    "id": "tsp_tar_outgame_00225",
+    "target_type": "node",
+    "dimmed_focus_node": "SCREEN_CENTER"
+  },
+  {
+    "id": "tsp_tar_outgame_00226",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_zero_system_chaos|wnd/top_menu|n_dark_mode|right|touch_btn_quick_menu|btn_quick_menu"
+  },
+  {
+    "id": "tsp_tar_outgame_00227",
+    "target_type": "node",
+    "dimmed_focus_node": "SCREEN_CENTER"
+  },
+  {
+    "id": "tsp_tar_outgame_00228",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_character_info|body|attach_character_info_enhance|wnd/attach_character_info_enhance|body|right|n_ascend|n_bottom|btn_confirm"
+  },
+  {
+    "id": "tsp_tar_outgame_00229",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_town_main|bottom|n_lobby|n_menu_btn|btn_town_mentalclinic|btn_town_contents"
+  },
+  {
+    "id": "tsp_tar_outgame_00230",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_town_medical_center|n_btn_content_mentalclinic|btn_mentalclinic"
+  },
+  {
+    "id": "tsp_tar_outgame_00231",
+    "target_type": "node",
+    "dimmed_focus_node": "SCREEN_CENTER"
+  },
+  {
+    "id": "tsp_tar_outgame_00251",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_town_shop|right|scrollview|CHILD_0"
+  },
+  {
+    "id": "tsp_tar_outgame_00252",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_team_manage_savedata|center|n_slot_buttons|btn_search_touch01"
+  },
+  {
+    "id": "tsp_tar_outgame_00253",
+    "target_type": "node",
+    "dimmed_focus_node": "wnd/page_team_manage_savedata|center|n_slot_buttons|btn_supporter_info_touch01"
+  }
+]

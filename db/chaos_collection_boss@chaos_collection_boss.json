@@ -1,0 +1,98 @@
+[
+  {
+    "id": "chaos_01_boss_01",
+    "link_monster_id": "1006007_01",
+    "link_model_define_id": "1006007",
+    "hidden_monster": "NO",
+    "point": "350",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_01_boss_02",
+    "link_monster_id": "1002017_01",
+    "link_model_define_id": "1002017",
+    "hidden_monster": "NO",
+    "point": "350",
+    "max_count": "3"
+  },
+  {
+    "id": "chaos_02_boss_01",
+    "link_monster_id": "1001021_01",
+    "link_model_define_id": "1001021",
+    "hidden_monster": "NO",
+    "point": "350",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_02_boss_02",
+    "link_monster_id": "1001013_01",
+    "link_model_define_id": "1001013",
+    "hidden_monster": "NO",
+    "point": "350",
+    "max_count": "3"
+  },
+  {
+    "id": "chaos_03_boss_01",
+    "link_monster_id": "1004008_01",
+    "link_model_define_id": "1004008",
+    "hidden_monster": "NO",
+    "point": "350",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_03_boss_02",
+    "link_monster_id": "1004009_01",
+    "link_model_define_id": "1004009",
+    "hidden_monster": "NO",
+    "point": "350",
+    "max_count": "3"
+  },
+  {
+    "id": "chaos_04_boss_01",
+    "link_monster_id": "1005006_01",
+    "link_model_define_id": "1005006",
+    "hidden_monster": "NO",
+    "point": "350",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_04_boss_02",
+    "link_monster_id": "1005007_01",
+    "link_model_define_id": "1005007",
+    "hidden_monster": "NO",
+    "point": "350",
+    "max_count": "3"
+  },
+  {
+    "id": "chaos_05_boss_01",
+    "link_monster_id": "1003008_01",
+    "link_model_define_id": "1003008",
+    "hidden_monster": "NO",
+    "point": "350",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_05_boss_02",
+    "link_monster_id": "1003017_01",
+    "link_model_define_id": "1003017",
+    "hidden_monster": "NO",
+    "point": "350",
+    "max_count": "3"
+  },
+  {
+    "id": "chaos_06_boss_01",
+    "link_monster_id": "1004008_01",
+    "link_model_define_id": "1004008",
+    "hidden_monster": "NO",
+    "point": "350",
+    "max_count": "2"
+  },
+  {
+    "id": "chaos_06_boss_02",
+    "link_monster_id": "1004009_01",
+    "link_model_define_id": "1004009",
+    "hidden_monster": "NO",
+    "point": "350",
+    "max_count": "3"
+  }
+]

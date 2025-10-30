@@ -1,0 +1,3224 @@
+[
+  {
+    "id": "dml_battle_1",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_BG_CHANGE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "battle_bg",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_2",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_BG_CHANGE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_3",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_BG_RESET",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_4",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_BG_RESET",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_5",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_CHANGE_ALL",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_6",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_CHANGE_ALL",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_7",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_CHANGE_RANDOM",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_8",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_CHANGE_RANDOM",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_9",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_CS",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "cs",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_10",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_CS",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_11",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_CS_VALUE_CHANGE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_12",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_CS_VALUE_CHANGE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_13",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_DAMAGED",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_14",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_DAMAGED",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_15",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_EARN_TACTIC_GAUGE_SUBTRACT_0_PASSIVE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_16",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_EARN_TACTIC_GAUGE_SUBTRACT_0_PASSIVE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_17",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_EQUIPMENT_REWARD_BAN",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_18",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_EQUIPMENT_REWARD_BAN",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_19",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_OBJECT_ADD",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_20",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_OBJECT_ADD",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_21",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_START_CS_REMOVE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_22",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_START_CS_REMOVE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_23",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_START_OPT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_24",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BATTLE_START_OPT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_25",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BLACKDOG_CHASE_START",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "stage_parameter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_26",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BLACKDOG_CHASE_START",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_27",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BLACKDOG_CONTACT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_28",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BLACKDOG_CONTACT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_29",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BOSS_BATTLE_CHANGE_2_AREA",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_30",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BOSS_BATTLE_CHANGE_2_AREA",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_31",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BOSS_BATTLE_CHANGE_3_AREA",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_32",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BOSS_BATTLE_CHANGE_3_AREA",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_33",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BOSS_BATTLE_CHANGE_THIS_AREA",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_34",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BOSS_BATTLE_CHANGE_THIS_AREA",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_35",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BOSS_CHANGE_NOTICE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "nb_eff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_36",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_BOSS_CHANGE_NOTICE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_37",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_ADD_TALENT_INNATE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_38",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_ADD_TALENT_INNATE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_39",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_CHANGE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_40",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_CHANGE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_41",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_COPY",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_42",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_COPY",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_43",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_COST_CHANGE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_44",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_COST_CHANGE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_45",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_COST_SET",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_46",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_COST_SET",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_47",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_COST_SUBTRACT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_48",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_COST_SUBTRACT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_51",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_R_SPARK_OPT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "r_spark",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_52",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_R_SPARK_OPT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_53",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_GET",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_54",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_GET",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_55",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_GET_OPT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_56",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_GET_OPT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_57",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_R_SPARK",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_58",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_R_SPARK",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_59",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_REMOVE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_60",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_REMOVE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_61",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_SAVE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_62",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_SAVE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_63",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_TRANSFORM",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "card_transform",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_64",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_TRANSFORM",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_65",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARE_TURN_COUNT_ADD",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_66",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARE_TURN_COUNT_ADD",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_67",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CHAOS_GET",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_68",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CHAOS_GET",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_69",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_COMBATANT_SPARK",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_70",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_COMBATANT_SPARK",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_71",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CRASH_HP_DEATH",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_72",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CRASH_HP_DEATH",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_73",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CREDIT_GET",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_74",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CREDIT_GET",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_75",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CREDIT_PCT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_76",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CREDIT_PCT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_77",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_DIALLOS_RUNE_GET",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_78",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_DIALLOS_RUNE_GET",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_79",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_DICE_ADD_RELIC_USE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "faction",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_80",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_DICE_ADD_RELIC_USE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_83",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_DIMENSION_RIFT_EXIT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_84",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_DIMENSION_RIFT_EXIT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_85",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_EARN_BATTLE_INGAME_CURRENCY_VALUE_CHANGE_PCT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_86",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_EARN_BATTLE_INGAME_CURRENCY_VALUE_CHANGE_PCT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_87",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_EARN_STRESS_VALUE_CHANGE_PCT_SAFETY",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_88",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_EARN_STRESS_VALUE_CHANGE_PCT_SAFETY",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_91",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_ELITE_BATTLE_CHANGE_ALL",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_92",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_ELITE_BATTLE_CHANGE_ALL",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_93",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_ELITE_BATTLE_CHANGE_RANDOM",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_94",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_ELITE_BATTLE_CHANGE_RANDOM",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_95",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_ENCOUNTER_CHANGE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_96",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_ENCOUNTER_CHANGE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_97",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_ENCOUNTER_SHOP",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_98",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_ENCOUNTER_SHOP",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_99",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_ENCOUNTER_STRESS_APPLY",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_100",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_ENCOUNTER_STRESS_APPLY",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_101",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_ENCOUNTER_TO_BATTLE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_102",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_ENCOUNTER_TO_BATTLE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_103",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_EQUIPMENT_GET",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_104",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_EQUIPMENT_GET",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "relic_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_105",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_EQUIPMENT_GET_OPT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_106",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_EQUIPMENT_GET_OPT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_107",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_EQUIPMENT_UPGRADE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_108",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_EQUIPMENT_UPGRADE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_109",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HEAL_VALUE_CHANGE_PCT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_110",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HEAL_VALUE_CHANGE_PCT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_111",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HEAL_VALUE_CHANGE_PCT_SAFETY",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_112",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HEAL_VALUE_CHANGE_PCT_SAFETY",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_113",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HP_DAMAGE_FIXED",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_114",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HP_DAMAGE_FIXED",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_115",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HP_DAMAGE_MON_STAT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_116",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HP_DAMAGE_MON_STAT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_117",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HP_DAMAGE_PCT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_118",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HP_DAMAGE_PCT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_119",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HP_HEAL_FIXED",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_120",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HP_HEAL_FIXED",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_121",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HP_HEAL_PCT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_122",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HP_HEAL_PCT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_123",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HP_HEAL_PCT_SAFETY",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_124",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HP_HEAL_PCT_SAFETY",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_125",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HP_MAX_UP_FIXED",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_126",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HP_MAX_UP_FIXED",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_127",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HP_MAX_UP_PCT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_128",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_HP_MAX_UP_PCT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_129",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_INC_POTION_SLOT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_130",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_INC_POTION_SLOT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_131",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MAP_SIGHT_ADD",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_132",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MAP_SIGHT_ADD",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_133",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MAP_SIGHT_MAINTAIN_SPOT_TYPE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_134",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MAP_SIGHT_MAINTAIN_SPOT_TYPE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_135",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MAP_SIGHT_MAINTAIN_SPOT_TYPE_PREVIEW",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_136",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MAP_SIGHT_MAINTAIN_SPOT_TYPE_PREVIEW",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_137",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MAP_SIGHT_SPOT_FLOOR",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_138",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MAP_SIGHT_SPOT_FLOOR",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_139",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MAP_SIGHT_SPOT_TYPE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_140",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MAP_SIGHT_SPOT_TYPE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_141",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MAX_HP_INT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_142",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MAX_HP_INT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_143",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MERCHANT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "merchant",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_144",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MERCHANT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_145",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MERCHANT_DISCOUNT_SLOT_COUNT_ADD",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_146",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MERCHANT_DISCOUNT_SLOT_COUNT_ADD",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_147",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MERCHANT_PRODUCT_COST_CHANGE_PCT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_148",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MERCHANT_PRODUCT_COST_CHANGE_PCT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_149",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_PACKAGE_GET",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_150",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_PACKAGE_GET",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_151",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_POTION_CARD_GET",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_152",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_POTION_CARD_GET",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_154",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_QUEST_ITEM_DROP",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_155",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_RANDOM_TACTIC_SKILL_ENHANCE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_156",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_RANDOM_TACTIC_SKILL_ENHANCE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_157",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_REINFORCE_CARD_REWARD_PCT_ADD",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_158",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_REINFORCE_CARD_REWARD_PCT_ADD",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_159",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_REINFORCE_EQUIPMENT_REWARD_PCT_ADD",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "faction",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_160",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_REINFORCE_EQUIPMENT_REWARD_PCT_ADD",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_161",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_RELIC_CHANGE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_162",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_RELIC_CHANGE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_163",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_RELIC_GET",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_164",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_RELIC_GET",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "relic_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_165",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_RELIC_GET_AND_CURRENCY_STACK",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_166",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_RELIC_GET_AND_CURRENCY_STACK",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_167",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_RELIC_GET_OPT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_168",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_RELIC_GET_OPT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_169",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_RELIC_REMOVE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_170",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_RELIC_REMOVE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "relic_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_171",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_RELIC_TRANSFORM",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "relic_transform",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_172",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_RELIC_TRANSFORM",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "relic_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_173",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_REST_SPOT_INC_OPT_HEAL",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_174",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_REST_SPOT_INC_OPT_HEAL",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_175",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_REST_SPOT_MENU_ACTIVE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_176",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_REST_SPOT_MENU_ACTIVE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_177",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_REWARD_EQUIP_RATIO_ADD",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_178",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_REWARD_EQUIP_RATIO_ADD",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_179",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_REWARD_EQUIPMENT_ADD",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_180",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_REWARD_EQUIPMENT_ADD",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_181",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_REWARD_RELIC_NO_SKIP",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_182",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_REWARD_RELIC_NO_SKIP",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_183",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_REWING_CURRENCY_DEFAULT_ADD",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_184",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_REWING_CURRENCY_DEFAULT_ADD",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_185",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_SAFETY_SPOT_ABLITY_DISABLE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_186",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_SAFETY_SPOT_ABLITY_DISABLE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_187",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_SPARK_REVISE_PCT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_188",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_SPARK_REVISE_PCT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_189",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_SPOT_CHANGE_TO_BATTLE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "battle",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_190",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_SPOT_CHANGE_TO_BATTLE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_191",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STAGE_PARAMETER_ADD",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "stage_parameter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_192",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STAGE_PARAMETER_ADD",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_193",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STAGE_PARAMETER_DISABLE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "stage_parameter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_194",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STAGE_PARAMETER_DISABLE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_195",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STAGE_PARAMETER_RESET",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "stage_parameter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_196",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STAGE_PARAMETER_RESET",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_197",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STAGE_PARAMETER_SET",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "stage_parameter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_198",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STAGE_PARAMETER_SET",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_199",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STAGECS_ADD",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "stagecs",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_200",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STAGECS_ADD",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_201",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STAGECS_REMOVE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "stagecs",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_202",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STAGECS_REMOVE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_203",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STRESS_CHECK_POINT_MULTI",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_204",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STRESS_CHECK_POINT_MULTI",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_205",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STRESS_VALUE_ADD",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_206",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STRESS_VALUE_ADD",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_207",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STRESS_VALUE_ADD_SAFETY",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_208",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STRESS_VALUE_ADD_SAFETY",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_209",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_TACTIC_GAUGE_ADD",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_210",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_TACTIC_GAUGE_ADD",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_211",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_TALENT_LAMP_COUNT_SUBTRACT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_212",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_TALENT_LAMP_COUNT_SUBTRACT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_213",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_TREASUREBOX_RATIO_MULTIPLY_PCT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_214",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_TREASUREBOX_RATIO_MULTIPLY_PCT",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_215",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_UNIQUE_CARD_REWARD_PCT_MULTIPLY",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "faction",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_216",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_UNIQUE_CARD_REWARD_PCT_MULTIPLY",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_217",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_USE_IMMEDIATELY",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_218",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_USE_IMMEDIATELY",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_219",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_WARFOG_UNAPPLIED_TARGET_SPOT_TYPE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_220",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_WARFOG_UNAPPLIED_TARGET_SPOT_TYPE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_221",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_TARGET_TACTIC_SKILL_ENHANCE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "char_base",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_222",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_TARGET_TACTIC_SKILL_ENHANCE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_223",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_GAIN_INGAME_CURRENCY",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "currency_define",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_224",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STAT_UP_OWNER",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "stat_up_eff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_225",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STAT_UP_TEAM",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "stat_up_eff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_226",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_STAT_UP_PARTNER",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "stat_up_eff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_227",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MAP_EDIT_SPOT_REMOVE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "map_fixed_edit",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_228",
+    "scheme": "battle",
+    "enum_column": "slot0_type",
+    "enum": "BATTLE_SLOT_TYPE_ID",
+    "multiple_column": "slot0_monster_multiple_link",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_229",
+    "scheme": "battle",
+    "enum_column": "slot1_type",
+    "enum": "BATTLE_SLOT_TYPE_ID",
+    "multiple_column": "slot1_monster_multiple_link",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_230",
+    "scheme": "battle",
+    "enum_column": "slot2_type",
+    "enum": "BATTLE_SLOT_TYPE_ID",
+    "multiple_column": "slot2_monster_multiple_link",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_231",
+    "scheme": "battle",
+    "enum_column": "slot3_type",
+    "enum": "BATTLE_SLOT_TYPE_ID",
+    "multiple_column": "slot3_monster_multiple_link",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_232",
+    "scheme": "battle",
+    "enum_column": "slot4_type",
+    "enum": "BATTLE_SLOT_TYPE_ID",
+    "multiple_column": "slot4_monster_multiple_link",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_233",
+    "scheme": "battle",
+    "enum_column": "slot0_type",
+    "enum": "BATTLE_SLOT_TYPE_GROUP",
+    "multiple_column": "slot0_monster_multiple_link",
+    "multiple_target_scheme": "battle_monster_list",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_234",
+    "scheme": "battle",
+    "enum_column": "slot1_type",
+    "enum": "BATTLE_SLOT_TYPE_GROUP",
+    "multiple_column": "slot1_monster_multiple_link",
+    "multiple_target_scheme": "battle_monster_list",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_235",
+    "scheme": "battle",
+    "enum_column": "slot2_type",
+    "enum": "BATTLE_SLOT_TYPE_GROUP",
+    "multiple_column": "slot2_monster_multiple_link",
+    "multiple_target_scheme": "battle_monster_list",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_236",
+    "scheme": "battle",
+    "enum_column": "slot3_type",
+    "enum": "BATTLE_SLOT_TYPE_GROUP",
+    "multiple_column": "slot3_monster_multiple_link",
+    "multiple_target_scheme": "battle_monster_list",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_237",
+    "scheme": "battle",
+    "enum_column": "slot4_type",
+    "enum": "BATTLE_SLOT_TYPE_GROUP",
+    "multiple_column": "slot4_monster_multiple_link",
+    "multiple_target_scheme": "battle_monster_list",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_238",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_1",
+    "enum": "BATTLE_FIN_TYPE_NONE",
+    "multiple_column": "check_option_multiple_link_1",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_239",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_2",
+    "enum": "BATTLE_FIN_TYPE_NONE",
+    "multiple_column": "check_option_multiple_link_2",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_240",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_3",
+    "enum": "BATTLE_FIN_TYPE_NONE",
+    "multiple_column": "check_option_multiple_link_3",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_241",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_4",
+    "enum": "BATTLE_FIN_TYPE_NONE",
+    "multiple_column": "check_option_multiple_link_4",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_242",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_1",
+    "enum": "BATTLE_FIN_TYPE_USE_CARD",
+    "multiple_column": "check_option_multiple_link_1",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_243",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_2",
+    "enum": "BATTLE_FIN_TYPE_USE_CARD",
+    "multiple_column": "check_option_multiple_link_2",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_244",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_3",
+    "enum": "BATTLE_FIN_TYPE_USE_CARD",
+    "multiple_column": "check_option_multiple_link_3",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_245",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_4",
+    "enum": "BATTLE_FIN_TYPE_USE_CARD",
+    "multiple_column": "check_option_multiple_link_4",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_246",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_1",
+    "enum": "BATTLE_FIN_TYPE_TURN_GE",
+    "multiple_column": "check_option_multiple_link_1",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_247",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_2",
+    "enum": "BATTLE_FIN_TYPE_TURN_GE",
+    "multiple_column": "check_option_multiple_link_2",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_248",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_3",
+    "enum": "BATTLE_FIN_TYPE_TURN_GE",
+    "multiple_column": "check_option_multiple_link_3",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_249",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_4",
+    "enum": "BATTLE_FIN_TYPE_TURN_GE",
+    "multiple_column": "check_option_multiple_link_4",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_250",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_1",
+    "enum": "BATTLE_FIN_TYPE_TURN_LT",
+    "multiple_column": "check_option_multiple_link_1",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_251",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_2",
+    "enum": "BATTLE_FIN_TYPE_TURN_LT",
+    "multiple_column": "check_option_multiple_link_2",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_252",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_3",
+    "enum": "BATTLE_FIN_TYPE_TURN_LT",
+    "multiple_column": "check_option_multiple_link_3",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_253",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_4",
+    "enum": "BATTLE_FIN_TYPE_TURN_LT",
+    "multiple_column": "check_option_multiple_link_4",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_254",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_1",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_ALL",
+    "multiple_column": "check_option_multiple_link_1",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_255",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_2",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_ALL",
+    "multiple_column": "check_option_multiple_link_2",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_256",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_3",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_ALL",
+    "multiple_column": "check_option_multiple_link_3",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_257",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_4",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_ALL",
+    "multiple_column": "check_option_multiple_link_4",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_258",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_1",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_ALL_TARGET",
+    "multiple_column": "check_option_multiple_link_1",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_259",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_2",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_ALL_TARGET",
+    "multiple_column": "check_option_multiple_link_2",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_260",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_3",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_ALL_TARGET",
+    "multiple_column": "check_option_multiple_link_3",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_261",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_4",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_ALL_TARGET",
+    "multiple_column": "check_option_multiple_link_4",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_262",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_1",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_EXCEPT",
+    "multiple_column": "check_option_multiple_link_1",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_263",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_2",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_EXCEPT",
+    "multiple_column": "check_option_multiple_link_2",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_264",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_3",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_EXCEPT",
+    "multiple_column": "check_option_multiple_link_3",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_265",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_4",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_EXCEPT",
+    "multiple_column": "check_option_multiple_link_4",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_266",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_1",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_ONE_TARGET",
+    "multiple_column": "check_option_multiple_link_1",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_267",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_2",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_ONE_TARGET",
+    "multiple_column": "check_option_multiple_link_2",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_268",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_3",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_ONE_TARGET",
+    "multiple_column": "check_option_multiple_link_3",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_269",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_4",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_ONE_TARGET",
+    "multiple_column": "check_option_multiple_link_4",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_270",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_1",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_ONLY_TARGET",
+    "multiple_column": "check_option_multiple_link_1",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_271",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_2",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_ONLY_TARGET",
+    "multiple_column": "check_option_multiple_link_2",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_272",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_3",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_ONLY_TARGET",
+    "multiple_column": "check_option_multiple_link_3",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_273",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_4",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_DEFEAT_ONLY_TARGET",
+    "multiple_column": "check_option_multiple_link_4",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_274",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_1",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_PHASE_CHANGE",
+    "multiple_column": "check_option_multiple_link_1",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_275",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_2",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_PHASE_CHANGE",
+    "multiple_column": "check_option_multiple_link_2",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_276",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_3",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_PHASE_CHANGE",
+    "multiple_column": "check_option_multiple_link_3",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_277",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_4",
+    "enum": "BATTLE_FIN_TYPE_ENEMY_PHASE_CHANGE",
+    "multiple_column": "check_option_multiple_link_4",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_278",
+    "scheme": "battle_custom_finish",
+    "enum_column": "result_type",
+    "enum": "BATTLE_RESULT_TYPE_EVENT",
+    "multiple_column": "result_option_multiple_link",
+    "multiple_target_scheme": "encounter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_279",
+    "scheme": "battle_custom_finish",
+    "enum_column": "result_type",
+    "enum": "BATTLE_RESULT_TYPE_REWARD",
+    "multiple_column": "result_option_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_280",
+    "scheme": "battle_system_effect",
+    "enum_column": "object_type",
+    "enum": "OBJECT_TYPE_NONE",
+    "multiple_column": "object_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_281",
+    "scheme": "battle_system_effect",
+    "enum_column": "object_type",
+    "enum": "OBJECT_TYPE_CS",
+    "multiple_column": "object_multiple_link",
+    "multiple_target_scheme": "cs",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_282",
+    "scheme": "skill_eff",
+    "enum_column": "target_card_set",
+    "enum": "CARD_SET_DESIGNED",
+    "multiple_column": "target_card_set_opt_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_283",
+    "scheme": "skill_eff",
+    "enum_column": "target_card_set",
+    "enum": "CARD_SET_REWARD_ID",
+    "multiple_column": "target_card_set_opt_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_284",
+    "scheme": "skill_eff",
+    "enum_column": "target_card_set",
+    "enum": "CARD_SET_CHAR_EXCEPT_DESIGNED",
+    "multiple_column": "target_card_set_opt_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_285",
+    "scheme": "skill_eff",
+    "enum_column": "target_card_set",
+    "enum": "CARD_SET_ALL",
+    "multiple_column": "target_card_set_opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_286",
+    "scheme": "skill_eff",
+    "enum_column": "target_card_set",
+    "enum": "CARD_SET_ALL_SKILL_EFF_ID",
+    "multiple_column": "target_card_set_opt_multiple_link",
+    "multiple_target_scheme": "skill_eff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_287",
+    "scheme": "skill_eff",
+    "enum_column": "target_card_set",
+    "enum": "CARD_SET_DESIGNED_R_SPARK",
+    "multiple_column": "target_card_set_opt_multiple_link",
+    "multiple_target_scheme": "card_r_spark",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_288",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_MAP_EDIT_SPOT_ADD",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "map_fixed_edit",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_289",
+    "scheme": "keyword_list",
+    "enum_column": "keyword_effect_type",
+    "enum": "CS",
+    "multiple_column": "keyword_opt_multiple_link",
+    "multiple_target_scheme": "cs",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_290",
+    "scheme": "keyword_list",
+    "enum_column": "keyword_effect_type",
+    "enum": "STAT",
+    "multiple_column": "keyword_opt_multiple_link",
+    "multiple_target_scheme": "stat_list",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_291",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_COMBATANT_ADD_TEAM_FADEOUT",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "combatant_custom",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_292",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_COMBATANT_ADD_TEAM",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "combatant_custom",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_293",
+    "scheme": "init_unique_ui",
+    "enum_column": "init_type",
+    "enum": "LIMIT",
+    "multiple_column": "opt_1",
+    "multiple_target_scheme": "combatant_limit_break",
+    "multiple_target_column": "break_level"
+  },
+  {
+    "id": "dml_battle_294",
+    "scheme": "init_unique_ui",
+    "enum_column": "init_type",
+    "enum": "LIMIT",
+    "multiple_column": "opt_2",
+    "multiple_target_scheme": "combatant_limit_break",
+    "multiple_target_column": "break_level"
+  },
+  {
+    "id": "dml_battle_295",
+    "scheme": "init_unique_ui",
+    "enum_column": "init_type",
+    "enum": "LIMIT",
+    "multiple_column": "opt_3",
+    "multiple_target_scheme": "combatant_limit_break",
+    "multiple_target_column": "break_level"
+  },
+  {
+    "id": "dml_battle_296",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_1",
+    "enum": "BATTLE_FIN_DEFEAT",
+    "multiple_column": "check_option_multiple_link_1",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_297",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_2",
+    "enum": "BATTLE_FIN_DEFEAT",
+    "multiple_column": "check_option_multiple_link_2",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_298",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_3",
+    "enum": "BATTLE_FIN_DEFEAT",
+    "multiple_column": "check_option_multiple_link_3",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_299",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_4",
+    "enum": "BATTLE_FIN_DEFEAT",
+    "multiple_column": "check_option_multiple_link_4",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_300",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_1",
+    "enum": "BATTLE_FIN_LINKCRUSH",
+    "multiple_column": "check_option_multiple_link_1",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_301",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_2",
+    "enum": "BATTLE_FIN_LINKCRUSH",
+    "multiple_column": "check_option_multiple_link_2",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_302",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_3",
+    "enum": "BATTLE_FIN_LINKCRUSH",
+    "multiple_column": "check_option_multiple_link_3",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_303",
+    "scheme": "battle_custom_finish",
+    "enum_column": "check_type_4",
+    "enum": "BATTLE_FIN_LINKCRUSH",
+    "multiple_column": "check_option_multiple_link_4",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_304",
+    "scheme": "battle_custom_finish",
+    "enum_column": "result_type",
+    "enum": "BATTLE_RESULT_TYPE_RETRY_BATTLE_WITH_BCF",
+    "multiple_column": "result_option_multiple_link",
+    "multiple_target_scheme": "battle_custom_finish",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_305",
+    "scheme": "battle_custom_finish",
+    "enum_column": "result_type",
+    "enum": "BATTLE_RESULT_TYPE_RETRY_TURN_WITH_CS",
+    "multiple_column": "result_option_multiple_link",
+    "multiple_target_scheme": "cs",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_306",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_GET_OPT_GOD",
+    "multiple_column": "opt_array_multiple_link",
+    "multiple_target_scheme": "card_r_spark",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_307",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_GET_OPT_GOD",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "r_spark_god_type_define",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_308",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_CARD_GET_OPT_DEFAULT",
+    "multiple_column": "opt_array_multiple_link",
+    "multiple_target_scheme": "card_r_spark",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_309",
+    "scheme": "nb_cond",
+    "enum_column": "condition",
+    "enum": "CONDITION_HAVE_RELIC",
+    "multiple_column": "stack_opt_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_310",
+    "scheme": "nb_cond",
+    "enum_column": "condition",
+    "enum": "CONDITION_INGAME_CURRENCY_CHECK",
+    "multiple_column": "stack_opt_multiple_link",
+    "multiple_target_scheme": "currency_define",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_311",
+    "scheme": "nb_cond",
+    "enum_column": "condition",
+    "enum": "CONDITION_CURRENT_SPOT_TYPE",
+    "multiple_column": "stack_opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_312",
+    "scheme": "nb_cond",
+    "enum_column": "condition",
+    "enum": "CONDITION_HAVE_CARD",
+    "multiple_column": "stack_opt_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_313",
+    "scheme": "nb_cond",
+    "enum_column": "condition",
+    "enum": "CONDITION_HAVE_TECH",
+    "multiple_column": "stack_opt_multiple_link",
+    "multiple_target_scheme": "dice_technique",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_314",
+    "scheme": "nb_cond",
+    "enum_column": "condition",
+    "enum": "CONDITION_HAVE_CARD_FILTER",
+    "multiple_column": "stack_opt_multiple_link",
+    "multiple_target_scheme": "card_filter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_315",
+    "scheme": "nb_cond",
+    "enum_column": "condition",
+    "enum": "CONDITION_NODE_CHECK",
+    "multiple_column": "stack_opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_316",
+    "scheme": "nb_cond",
+    "enum_column": "condition",
+    "enum": "CONDITION_STAGE_PARAM_CHECK",
+    "multiple_column": "stack_opt_multiple_link",
+    "multiple_target_scheme": "stage_parameter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_317",
+    "scheme": "nb_cond",
+    "enum_column": "condition",
+    "enum": "CONDITION_NONE",
+    "multiple_column": "stack_opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_318",
+    "scheme": "nb_cond",
+    "enum_column": "condition",
+    "enum": "CONDITION_BEFORE_SPOT_TYPE_COMPARE",
+    "multiple_column": "stack_opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_319",
+    "scheme": "cond_card",
+    "enum_column": "condition_card",
+    "enum": "CONDITION_CARD_THROW",
+    "multiple_column": "condition_card_check_opt_multiple_link",
+    "multiple_target_scheme": "cs",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_320",
+    "scheme": "cond_unit",
+    "enum_column": "condition_unit",
+    "enum": "CONDITION_SPOT_FACTION_TYPE",
+    "multiple_column": "condition_unit_opt_multiple_link",
+    "multiple_target_scheme": "faction",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_321",
+    "scheme": "cond_unit",
+    "enum_column": "condition_unit",
+    "enum": "CONDITION_STAGE_PARAM",
+    "multiple_column": "condition_unit_opt_multiple_link",
+    "multiple_target_scheme": "stage_parameter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_322",
+    "scheme": "cond_unit",
+    "enum_column": "condition_unit",
+    "enum": "CONDITION_STAGE_PARAM_SET",
+    "multiple_column": "condition_unit_opt_multiple_link",
+    "multiple_target_scheme": "stage_parameter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_323",
+    "scheme": "cond_unit",
+    "enum_column": "condition_unit",
+    "enum": "CONDITION_CHAR_COLLAPSE",
+    "multiple_column": "condition_unit_opt_multiple_link",
+    "multiple_target_scheme": "char_base",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_324",
+    "scheme": "skill_eff",
+    "enum_column": "eff_value_type_1",
+    "enum": "VALUE_TARGET_CS_COUNT_MULTIPLY_GT0",
+    "multiple_column": "value_opt_1_multiple_link",
+    "multiple_target_scheme": "cs",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_325",
+    "scheme": "skill_eff",
+    "enum_column": "eff_value_type_1",
+    "enum": "VALUE_CASTER_CS_COUNT_MULTIPLY_GT0",
+    "multiple_column": "value_opt_1_multiple_link",
+    "multiple_target_scheme": "cs",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_326",
+    "scheme": "skill_eff",
+    "enum_column": "eff_value_type_1",
+    "enum": "VALUE_CASTER_CS_COUNT_ADD_GT0",
+    "multiple_column": "value_opt_1_multiple_link",
+    "multiple_target_scheme": "cs",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_327",
+    "scheme": "skill_eff",
+    "enum_column": "eff_value_type_1",
+    "enum": "VALUE_TARGET_TRIGGERED_CS_COUNT_ADD_GT0",
+    "multiple_column": "value_opt_1_multiple_link",
+    "multiple_target_scheme": "cs",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_328",
+    "scheme": "skill_eff",
+    "enum_column": "target_unit_type",
+    "enum": "TARGET_UNIT_CHAR_ID",
+    "multiple_column": "target_unit_type_opt_multiple_link",
+    "multiple_target_scheme": "char_base",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_329",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_CARD_DEBUFF_ADD",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "card_debuff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_330",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_RELIC_REMOVE",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "relic",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_331",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_STAGE_PARAM_CHANGE",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "stage_parameter",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_332",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_CARD_RAN_SELECT_USE",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_333",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_CARD_OPTION_SELECT",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_334",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_VALUE_CHANGE",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "skill_eff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_335",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_CHANGE_EGO",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "ego_type",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_336",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_CARD_GET_REPLACED",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_337",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_CARD_OVERWRITE",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_338",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_MONSTER_CREATE",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "monster_create",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_339",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_MONSTER_CHANGE",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_340",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_CARD_DEBUFF_ADD_SHOW_SKIP",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "card_debuff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_341",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_HAND_UNUSABLE_EXCEPT_1",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "card_debuff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_342",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_CURRENCY_ADD",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "currency_define",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_343",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_ADD_CUSTOM_FINISH",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "battle_custom_finish",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_344",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_PROP_CREATE",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "prop_base",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_345",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_BATTLE_EVENT",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "battle_event",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_346",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_CARD_DEBUFF_REMOVE",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "card_debuff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_347",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_MONSTER_CHANGE_DEATH_EFFECT",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "monster",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_348",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_BATTLE_TOAST",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "custom_toast",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_349",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_TUTORIAL",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "tutorial_scene_pool",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_350",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_EGO_ATTACK_TAKE_ALWAYS",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "ego_type",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_351",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_TUTORIAL_SHUFFLE",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "tutorial_scene_pool",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_352",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_TUTORIAL_30039_NPC",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_353",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_TUTORIAL_ENOUGH_ENERGY_TURN_OVER",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "tutorial_scene_pool",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_354",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_COMBATANT_ADD_TEAM",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "char_base",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_355",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_TUTORIAL_TURN_OVER_BAN",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "tutorial_scene_pool",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_356",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_CHANGE_TARGET_UNIT_TYPE",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "skill_eff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_357",
+    "scheme": "nb_cond",
+    "enum_column": "condition",
+    "enum": "CONDITION_NB_EFF_CONTINUE",
+    "multiple_column": "stack_opt_multiple_link",
+    "multiple_target_scheme": "nb_eff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_358",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_NONE",
+    "multiple_column": "opt_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_359",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_NONE",
+    "multiple_column": "filter_multiple_link",
+    "multiple_target_scheme": "none",
+    "multiple_target_column": "none"
+  },
+  {
+    "id": "dml_battle_360",
+    "scheme": "nb_cond",
+    "enum_column": "condition",
+    "enum": "CONDITION_ZERO_SKILL_CHECK",
+    "multiple_column": "stack_opt_multiple_link",
+    "multiple_target_scheme": "zero_orb_skill",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_361",
+    "scheme": "auto_card_use_priority_define",
+    "enum_column": "index_type",
+    "enum": "CARD",
+    "multiple_column": "id_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_362",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_STORY_PLAY",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "story",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_363",
+    "scheme": "skill_eff",
+    "enum_column": "eff",
+    "enum": "SKILL_EFF_SKIP_TERM_CHECK",
+    "multiple_column": "eff_opt_multiple_link",
+    "multiple_target_scheme": "skill_eff",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_364",
+    "scheme": "nb_eff",
+    "enum_column": "nb_eff",
+    "enum": "EFF_ATTACH_KEYWORD_MONSTER",
+    "multiple_column": "opt_array_multiple_link",
+    "multiple_target_scheme": "keyword_list",
+    "multiple_target_column": "id"
+  },
+  {
+    "id": "dml_battle_365",
+    "scheme": "skill_eff",
+    "enum_column": "target_card_set",
+    "enum": "CARD_SET_ALL_INCLUDE_DESIGNED",
+    "multiple_column": "target_card_set_opt_multiple_link",
+    "multiple_target_scheme": "card",
+    "multiple_target_column": "id"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "uk_400_s01",
+    "pack_type": "PACK_FACTION",
+    "name": "encounter_pack@name@uk_400_s01",
+    "planet_tag": "none",
+    "link_faction_id": "common"
+  },
+  {
+    "id": "uk_e01_s01",
+    "pack_type": "PACK_FACTION",
+    "name": "encounter_pack@name@uk_e01_s01",
+    "planet_tag": "none",
+    "link_faction_id": "common"
+  }
+]

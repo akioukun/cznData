@@ -1,0 +1,56 @@
+[
+  {
+    "id": "zero_orb_level_01",
+    "no_use": "NO",
+    "chaos_level": "CHAOS_0",
+    "codex_level": "[76,130]",
+    "chaos_level_title": "zero_orb_chaos_level@chaos_level_title@chaos_level_0",
+    "next_chaos_level_desc": "zero_orb_chaos_level@next_chaos_level_desc@zero_orb_level_0",
+    "level_number": "10"
+  },
+  {
+    "id": "zero_orb_level_02",
+    "no_use": "NO",
+    "chaos_level": "CHAOS_1",
+    "codex_level": "[71,75]",
+    "chaos_level_title": "zero_orb_chaos_level@chaos_level_title@chaos_level_1",
+    "next_chaos_level_desc": "zero_orb_chaos_level@next_chaos_level_desc@zero_orb_level_1",
+    "level_number": "9"
+  },
+  {
+    "id": "zero_orb_level_03",
+    "no_use": "NO",
+    "chaos_level": "CHAOS_2",
+    "codex_level": "[66,70]",
+    "chaos_level_title": "zero_orb_chaos_level@chaos_level_title@chaos_level_2",
+    "next_chaos_level_desc": "zero_orb_chaos_level@next_chaos_level_desc@zero_orb_level_2",
+    "level_number": "8"
+  },
+  {
+    "id": "zero_orb_level_04",
+    "no_use": "NO",
+    "chaos_level": "CHAOS_3",
+    "codex_level": "[61,65]",
+    "chaos_level_title": "zero_orb_chaos_level@chaos_level_title@chaos_level_3",
+    "next_chaos_level_desc": "zero_orb_chaos_level@next_chaos_level_desc@zero_orb_level_3",
+    "level_number": "7"
+  },
+  {
+    "id": "zero_orb_level_05",
+    "no_use": "NO",
+    "chaos_level": "CHAOS_4",
+    "codex_level": "[51,60]",
+    "chaos_level_title": "zero_orb_chaos_level@chaos_level_title@chaos_level_4",
+    "next_chaos_level_desc": "zero_orb_chaos_level@next_chaos_level_desc@zero_orb_level_4",
+    "level_number": "6"
+  },
+  {
+    "id": "zero_orb_level_06",
+    "no_use": "NO",
+    "chaos_level": "CHAOS_5",
+    "codex_level": "[40,50]",
+    "chaos_level_title": "zero_orb_chaos_level@chaos_level_title@chaos_level_5",
+    "next_chaos_level_desc": "zero_orb_chaos_level@next_chaos_level_desc@zero_orb_level_5",
+    "level_number": "5"
+  }
+]

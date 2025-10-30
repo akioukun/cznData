@@ -1,0 +1,135 @@
+[
+  {
+    "id": "content_growth",
+    "content_category": "CONTENT_GROWTH",
+    "enable_keyword_monster": "NONE",
+    "stage_save": "NO",
+    "enable_dtmode": "NO"
+  },
+  {
+    "id": "content_promotion_combatant",
+    "content_category": "CONTENT_PROMOTION_COMBATANT",
+    "enable_keyword_monster": "NONE",
+    "stage_save": "NO",
+    "enable_dtmode": "NO"
+  },
+  {
+    "id": "content_promotion_supporter",
+    "content_category": "CONTENT_PROMOTION_SUPPORT",
+    "enable_keyword_monster": "NONE",
+    "stage_save": "NO",
+    "enable_dtmode": "NO"
+  },
+  {
+    "id": "content_ego",
+    "content_category": "CONTENT_EGO",
+    "enable_keyword_monster": "NONE",
+    "stage_save": "NO",
+    "enable_dtmode": "NO"
+  },
+  {
+    "id": "content_piece",
+    "content_category": "CONTENT_PIECE",
+    "enable_keyword_monster": "NONE",
+    "stage_save": "NO",
+    "enable_dtmode": "NO"
+  },
+  {
+    "id": "content_boss",
+    "content_category": "CONTENT_BOSS",
+    "enable_keyword_monster": "NONE",
+    "stage_save": "NO",
+    "enable_dtmode": "NO"
+  },
+  {
+    "id": "content_hyperspace",
+    "content_category": "CONTENT_HYPERSPACE",
+    "enable_keyword_monster": "SPECIAL",
+    "stage_save": "NO",
+    "enable_dtmode": "NO"
+  },
+  {
+    "id": "content_story",
+    "content_category": "CONTENT_STORY",
+    "enable_keyword_monster": "NONE",
+    "stage_save": "NO",
+    "enable_dtmode": "NO"
+  },
+  {
+    "id": "content_story_quest",
+    "content_category": "CONTENT_STORY_QUEST",
+    "enable_keyword_monster": "NONE",
+    "stage_save": "NO",
+    "enable_dtmode": "NO"
+  },
+  {
+    "id": "content_story_simulation",
+    "content_category": "CONTENT_STORY_SIMULATION",
+    "enable_keyword_monster": "NONE",
+    "stage_save": "NO",
+    "enable_dtmode": "NO"
+  },
+  {
+    "id": "content_story_chaos",
+    "content_category": "CONTENT_STORY_CHAOS",
+    "enable_keyword_monster": "NONE",
+    "stage_save": "NO",
+    "enable_dtmode": "YES"
+  },
+  {
+    "id": "content_story_chaos_mission",
+    "content_category": "CONTENT_STORY_CHAOS_MISSION",
+    "enable_keyword_monster": "NONE",
+    "stage_save": "NO",
+    "enable_dtmode": "YES"
+  },
+  {
+    "id": "content_chaos",
+    "content_category": "CONTENT_CHAOS_EMBODY",
+    "enable_keyword_monster": "NONE",
+    "stage_save": "YES",
+    "enable_dtmode": "YES"
+  },
+  {
+    "id": "content_codex",
+    "content_category": "CONTENT_CODEX",
+    "enable_keyword_monster": "NORMAL",
+    "stage_save": "YES",
+    "enable_dtmode": "YES"
+  },
+  {
+    "id": "content_zero_orb_codex",
+    "content_category": "CONTENT_ZERO_ORB_CODEX",
+    "enable_keyword_monster": "NORMAL",
+    "stage_save": "YES",
+    "enable_dtmode": "YES"
+  },
+  {
+    "id": "content_disaster_chaos",
+    "content_category": "CONTENT_DISASTER_CHAOS",
+    "enable_keyword_monster": "NORMAL",
+    "stage_save": "NO",
+    "enable_dtmode": "YES"
+  },
+  {
+    "id": "content_disaster_story",
+    "content_category": "CONTENT_DISASTER_STORY",
+    "enable_keyword_monster": "NONE",
+    "stage_save": "NO",
+    "enable_dtmode": "NO"
+  },
+  {
+    "id": "content_disaster_boss_rank",
+    "content_category": "CONTENT_DISASTER_BOSS_RANK",
+    "enable_keyword_monster": "NONE",
+    "stage_save": "NO",
+    "enable_dtmode": "NO"
+  },
+  {
+    "id": "content_disaster_boss_penalty",
+    "content_category": "CONTENT_DISASTER_BOSS_PENALTY",
+    "enable_keyword_monster": "NONE",
+    "stage_save": "NO",
+    "enable_dtmode": "NO"
+  }
+]

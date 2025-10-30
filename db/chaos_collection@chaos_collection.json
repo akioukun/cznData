@@ -1,0 +1,170 @@
+[
+  {
+    "id": "chaos_01_01",
+    "collection_type": "RELIC",
+    "chaos_multiple_key": "chaos_01_relic",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_01_relic"
+  },
+  {
+    "id": "chaos_01_02",
+    "collection_type": "MONSTER",
+    "chaos_multiple_key": "chaos_01_monster",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_01_monster"
+  },
+  {
+    "id": "chaos_01_03",
+    "collection_type": "BOSS",
+    "chaos_multiple_key": "chaos_01_boss",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_01_boss"
+  },
+  {
+    "id": "chaos_01_04",
+    "collection_type": "ENCOUNTER",
+    "chaos_multiple_key": "chaos_01_encounter",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_01_encounter"
+  },
+  {
+    "id": "chaos_02_01",
+    "collection_type": "RELIC",
+    "chaos_multiple_key": "chaos_02_relic",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_02_relic"
+  },
+  {
+    "id": "chaos_02_02",
+    "collection_type": "MONSTER",
+    "chaos_multiple_key": "chaos_02_monster",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_02_monster"
+  },
+  {
+    "id": "chaos_02_03",
+    "collection_type": "BOSS",
+    "chaos_multiple_key": "chaos_02_boss",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_02_boss"
+  },
+  {
+    "id": "chaos_02_04",
+    "collection_type": "ENCOUNTER",
+    "chaos_multiple_key": "chaos_02_encounter",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_02_encounter"
+  },
+  {
+    "id": "chaos_03_01",
+    "collection_type": "RELIC",
+    "chaos_multiple_key": "chaos_03_relic",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_03_relic"
+  },
+  {
+    "id": "chaos_03_02",
+    "collection_type": "MONSTER",
+    "chaos_multiple_key": "chaos_03_monster",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_03_monster"
+  },
+  {
+    "id": "chaos_03_03",
+    "collection_type": "BOSS",
+    "chaos_multiple_key": "chaos_03_boss",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_03_boss"
+  },
+  {
+    "id": "chaos_03_04",
+    "collection_type": "ENCOUNTER",
+    "chaos_multiple_key": "chaos_03_encounter",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_03_encounter"
+  },
+  {
+    "id": "chaos_04_01",
+    "collection_type": "RELIC",
+    "chaos_multiple_key": "chaos_04_relic",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_04_relic"
+  },
+  {
+    "id": "chaos_04_02",
+    "collection_type": "MONSTER",
+    "chaos_multiple_key": "chaos_04_monster",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_04_monster"
+  },
+  {
+    "id": "chaos_04_03",
+    "collection_type": "BOSS",
+    "chaos_multiple_key": "chaos_04_boss",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_04_boss"
+  },
+  {
+    "id": "chaos_04_04",
+    "collection_type": "ENCOUNTER",
+    "chaos_multiple_key": "chaos_04_encounter",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_04_encounter"
+  },
+  {
+    "id": "chaos_05_01",
+    "collection_type": "RELIC",
+    "chaos_multiple_key": "chaos_05_relic",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_05_relic"
+  },
+  {
+    "id": "chaos_05_02",
+    "collection_type": "MONSTER",
+    "chaos_multiple_key": "chaos_05_monster",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_05_monster"
+  },
+  {
+    "id": "chaos_05_03",
+    "collection_type": "BOSS",
+    "chaos_multiple_key": "chaos_05_boss",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_05_boss"
+  },
+  {
+    "id": "chaos_05_04",
+    "collection_type": "ENCOUNTER",
+    "chaos_multiple_key": "chaos_05_encounter",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_05_encounter"
+  },
+  {
+    "id": "chaos_06_01",
+    "collection_type": "RELIC",
+    "chaos_multiple_key": "chaos_06_relic",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_06_relic"
+  },
+  {
+    "id": "chaos_06_02",
+    "collection_type": "MONSTER",
+    "chaos_multiple_key": "chaos_06_monster",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_06_monster"
+  },
+  {
+    "id": "chaos_06_03",
+    "collection_type": "BOSS",
+    "chaos_multiple_key": "chaos_06_boss",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_06_boss"
+  },
+  {
+    "id": "chaos_06_04",
+    "collection_type": "ENCOUNTER",
+    "chaos_multiple_key": "chaos_06_encounter",
+    "category_img": "none",
+    "link_chaos_collection_reward_key": "chaos_06_encounter"
+  }
+]

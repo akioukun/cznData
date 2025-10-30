@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "contents": "[quest,normal,zero]",
+    "world_level": "1",
+    "drop_stage_base1": "10",
+    "drop_kill_elite_base1": "15",
+    "drop_kill_boss_base1": "15",
+    "drop_stage_base2": "1",
+    "drop_kill_elite_base2": "2",
+    "drop_kill_boss_base2": "3",
+    "drop_subtract_death": "30"
+  },
+  {
+    "id": "2",
+    "contents": "[quest,normal,zero]",
+    "world_level": "2",
+    "drop_stage_base1": "10",
+    "drop_kill_elite_base1": "15",
+    "drop_kill_boss_base1": "15",
+    "drop_stage_base2": "1",
+    "drop_kill_elite_base2": "2",
+    "drop_kill_boss_base2": "3",
+    "drop_subtract_death": "30"
+  },
+  {
+    "id": "3",
+    "contents": "[quest,normal,zero]",
+    "world_level": "3",
+    "drop_stage_base1": "10",
+    "drop_kill_elite_base1": "15",
+    "drop_kill_boss_base1": "15",
+    "drop_stage_base2": "1",
+    "drop_kill_elite_base2": "2",
+    "drop_kill_boss_base2": "3",
+    "drop_subtract_death": "30"
+  },
+  {
+    "id": "4",
+    "contents": "[quest,normal,zero]",
+    "world_level": "4",
+    "drop_stage_base1": "10",
+    "drop_kill_elite_base1": "15",
+    "drop_kill_boss_base1": "15",
+    "drop_stage_base2": "1",
+    "drop_kill_elite_base2": "2",
+    "drop_kill_boss_base2": "3",
+    "drop_subtract_death": "30"
+  },
+  {
+    "id": "5",
+    "contents": "[quest,normal,zero]",
+    "world_level": "5",
+    "drop_stage_base1": "10",
+    "drop_kill_elite_base1": "15",
+    "drop_kill_boss_base1": "15",
+    "drop_stage_base2": "1",
+    "drop_kill_elite_base2": "2",
+    "drop_kill_boss_base2": "3",
+    "drop_subtract_death": "30"
+  },
+  {
+    "id": "6",
+    "contents": "[quest,normal,zero]",
+    "world_level": "6",
+    "drop_stage_base1": "10",
+    "drop_kill_elite_base1": "15",
+    "drop_kill_boss_base1": "15",
+    "drop_stage_base2": "1",
+    "drop_kill_elite_base2": "2",
+    "drop_kill_boss_base2": "3",
+    "drop_subtract_death": "30"
+  }
+]

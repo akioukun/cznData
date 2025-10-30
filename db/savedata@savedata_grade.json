@@ -1,0 +1,16 @@
+[
+  {
+    "id": "equip",
+    "grade": "[none,none,rare,legend,unique]",
+    "character_card_grade": "",
+    "r_spark": "",
+    "delete": ""
+  },
+  {
+    "id": "card",
+    "grade": "[none,rare,legend,unique]",
+    "character_card_grade": "[none,rare,legend,unique]",
+    "r_spark": "[rare,rare,unique,unique]",
+    "delete": "[rare]"
+  }
+]
